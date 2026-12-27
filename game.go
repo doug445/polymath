@@ -77,7 +77,7 @@ type game struct {
 	seats    [2]*player
 	phase    string
 	rounds   int
-	secs     int
+	secs     int // per question; 0 is no limit, and then speed earns nothing
 	round    int // 1-based
 	picker   int
 	board    []int // topics in play; boardSize of them once a game starts
@@ -95,12 +95,12 @@ type game struct {
 	inviteNews string // what is happening until there is one
 	findable   bool   // friends from earlier games can come without the invite
 
-	pickTime, revealTime time.Duration
+	revealTime time.Duration
 }
 
 func newGame(l *library, r *records) *game {
 	g := &game{inviteNews: "Creating your invite link. This takes about 15 seconds.", lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
-		pickTime: 45 * time.Second, revealTime: 60 * time.Second}
+		revealTime: 60 * time.Second}
 	for i, t := range l.topics {
 		if len(g.board) < boardSize && len(t.Qs) >= minQuestions {
 			g.board = append(g.board, i)
@@ -158,8 +158,8 @@ func (g *game) join(host bool, id, name string, send func(any), kick func()) (in
 	}
 	p.id, p.name, p.send, p.kick = id, name, send, kick
 	g.seats[seat] = p
-	if g.bothHere() && (g.phase == phasePick || g.phase == phaseReveal) {
-		g.startClock()
+	if g.phase == phaseReveal {
+		g.startReveal()
 	}
 	g.broadcast()
 	return seat, p
@@ -175,7 +175,7 @@ func (g *game) leave(seat int, p *player) {
 	if g.phase == phaseLobby {
 		g.seats[seat] = nil
 	}
-	if g.phase == phasePick || g.phase == phaseReveal {
+	if g.phase == phaseReveal {
 		g.disarm() // wait for them to come back
 	}
 	g.broadcast()
@@ -185,15 +185,12 @@ func (g *game) bothHere() bool {
 	return g.seats[0] != nil && g.seats[1] != nil && g.seats[0].send != nil && g.seats[1].send != nil
 }
 
-// startClock times a pick or a reveal. The first pick has no limit, so nobody
-// is rushed before the game is really under way.
-func (g *game) startClock() {
-	switch {
-	case g.phase == phaseReveal:
+// startReveal gives the players a while to read the note, or as long as they
+// like in a game without a time limit.
+func (g *game) startReveal() {
+	if g.secs > 0 && g.bothHere() {
 		g.arm(g.revealTime)
-	case g.round > 1:
-		g.arm(g.pickTime)
-	default:
+	} else {
 		g.disarm()
 	}
 }
@@ -222,14 +219,6 @@ func (g *game) disarm() {
 
 func (g *game) timeout() {
 	switch g.phase {
-	case phasePick:
-		var open []int
-		for i, n := range g.left {
-			if n > 0 {
-				open = append(open, i)
-			}
-		}
-		g.ask(open[rand.IntN(len(open))])
 	case phaseQuestion:
 		g.reveal()
 	case phaseReveal:
@@ -301,7 +290,10 @@ func (g *game) apply(seat int, p *player, a action) bool {
 			return false
 		}
 		p.choice = a.Choice
-		p.took = min(time.Since(g.asked), time.Duration(g.secs)*time.Second)
+		p.took = time.Since(g.asked)
+		if g.secs > 0 {
+			p.took = min(p.took, time.Duration(g.secs)*time.Second)
+		}
 		if g.seats[0].choice >= 0 && g.seats[1].choice >= 0 {
 			g.reveal()
 		}
@@ -352,7 +344,7 @@ func (g *game) apply(seat int, p *player, a action) bool {
 }
 
 func validRounds(n int) bool { return n == 8 || n == 16 || n == 24 }
-func validSecs(n int) bool   { return n == 20 || n == 30 || n == 45 }
+func validSecs(n int) bool   { return n == 0 || n == 20 || n == 30 || n == 45 }
 
 func validCount(n int) bool { return n == 10 || n == 20 || n == 30 }
 
@@ -399,7 +391,7 @@ func (g *game) start() {
 	g.picker = g.first
 	g.first = 1 - g.first
 	g.phase = phasePick
-	g.startClock()
+	g.disarm() // a pick has no time limit
 }
 
 func (g *game) ask(cat int) {
@@ -411,7 +403,11 @@ func (g *game) ask(cat int) {
 	}
 	g.phase = phaseQuestion
 	g.asked = time.Now()
-	g.arm(time.Duration(g.secs) * time.Second)
+	if g.secs > 0 {
+		g.arm(time.Duration(g.secs) * time.Second)
+	} else {
+		g.disarm()
+	}
 }
 
 func (g *game) correct() int {
@@ -428,7 +424,7 @@ func (g *game) reveal() {
 	for i, p := range g.seats {
 		c := &p.cats[g.qcat]
 		c.Asked++
-		if p.choice >= 0 {
+		if p.choice >= 0 && limit > 0 {
 			p.timed++
 			p.timeMs += p.took.Milliseconds()
 		}
@@ -438,7 +434,10 @@ func (g *game) reveal() {
 			p.marks = append(p.marks, 1)
 			p.streak++
 			p.best = max(p.best, p.streak)
-			p.points = basePoints + int(speedPoints*(limit-p.took)/limit)
+			p.points = basePoints
+			if limit > 0 {
+				p.points += int(speedPoints * (limit - p.took) / limit)
+			}
 			if i == g.picker {
 				p.points += pickPoints
 			}
@@ -459,11 +458,7 @@ func (g *game) reveal() {
 		}
 	}
 	g.phase = phaseReveal
-	if g.bothHere() {
-		g.arm(g.revealTime)
-	} else {
-		g.disarm()
-	}
+	g.startReveal()
 }
 
 func (g *game) next() {
@@ -479,7 +474,7 @@ func (g *game) next() {
 	g.round++
 	g.picker = 1 - g.picker
 	g.phase = phasePick
-	g.startClock()
+	g.disarm() // a pick has no time limit
 }
 
 func (g *game) keepRecords() {

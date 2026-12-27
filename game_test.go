@@ -295,11 +295,9 @@ func TestTip(t *testing.T) {
 func TestClockAndDisconnect(t *testing.T) {
 	g, ps, _ := seated(t)
 	phase := func() string { g.mu.Lock(); defer g.mu.Unlock(); return g.phase }
-	g.pickTime = 30 * time.Millisecond
 	g.act(0, ps[0], action{T: "start"})
 	g.leave(1, ps[1])
 	_, ps[1] = g.join(false, "g", "Bob", func(any) {}, func() {})
-	time.Sleep(120 * time.Millisecond)
 	if phase() != phasePick || g.view(0).RemainMs != -1 {
 		t.Fatal("the first pick should have no time limit")
 	}
@@ -329,9 +327,49 @@ func TestClockAndDisconnect(t *testing.T) {
 	if phase() == phaseReveal {
 		t.Fatal("the game did not resume")
 	}
-	time.Sleep(80 * time.Millisecond)
-	if phase() != phaseQuestion || g.round != 2 {
-		t.Fatal("an idle picker should get a random category from round 2 on")
+	if v := g.view(0); v.Phase != phasePick || v.Round != 2 || v.RemainMs != -1 {
+		t.Fatal("later picks should have no time limit either")
+	}
+}
+
+func TestNoTimeLimit(t *testing.T) {
+	g, ps, states := seated(t)
+	g.act(0, ps[0], action{T: "config", Rounds: 8, Secs: 0})
+	g.act(0, ps[0], action{T: "start"})
+	noClock := func(phase string) {
+		t.Helper()
+		if v := states[0]; v.Phase != phase || v.RemainMs != -1 {
+			t.Fatalf("want %s without a clock, got %s with %d ms", phase, v.Phase, v.RemainMs)
+		}
+	}
+	for r := 1; r <= 8; r++ {
+		noClock(phasePick)
+		picker := g.picker
+		g.act(picker, ps[picker], action{T: "pick", Cat: r - 1})
+		noClock(phaseQuestion)
+		before, right := ps[0].score, g.correct()
+		g.act(0, ps[0], action{T: "answer", Choice: right, Round: r})
+		noClock(phaseQuestion) // waits for the other player
+		send := ps[1].send
+		g.leave(1, ps[1])
+		_, ps[1] = g.join(false, "g", "Bob", send, func() {})
+		g.act(1, ps[1], action{T: "answer", Choice: (right + 1) % 4, Round: r})
+		noClock(phaseReveal)
+		want := basePoints
+		if picker == 0 {
+			want += pickPoints
+		}
+		if r == 8 {
+			want += pieBonus
+		}
+		if got := ps[0].score - before; got != want {
+			t.Fatalf("round %d scored %d, want %d: speed should earn nothing", r, got, want)
+		}
+		g.act(0, ps[0], action{T: "next", Round: r})
+		g.act(1, ps[1], action{T: "next", Round: r})
+	}
+	if v := states[0]; v.Phase != phaseOver || v.Players[0].AvgMs != 0 {
+		t.Fatal("the game did not end well:", v.Phase, v.Players[0].AvgMs)
 	}
 }
 

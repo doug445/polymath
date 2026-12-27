@@ -44,7 +44,7 @@ function connect() {
     const before = state;
     state = JSON.parse(e.data);
     clockEnd = state.remainMs < 0 ? 0 : performance.now() + state.remainMs;
-    clockLen = (state.phase === "question" ? state.secs * 1000 : state.phase === "pick" ? 45000 : 60000);
+    clockLen = (state.phase === "question" ? state.secs * 1000 : 60000);
     render();
     playFor(before, state);
   };
@@ -271,14 +271,14 @@ const stages = {
       invite,
       el("div", { class: "settings" },
         pick("rounds", "Length", [[8, "8 rounds"], [16, "16 rounds"], [24, "24 rounds"]]),
-        pick("secs", "Time per question", [[20, "20 seconds"], [30, "30 seconds"], [45, "45 seconds"]])),
+        pick("secs", "Time per question", [[20, "20 seconds"], [30, "30 seconds"], [45, "45 seconds"], [0, "No time limit"]])),
       host ? el("div", { class: "row" }, el("button", { id: "go", class: "primary", disabled: !them() || state.categories.length !== 8, onclick: () => act("start") }, "Start the game"),
                  el("span", { class: "muted" }, !them() ? "You can start once your friend has joined." : state.categories.length !== 8 ? "Choose eight categories below." : ""))
            : el("p", { class: "muted" }, `${theirName()} starts the game.`),
       host && library(),
       el("ul", { class: "rules" },
         el("li", {}, "You take turns choosing a category. Both of you answer the same question."),
-        el("li", {}, "A right answer is worth 100, plus up to 50 for speed."),
+        el("li", {}, state.secs ? "A right answer is worth 100, plus up to 50 for speed." : "A right answer is worth 100. Without a time limit, speed earns nothing."),
         el("li", {}, "Get it right on your own pick for 50 more, so choose what you know."),
         el("li", {}, "Your first right answer in a category fills its wedge. All eight wedges add 200."),
         el("li", {}, "Stuck? A tip takes away two wrong answers for 30 points, whether or not you then get it right.")),
@@ -289,8 +289,7 @@ const stages = {
     const mine = state.picker === state.you;
     return [
       el("h2", {}, mine ? "Choose a category" : `${theirName()} is choosing a category`),
-      el("p", { class: "muted" }, (mine ? "You earn 50 extra points if you get this one right." : "You will both get the question.") +
-        (untimed() ? " No hurry: the clock starts with the first question." : "")),
+      el("p", { class: "muted" }, mine ? "You earn 50 extra points if you get this one right." : "You will both get the question."),
       el("div", { class: "tiles" }, state.categories.map((c, i) =>
         el("button", { id: "tile" + i, class: `tile c${i}${state.left[i] ? "" : " used"}`, disabled: !mine || !state.left[i] || !them().here,
           onclick: () => act("pick", { cat: i }) },
@@ -308,7 +307,7 @@ const stages = {
       if (out) cls.push("out");
       if (open && i === q.correct) cls.push("right");
       else if (open && me().choice === i) cls.push("wrong");
-      const tags = open ? state.players.filter((p) => p.choice === i).map((p) => el("span", { class: "tag" }, `${p.name}, ${secs(p.tookMs)}${p.tip ? ", with a tip" : ""}`)) : [];
+      const tags = open ? state.players.filter((p) => p.choice === i).map((p) => el("span", { class: "tag" }, `${p.name}${state.secs ? ", " + secs(p.tookMs) : ""}${p.tip ? ", with a tip" : ""}`)) : [];
       return el("button", { id: "opt" + i, class: cls.join(" "), disabled: open || out || me().locked, onclick: () => answer(i) },
         el("kbd", {}, "ABCD"[i]), el("span", {}, text), el("span", { class: "tags" }, tags));
     });
@@ -405,8 +404,8 @@ function render() {
   tick();
 }
 
-// The first pick has no time limit.
-const untimed = () => state.phase === "pick" && state.round === 1;
+// Picks have no time limit, and some games have none at all.
+const untimed = () => state.phase === "pick" || !state.secs;
 
 function tick() {
   if (!state || $("clock").hidden) return;

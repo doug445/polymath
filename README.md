@@ -26,8 +26,8 @@ On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` 
 ## Rules
 
 - You take turns choosing a category, and both answer the same question. Each category comes up equally often.
-- The first pick of a game has no time limit. After that, the clock runs.
-- A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick.
+- Take as long as you like to pick. The host sets the time for each question: 20, 30 or 45 seconds, or no limit.
+- A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick. Without a time limit, speed earns nothing.
 - Your first right answer in a category fills its wedge. All eight wedges add 200.
 - A tip takes away two wrong answers. It costs 30 points, whether or not you then get it right.
 
