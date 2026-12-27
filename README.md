@@ -23,6 +23,10 @@ A console window stays open next to the game. That is the program itself; closin
 
 On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` for the rest.
 
+## Updating
+
+Download the new release and replace the old program. Nothing needs setting up again. Your key, saved friends, stats, settings and question packs are not in the program or its folder, but in `~/.config/polymath/` (Windows: `%AppData%\polymath\`), and every version uses that folder. To move to another computer, copy it there.
+
 ## Rules
 
 - You take turns choosing a category, and both answer the same question. Each category comes up equally often.
