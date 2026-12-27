@@ -27,7 +27,9 @@ jobs:
           $env:CGO_ENABLED = 0
           go build -o polymath.exe .
           if ($LASTEXITCODE) { exit 1 }
-          if ((Get-Item polymath.exe).VersionInfo.ProductName -ne 'Polymath') { throw 'no icon and name in the program' }
+          Add-Type -AssemblyName System.Drawing
+          $dot = [System.Drawing.Icon]::ExtractAssociatedIcon("$PWD\polymath.exe").ToBitmap().GetPixel(20, 6)
+          if ($dot.R -lt 240 -or $dot.B -gt 60) { throw "the program does not show its icon: $dot" }
           $p = Start-Process .\polymath.exe -PassThru -RedirectStandardOutput out.txt -RedirectStandardError err.txt
           $edge = $null
           foreach ($i in 1..60) {
