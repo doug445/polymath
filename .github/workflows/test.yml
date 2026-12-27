@@ -55,7 +55,7 @@ jobs:
           $link = $null
           foreach ($i in 1..240) {
             Start-Sleep -Milliseconds 500
-            $m = Select-String -Path host.txt -Pattern 'Invite link:\s+(\S+)'
+            $m = Select-String -Path host.txt -Pattern 'Link for this game only:\s+(\S+)'
             if ($m) { $link = $m.Matches[0].Groups[1].Value; break }
             if (Select-String -Path host.txt -Pattern 'No invite link') { break }
           }
@@ -68,6 +68,8 @@ jobs:
             if ($ok) { break }
             Start-Sleep -Seconds 3
           }
+          $permanent = Select-String -Path host.txt -Pattern 'Permanent link, for every game: https://doug445'
           Stop-Process -Id $p.Id -Force
+          if (-not $permanent) { throw 'no permanent link' }
           if (-not $ok) { throw 'the invite link does not open' }
           'Helper downloaded, tunnel opened, invite link works.'

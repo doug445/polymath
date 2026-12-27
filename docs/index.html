@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://ntfy.sh https://*.trycloudflare.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Join a Polymath game</title>
+<link rel="stylesheet" href="join.css">
+</head>
+<body>
+<main>
+  <h1>Polymath</h1>
+  <p id="about">Hard trivia for two. This link works for every game with this friend, so bookmark this page.</p>
+  <form id="join">
+    <label for="name">Your name</label>
+    <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
+    <button>Join the game</button>
+  </form>
+  <p id="status" role="status" hidden></p>
+</main>
+<script src="join.js"></script>
+</body>
+</html>

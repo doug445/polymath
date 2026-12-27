@@ -62,7 +62,7 @@ async function start() {
 $("host").addEventListener("click", () => go("host"));
 $("join").addEventListener("submit", (e) => {
   e.preventDefault();
-  go("join", { link: $("link").value }, "Joining…");
+  go("join", { link: $("link").value }, "Looking for the game. If your friend is not hosting yet, this waits.");
 });
 $("stop").addEventListener("click", () => { asking.abort(); $("waiting").hidden = true; });
 start();

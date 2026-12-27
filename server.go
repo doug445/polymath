@@ -63,6 +63,8 @@ func (t *table) handler() http.Handler {
 			http.Error(w, "wrong code", http.StatusForbidden)
 			return
 		}
+		// The page behind the permanent link asks from another site.
+		w.Header().Set("Access-Control-Allow-Origin", "*")
 		writeJSON(w, map[string]string{"name": t.me.name()})
 	})
 	return secure(mux)

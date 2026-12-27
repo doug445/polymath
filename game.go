@@ -93,7 +93,7 @@ type game struct {
 	invite     string
 	inviteErr  string
 	inviteNews string // what is happening until there is one
-	findable   bool   // friends from earlier games can come without the invite
+	permanent  string // the link that works for every game, once friends can find this one
 
 	revealTime time.Duration
 }
@@ -507,11 +507,11 @@ func (g *game) setProgress(s string) {
 	g.broadcast()
 }
 
-func (g *game) setFindable() {
+func (g *game) setPermanent(link string) {
 	g.mu.Lock()
 	defer g.mu.Unlock()
-	if !g.findable {
-		g.findable = true
+	if g.permanent != link {
+		g.permanent = link
 		g.broadcast()
 	}
 }
@@ -581,7 +581,7 @@ type view struct {
 	Invite     string         `json:"invite"`
 	InviteErr  string         `json:"inviteErr"`
 	InviteNews string         `json:"inviteNews"`
-	Findable   bool           `json:"findable"`
+	Permanent  string         `json:"permanent"`
 }
 
 func (g *game) broadcast() {
@@ -599,7 +599,7 @@ func (g *game) view(seat int) view {
 		v.RemainMs = max(0, time.Until(g.deadline).Milliseconds())
 	}
 	if seat == 0 {
-		v.Invite, v.InviteErr, v.InviteNews, v.Findable = g.invite, g.inviteErr, g.inviteNews, g.findable
+		v.Invite, v.InviteErr, v.InviteNews, v.Permanent = g.invite, g.inviteErr, g.inviteNews, g.permanent
 		if g.phase == phaseLobby {
 			v.Writing, v.News, v.NewsBad = g.writing, g.news, g.newsBad
 			for i, t := range g.lib.topics {

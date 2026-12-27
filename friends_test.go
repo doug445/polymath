@@ -132,8 +132,10 @@ func TestInviteOnlyOnce(t *testing.T) {
 	case <-time.After(100 * time.Millisecond):
 	}
 	up := make(chan bool, 1)
-	go keepAnnouncing(ctx, relay, host.Code, base, func() { up <- true })
-	<-up
+	go keepAnnouncing(ctx, relay, host.Code, base, func(ok bool) { up <- ok })
+	if !<-up {
+		t.Fatal("not announced")
+	}
 	if u := <-found; u != link {
 		t.Fatal("found", u)
 	}
@@ -182,4 +184,24 @@ func TestSettled(t *testing.T) {
 	ctx, cancel := context.WithTimeout(context.Background(), 30*time.Millisecond)
 	defer cancel()
 	settled(ctx, time.Millisecond, 3, func() error { return no }) // must give up in the end
+}
+
+func TestPermanentLink(t *testing.T) {
+	code := loadMe("").Code
+	if m := permanentLink.FindStringSubmatch(permanentSite + "#" + code); m == nil || m[1] != code {
+		t.Fatal("our own permanent link is not recognised")
+	}
+	for _, s := range []string{permanentSite, permanentSite + "#", permanentSite + "?code=" + code, "https://example.com/polymath/#" + code} {
+		if permanentLink.MatchString(s) {
+			t.Error("took", s)
+		}
+	}
+	// The page behind the link must look in the same place in the same way.
+	js, err := os.ReadFile("docs/join.js")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(string(js), `const relay = "`+relay+`"`) {
+		t.Error("docs/join.js looks elsewhere")
+	}
 }

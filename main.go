@@ -80,7 +80,7 @@ func run(lan, noWindow bool, args []string) error {
 	case len(args) == 1 && args[0] == "host":
 		open, err = a.host()
 	case len(args) == 2 && args[0] == "join":
-		open, err = a.me.accept(ctx, args[1])
+		open, err = a.join(ctx, args[1])
 	default:
 		fmt.Fprint(os.Stderr, usage)
 		os.Exit(2)
@@ -178,13 +178,23 @@ func (a *app) launcher() (string, error) {
 		})
 	}
 	action("host", func(*http.Request) (string, error) { return a.host() })
-	action("join", func(r *http.Request) (string, error) { return a.me.accept(r.Context(), r.FormValue("link")) })
+	action("join", func(r *http.Request) (string, error) { return a.join(r.Context(), r.FormValue("link")) })
 	action("find", func(r *http.Request) (string, error) {
 		return a.me.find(r.Context(), relay, friendCode(r), 8*time.Second)
 	})
 	action("forget", func(r *http.Request) (string, error) { a.me.forget(friendCode(r)); return "", nil })
 	port, err := listen("127.0.0.1:0", secure(mux))
 	return fmt.Sprintf("http://127.0.0.1:%d/start.html#%s", port, a.token), err
+}
+
+// join takes either kind of link. With the permanent one it waits until the
+// host has a game up.
+func (a *app) join(ctx context.Context, link string) (string, error) {
+	if m := permanentLink.FindStringSubmatch(strings.TrimSpace(link)); m != nil {
+		fmt.Println("Looking for the game. If your friend is not hosting yet, this waits.")
+		return a.me.find(ctx, relay, m[1], 8*time.Second)
+	}
+	return a.me.accept(ctx, link)
 }
 
 func writeJSON(w http.ResponseWriter, v any) {
@@ -196,7 +206,7 @@ func writeJSON(w http.ResponseWriter, v any) {
 func checkInvite(s string) (string, error) {
 	u, err := url.Parse(strings.TrimSpace(s))
 	if err != nil || (u.Scheme != "https" && u.Scheme != "http") || u.Host == "" || u.Query().Get("code") == "" {
-		return "", fmt.Errorf("that is not an invite link; it should look like https://some-words.trycloudflare.com/?code=ABC123")
+		return "", fmt.Errorf("that is not an invite link; it should start with %s#", permanentSite)
 	}
 	return u.String(), nil
 }
@@ -231,7 +241,7 @@ func (a *app) host() (string, error) {
 			return
 		}
 		link := base + "/?code=" + t.code
-		fmt.Println("Invite link: ", link)
+		fmt.Println("Link for this game only:", link)
 		t.game.setInvite(link, "")
 	}
 	if a.lan {
@@ -247,10 +257,22 @@ func (a *app) host() (string, error) {
 		base, err := openTunnel(a.ctx, port, progress, func() {
 			invite("", fmt.Errorf("the tunnel stopped; quit and host again"))
 		})
-		invite(base, err)
-		if err == nil {
-			keepAnnouncing(a.ctx, relay, t.code, base, t.game.setFindable)
+		if err != nil {
+			invite("", err)
+			return
 		}
+		var once sync.Once
+		keepAnnouncing(a.ctx, relay, t.code, base, func(ok bool) {
+			if ok {
+				t.game.setPermanent(permanentSite + "#" + t.code)
+			}
+			once.Do(func() {
+				if ok {
+					fmt.Println("Permanent link, for every game:", permanentSite+"#"+t.code)
+				}
+				invite(base, nil)
+			})
+		})
 	}()
 	return a.hostURL, nil
 }

@@ -130,6 +130,16 @@ body.start { display: grid; place-items: center; padding: 1rem; }
 .row { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
 
 .invite { display: flex; gap: .6rem; }
+.kinds { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-bottom: 1rem; }
+.kind { display: flex; align-items: center; gap: .8rem; margin: 0; padding: .8rem 1rem; color: var(--text); font-size: 1rem;
+  background: var(--raised); border: 2px solid var(--line); border-radius: 10px; cursor: pointer; }
+.kind:has(:checked) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--raised)); }
+.kind:has(:disabled) { cursor: default; }
+.kind input { width: 1.4rem; height: 1.4rem; flex: none; margin: 0; accent-color: var(--accent); }
+.kind b, .kind small { display: block; }
+.kind b { font-size: 1.1rem; }
+.kind small { color: var(--muted); }
+@media (max-width: 40rem) { .kinds { grid-template-columns: 1fr; } }
 .invite input { font-family: ui-monospace, Consolas, monospace; font-size: .92rem; }
 .settings { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .rules { margin: 0; padding-left: 1.2rem; color: var(--muted); }

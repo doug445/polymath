@@ -108,6 +108,12 @@ func (m *me) forget(code string) {
 // neither the address nor the code.
 const relay = "https://ntfy.sh"
 
+// The permanent link opens docs/index.html, which finds the game from there.
+// Browsers do not send what follows the #, so the site never sees the code.
+const permanentSite = "https://doug445.github.io/polymath/"
+
+var permanentLink = regexp.MustCompile(`^` + regexp.QuoteMeta(permanentSite) + `#([A-Z2-7]{26})$`)
+
 var tunnelBase = regexp.MustCompile(`^https://[a-z0-9-]+\.trycloudflare\.com$`)
 
 func derive(code, use string) []byte {
@@ -273,16 +279,17 @@ func sleep(ctx context.Context, d time.Duration) {
 }
 
 // keepAnnouncing repeats the address while we host, because the service
-// forgets it after twelve hours. up is called once friends can find us.
-func keepAnnouncing(ctx context.Context, relay, code, base string, up func()) {
+// forgets it after twelve hours. told hears after each try whether friends can
+// find us.
+func keepAnnouncing(ctx context.Context, relay, code, base string, told func(ok bool)) {
 	for ctx.Err() == nil {
 		wait := 4 * time.Hour
-		if err := announce(ctx, relay, code, base); err != nil {
-			fmt.Println("Friends cannot find this game by themselves yet:", strings.ReplaceAll(err.Error(), mailbox(code), "…"))
+		err := announce(ctx, relay, code, base)
+		if err != nil {
+			fmt.Println("The permanent link cannot find this game yet:", strings.ReplaceAll(err.Error(), mailbox(code), "…"))
 			wait = time.Minute
-		} else {
-			up()
 		}
+		told(err == nil)
 		sleep(ctx, wait)
 	}
 }

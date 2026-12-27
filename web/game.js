@@ -19,7 +19,7 @@ function el(tag, props = {}, ...kids) {
 // ---- connection ----
 
 let sock = null, state = null, clockEnd = 0, clockLen = 1, over = false, tries = 0;
-let myName = "", drawn = "", copied = false;
+let myName = "", drawn = "", copied = false, newLink = false;
 
 let id = sessionStorage.getItem("id");
 if (!id) {
@@ -257,15 +257,20 @@ const stages = {
       el("label", { for: key }, label),
       el("select", { id: key, disabled: !host, onchange: () => act("config", { rounds: +$("rounds").value, secs: +$("secs").value }) },
         choices.map(([v, t]) => el("option", { value: v, selected: v === state[key] }, t))));
-    const invite = host && (state.invite
-      ? el("div", {},
-          el("label", { for: "invite" }, "Send this link to your friend. It opens in the Polymath app or in any browser."),
+    const lasting = state.permanent && !newLink;
+    const kind = (id, on, title, text) => el("label", { class: "kind" },
+      el("input", { id, type: "radio", name: "kind", checked: on, disabled: !state.permanent, onchange: () => { newLink = id === "newlink"; render(); } }),
+      el("span", {}, el("b", {}, title), el("small", {}, text)));
+    const invite = host && (state.inviteErr ? el("p", { class: "error" }, state.inviteErr)
+      : !state.invite ? el("p", { class: "busy", role: "status" }, state.inviteNews)
+      : el("div", {},
+          el("div", { class: "kinds", role: "radiogroup", ariaLabel: "Who is joining" },
+            kind("established", lasting, "Established player", state.permanent ? "Permanent link, the same for every game" : "Not available right now. Still trying."),
+            kind("newlink", !lasting, "New link", "For this game only, changes every time")),
+          el("label", { for: "invite" }, lasting ? "Your friend needs this only once. After that they reopen it, or click your name in the Polymath app." : "Send this link to your friend."),
           el("div", { class: "invite" },
-            el("input", { id: "invite", readOnly: true, value: state.invite, onfocus: (e) => e.target.select() }),
-            el("button", { id: "copy", onclick: copyInvite }, copied ? "Copied" : "Copy")),
-          state.findable && el("p", { class: "muted" }, "A friend who has joined you before in the app needs no link. They click your name on their start screen."))
-      : state.inviteErr ? el("p", { class: "error" }, state.inviteErr)
-      : el("p", { class: "busy", role: "status" }, state.inviteNews));
+            el("input", { id: "invite", readOnly: true, value: lasting ? state.permanent : state.invite, onfocus: (e) => e.target.select() }),
+            el("button", { id: "copy", onclick: copyInvite }, copied ? "Copied" : "Copy"))));
     return [
       el("h2", {}, them() ? `${theirName()} is here` : host ? "Invite your friend" : "Joining the game"),
       invite,
