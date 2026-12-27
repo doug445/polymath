@@ -12,7 +12,8 @@ import (
 // default browser. The channel closes when that window is known to be gone; it
 // is nil when we cannot tell.
 func openWindow(url string) (<-chan struct{}, error) {
-	args := []string{"--app=" + url, "--window-size=1240,860", "--no-first-run", "--no-default-browser-check"}
+	args := []string{"--app=" + url, "--window-size=1240,860", "--no-first-run", "--no-default-browser-check",
+		"--autoplay-policy=no-user-gesture-required"} // the game starts with music
 	// A profile of its own makes the process live exactly as long as the window.
 	own := append([]string{"--user-data-dir=" + filepath.Join(configDir(), "window")}, args...)
 

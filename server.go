@@ -7,7 +7,9 @@ import (
 	"embed"
 	"encoding/json"
 	"io/fs"
+	"mime"
 	"net/http"
+	"strings"
 	"time"
 
 	"github.com/coder/websocket"
@@ -50,7 +52,17 @@ func staticFiles() http.Handler {
 	if err != nil {
 		panic(err)
 	}
-	return http.FileServerFS(sub)
+	// Windows may not know this type.
+	if err := mime.AddExtensionType(".ogg", "audio/ogg"); err != nil {
+		panic(err)
+	}
+	files := http.FileServerFS(sub)
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if strings.HasPrefix(r.URL.Path, "/music/") {
+			w.Header().Set("Cache-Control", "max-age=86400") // spare the host's upload
+		}
+		files.ServeHTTP(w, r)
+	})
 }
 
 // handler is everything the internet can reach: the game page and its socket.

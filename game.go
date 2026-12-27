@@ -238,6 +238,9 @@ type action struct {
 	Round  int    `json:"round"`
 	Topic  string `json:"topic"`
 	Count  int    `json:"count"`
+
+	Quiet   bool `json:"quiet"`
+	NoMusic bool `json:"noMusic"`
 }
 
 func (g *game) act(seat int, p *player, a action) {
@@ -324,6 +327,10 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		if g.seats[0].ready && g.seats[1].ready {
 			g.start()
 		}
+	case "audio":
+		r := g.records.of(p.name)
+		r.Quiet, r.NoMusic = a.Quiet, a.NoMusic
+		g.saveRecords()
 	case "lobby":
 		if seat != 0 || g.phase != phaseOver {
 			return false
@@ -422,18 +429,27 @@ func (g *game) correct() int {
 func (g *game) reveal() {
 	limit := time.Duration(g.secs) * time.Second
 	for i, p := range g.seats {
-		c := &p.cats[g.qcat]
+		c, r, topic := &p.cats[g.qcat], g.records.of(p.name), g.lib.topics[g.board[g.qcat]].Name
 		c.Asked++
+		all := r.Cats[topic]
+		all.Asked++
 		if p.choice >= 0 && limit > 0 {
 			p.timed++
 			p.timeMs += p.took.Milliseconds()
+			r.Timed++
+			r.TimeMs += p.took.Milliseconds()
+		}
+		if p.tip != nil {
+			r.Tips++
 		}
 		switch {
 		case p.choice == g.correct():
 			c.Right++
+			all.Right++
 			p.marks = append(p.marks, 1)
 			p.streak++
 			p.best = max(p.best, p.streak)
+			r.Streak = max(r.Streak, p.streak)
 			p.points = basePoints
 			if limit > 0 {
 				p.points += int(speedPoints * (limit - p.took) / limit)
@@ -456,7 +472,9 @@ func (g *game) reveal() {
 			p.marks = append(p.marks, -1)
 			p.streak = 0
 		}
+		r.Cats[topic] = all
 	}
+	g.saveRecords()
 	g.phase = phaseReveal
 	g.startReveal()
 }
@@ -489,12 +507,11 @@ func (g *game) keepRecords() {
 			r.Ties++
 		}
 		r.Best = max(r.Best, p.score)
-		for c, t := range p.cats {
-			name := g.lib.topics[g.board[c]].Name
-			all := r.Cats[name]
-			r.Cats[name] = tally{all.Asked + t.Asked, all.Right + t.Right}
-		}
 	}
+	g.saveRecords()
+}
+
+func (g *game) saveRecords() {
 	if err := g.records.save(); err != nil {
 		log.Println("could not save the records:", err)
 	}

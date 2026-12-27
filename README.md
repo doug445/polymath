@@ -31,9 +31,9 @@ On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` 
 - Your first right answer in a category fills its wedge. All eight wedges add 200.
 - A tip takes away two wrong answers. It costs 30 points, whether or not you then get it right.
 
-Keys: `A` to `D` answer, `T` buys a tip, `Enter` goes on, `M` turns the sound off or on.
+Keys: `A` to `D` answer, `T` buys a tip, `Enter` goes on, `M` turns the sound effects off or on, `N` the music.
 
-The game shows accuracy, average time, streaks, your record and win/loss ratio, best score, and strong and weak areas. Records are kept by name on the host's computer, so let the same person host if you want one history.
+The game shows accuracy, average time, streaks, tips, your record and win/loss ratio, best score, and strong and weak areas, for this game and for all time. Every answer counts from the moment it is given, even if you never finish the game. The history is kept by name on the host's computer, so use the same name each time, and let the same person host if you want one history. It also remembers whether you want sound and music.
 
 If someone loses the connection, the game waits for them and goes on where it was.
 
@@ -86,6 +86,16 @@ go test ./...   # tests
 ./build.sh      # all downloads, into dist/
 ```
 
+## Music
+
+The sound effects are made by the game itself. The music is by these composers, who released it into the public domain ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)). It is evened out in volume and compressed, and otherwise unchanged. Thank you!
+
+- **Juhani Junkala:** "Level 1" and "Level 3" from [5 Chiptunes (Action)](https://opengameart.org/content/5-chiptunes-action), "Stage 1" and "Stage 2" from [4 Chiptunes (Adventure)](https://opengameart.org/content/4-chiptunes-adventure)
+- **Skrjablin:** "Uptempo Chiptune", "Epics", "Shanty" and "Freddie the Spider Swamp Theme" from [6 genuinely C64 soundtracks](https://opengameart.org/content/6-genuinely-c64-soundtracks-released-as-public-domain-may-2017), and [Slow Melancholic Theme](https://opengameart.org/content/slow-melancholic-theme-c64-style)
+- **nihilocrat:** [Slow Chiptune Theme](https://opengameart.org/content/slow-chiptune-theme)
+- **johndekale:** [Forgotten Path](https://opengameart.org/content/forgotten-path)
+- **HydroGene:** [Truth](https://opengameart.org/content/8-bit-truth)
+
 ## License
 
-MIT. See [LICENSE](LICENSE).
+The program is under the MIT license. See [LICENSE](LICENSE).

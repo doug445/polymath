@@ -45,6 +45,11 @@ function connect() {
     state = JSON.parse(e.data);
     clockEnd = state.remainMs < 0 ? 0 : performance.now() + state.remainMs;
     clockLen = (state.phase === "question" ? state.secs * 1000 : 60000);
+    if (!before) {
+      sound.set(me().record.quiet, me().record.noMusic);
+      sound.begin();
+      drawAudio();
+    }
     render();
     playFor(before, state);
   };
@@ -75,7 +80,7 @@ function playFor(a, b) {
   const my = b.players[b.you], other = b.players[1 - b.you];
   if (a.phase !== b.phase) {
     lastTick = 0;
-    if (b.phase === "pick") sound.play(a.phase === "lobby" || a.phase === "over" ? "start" : b.picker === b.you ? "yourPick" : "question");
+    if (b.phase === "pick") sound.play(a.phase === "lobby" || a.phase === "over" ? "start" : b.picker === b.you ? "yourPick" : "theirPick");
     if (b.phase === "question") sound.play("question");
     if (b.phase === "over") sound.play(my.score > other.score ? "win" : my.score < other.score ? "lose" : "tie");
     if (b.phase === "reveal") {
@@ -92,13 +97,25 @@ function playFor(a, b) {
   }
 }
 
-function drawMute() {
-  $("mute").textContent = sound.muted ? "Sound off" : "Sound on";
-  $("mute").title = "Press M to switch";
+function drawAudio() {
+  $("mute").textContent = sound.quiet ? "Sound off" : "Sound on";
+  $("mute").classList.toggle("off", sound.quiet);
+  $("music").textContent = sound.noMusic ? "Music off" : "Music on";
+  $("music").classList.toggle("off", sound.noMusic);
+  $("music").title = "Press N to switch." + (sound.track ? ` Now playing: ${sound.track}` : "");
 }
-const toggleMute = () => { sound.toggle(); drawMute(); };
+// The host's computer remembers both settings for this player.
+function setAudio(quiet, noMusic) {
+  sound.set(quiet, noMusic);
+  drawAudio();
+  act("audio", { quiet, noMusic });
+}
+const toggleMute = () => setAudio(!sound.quiet, sound.noMusic);
+const toggleMusic = () => setAudio(sound.quiet, !sound.noMusic);
 $("mute").addEventListener("click", toggleMute);
-drawMute();
+$("music").addEventListener("click", toggleMusic);
+sound.onTrack = drawAudio;
+drawAudio();
 
 // ---- player panels ----
 
@@ -127,20 +144,13 @@ function ring(p) {
 }
 
 const secs = (ms) => (ms / 1000).toFixed(1) + " s";
-const total = (p) => p.cats.reduce((t, c) => ({ asked: t.asked + c.asked, right: t.right + c.right }), { asked: 0, right: 0 });
-const accuracy = (p) => { const t = total(p); return t.asked ? Math.round(100 * t.right / t.asked) + "%" : "–"; };
+const total = (cats) => cats.reduce((t, c) => ({ asked: t.asked + c.asked, right: t.right + c.right }), { asked: 0, right: 0 });
+const accuracy = (cats) => { const t = total(cats); return t.asked ? Math.round(100 * t.right / t.asked) + "%" : "–"; };
 
 // form ranks categories over all games, the current one included. A category
 // counts once it has been asked twice.
 function form(p) {
-  const sum = new Map(Object.entries(p.record.cats));
-  if (state.phase !== "over") { // when it is over, the record has this game
-    state.categories.forEach((name, i) => {
-      const t = sum.get(name) || { asked: 0, right: 0 };
-      sum.set(name, { asked: t.asked + p.cats[i].asked, right: t.right + p.cats[i].right });
-    });
-  }
-  const all = [...sum].map(([name, t]) => ({ i: state.categories.indexOf(name), name, asked: t.asked, rate: t.right / t.asked })).filter((c) => c.asked >= 2).sort((x, y) => y.rate - x.rate || y.asked - x.asked);
+  const all = Object.entries(p.record.cats).map(([name, t]) => ({ i: state.categories.indexOf(name), name, asked: t.asked, rate: t.right / t.asked })).filter((c) => c.asked >= 2).sort((x, y) => y.rate - x.rate || y.asked - x.asked);
   const top = all[0], low = all[all.length - 1];
   if (!top || top.rate === low.rate) return null;
   return { strong: all.filter((c) => c.rate === top.rate).slice(0, 2), weak: all.filter((c) => c.rate === low.rate).slice(-2) };
@@ -170,7 +180,8 @@ function drawPlayer(box, seat) {
     return;
   }
   const [text, cls] = status(p, seat);
-  const stat = (k, v) => el("div", {}, el("dt", {}, k), el("dd", {}, v));
+  const r = p.record, games = r.wins + r.losses + r.ties;
+  const stat = (k, now, all) => el("tr", {}, el("th", { scope: "row" }, k), el("td", {}, now), el("td", {}, all));
   const f = form(p);
   const marks = [];
   for (let i = 0; i < state.rounds; i++) {
@@ -182,11 +193,17 @@ function drawPlayer(box, seat) {
     el("div", { class: "who" }, el("b", { title: p.name }, p.name), seat === state.you && el("span", {}, "you")),
     ring(p),
     el("p", { class: "state " + cls }, text),
-    el("dl", { class: "stats" },
-      stat("Accuracy", accuracy(p)), stat("Average time", p.avgMs ? secs(p.avgMs) : "–"),
-      stat("Streak", `${p.streak} (best ${p.best})`), stat("Tips used", p.tips),
-      stat("Won–lost", wonLost(p.record)), stat("W/L ratio", ratio(p.record)),
-      stat("Best score", p.record.wins + p.record.losses + p.record.ties ? p.record.best : "–")),
+    el("table", { class: "stats" },
+      el("thead", {}, el("tr", {}, el("td", {}), el("th", { scope: "col" }, "This game"), el("th", { scope: "col" }, "All time"))),
+      el("tbody", {},
+        stat("Accuracy", accuracy(p.cats), accuracy(Object.values(r.cats))),
+        stat("Average time", p.avgMs ? secs(p.avgMs) : "–", r.timed ? secs(r.timeMs / r.timed) : "–"),
+        stat("Streak now", p.streak, ""),
+        stat("Best streak", p.best, r.streak || "–"),
+        stat("Tips used", p.tips, r.tips),
+        stat("Best score", "", games ? r.best : "–"),
+        stat("Won–lost", "", wonLost(r)),
+        stat("W/L ratio", "", ratio(r)))),
     el("div", { class: "form" }, f
       ? [el("p", {}, "Strong ", names(f.strong)), el("p", {}, "Weak ", names(f.weak))]
       : el("p", { class: "muted" }, "Strong and weak areas show up once a category has come up twice.")),
@@ -342,7 +359,7 @@ const stages = {
     const [a, b] = state.players, diff = me().score - them().score;
     const row = (name, x, y, better) => el("tr", {}, el("th", { scope: "row" }, name),
       el("td", { class: better > 0 ? "win" : "" }, x), el("td", { class: better < 0 ? "win" : "" }, y));
-    const ta = total(a), tb = total(b);
+    const ta = total(a.cats), tb = total(b.cats);
     return [
       el("h2", {}, diff > 0 ? "You win" : diff < 0 ? `${theirName()} wins` : "A draw"),
       el("p", { class: "muted" }, diff ? `By ${Math.abs(diff)} points. All-time record: ${a.name} ${wonLost(a.record)}, ${b.name} ${wonLost(b.record)}.` : "Dead level. That calls for a rematch."),
@@ -350,7 +367,7 @@ const stages = {
         el("thead", {}, el("tr", {}, el("th", {}, ""), el("th", { scope: "col" }, a.name), el("th", { scope: "col" }, b.name))),
         el("tbody", {},
           row("Score", a.score, b.score, a.score - b.score),
-          row("Accuracy", accuracy(a), accuracy(b), ta.right - tb.right),
+          row("Accuracy", accuracy(a.cats), accuracy(b.cats), ta.right - tb.right),
           row("Average time", a.avgMs ? secs(a.avgMs) : "–", b.avgMs ? secs(b.avgMs) : "–", a.avgMs && b.avgMs ? b.avgMs - a.avgMs : 0),
           row("Tips used", a.tips, b.tips, 0),
           row("Best streak", a.best, b.best, a.best - b.best),
@@ -424,7 +441,7 @@ function tick() {
   const whole = Math.ceil(left / 1000);
   if (state.phase === "question" && !me().locked && whole <= 5 && whole >= 1 && whole !== lastTick) {
     lastTick = whole;
-    sound.play("tick");
+    sound.play("tick", whole);
   }
 }
 setInterval(tick, 100);
@@ -433,6 +450,7 @@ document.addEventListener("keydown", (e) => {
   if (!state || e.repeat || e.ctrlKey || e.altKey || e.metaKey) return;
   if (/^(INPUT|SELECT)$/.test(e.target.tagName)) return;
   if (e.key.toLowerCase() === "m") return toggleMute();
+  if (e.key.toLowerCase() === "n") return toggleMusic();
   if (state.phase === "question" && !me().locked) {
     const k = e.key.toLowerCase();
     const i = "abcd".includes(k) ? "abcd".indexOf(k) : "1234".indexOf(k);

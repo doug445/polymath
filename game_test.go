@@ -13,6 +13,7 @@ import (
 	"os"
 	"path/filepath"
 	"runtime"
+	"slices"
 	"strings"
 	"testing"
 	"time"
@@ -370,6 +371,71 @@ func TestNoTimeLimit(t *testing.T) {
 	}
 	if v := states[0]; v.Phase != phaseOver || v.Players[0].AvgMs != 0 {
 		t.Fatal("the game did not end well:", v.Phase, v.Players[0].AvgMs)
+	}
+}
+
+// What a player has done counts even if the game is never played out and the
+// program quits, and the sound settings come back with them.
+func TestStatsPersistMidGame(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "records.json")
+	play := func(r *records) (record, record) {
+		g := newGame(open(t, ""), r)
+		var last view
+		_, a := g.join(true, "a", "Ann", func(m any) { last = m.(view) }, func() {})
+		_, b := g.join(false, "b", "Bob", func(any) {}, func() {})
+		g.act(1, b, action{T: "audio", NoMusic: true})
+		g.act(0, a, action{T: "start"})
+		for round := 1; round <= 2; round++ {
+			p := []*player{a, b}[g.picker]
+			g.act(g.picker, p, action{T: "pick", Cat: round})
+			g.act(1, b, action{T: "tip", Round: round})
+			right := g.correct()
+			g.act(0, a, action{T: "answer", Round: round, Choice: right})
+			wrong := 0
+			for wrong == right || slices.Contains(b.tip, wrong) {
+				wrong++
+			}
+			g.act(1, b, action{T: "answer", Round: round, Choice: wrong})
+			g.act(0, a, action{T: "next", Round: round})
+			g.act(1, b, action{T: "next", Round: round})
+		}
+		return last.Players[0].Record, last.Players[1].Record
+	}
+	play(loadRecords(path))
+	a, b := play(loadRecords(path))
+	sum := func(r record) (t tally) {
+		for _, c := range r.Cats {
+			t.Asked += c.Asked
+			t.Right += c.Right
+		}
+		return t
+	}
+	if sum(a) != (tally{4, 4}) || a.Streak != 2 || a.Timed != 4 || a.Tips != 0 || a.Wins != 0 || a.NoMusic {
+		t.Errorf("Ann: %+v", a)
+	}
+	if sum(b) != (tally{4, 0}) || b.Streak != 0 || b.Timed != 4 || b.Tips != 2+2 || b.Losses != 0 || !b.NoMusic {
+		t.Errorf("Bob: %+v", b)
+	}
+}
+
+func TestMusic(t *testing.T) {
+	js, err := webFS.ReadFile("web/sound.js")
+	if err != nil {
+		t.Fatal(err)
+	}
+	files, err := webFS.ReadDir("web/music")
+	if err != nil || len(files) != 12 {
+		t.Fatal(len(files), "tracks", err)
+	}
+	for _, f := range files {
+		w := httptest.NewRecorder()
+		staticFiles().ServeHTTP(w, httptest.NewRequest("GET", "/music/"+f.Name(), nil))
+		if w.Code != 200 || w.Header().Get("Content-Type") != "audio/ogg" || !strings.HasPrefix(w.Body.String(), "OggS") {
+			t.Error(f.Name(), w.Code, w.Header())
+		}
+		if !strings.Contains(string(js), `"`+strings.TrimSuffix(f.Name(), ".ogg")+`"`) {
+			t.Error(f.Name(), "is never played")
+		}
 	}
 }
 
