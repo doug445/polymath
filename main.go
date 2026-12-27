@@ -192,6 +192,7 @@ func (a *app) launcher() (string, error) {
 func (a *app) join(ctx context.Context, link string) (string, error) {
 	if m := permanentLink.FindStringSubmatch(strings.TrimSpace(link)); m != nil {
 		fmt.Println("Looking for the game. If your friend is not hosting yet, this waits.")
+		a.me.remember(friend{Code: m[1]}) // even if nobody hosts right now
 		return a.me.find(ctx, relay, m[1], 8*time.Second)
 	}
 	return a.me.accept(ctx, link)

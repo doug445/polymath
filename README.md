@@ -13,9 +13,9 @@ Get the program from the [latest release](https://github.com/doug445/polymath/re
 - **Windows 11:** `polymath-windows.exe`. It is not signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 - **Linux:** `polymath-linux-x64`, or `polymath-linux-arm64` for ARM. Make it executable with `chmod +x`.
 
-**To join,** open the link your friend sent you, or start the program, paste the link, and click **Join the game**. You need nothing else: no account, no open port, no firewall change.
+**To join,** open the link your friend sent you, or start the program, choose **New player**, and paste the link. Next time, choose **Established player** and click their name. You need nothing else: no account, no open port, no firewall change.
 
-**To host,** start it, click **Host a game**, and send your friend your permanent link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play.
+**To host,** start it, choose **Host a game**, and send your friend your permanent link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play.
 
 **The link is permanent.** It is the same for every game you host, so your friend needs it only once. They can bookmark it, or click **Join** with your name on it in the app, which remembers you. If you are not hosting yet, both wait for you. In the lobby, **Established player** gives you this link. **New link** gives you one for the current game only, in case the permanent one does not work.
 

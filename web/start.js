@@ -3,6 +3,16 @@ const token = location.hash.slice(1);
 const $ = (id) => document.getElementById(id);
 const gone = "Polymath is no longer running. Start it again.";
 let asking = null; // the request under way
+let known = 0; // how many friends are saved
+
+// show opens the part of the page that belongs to the chosen button.
+function show(what) {
+  document.querySelector(`[name=what][value=${what}]`).checked = true;
+  $("friends").hidden = what !== "saved" || !known;
+  $("nobody").hidden = what !== "saved" || known > 0;
+  $("join").hidden = what !== "new" && $("nobody").hidden;
+  $("host").hidden = what !== "host";
+}
 
 // go sends one action to the program and opens the game it answers with.
 async function go(what, more = {}, wait = "") {
@@ -41,6 +51,8 @@ function friendRow(f) {
   forget.addEventListener("click", async () => {
     await fetch(`/${token}/forget`, { method: "POST", body: new URLSearchParams({ friend: f.id }) });
     row.remove();
+    known--;
+    show("saved");
   });
   row.append(join, forget);
   return row;
@@ -51,18 +63,21 @@ async function start() {
     const me = await (await fetch(`/${token}/me`)).json();
     $("name").value ||= me.name;
     $("friends").replaceChildren(...me.friends.map(friendRow));
-    // Whoever joined last time probably wants to do so again.
-    if (me.friends.length) $("host").classList.remove("primary");
+    known = me.friends.length;
+    if (known) $("who").textContent = `Join ${me.friends.map((f) => f.name || "your friend").join(", ")} again, without a new link`;
+    show(known ? "saved" : "new"); // whoever joined last time probably wants to again
   } catch {
     $("error").textContent = gone;
   }
   if (!$("name").value) $("name").focus();
 }
 
+for (const e of document.querySelectorAll("[name=what]")) e.addEventListener("change", () => show(e.value));
 $("host").addEventListener("click", () => go("host"));
 $("join").addEventListener("submit", (e) => {
   e.preventDefault();
   go("join", { link: $("link").value }, "Looking for the game. If your friend is not hosting yet, this waits.");
 });
 $("stop").addEventListener("click", () => { asking.abort(); $("waiting").hidden = true; });
+show("new");
 start();

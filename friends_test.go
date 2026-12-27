@@ -205,3 +205,18 @@ func TestPermanentLink(t *testing.T) {
 		t.Error("docs/join.js looks elsewhere")
 	}
 }
+
+// A permanent link is kept from the moment it is pasted, game or no game.
+func TestPermanentLinkIsKept(t *testing.T) {
+	ctx, cancel := context.WithCancel(context.Background())
+	cancel()
+	path := filepath.Join(t.TempDir(), "me.json")
+	a := &app{me: loadMe(path)}
+	code := loadMe("").Code
+	if _, err := a.join(ctx, " "+permanentSite+"#"+code+"\n"); err == nil {
+		t.Fatal("joined a game that does not exist")
+	}
+	if f := loadMe(path).friends(); len(f) != 1 || f[0].Code != code {
+		t.Fatal("kept", f)
+	}
+}

@@ -14,14 +14,19 @@
   <p class="muted">Hard trivia for two. One of you hosts, the other joins with a link.</p>
   <label for="name">Your name</label>
   <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
+  <div class="kinds stack" role="radiogroup" aria-label="What to do">
+    <label class="kind"><input type="radio" name="what" value="saved"><span><b>Established player</b><small id="who">Join a friend again, without a new link</small></span></label>
+    <label class="kind"><input type="radio" name="what" value="new"><span><b>New player</b><small>Join with a link from your friend, just once</small></span></label>
+    <label class="kind"><input type="radio" name="what" value="host"><span><b>Host a game</b><small>Your friend joins you</small></span></label>
+  </div>
   <div id="friends"></div>
-  <button id="host" class="primary">Host a game</button>
-  <div class="or"><span>or</span></div>
+  <p id="nobody" class="muted">Nobody is saved in this app yet. Paste your friend's permanent link this one time. From then on, their name is here.</p>
   <form id="join">
-    <label for="link">Link from a new friend</label>
+    <label for="link">Link from your friend</label>
     <input id="link" autocomplete="off" spellcheck="false" placeholder="https://doug445.github.io/polymath/#…">
-    <button>Join the game</button>
+    <button class="primary">Join the game</button>
   </form>
+  <button id="host" class="primary">Host a game</button>
   <p id="error" class="error" role="alert"></p>
   <div id="waiting" class="row" hidden><p class="busy" role="status"></p><button id="stop">Stop</button></div>
 </main>
