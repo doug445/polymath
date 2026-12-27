@@ -93,12 +93,13 @@ type game struct {
 	invite     string
 	inviteErr  string
 	inviteNews string // what is happening until there is one
+	findable   bool   // friends from earlier games can come without the invite
 
 	pickTime, revealTime time.Duration
 }
 
 func newGame(l *library, r *records) *game {
-	g := &game{inviteNews: "Creating your invite link. This takes a few seconds.", lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
+	g := &game{inviteNews: "Creating your invite link. This takes about 15 seconds.", lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
 		pickTime: 45 * time.Second, revealTime: 60 * time.Second}
 	for i, t := range l.topics {
 		if len(g.board) < boardSize && len(t.Qs) >= minQuestions {
@@ -158,7 +159,7 @@ func (g *game) join(host bool, id, name string, send func(any), kick func()) (in
 	p.id, p.name, p.send, p.kick = id, name, send, kick
 	g.seats[seat] = p
 	if g.bothHere() && (g.phase == phasePick || g.phase == phaseReveal) {
-		g.arm(g.phaseLength())
+		g.startClock()
 	}
 	g.broadcast()
 	return seat, p
@@ -184,11 +185,17 @@ func (g *game) bothHere() bool {
 	return g.seats[0] != nil && g.seats[1] != nil && g.seats[0].send != nil && g.seats[1].send != nil
 }
 
-func (g *game) phaseLength() time.Duration {
-	if g.phase == phasePick {
-		return g.pickTime
+// startClock times a pick or a reveal. The first pick has no limit, so nobody
+// is rushed before the game is really under way.
+func (g *game) startClock() {
+	switch {
+	case g.phase == phaseReveal:
+		g.arm(g.revealTime)
+	case g.round > 1:
+		g.arm(g.pickTime)
+	default:
+		g.disarm()
 	}
-	return g.revealTime
 }
 
 func (g *game) arm(d time.Duration) {
@@ -392,7 +399,7 @@ func (g *game) start() {
 	g.picker = g.first
 	g.first = 1 - g.first
 	g.phase = phasePick
-	g.arm(g.pickTime)
+	g.startClock()
 }
 
 func (g *game) ask(cat int) {
@@ -472,7 +479,7 @@ func (g *game) next() {
 	g.round++
 	g.picker = 1 - g.picker
 	g.phase = phasePick
-	g.arm(g.pickTime)
+	g.startClock()
 }
 
 func (g *game) keepRecords() {
@@ -503,6 +510,15 @@ func (g *game) setProgress(s string) {
 	defer g.mu.Unlock()
 	g.inviteNews = s
 	g.broadcast()
+}
+
+func (g *game) setFindable() {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if !g.findable {
+		g.findable = true
+		g.broadcast()
+	}
 }
 
 func (g *game) setInvite(url, problem string) {
@@ -570,6 +586,7 @@ type view struct {
 	Invite     string         `json:"invite"`
 	InviteErr  string         `json:"inviteErr"`
 	InviteNews string         `json:"inviteNews"`
+	Findable   bool           `json:"findable"`
 }
 
 func (g *game) broadcast() {
@@ -587,7 +604,7 @@ func (g *game) view(seat int) view {
 		v.RemainMs = max(0, time.Until(g.deadline).Milliseconds())
 	}
 	if seat == 0 {
-		v.Invite, v.InviteErr, v.InviteNews = g.invite, g.inviteErr, g.inviteNews
+		v.Invite, v.InviteErr, v.InviteNews, v.Findable = g.invite, g.inviteErr, g.inviteNews, g.findable
 		if g.phase == phaseLobby {
 			v.Writing, v.News, v.NewsBad = g.writing, g.news, g.newsBad
 			for i, t := range g.lib.topics {

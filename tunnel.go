@@ -17,6 +17,7 @@ import (
 	"regexp"
 	"runtime"
 	"strings"
+	"sync/atomic"
 	"time"
 )
 
@@ -128,24 +129,46 @@ func stopped(last string) error {
 	return fmt.Errorf("the tunnel helper stopped: %s", last)
 }
 
-// waitForName returns once Cloudflare's own name server knows the tunnel, about
-// two seconds after it is up. A guest who came earlier would be told that the
-// name does not exist, and their computer would remember that for a minute.
-// Asking our usual resolver would do the same to us.
+// waitForName returns once Cloudflare's own name servers know the tunnel, which
+// takes about ten seconds. A guest who came earlier would be told that the name
+// does not exist, and their computer would remember that for a minute. Asking
+// our usual resolver would do the same to us.
 func waitForName(ctx context.Context, host string) {
-	ctx, cancel := context.WithTimeout(ctx, 12*time.Second)
+	ctx, cancel := context.WithTimeout(ctx, 40*time.Second)
 	defer cancel()
+	var servers []string
+	for _, ns := range []string{"kevin.ns.cloudflare.com", "marjory.ns.cloudflare.com"} {
+		a, _ := net.DefaultResolver.LookupHost(ctx, ns)
+		servers = append(servers, a...)
+	}
+	if len(servers) == 0 {
+		return
+	}
+	var n atomic.Uint32
 	r := net.Resolver{PreferGo: true, Dial: func(ctx context.Context, network, _ string) (net.Conn, error) {
-		return new(net.Dialer).DialContext(ctx, network, "kevin.ns.cloudflare.com:53")
+		s := servers[int(n.Add(1))%len(servers)]
+		return new(net.Dialer).DialContext(ctx, network, net.JoinHostPort(s, "53"))
 	}}
-	for ctx.Err() == nil {
-		if a, err := r.LookupHost(ctx, host+"."); err == nil && len(a) > 0 {
-			return
+	settled(ctx, 300*time.Millisecond, 14, func() error {
+		ctx, cancel := context.WithTimeout(ctx, 2*time.Second)
+		defer cancel()
+		_, err := r.LookupNetIP(ctx, "ip4", host+".")
+		return err
+	})
+}
+
+// settled asks until it has had enough good answers in a row, because for some
+// seconds the name servers go back and forth between yes and no. A server that
+// does not answer counts for neither.
+func settled(ctx context.Context, every time.Duration, enough int, ask func() error) {
+	for good := 0; good < enough && ctx.Err() == nil; {
+		var no *net.DNSError
+		if err := ask(); err == nil {
+			good++
+		} else if errors.As(err, &no) && no.IsNotFound {
+			good = 0
 		}
-		select {
-		case <-ctx.Done():
-		case <-time.After(300 * time.Millisecond):
-		}
+		sleep(ctx, every)
 	}
 }
 
@@ -159,7 +182,7 @@ func openTunnel(ctx context.Context, port int, progress func(string), onExit fun
 		if bin, err = fetchCloudflared(ctx, cloudflaredRelease, filepath.Join(configDir(), "bin"), progress); err != nil {
 			return "", fmt.Errorf("could not get Cloudflare's tunnel helper: %w. Check your connection and host again", err)
 		}
-		progress("Creating your invite link. This takes a few seconds.")
+		progress("Creating your invite link. This takes about 15 seconds.")
 	}
 	// An empty config keeps a config.yml of the user's own out of it.
 	conf := filepath.Join(configDir(), "cloudflared-empty.yml")

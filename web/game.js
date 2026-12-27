@@ -262,7 +262,8 @@ const stages = {
           el("label", { for: "invite" }, "Send this link to your friend. It opens in the Polymath app or in any browser."),
           el("div", { class: "invite" },
             el("input", { id: "invite", readOnly: true, value: state.invite, onfocus: (e) => e.target.select() }),
-            el("button", { id: "copy", onclick: copyInvite }, copied ? "Copied" : "Copy")))
+            el("button", { id: "copy", onclick: copyInvite }, copied ? "Copied" : "Copy")),
+          state.findable && el("p", { class: "muted" }, "A friend who has joined you before in the app needs no link. They click your name on their start screen."))
       : state.inviteErr ? el("p", { class: "error" }, state.inviteErr)
       : el("p", { class: "busy", role: "status" }, state.inviteNews));
     return [
@@ -288,7 +289,8 @@ const stages = {
     const mine = state.picker === state.you;
     return [
       el("h2", {}, mine ? "Choose a category" : `${theirName()} is choosing a category`),
-      el("p", { class: "muted" }, mine ? "You earn 50 extra points if you get this one right." : "You will both get the question."),
+      el("p", { class: "muted" }, (mine ? "You earn 50 extra points if you get this one right." : "You will both get the question.") +
+        (untimed() ? " No hurry: the clock starts with the first question." : "")),
       el("div", { class: "tiles" }, state.categories.map((c, i) =>
         el("button", { id: "tile" + i, class: `tile c${i}${state.left[i] ? "" : " used"}`, disabled: !mine || !state.left[i] || !them().here,
           onclick: () => act("pick", { cat: i }) },
@@ -403,8 +405,13 @@ function render() {
   tick();
 }
 
+// The first pick has no time limit.
+const untimed = () => state.phase === "pick" && state.round === 1;
+
 function tick() {
   if (!state || $("clock").hidden) return;
+  $("seconds").hidden = untimed();
+  $("track").style.visibility = untimed() ? "hidden" : ""; // keeps its space
   const left = clockEnd ? Math.max(0, clockEnd - performance.now()) : 0;
   const bar = $("bar");
   $("seconds").textContent = clockEnd ? Math.ceil(left / 1000) + " s" : "paused";

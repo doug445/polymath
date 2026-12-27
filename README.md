@@ -13,9 +13,11 @@ Get the program from the [latest release](https://github.com/doug445/polymath/re
 - **Windows 11:** `polymath-windows.exe`. It is not signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
 - **Linux:** `polymath-linux-x64`, or `polymath-linux-arm64` for ARM. Make it executable with `chmod +x`.
 
-**To join,** start it, paste the invite link, and click **Join the game**. You need nothing else: no account, no open port, no firewall change. Opening the link in a browser works just as well.
+**To join,** start it, paste the invite link, and click **Join the game**. You need nothing else: no account, no open port, no firewall change. Opening the link in a browser works too.
 
-**To host,** start it, click **Host a game**, and send your friend the link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play. The link works for that one session.
+**To host,** start it, click **Host a game**, and send your friend the link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play.
+
+**The invite is needed only once.** When your friend joins with the app, it remembers you. Next time you host, they start Polymath and click **Join** with your name on it. If you are not hosting yet, it waits for you. Browsers cannot remember this, so a guest who uses one needs the new link each time.
 
 A console window stays open next to the game. That is the program itself; closing it quits.
 
@@ -24,6 +26,7 @@ On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` 
 ## Rules
 
 - You take turns choosing a category, and both answer the same question. Each category comes up equally often.
+- The first pick of a game has no time limit. After that, the clock runs.
 - A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick.
 - Your first right answer in a category fills its wedge. All eight wedges add 200.
 - A tip takes away two wrong answers. It costs 30 points, whether or not you then get it right.
@@ -72,7 +75,11 @@ Found a wrong answer in the built-in questions? They are in [`questions/`](quest
 
 ## How it works
 
-It is one Go program with the interface built in. The host's copy runs the game and is the only one that knows the answers; the guest's window gets them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. The invite carries a random code, and there is room for one guest.
+It is one Go program with the interface built in. The host's copy runs the game and is the only one that knows the answers; the guest's window gets them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. There is room for one guest.
+
+The invite carries a random code, which stays the same between games. Whoever has it can join you, so treat the link like a key. To stop old invites from working, quit Polymath and delete `me.json` from `~/.config/polymath/` (Windows: `%AppData%\polymath\`). This also forgets your name and the friends you joined.
+
+The tunnel's address is new each time. So that friends can find it, the host's copy leaves it at [ntfy.sh](https://ntfy.sh), a free public message service, and the guest's copy looks there. The address is encrypted with a key made from the invite code. The service sees that two computers use the same random mailbox, but not the address, the code, or your names. With `-lan`, nothing is sent there.
 
 ```sh
 go test ./...   # tests

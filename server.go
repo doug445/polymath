@@ -21,6 +21,7 @@ var webFS embed.FS
 // the invite; the host key never leaves the host's computer.
 type table struct {
 	game    *game
+	me      *me
 	code    string
 	hostKey string
 
@@ -28,8 +29,8 @@ type table struct {
 	pingEvery time.Duration
 }
 
-func newTable(l *library, r *records) *table {
-	return &table{game: newGame(l, r), code: rand.Text()[:12], hostKey: rand.Text(), pingEvery: 8 * time.Second}
+func newTable(l *library, r *records, m *me) *table {
+	return &table{game: newGame(l, r), me: m, code: m.Code, hostKey: rand.Text(), pingEvery: 8 * time.Second}
 }
 
 func same(a, b string) bool { return subtle.ConstantTimeCompare([]byte(a), []byte(b)) == 1 }
@@ -57,6 +58,13 @@ func (t *table) handler() http.Handler {
 	mux := http.NewServeMux()
 	mux.Handle("GET /", staticFiles())
 	mux.HandleFunc("GET /ws", t.socket)
+	mux.HandleFunc("GET /hello", func(w http.ResponseWriter, r *http.Request) {
+		if !same(r.URL.Query().Get("code"), t.code) {
+			http.Error(w, "wrong code", http.StatusForbidden)
+			return
+		}
+		writeJSON(w, map[string]string{"name": t.me.name()})
+	})
 	return secure(mux)
 }
 
@@ -70,6 +78,9 @@ func (t *table) socket(w http.ResponseWriter, r *http.Request) {
 	if host && !same(q.Get("host"), t.hostKey) {
 		http.Error(w, "wrong host key", http.StatusForbidden)
 		return
+	}
+	if host {
+		t.me.setName(q.Get("name"))
 	}
 	// Accept also refuses pages from other origins.
 	c, err := websocket.Accept(w, r, nil)

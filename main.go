@@ -69,6 +69,7 @@ func run(lan, noWindow bool, args []string) error {
 		return err
 	}
 	a := &app{ctx: ctx, lan: lan, token: rand.Text(),
+		me:      loadMe(filepath.Join(configDir(), "me.json")),
 		lib:     lib,
 		records: loadRecords(filepath.Join(configDir(), "records.json"))}
 
@@ -79,13 +80,16 @@ func run(lan, noWindow bool, args []string) error {
 	case len(args) == 1 && args[0] == "host":
 		open, err = a.host()
 	case len(args) == 2 && args[0] == "join":
-		open, err = checkInvite(args[1])
+		open, err = a.me.accept(ctx, args[1])
 	default:
 		fmt.Fprint(os.Stderr, usage)
 		os.Exit(2)
 	}
 	if err != nil {
 		return err
+	}
+	if name := a.me.name(); name != "" && len(args) > 0 {
+		open += "#" + url.Values{"name": {name}}.Encode()
 	}
 
 	fmt.Println("Polymath", version)
@@ -116,6 +120,7 @@ type app struct {
 	ctx   context.Context
 	lan   bool
 	token string
+	me    *me
 	lib   *library
 
 	records *records
@@ -140,30 +145,51 @@ func listen(addr string, h http.Handler) (int, error) {
 	return l.Addr().(*net.TCPAddr).Port, nil
 }
 
-// launcher serves the start screen, on this computer only. Its two actions sit
+// launcher serves the start screen, on this computer only. Its actions sit
 // behind a random path so that other local pages cannot trigger them.
 func (a *app) launcher() (string, error) {
 	mux := http.NewServeMux()
 	mux.Handle("GET /", staticFiles())
-	mux.HandleFunc("POST /"+a.token+"/host", func(w http.ResponseWriter, r *http.Request) {
-		u, err := a.host()
-		reply(w, u, err)
+	mux.HandleFunc("GET /"+a.token+"/me", func(w http.ResponseWriter, r *http.Request) {
+		friends := []map[string]string{}
+		for _, f := range a.me.friends() {
+			friends = append(friends, map[string]string{"id": mailbox(f.Code), "name": f.Name})
+		}
+		writeJSON(w, map[string]any{"name": a.me.name(), "friends": friends})
 	})
-	mux.HandleFunc("POST /"+a.token+"/join", func(w http.ResponseWriter, r *http.Request) {
-		u, err := checkInvite(r.FormValue("link"))
-		reply(w, u, err)
+	// friendCode finds the friend that the page names by mailbox.
+	friendCode := func(r *http.Request) string {
+		for _, f := range a.me.friends() {
+			if mailbox(f.Code) == r.FormValue("friend") {
+				return f.Code
+			}
+		}
+		return ""
+	}
+	action := func(what string, do func(r *http.Request) (string, error)) {
+		mux.HandleFunc("POST /"+a.token+"/"+what, func(w http.ResponseWriter, r *http.Request) {
+			a.me.setName(r.FormValue("name"))
+			u, err := do(r)
+			m := map[string]string{"url": u}
+			if err != nil {
+				m = map[string]string{"error": err.Error()}
+			}
+			writeJSON(w, m)
+		})
+	}
+	action("host", func(*http.Request) (string, error) { return a.host() })
+	action("join", func(r *http.Request) (string, error) { return a.me.accept(r.Context(), r.FormValue("link")) })
+	action("find", func(r *http.Request) (string, error) {
+		return a.me.find(r.Context(), relay, friendCode(r), 8*time.Second)
 	})
+	action("forget", func(r *http.Request) (string, error) { a.me.forget(friendCode(r)); return "", nil })
 	port, err := listen("127.0.0.1:0", secure(mux))
 	return fmt.Sprintf("http://127.0.0.1:%d/start.html#%s", port, a.token), err
 }
 
-func reply(w http.ResponseWriter, u string, err error) {
+func writeJSON(w http.ResponseWriter, v any) {
 	w.Header().Set("Content-Type", "application/json")
-	m := map[string]string{"url": u}
-	if err != nil {
-		m = map[string]string{"error": err.Error()}
-	}
-	_ = json.NewEncoder(w).Encode(m)
+	_ = json.NewEncoder(w).Encode(v)
 }
 
 // checkInvite accepts only something that looks like one of our invite links.
@@ -183,7 +209,10 @@ func (a *app) host() (string, error) {
 	if a.hostURL != "" {
 		return a.hostURL, nil
 	}
-	t := newTable(a.lib, a.records)
+	t := newTable(a.lib, a.records, a.me)
+	if a.lan {
+		t.code = rand.Text() // plain HTTP, so not the lasting code
+	}
 	t.game.write = func(o order) (string, []question, error) { return askClaude(a.ctx, o) }
 	addr := "127.0.0.1:0"
 	if a.lan {
@@ -215,9 +244,13 @@ func (a *app) host() (string, error) {
 			fmt.Println(s)
 			t.game.setProgress(s)
 		}
-		invite(openTunnel(a.ctx, port, progress, func() {
+		base, err := openTunnel(a.ctx, port, progress, func() {
 			invite("", fmt.Errorf("the tunnel stopped; quit and host again"))
-		}))
+		})
+		invite(base, err)
+		if err == nil {
+			keepAnnouncing(a.ctx, relay, t.code, base, t.game.setFindable)
+		}
 	}()
 	return a.hostURL, nil
 }

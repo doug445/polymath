@@ -297,9 +297,15 @@ func TestClockAndDisconnect(t *testing.T) {
 	phase := func() string { g.mu.Lock(); defer g.mu.Unlock(); return g.phase }
 	g.pickTime = 30 * time.Millisecond
 	g.act(0, ps[0], action{T: "start"})
+	g.leave(1, ps[1])
+	_, ps[1] = g.join(false, "g", "Bob", func(any) {}, func() {})
 	time.Sleep(120 * time.Millisecond)
-	if phase() != phaseQuestion {
-		t.Fatal("an idle picker should get a random category")
+	if phase() != phasePick || g.view(0).RemainMs != -1 {
+		t.Fatal("the first pick should have no time limit")
+	}
+	g.act(g.picker, ps[g.picker], action{T: "pick"})
+	if v := g.view(0); phase() != phaseQuestion || v.RemainMs <= 0 {
+		t.Fatal("the clock should start with the first question")
 	}
 	g.leave(1, ps[1])
 	g.act(0, ps[0], action{T: "answer", Choice: 0, Round: 1})
@@ -323,6 +329,10 @@ func TestClockAndDisconnect(t *testing.T) {
 	if phase() == phaseReveal {
 		t.Fatal("the game did not resume")
 	}
+	time.Sleep(80 * time.Millisecond)
+	if phase() != phaseQuestion || g.round != 2 {
+		t.Fatal("an idle picker should get a random category from round 2 on")
+	}
 }
 
 func TestRecordsPersist(t *testing.T) {
@@ -338,7 +348,7 @@ func TestRecordsPersist(t *testing.T) {
 }
 
 func TestSocket(t *testing.T) {
-	tb := newTable(open(t, ""), loadRecords(""))
+	tb := newTable(open(t, ""), loadRecords(""), loadMe(""))
 	srv := httptest.NewServer(tb.handler())
 	defer srv.Close()
 	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
@@ -382,7 +392,7 @@ func TestSocket(t *testing.T) {
 }
 
 func TestIdleConnectionStaysUp(t *testing.T) {
-	tb := newTable(open(t, ""), loadRecords(""))
+	tb := newTable(open(t, ""), loadRecords(""), loadMe(""))
 	tb.pingEvery = 100 * time.Millisecond
 	srv := httptest.NewServer(tb.handler())
 	defer srv.Close()

@@ -30,15 +30,41 @@ type records struct {
 }
 
 func loadRecords(path string) *records {
-	r := &records{path: path, byName: map[string]*record{}}
-	if b, err := os.ReadFile(path); err == nil {
-		if json.Unmarshal(b, &r.byName) != nil || r.byName == nil {
-			// Set a damaged file aside rather than overwrite it.
-			_ = os.Rename(path, path+".damaged")
-			r.byName = map[string]*record{}
-		}
+	r := &records{path: path}
+	if !loadJSON(path, &r.byName) || r.byName == nil {
+		r.byName = map[string]*record{}
 	}
 	return r
+}
+
+// loadJSON fills v from a file. It sets a damaged file aside, so that it is not
+// overwritten, and then v may be half filled.
+func loadJSON(path string, v any) bool {
+	b, err := os.ReadFile(path)
+	if err != nil {
+		return false
+	}
+	if json.Unmarshal(b, v) != nil {
+		_ = os.Rename(path, path+".damaged")
+		return false
+	}
+	return true
+}
+
+// saveJSON replaces a file in one step. No path means RAM only.
+func saveJSON(path string, v any) error {
+	if path == "" {
+		return nil
+	}
+	b, err := json.MarshalIndent(v, "", " ")
+	if err != nil {
+		return err
+	}
+	tmp := path + ".new"
+	if err := os.WriteFile(tmp, b, 0o600); err != nil {
+		return err
+	}
+	return os.Rename(tmp, path)
 }
 
 func (r *records) of(name string) *record {
@@ -52,17 +78,4 @@ func (r *records) of(name string) *record {
 	return r.byName[k]
 }
 
-func (r *records) save() error {
-	if r.path == "" {
-		return nil
-	}
-	b, err := json.MarshalIndent(r.byName, "", " ")
-	if err != nil {
-		return err
-	}
-	tmp := r.path + ".new"
-	if err := os.WriteFile(tmp, b, 0o600); err != nil {
-		return err
-	}
-	return os.Rename(tmp, r.path)
-}
+func (r *records) save() error { return saveJSON(r.path, r.byName) }
