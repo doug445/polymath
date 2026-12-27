@@ -573,3 +573,69 @@ func TestTunnelProblems(t *testing.T) {
 		t.Error(err)
 	}
 }
+
+func TestSolo(t *testing.T) {
+	r := loadRecords("")
+	g := newGame(open(t, ""), r)
+	var v view
+	_, p := g.join(true, "a", "Ann", func(m any) { v = m.(view) }, func() {})
+	do := func(a action) { g.act(0, p, a) }
+	do(action{T: "start"})
+	if g.phase != phaseLobby {
+		t.Fatal("a game for two started with one")
+	}
+	do(action{T: "config", Rounds: 8, Secs: 30})
+	play := func(right int) {
+		t.Helper()
+		for round := 1; round <= 8; round++ {
+			if v.Phase != phasePick || v.Picker != 0 {
+				t.Fatalf("round %d: %s, picker %d", round, v.Phase, v.Picker)
+			}
+			do(action{T: "pick", Cat: round - 1})
+			c := g.correct()
+			if round > right {
+				c = (c + 1) % 4
+			}
+			do(action{T: "answer", Round: round, Choice: c})
+			if v.Phase != phaseReveal {
+				t.Fatal("waits for somebody else:", v.Phase)
+			}
+			do(action{T: "next", Round: round})
+		}
+		if v.Phase != phaseOver {
+			t.Fatal(v.Phase)
+		}
+	}
+	do(action{T: "solo"})
+	play(2)
+	if s := v.Players[0].Score; !v.NewBest || s < 298 || s > 300 { // two right, at full speed, no points for the pick
+		t.Fatal("first game:", s, v.NewBest)
+	}
+	do(action{T: "rematch"})
+	play(1)
+	rec := v.Players[0].Record
+	if v.NewBest || rec.Alone != 2 || rec.BestAlone < 298 || rec.Best != 0 || rec.Wins+rec.Losses+rec.Ties != 0 || rec.Timed != 16 {
+		t.Fatalf("second game: %v %+v", v.NewBest, rec)
+	}
+
+	// A friend who comes in the middle has to wait, and then gets in.
+	do(action{T: "rematch"})
+	if seat, _ := g.join(false, "b", "Bob", func(any) {}, func() {}); seat != hostBusy || v.Knock != "Bob" || v.Players[1] != nil {
+		t.Fatal(seat, v.Knock)
+	}
+	do(action{T: "lobby"})
+	if v.Phase != phaseLobby || v.Solo || v.Knock != "" {
+		t.Fatal("could not leave:", v.Phase)
+	}
+	if seat, _ := g.join(false, "b", "Bob", func(any) {}, func() {}); seat != 1 {
+		t.Fatal(seat)
+	}
+	do(action{T: "solo"})
+	if g.phase != phaseLobby {
+		t.Fatal("left the friend out")
+	}
+	do(action{T: "start"})
+	if g.phase != phasePick || g.solo {
+		t.Fatal("no game for two after playing alone")
+	}
+}

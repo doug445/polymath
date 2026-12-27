@@ -12,6 +12,7 @@ function show(what) {
   $("nobody").hidden = what !== "saved" || known > 0;
   $("join").hidden = what !== "new" && $("nobody").hidden;
   $("host").hidden = what !== "host";
+  $("solo").hidden = what !== "solo";
 }
 
 // go sends one action to the program and opens the game it answers with.
@@ -76,6 +77,7 @@ async function start() {
 for (const e of document.querySelectorAll("[name=what]")) e.addEventListener("change", () => show(e.value));
 $("sharing").addEventListener("change", (e) => fetch(`/${token}/sharing`, { method: "POST", body: new URLSearchParams({ on: e.target.checked ? "1" : "0" }) }));
 $("host").addEventListener("click", () => go("host"));
+$("solo").addEventListener("click", () => go("solo"));
 $("join").addEventListener("submit", (e) => {
   e.preventDefault();
   go("join", { link: $("link").value }, "Looking for the game. If your friend is not hosting yet, this waits.");

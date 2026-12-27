@@ -1,6 +1,6 @@
 # Polymath
 
-Hard trivia for two, over the internet. One of you hosts, the other joins with a link. It runs on Linux and Windows 11, and the guest can also just use a browser.
+Hard trivia for two, over the internet, or for you alone. One of you hosts, the other joins with a link. It runs on Linux and Windows 11, and the guest can also just use a browser.
 
 ![A question in Polymath](docs/question.png)
 
@@ -27,12 +27,15 @@ On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` 
 
 Download the new release and replace the old program. Nothing needs setting up again. Your key, saved friends, stats, settings and question packs are not in the program or its folder, but in `~/.config/polymath/` (Windows: `%AppData%\polymath\`), and every version uses that folder. To move to another computer, copy it there.
 
+**To play alone,** choose **Play alone** on the start screen, or start with `polymath solo`. This needs no internet. While you host and wait for your friend, there is also a **Play alone** button in the lobby. If they arrive in the middle of your game, you are told, and they come in when you leave it.
+
 ## Rules
 
 - You take turns choosing a category, and both answer the same question. Each category comes up equally often.
 - Take as long as you like to pick. The host sets the time for each question: 20, 30 or 45 seconds, or no limit.
 - A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick. Without a time limit, speed earns nothing.
 - Your first right answer in a category fills its wedge. All eight wedges add 200.
+- Alone, you pick every category, so there are no points for your own pick. Your best score alone is kept apart from your best against a friend, and does not touch your wins and losses. Your other all-time stats count both.
 - A tip takes away two wrong answers. It costs 30 points, whether or not you then get it right.
 
 Keys: `A` to `D` answer, `T` buys a tip, `Enter` goes on, `M` turns the sound effects off or on, `N` the music.

@@ -10,15 +10,17 @@ import (
 // record is one player's history over all games played at this host. Answers
 // count from the moment they are given, results once a game is played out.
 type record struct {
-	Wins   int              `json:"wins"`
-	Losses int              `json:"losses"`
-	Ties   int              `json:"ties"`
-	Best   int              `json:"best"`
-	Cats   map[string]tally `json:"cats"`   // by category name
-	Streak int              `json:"streak"` // the longest
-	Tips   int              `json:"tips"`
-	TimeMs int64            `json:"timeMs"` // over all questions answered with a clock
-	Timed  int              `json:"timed"`  // how many those were
+	Wins      int              `json:"wins"`
+	Losses    int              `json:"losses"`
+	Ties      int              `json:"ties"`
+	Best      int              `json:"best"`
+	Alone     int              `json:"alone"`     // games played alone
+	BestAlone int              `json:"bestAlone"` // apart, because the scoring differs
+	Cats      map[string]tally `json:"cats"`      // by category name
+	Streak    int              `json:"streak"`    // the longest
+	Tips      int              `json:"tips"`
+	TimeMs    int64            `json:"timeMs"` // over all questions answered with a clock
+	Timed     int              `json:"timed"`  // how many those were
 
 	// Not results, but kept for them in the same place, because a browser
 	// forgets its settings when the game's address changes.

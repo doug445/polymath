@@ -126,8 +126,12 @@ func (t *table) socket(w http.ResponseWriter, r *http.Request) {
 		}()
 	}
 	seat, p := t.game.join(host, q.Get("id"), q.Get("name"), send, kick)
-	if seat < 0 {
+	switch seat {
+	case tableFull:
 		_ = c.Close(4002, "table is full")
+		return
+	case hostBusy:
+		_ = c.Close(4003, "the host is playing alone")
 		return
 	}
 	defer t.game.leave(seat, p)

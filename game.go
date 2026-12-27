@@ -78,6 +78,10 @@ type game struct {
 	gave     string     // what the guest's app got
 	records  *records
 	seats    [2]*player
+	solo     bool   // this game is for seat 0 alone
+	alone    bool   // nobody can join yet, because we are not hosting
+	knock    string // who wants to join, but has to wait for the end of a solo game
+	newBest  bool   // the solo game that just ended was the best so far
 	phase    string
 	rounds   int
 	secs     int // per question; 0 is no limit, and then speed earns nothing
@@ -140,7 +144,26 @@ func shorten(s string, n int) string {
 	return s
 }
 
-// join seats a connection. It returns the seat, or -1 when the table is full.
+// playing is everyone in the current game.
+func (g *game) playing() []*player {
+	if g.solo {
+		return g.seats[:1]
+	}
+	return g.seats[:]
+}
+
+func (g *game) all(is func(*player) bool) bool {
+	return !slices.ContainsFunc(g.playing(), func(p *player) bool { return p == nil || !is(p) })
+}
+
+func ready(p *player) bool { return p.ready }
+
+const (
+	tableFull = -1
+	hostBusy  = -2 // with a solo game
+)
+
+// join seats a connection. It returns the seat, or one of the above.
 func (g *game) join(host bool, id, name string, send func(any), kick func()) (int, *player) {
 	g.mu.Lock()
 	defer g.mu.Unlock()
@@ -148,10 +171,17 @@ func (g *game) join(host bool, id, name string, send func(any), kick func()) (in
 	if host {
 		seat, fallback = 0, "Host"
 	}
+	if !host && g.solo {
+		if name = cleanName(name, fallback); g.knock != name {
+			g.knock = name
+			g.broadcast()
+		}
+		return hostBusy, nil
+	}
 	p := g.seats[seat]
 	if p != nil && p.send != nil {
 		if !host && p.id != id {
-			return -1, nil
+			return tableFull, nil
 		}
 		p.kick() // the same player from a newer window
 	}
@@ -191,14 +221,14 @@ func (g *game) leave(seat int, p *player) {
 	g.broadcast()
 }
 
-func (g *game) bothHere() bool {
-	return g.seats[0] != nil && g.seats[1] != nil && g.seats[0].send != nil && g.seats[1].send != nil
+func (g *game) allHere() bool {
+	return g.all(func(p *player) bool { return p.send != nil })
 }
 
 // startReveal gives the players a while to read the note, or as long as they
 // like in a game without a time limit.
 func (g *game) startReveal() {
-	if g.secs > 0 && g.bothHere() {
+	if g.secs > 0 && g.allHere() {
 		g.arm(g.revealTime)
 	} else {
 		g.disarm()
@@ -289,12 +319,18 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		}
 		g.expand(topic, a.Count)
 	case "start":
-		if seat != 0 || g.phase != phaseLobby || !g.bothHere() || len(g.board) != boardSize {
+		if seat != 0 || g.phase != phaseLobby || !g.allHere() || len(g.board) != boardSize {
 			return false
 		}
 		g.start()
+	case "solo":
+		if seat != 0 || g.phase != phaseLobby || g.seats[1] != nil || len(g.board) != boardSize {
+			return false
+		}
+		g.solo = true
+		g.start()
 	case "pick":
-		if g.phase != phasePick || seat != g.picker || !g.bothHere() ||
+		if g.phase != phasePick || seat != g.picker || !g.allHere() ||
 			a.Cat < 0 || a.Cat >= boardSize || g.left[a.Cat] == 0 {
 			return false
 		}
@@ -308,7 +344,7 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		if g.secs > 0 {
 			p.took = min(p.took, time.Duration(g.secs)*time.Second)
 		}
-		if g.seats[0].choice >= 0 && g.seats[1].choice >= 0 {
+		if g.all(func(p *player) bool { return p.choice >= 0 }) {
 			g.reveal()
 		}
 	case "tip":
@@ -327,7 +363,7 @@ func (g *game) apply(seat int, p *player, a action) bool {
 			return false
 		}
 		p.ready = true
-		if g.seats[0].ready && g.seats[1].ready {
+		if g.all(ready) {
 			g.next()
 		}
 	case "rematch":
@@ -335,7 +371,7 @@ func (g *game) apply(seat int, p *player, a action) bool {
 			return false
 		}
 		p.ready = true
-		if g.seats[0].ready && g.seats[1].ready {
+		if g.all(ready) {
 			g.start()
 		}
 	case "share":
@@ -349,13 +385,14 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		r.Quiet, r.NoMusic = a.Quiet, a.NoMusic
 		g.saveRecords()
 	case "lobby":
-		if seat != 0 || g.phase != phaseOver {
+		if seat != 0 || g.phase != phaseOver && !g.solo {
 			return false
 		}
 		g.disarm()
 		g.phase = phaseLobby
+		g.solo, g.knock = false, ""
 		for i, s := range g.seats {
-			if s.send == nil {
+			if s == nil || s.send == nil {
 				g.seats[i] = nil
 			} else {
 				s.ready = false
@@ -405,7 +442,7 @@ func (g *game) expand(topic string, count int) {
 }
 
 func (g *game) start() {
-	for _, p := range g.seats {
+	for _, p := range g.playing() {
 		p.reset()
 	}
 	for i := range g.left {
@@ -413,8 +450,11 @@ func (g *game) start() {
 	}
 	g.gave = "" // old news by the next lobby
 	g.round = 1
-	g.picker = g.first
-	g.first = 1 - g.first
+	g.picker = 0
+	if !g.solo {
+		g.picker = g.first
+		g.first = 1 - g.first
+	}
 	g.phase = phasePick
 	g.disarm() // a pick has no time limit
 }
@@ -423,7 +463,7 @@ func (g *game) ask(cat int) {
 	g.left[cat]--
 	g.q, g.qcat = g.lib.draw(g.board[cat]), cat
 	copy(g.order[:], rand.Perm(4))
-	for _, p := range g.seats {
+	for _, p := range g.playing() {
 		p.choice, p.took, p.points, p.bonus, p.ready, p.tip = -1, 0, 0, false, false, nil
 	}
 	g.phase = phaseQuestion
@@ -446,7 +486,7 @@ func (g *game) correct() int {
 
 func (g *game) reveal() {
 	limit := time.Duration(g.secs) * time.Second
-	for i, p := range g.seats {
+	for i, p := range g.playing() {
 		c, r, topic := &p.cats[g.qcat], g.records.of(p.name), g.lib.topics[g.board[g.qcat]].Name
 		c.Asked++
 		all := r.Cats[topic]
@@ -472,7 +512,7 @@ func (g *game) reveal() {
 			if limit > 0 {
 				p.points += int(speedPoints * (limit - p.took) / limit)
 			}
-			if i == g.picker {
+			if i == g.picker && !g.solo { // alone, every pick is your own
 				p.points += pickPoints
 			}
 			if !p.wedges[g.qcat] {
@@ -498,7 +538,7 @@ func (g *game) reveal() {
 }
 
 func (g *game) next() {
-	for _, p := range g.seats {
+	for _, p := range g.playing() {
 		p.ready = false
 	}
 	if g.round == g.rounds {
@@ -508,12 +548,25 @@ func (g *game) next() {
 		return
 	}
 	g.round++
-	g.picker = 1 - g.picker
+	if !g.solo {
+		g.picker = 1 - g.picker
+	}
 	g.phase = phasePick
 	g.disarm() // a pick has no time limit
 }
 
 func (g *game) keepRecords() {
+	if g.solo {
+		p := g.seats[0]
+		r := g.records.of(p.name)
+		g.newBest = r.Alone == 0 || p.score > r.BestAlone
+		if g.newBest {
+			r.BestAlone = p.score
+		}
+		r.Alone++
+		g.saveRecords()
+		return
+	}
 	for i, p := range g.seats {
 		r, other := g.records.of(p.name), g.seats[1-i].score
 		switch {
@@ -539,6 +592,14 @@ func (g *game) setProgress(s string) {
 	g.mu.Lock()
 	defer g.mu.Unlock()
 	g.inviteNews = s
+	g.broadcast()
+}
+
+// setAlone says whether this table is only for playing alone.
+func (g *game) setAlone(on bool) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	g.alone = on
 	g.broadcast()
 }
 
@@ -614,6 +675,10 @@ type view struct {
 	Picker     int            `json:"picker"`
 	RemainMs   int64          `json:"remainMs"` // -1 when no clock is running
 	Players    [2]*playerView `json:"players"`
+	Solo       bool           `json:"solo"`
+	Alone      bool           `json:"alone"`
+	Knock      string         `json:"knock"`
+	NewBest    bool           `json:"newBest"`
 	Question   *questionView  `json:"question"`
 	Invite     string         `json:"invite"`
 	InviteErr  string         `json:"inviteErr"`
@@ -631,7 +696,8 @@ func (g *game) broadcast() {
 
 func (g *game) view(seat int) view {
 	v := view{T: "state", You: seat, Phase: g.phase, Categories: []string{}, Left: g.left,
-		Rounds: g.rounds, Secs: g.secs, Round: g.round, Picker: g.picker, RemainMs: -1}
+		Rounds: g.rounds, Secs: g.secs, Round: g.round, Picker: g.picker, RemainMs: -1,
+		Solo: g.solo, Alone: g.alone, Knock: g.knock, NewBest: g.newBest && g.phase == phaseOver}
 	if !g.deadline.IsZero() {
 		v.RemainMs = max(0, time.Until(g.deadline).Milliseconds())
 	}

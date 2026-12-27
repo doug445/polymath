@@ -168,6 +168,8 @@ const sound = (() => {
       tune(1.1, 0.11, [[0, 3], [36, 2], [43, 2], [36, 2], [43, 2], [0, 1], [41, 3], [43, 4], [36, 6]], { wave: "triangle", vol: 0.45 });
       drums(1.43, 0.11, "o.x.o.x.o.xxo.x.o.xxo");
     },
+    // Alone, and no record this time.
+    soloOver: () => { gameOver(); duck(1.6); tone(1.05, [60, 67, 72], 0.12, { wave: 0.25, vol: 0.18, hold: 0.4, fade: true }); },
     lose: () => {
       gameOver();
       duck(3.2);

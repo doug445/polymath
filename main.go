@@ -26,6 +26,7 @@ const usage = `Polymath, a trivia game for two over the internet
 
   polymath               open the game: host or join from the window
   polymath host          host right away and print the invite link
+  polymath solo          play alone
   polymath join LINK     join right away
 
 Options (before the command):
@@ -79,6 +80,8 @@ func run(lan, noWindow bool, args []string) error {
 		open, err = a.launcher()
 	case len(args) == 1 && args[0] == "host":
 		open, err = a.host()
+	case len(args) == 1 && args[0] == "solo":
+		open, err = a.solo()
 	case len(args) == 2 && args[0] == "join":
 		open, err = a.join(ctx, args[1])
 	default:
@@ -126,14 +129,17 @@ type app struct {
 	records *records
 
 	mu       sync.Mutex
-	hostURL  string
+	table    *table // for a game on this computer, once there is one
+	port     int
+	hostURL  string // the host's own address for it
+	hosts    bool   // others can join
 	stopSwap context.CancelFunc
 }
 
 func (a *app) hosting() bool {
 	a.mu.Lock()
 	defer a.mu.Unlock()
-	return a.hostURL != ""
+	return a.hosts
 }
 
 func listen(addr string, h http.Handler) (int, error) {
@@ -179,6 +185,7 @@ func (a *app) launcher() (string, error) {
 		})
 	}
 	action("host", func(*http.Request) (string, error) { return a.host() })
+	action("solo", func(*http.Request) (string, error) { return a.solo() })
 	action("join", func(r *http.Request) (string, error) { return a.join(r.Context(), r.FormValue("link")) })
 	action("find", func(r *http.Request) (string, error) {
 		code := friendCode(r)
@@ -223,13 +230,10 @@ func checkInvite(s string) (string, error) {
 	return u.String(), nil
 }
 
-// host starts a table and returns the host's own address for it. The invite
-// follows when the tunnel is up.
-func (a *app) host() (string, error) {
-	a.mu.Lock()
-	defer a.mu.Unlock()
-	if a.hostURL != "" {
-		return a.hostURL, nil
+// openTable starts a table, unless there is one. It expects the lock.
+func (a *app) openTable() error {
+	if a.table != nil {
+		return nil
 	}
 	t := newTable(a.lib, a.records, a.me)
 	if a.lan {
@@ -242,9 +246,37 @@ func (a *app) host() (string, error) {
 	}
 	port, err := listen(addr, t.handler())
 	if err != nil {
+		return err
+	}
+	a.table, a.port = t, port
+	a.hostURL = fmt.Sprintf("http://127.0.0.1:%d/?code=%s&host=%s", port, t.code, t.hostKey)
+	return nil
+}
+
+// solo is a table without any way in for others.
+func (a *app) solo() (string, error) {
+	a.mu.Lock()
+	defer a.mu.Unlock()
+	if err := a.openTable(); err != nil {
 		return "", err
 	}
-	a.hostURL = fmt.Sprintf("http://127.0.0.1:%d/?code=%s&host=%s", port, t.code, t.hostKey)
+	if !a.hosts {
+		a.table.game.setAlone(true)
+	}
+	return a.hostURL, nil
+}
+
+// host opens a table to a friend and returns the host's own address for it.
+// The invite follows when the tunnel is up.
+func (a *app) host() (string, error) {
+	a.mu.Lock()
+	defer a.mu.Unlock()
+	if err := a.openTable(); err != nil || a.hosts {
+		return a.hostURL, err
+	}
+	a.hosts = true
+	t, port := a.table, a.port
+	t.game.setAlone(false)
 
 	invite := func(base string, err error) {
 		if err != nil {
