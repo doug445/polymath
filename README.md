@@ -4,7 +4,7 @@ Hard trivia for two, over the internet. One of you hosts, the other joins with a
 
 ![A question in Polymath](docs/question.png)
 
-There are 240 questions in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are meant for well-read adults, except for sports, which is easy on purpose. Every answer comes with a note on the why.
+There are 500 questions in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are meant for well-read adults, except for sports, which is easy on purpose. Every answer comes with a note on the why, and every question lists the source it was checked against.
 
 ## Play
 
@@ -63,7 +63,10 @@ A: Double bass
 - Drums
 - Tenor saxophone
 N: He also played piano, on the album 'Mingus Plays Piano'.
+S: https://en.wikipedia.org/wiki/Charles_Mingus
 ```
+
+The `S:` line says where the facts come from. It is optional, and the game does not show it.
 
 Found a wrong answer in the built-in questions? They are in [`questions/`](questions). Please open an issue.
 

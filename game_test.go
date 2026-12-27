@@ -6,6 +6,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"fmt"
+	"io/fs"
 	"net/http"
 	"net/http/httptest"
 	"net/url"
@@ -55,6 +56,18 @@ func TestBuiltinQuestions(t *testing.T) {
 		}
 	}
 	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
+	if total < 500 {
+		t.Errorf("%d questions, but the README promises 500", total)
+	}
+	files, _ := fs.Glob(builtin, "questions/*.txt")
+	for _, f := range files {
+		b, _ := builtin.ReadFile(f)
+		for _, block := range strings.Split(string(b), "\n\n")[1:] {
+			if !strings.Contains(block, "\nS: https://") {
+				t.Errorf("%s: no source for %s", f, strings.SplitN(strings.TrimSpace(block), "\n", 2)[0])
+			}
+		}
+	}
 	// "Pick the longest answer" must not be a winning strategy.
 	if longest*100 > total*45 {
 		t.Error("that is too many")
@@ -63,7 +76,7 @@ func TestBuiltinQuestions(t *testing.T) {
 
 func TestPackErrors(t *testing.T) {
 	const c = "# category: X\n"
-	if _, qs, err := parsePack(c + "# a remark\nQ: a\nA: b\n- c\n- d\n- e\nN: n\n"); err != nil || len(qs) != 1 {
+	if _, qs, err := parsePack(c + "# a remark\nQ: a\nA: b\n- c\n- d\n- e\nN: n\nS: https://example.com\n"); err != nil || len(qs) != 1 {
 		t.Fatal("refused a good pack:", err)
 	}
 	for _, src := range []string{
@@ -84,7 +97,7 @@ func TestPackErrors(t *testing.T) {
 func TestOwnPacks(t *testing.T) {
 	dir := t.TempDir()
 	l := open(t, dir)
-	before := len(l.topics)
+	before, history := len(l.topics), len(l.topics[0].Qs)
 	q := func(s string) question { return question{Text: s, Options: [4]string{"a", "b", "c", "d"}, Note: "n"} }
 	if _, n, err := l.add("Roman Law / II", []question{q("one"), q("two"), q("ONE")}); err != nil || n != 2 {
 		t.Fatalf("added %d, %v", n, err)
@@ -102,7 +115,7 @@ func TestOwnPacks(t *testing.T) {
 	if _, tp := l.find("roman law / ii"); tp == nil || len(tp.Qs) != 2 || tp.Qs[0] != q("one") {
 		t.Fatal("the new category did not survive")
 	}
-	if _, tp := l.find("History"); len(tp.Qs) != 31 {
+	if _, tp := l.find("History"); len(tp.Qs) != history+1 {
 		t.Fatalf("History has %d questions", len(tp.Qs))
 	}
 }

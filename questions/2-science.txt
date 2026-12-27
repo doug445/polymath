@@ -6,13 +6,15 @@ A: The Higgs boson
 - The W boson
 - The tau neutrino
 N: The W boson was also found at CERN, in 1983. The top quark and the tau neutrino were found at Fermilab.
+S: https://en.wikipedia.org/wiki/Higgs_boson https://en.wikipedia.org/wiki/W_and_Z_bosons https://en.wikipedia.org/wiki/Top_quark https://en.wikipedia.org/wiki/Tau_neutrino
 
-Q: What sets the Chandrasekhar limit, about 1.4 solar masses?
+Q: What is the Chandrasekhar limit, about 1.4 solar masses?
 A: The greatest mass of a stable white dwarf
 - The least mass for hydrogen fusion
 - The greatest mass of a neutron star
 - The least mass of a black hole
 N: Above it, electron degeneracy pressure can no longer hold the star up. For neutron stars, the similar bound is the Tolman–Oppenheimer–Volkoff limit.
+S: https://en.wikipedia.org/wiki/Chandrasekhar_limit https://en.wikipedia.org/wiki/Tolman%E2%80%93Oppenheimer%E2%80%93Volkoff_limit
 
 Q: Which organelle has its own circular DNA and is thought to descend from a free-living bacterium?
 A: The mitochondrion
@@ -20,6 +22,7 @@ A: The mitochondrion
 - The Golgi apparatus
 - The lysosome
 N: Lynn Margulis championed this endosymbiotic theory in 1967. Chloroplasts have the same kind of origin.
+S: https://en.wikipedia.org/wiki/Mitochondria https://en.wikipedia.org/wiki/Symbiogenesis
 
 Q: What does the Michaelis constant of a simple enzyme equal?
 A: The substrate concentration at half the maximum rate
@@ -27,6 +30,7 @@ A: The substrate concentration at half the maximum rate
 - The enzyme concentration at equilibrium
 - The temperature of greatest activity
 N: The maximum rate per enzyme molecule is a separate number, called the turnover number or k-cat.
+S: https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics
 
 Q: Which element has the highest melting point of all metals?
 A: Tungsten
@@ -34,13 +38,15 @@ A: Tungsten
 - Rhenium
 - Tantalum
 N: It melts at about 3,420 °C. Its symbol W comes from wolfram.
+S: https://en.wikipedia.org/wiki/Tungsten
 
 Q: Noether's theorem ties each continuous symmetry of a physical system to what?
 A: A conserved quantity
 - A fundamental force
 - An increase in entropy
 - A quantum number of spin
-N: Symmetry in time gives conservation of energy, and symmetry in space gives conservation of momentum. Emmy Noether proved it in 1915.
+N: Symmetry in time gives conservation of energy, and symmetry in space gives conservation of momentum. Emmy Noether published it in 1918.
+S: https://en.wikipedia.org/wiki/Noether%27s_theorem
 
 Q: In which layer of the atmosphere is most of Earth's ozone found?
 A: The stratosphere
@@ -48,13 +54,15 @@ A: The stratosphere
 - The mesosphere
 - The thermosphere
 N: About 90 percent is there. By absorbing ultraviolet light, it makes the stratosphere warmer with height.
+S: https://en.wikipedia.org/wiki/Ozone_layer https://en.wikipedia.org/wiki/Stratosphere
 
 Q: What did the Michelson–Morley experiment of 1887 fail to detect?
 A: Earth's motion through the ether
 - The mass of the electron
 - Gravitational waves
 - The bending of starlight by the Sun
-N: It is often called the most famous null result in physics. Special relativity later made the ether unnecessary.
+N: It has been called the most famous failed experiment in history. Special relativity later ruled out any motion against an ether.
+S: https://en.wikipedia.org/wiki/Michelson%E2%80%93Morley_experiment
 
 Q: Which of these numbers was proved transcendental first?
 A: e
@@ -62,6 +70,7 @@ A: e
 - The square root of 2
 - The golden ratio
 N: Hermite proved it for e in 1873 and Lindemann for π in 1882. The other two are algebraic, so they are not transcendental at all.
+S: https://en.wikipedia.org/wiki/Transcendental_number https://en.wikipedia.org/wiki/Golden_ratio https://en.wikipedia.org/wiki/Square_root_of_2
 
 Q: What kind of bond joins the two strands of a DNA double helix?
 A: Hydrogen bonds
@@ -69,6 +78,7 @@ A: Hydrogen bonds
 - Disulfide bonds
 - Peptide bonds
 N: Phosphodiester bonds run along each strand, which is why the strands can separate without breaking.
+S: https://en.wikipedia.org/wiki/DNA https://en.wikipedia.org/wiki/Nucleic_acid_double_helix
 
 Q: Which moon of Saturn has lakes of liquid methane and ethane?
 A: Titan
@@ -76,13 +86,15 @@ A: Titan
 - Rhea
 - Iapetus
 N: The Huygens probe landed there in 2005. Enceladus is known for its plumes of water.
+S: https://en.wikipedia.org/wiki/Lakes_and_rivers_of_Titan https://en.wikipedia.org/wiki/Enceladus
 
 Q: The K–Pg boundary, which marks the end of the non-avian dinosaurs, is rich in which element?
 A: Iridium
 - Uranium
-- Platinum
+- Lithium
 - Beryllium
 N: Iridium is rare in Earth's crust but common in asteroids. The crater was later identified at Chicxulub in Mexico.
+S: https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_boundary https://en.wikipedia.org/wiki/Chicxulub_crater
 
 Q: What is the function of telomerase?
 A: Extending the ends of chromosomes
@@ -90,20 +102,23 @@ A: Extending the ends of chromosomes
 - Joining fragments of the lagging strand
 - Copying RNA from a DNA template
 N: The others are the work of helicase, ligase and RNA polymerase. Telomerase is active in most cancers.
+S: https://en.wikipedia.org/wiki/Telomerase https://en.wikipedia.org/wiki/Helicase https://en.wikipedia.org/wiki/DNA_ligase https://en.wikipedia.org/wiki/RNA_polymerase
 
 Q: In the ABO system, which blood type has neither A nor B antigens on its red cells?
 A: O
 - AB
 - A
 - B
-N: O negative cells can therefore be given to almost anyone. For plasma it is the other way round: AB is the universal donor.
+N: O cells that are also Rh negative can be given to almost anyone. For plasma it is the other way round: AB is the universal donor.
+S: https://en.wikipedia.org/wiki/Blood_type
 
-Q: Gödel's first incompleteness theorem applies to consistent formal systems that can do what?
+Q: Gödel's first incompleteness theorem applies to consistent systems, with axioms a computer could list, that can do what?
 A: Express basic arithmetic
 - Prove their own consistency
 - Decide every statement
 - Describe plane geometry
 N: Such a system always contains true statements that it cannot prove. Tarski showed that elementary geometry, by contrast, is complete and decidable.
+S: https://en.wikipedia.org/wiki/G%C3%B6del%27s_incompleteness_theorems https://en.wikipedia.org/wiki/Tarski%27s_axioms
 
 Q: Which scientist worked out the relation between a Cepheid star's period and its brightness?
 A: Henrietta Swan Leavitt
@@ -111,6 +126,7 @@ A: Henrietta Swan Leavitt
 - Cecilia Payne-Gaposchkin
 - Edwin Hubble
 N: Hubble used her relation to show that Andromeda lies far outside the Milky Way.
+S: https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt
 
 Q: What is the main source of Earth's magnetic field?
 A: Moving liquid iron in the outer core
@@ -118,6 +134,7 @@ A: Moving liquid iron in the outer core
 - Magnetized rock in the crust
 - Electric currents in the ionosphere
 N: The inner core is far too hot to be a permanent magnet, because iron loses its magnetism above about 770 °C.
+S: https://en.wikipedia.org/wiki/Earth%27s_magnetic_field https://en.wikipedia.org/wiki/Earth%27s_inner_core https://en.wikipedia.org/wiki/Iron
 
 Q: Which gas makes up most of the atmosphere of Mars?
 A: Carbon dioxide
@@ -125,6 +142,7 @@ A: Carbon dioxide
 - Argon
 - Methane
 N: It is about 95 percent carbon dioxide, like Venus. But the pressure on Mars is under 1 percent of Earth's.
+S: https://en.wikipedia.org/wiki/Atmosphere_of_Mars https://en.wikipedia.org/wiki/Atmosphere_of_Venus
 
 Q: A reaction that absorbs heat can still be spontaneous if what is true?
 A: Entropy rises enough
@@ -132,6 +150,7 @@ A: Entropy rises enough
 - The activation energy is zero
 - The pressure stays constant
 N: Spontaneity depends on Gibbs energy, ΔG = ΔH − TΔS. A catalyst changes only the speed.
+S: https://en.wikipedia.org/wiki/Endothermic_process https://en.wikipedia.org/wiki/Catalysis
 
 Q: Which vitamin's deficiency causes scurvy?
 A: Vitamin C
@@ -139,6 +158,7 @@ A: Vitamin C
 - Vitamin B1
 - Vitamin K
 N: It is needed to make stable collagen. Lack of B1 causes beriberi, and lack of D causes rickets.
+S: https://en.wikipedia.org/wiki/Scurvy https://en.wikipedia.org/wiki/Thiamine_deficiency https://en.wikipedia.org/wiki/Rickets
 
 Q: What do we call a problem whose proposed solutions can be checked in polynomial time?
 A: A problem in NP
@@ -146,6 +166,7 @@ A: A problem in NP
 - A problem outside P
 - An exponential problem
 N: Every problem in P is also in NP. Whether the two classes are equal is a Millennium Prize problem worth a million dollars.
+S: https://en.wikipedia.org/wiki/NP_(complexity) https://en.wikipedia.org/wiki/P_versus_NP_problem
 
 Q: Which of these animals is most closely related to whales?
 A: The hippopotamus
@@ -153,6 +174,7 @@ A: The hippopotamus
 - The sea lion
 - The elephant
 N: Whales lie within the even-toed ungulates. Manatees are closer to elephants, and sea lions are carnivorans.
+S: https://en.wikipedia.org/wiki/Whale https://en.wikipedia.org/wiki/Cetacean https://en.wikipedia.org/wiki/Manatee https://en.wikipedia.org/wiki/Sea_lion
 
 Q: Besides position and momentum, which pair of quantities is linked by an uncertainty relation?
 A: Energy and time
@@ -160,6 +182,7 @@ A: Energy and time
 - Temperature and pressure
 - Speed and charge
 N: The energy–time relation is why short-lived particles have a blurred mass.
+S: https://en.wikipedia.org/wiki/Uncertainty_principle
 
 Q: Which is the most abundant element in Earth's crust by mass?
 A: Oxygen
@@ -167,20 +190,23 @@ A: Oxygen
 - Aluminium
 - Iron
 N: Oxygen is about 46 percent, bound up in silicates and oxides. For the planet as a whole, iron comes first.
+S: https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements
 
 Q: The half-life of carbon-14 is closest to which of these?
 A: 5,700 years
 - 570 years
 - 57,000 years
 - 570,000 years
-N: That makes the method useful back to about 50,000 years. Dinosaur bones are far too old for it.
+N: That makes the method useful back to about 50,000 years. The great dinosaurs, gone for some 66 million years, are far too old for it.
+S: https://en.wikipedia.org/wiki/Radiocarbon_dating https://en.wikipedia.org/wiki/Dinosaur
 
 Q: What was the first antibiotic to be effective against tuberculosis, isolated in 1943?
 A: Streptomycin
 - Penicillin
 - Tetracycline
 - Vancomycin
-N: Albert Schatz isolated it in Selman Waksman's laboratory. Only Waksman received the Nobel Prize, which remains a sore point.
+N: Albert Schatz isolated it in Selman Waksman's laboratory. Only Waksman received the Nobel Prize, which 'The Lancet' called a considerable mistake.
+S: https://en.wikipedia.org/wiki/Streptomycin https://en.wikipedia.org/wiki/Albert_Schatz_(scientist)
 
 Q: Which quantity does the area under a velocity–time graph represent?
 A: Displacement
@@ -188,13 +214,15 @@ A: Displacement
 - Momentum
 - Power
 N: Acceleration is the slope of the same graph.
+S: https://en.wikipedia.org/wiki/Velocity
 
-Q: Which planet rotates on its axis in the opposite direction to most others and has a day longer than its year?
+Q: Which planet spins in the opposite direction to most others and takes longer to turn once than to orbit the Sun?
 A: Venus
 - Mercury
 - Uranus
 - Neptune
-N: Venus turns once in about 243 Earth days and orbits the Sun in about 225.
+N: It turns once in about 243 Earth days and orbits in about 225. Because it spins backwards, sunrise still returns every 117 days or so.
+S: https://en.wikipedia.org/wiki/Venus
 
 Q: Prions, which cause Creutzfeldt–Jakob disease, are made of what?
 A: Misfolded protein
@@ -202,6 +230,7 @@ A: Misfolded protein
 - Double-stranded DNA
 - Modified lipid
 N: They spread by making normal copies of the protein misfold. Stanley Prusiner won the 1997 Nobel Prize for the idea.
+S: https://en.wikipedia.org/wiki/Prion https://en.wikipedia.org/wiki/Creutzfeldt%E2%80%93Jakob_disease
 
 Q: Which mathematician proved Fermat's Last Theorem in the 1990s?
 A: Andrew Wiles
@@ -209,3 +238,268 @@ A: Andrew Wiles
 - Terence Tao
 - Gerd Faltings
 N: Perelman proved the Poincaré conjecture. Wiles repaired a gap in his first proof with the help of Richard Taylor.
+S: https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem https://en.wikipedia.org/wiki/Wiles%27s_proof_of_Fermat%27s_Last_Theorem https://en.wikipedia.org/wiki/Grigori_Perelman
+
+Q: Olbers' paradox asks why which everyday observation should be true?
+A: The night sky is dark
+- Stars twinkle but planets do not
+- The Moon looks larger near the horizon
+- The Sun and the Moon look the same size
+N: In an endless, unchanging universe filled with stars, every line of sight would end on a star and the whole sky would shine.
+S: https://en.wikipedia.org/wiki/Olbers%27_paradox
+
+Q: In which month is Earth closest to the Sun?
+A: January
+- March
+- July
+- September
+N: Seasons come from the tilt of Earth's axis, not from its distance. The planet is farthest from the Sun in July, in the northern summer.
+S: https://en.wikipedia.org/wiki/Apsis https://en.wikipedia.org/wiki/Season
+
+Q: In 1964 Penzias and Wilson cleaned pigeon droppings out of their antenna, but a faint noise remained. What was it?
+A: Radiation left from the early universe
+- Radio waves from Jupiter's magnetic field
+- Signals from a rapidly spinning star
+- Echoes from a secret military radar
+N: It matches an object at about 3 degrees above absolute zero and comes from every direction. The two men shared the Nobel Prize in 1978.
+S: https://en.wikipedia.org/wiki/Discovery_of_cosmic_microwave_background_radiation https://en.wikipedia.org/wiki/Cosmic_microwave_background
+
+Q: What was the source of the regular radio pulses of 1967 that were jokingly labelled 'Little Green Men'?
+A: A spinning neutron star
+- A star orbiting a black hole
+- A satellite in low orbit
+- A storm on Jupiter
+N: Jocelyn Bell Burnell found the signal as a research student. The Nobel Prize of 1974 went to her supervisor, Antony Hewish, and to Martin Ryle.
+S: https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell https://en.wikipedia.org/wiki/PSR_B1919%2B21
+
+Q: If the mass of a black hole that does not rotate doubles, what happens to the radius of its event horizon?
+A: It doubles
+- It grows fourfold
+- It grows eightfold
+- It stays the same
+N: The radius is in direct proportion to the mass. For the Sun's mass it would be about 3 km, and for Earth's about 9 millimetres.
+S: https://en.wikipedia.org/wiki/Schwarzschild_radius
+
+Q: Without a correction for relativity, how would the clocks on GPS satellites run compared with clocks on the ground?
+A: Slightly fast
+- Slightly slow
+- At exactly the same rate
+- Fast by day and slow by night
+N: Their speed slows them by about 7 microseconds a day, but weaker gravity speeds them up by about 46, so gravity wins.
+S: https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System
+
+Q: What did Chien-Shiung Wu's experiment with cobalt-60 in 1956 show about the weak nuclear force?
+A: It can tell left from right
+- It acts only on charged particles
+- It travels faster than light
+- It grows stronger with distance
+N: Physicists had assumed that a mirror image of nature would obey the same laws. Lee and Yang, who proposed the test, won the Nobel Prize in 1957, but Wu was left out.
+S: https://en.wikipedia.org/wiki/Wu_experiment https://en.wikipedia.org/wiki/Chien-Shiung_Wu
+
+Q: What did Andre Geim and Konstantin Novoselov use to isolate graphene from graphite in 2004?
+A: Adhesive tape
+- A laser beam
+- Strong acid
+- A diamond blade
+N: It earned them the Nobel Prize in Physics in 2010. Geim had already won an Ig Nobel Prize for levitating a frog with magnetism.
+S: https://en.wikipedia.org/wiki/Graphene https://en.wikipedia.org/wiki/Andre_Geim
+
+Q: What did the Danish seismologist Inge Lehmann discover in 1936 by studying earthquake waves?
+A: Earth's inner core
+- The boundary of crust and mantle
+- The slow drift of the continents
+- The Mid-Atlantic Ridge
+N: Until then the whole core was believed to be molten. The boundary of crust and mantle was found by the Croatian Andrija Mohorovičić in 1909.
+S: https://en.wikipedia.org/wiki/Inge_Lehmann https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity
+
+Q: How do scientists know that Earth's outer core is liquid?
+A: Some earthquake waves cannot cross it
+- Deep drilling has reached its upper edge
+- Volcanoes bring samples of it to the surface
+- Satellites measure its temperature directly
+N: Shear waves, or S waves, need a material that resists a change of shape. They leave a shadow zone on the far side of the planet.
+S: https://en.wikipedia.org/wiki/S_wave https://en.wikipedia.org/wiki/Earth%27s_outer_core
+
+Q: What did Marie Tharp find in the 1950s when she mapped the floor of the Atlantic, only to have it dismissed as 'girl talk'?
+A: A rift valley along its central ridge
+- A sunken land bridge between Africa and Brazil
+- A flat plain from one coast to the other
+- A crater left by a giant meteorite
+N: The rift was evidence that the sea floor was being pulled apart, and it helped to win acceptance for continental drift. Women were then barred from the research ships.
+S: https://en.wikipedia.org/wiki/Marie_Tharp https://en.wikipedia.org/wiki/Bruce_C._Heezen
+
+Q: Which gas is responsible for the largest share of Earth's greenhouse effect?
+A: Water vapour
+- Carbon dioxide
+- Methane
+- Ozone
+N: It causes about half of the effect. But it mostly responds to warming begun by other gases, and so makes that warming stronger.
+S: https://en.wikipedia.org/wiki/Greenhouse_gas
+
+Q: The oxygen that plants release in photosynthesis comes from which substance?
+A: Water
+- Carbon dioxide
+- Glucose
+- Chlorophyll
+N: Samuel Ruben and Martin Kamen showed this by using isotopes to follow the oxygen.
+S: https://en.wikipedia.org/wiki/Photosynthesis
+
+Q: Why has the sickle-cell gene remained common in parts of Africa, although two copies of it cause a serious disease?
+A: One copy helps to protect against malaria
+- One copy helps the blood to carry more oxygen
+- One copy helps to prevent iron deficiency
+- One copy helps wounds to close more quickly
+N: Maps of the gene and of malaria in Africa overlap almost exactly, a prime example of natural selection in humans.
+S: https://en.wikipedia.org/wiki/Sickle_cell_trait https://en.wikipedia.org/wiki/Sickle_cell_disease
+
+Q: Octopus blood carries oxygen by means of a protein that contains which metal?
+A: Copper
+- Iron
+- Cobalt
+- Magnesium
+N: The protein, haemocyanin, turns blue when it takes up oxygen. Horseshoe crabs have it too.
+S: https://en.wikipedia.org/wiki/Octopus https://en.wikipedia.org/wiki/Hemocyanin https://en.wikipedia.org/wiki/Horseshoe_crab
+
+Q: To which of these groups are fungi most closely related?
+A: Animals
+- Flowering plants
+- Mosses
+- Bacteria
+N: The study of fungi was long a branch of botany. But their cell walls contain chitin, which is also found in the shells of insects and crabs.
+S: https://en.wikipedia.org/wiki/Fungus https://en.wikipedia.org/wiki/Opisthokont
+
+Q: Which living animals are the closest relatives of crocodiles and alligators?
+A: Birds
+- Lizards
+- Turtles
+- Snakes
+N: The two groups are the only survivors of the archosaurs, which also included the dinosaurs. Both have a four-chambered heart.
+S: https://en.wikipedia.org/wiki/Crocodylia https://en.wikipedia.org/wiki/Archosaur
+
+Q: What do bacteria use CRISPR for in nature?
+A: Defence against viruses
+- Movement towards light
+- Storage of energy
+- Division of the cell
+N: They keep pieces of DNA from past invaders and use them to recognise the next attack. Charpentier and Doudna won the Nobel Prize in 2020 for turning this into a tool for editing genes.
+S: https://en.wikipedia.org/wiki/CRISPR https://en.wikipedia.org/wiki/CRISPR_gene_editing
+
+Q: Why did a bacterium from a hot spring in Yellowstone become so useful for PCR, the method of copying DNA?
+A: Its enzyme survives great heat
+- Its enzyme never makes copying errors
+- It divides every few seconds
+- It has no genes of its own
+N: Each cycle heats the DNA above 90 °C to part the strands, which destroyed the enzyme used before. The bacterium is Thermus aquaticus, hence the name Taq.
+S: https://en.wikipedia.org/wiki/Taq_polymerase https://en.wikipedia.org/wiki/Thermus_aquaticus
+
+Q: In 1984 the Australian doctor Barry Marshall drank a broth of bacteria to test his idea about the cause of what?
+A: Stomach ulcers
+- Kidney stones
+- Cholera
+- Appendicitis
+N: Within days he was ill with an inflamed stomach. Doctors had long blamed stress, spicy food and too much acid.
+S: https://en.wikipedia.org/wiki/Barry_Marshall
+
+Q: Smallpox was the first disease to be eradicated worldwide. Which was the second?
+A: Rinderpest
+- Polio
+- Foot-and-mouth disease
+- Yellow fever
+N: Its name is German for 'cattle plague', and its virus is a close relative of measles. The world was declared free of it in 2011.
+S: https://en.wikipedia.org/wiki/Rinderpest https://en.wikipedia.org/wiki/Eradication_of_infectious_diseases
+
+Q: What guided Tu Youyou to the malaria drug artemisinin in the 1970s?
+A: An ancient Chinese remedy
+- A mould in her laboratory
+- A dye used on textiles
+- The venom of a snake
+N: The recipe, about 1,600 years old, used sweet wormwood. She saw that heat damaged the active substance, so she extracted it at a low temperature.
+S: https://en.wikipedia.org/wiki/Tu_Youyou https://en.wikipedia.org/wiki/Artemisinin
+
+Q: What did Ibn al-Nafis, a 13th-century doctor who worked in Cairo, describe correctly where Galen had been wrong?
+A: The passage of blood through the lungs
+- The forming of images in the human eye
+- The filtering of blood by the kidneys
+- The control of the muscles by the brain
+N: Galen taught that blood crossed the heart through invisible pores in its central wall. William Harvey's full account of the circulation came only in 1628.
+S: https://en.wikipedia.org/wiki/Ibn_al-Nafis https://en.wikipedia.org/wiki/William_Harvey
+
+Q: Which Brazilian doctor described a new disease together with its parasite and the insect that carries it?
+A: Carlos Chagas
+- Oswaldo Cruz
+- Adolfo Lutz
+- Vital Brazil
+N: The insects are called kissing bugs, because they feed at night around the mouth. The parasite, Trypanosoma cruzi, bears the name of Oswaldo Cruz.
+S: https://en.wikipedia.org/wiki/Carlos_Chagas https://en.wikipedia.org/wiki/Chagas_disease https://en.wikipedia.org/wiki/Triatominae
+
+Q: Henry Moseley's X-ray experiments of 1913 showed that the chemical elements should be put in order of what?
+A: The charge of the nucleus
+- The mass of the atom
+- The size of the atom
+- The number of known isotopes
+N: This explained why cobalt comes before nickel, although it is heavier. Moseley was killed at Gallipoli in 1915, aged 27.
+S: https://en.wikipedia.org/wiki/Moseley%27s_law https://en.wikipedia.org/wiki/Henry_Moseley
+
+Q: Which are the only two elements known to be liquid at standard temperature and pressure?
+A: Mercury and bromine
+- Mercury and gallium
+- Bromine and iodine
+- Caesium and gallium
+N: Caesium and gallium are solid, but they melt a little below 30 °C, so either would melt on a hot day.
+S: https://en.wikipedia.org/wiki/Mercury_(element) https://en.wikipedia.org/wiki/Caesium https://en.wikipedia.org/wiki/Gallium
+
+Q: Euler's answer in 1736 to the puzzle of the seven bridges of Königsberg laid the foundations of which field?
+A: Graph theory
+- Game theory
+- Number theory
+- Probability theory
+N: He proved that no walk could cross every bridge exactly once, because an odd number of bridges led to each of the four areas of land.
+S: https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg
+
+Q: The security of the RSA cipher rests on the difficulty of which task?
+A: Factoring very large numbers
+- Multiplying very large numbers
+- Finding very large primes
+- Sorting very long lists
+N: No fast method is known for ordinary computers, though nobody has proved that there is none. Shor's algorithm could do it on a large enough quantum computer.
+S: https://en.wikipedia.org/wiki/RSA_cryptosystem https://en.wikipedia.org/wiki/Shor%27s_algorithm
+
+Q: In a sorted list of a million names, about how many comparisons does a binary search need at most?
+A: 20
+- 100
+- 1,000
+- 500,000
+N: Each comparison throws away half of what is left. Doubling the list adds only one more step.
+S: https://en.wikipedia.org/wiki/Binary_search
+
+Q: In Claude Shannon's information theory, which message carries the most information?
+A: The least expected one
+- The longest one
+- The most often repeated one
+- The one with fewest errors
+N: News that was certain to come tells you nothing. The average surprise of a source is called its entropy.
+S: https://en.wikipedia.org/wiki/Information_content https://en.wikipedia.org/wiki/Entropy_(information_theory)
+
+Q: Why can most computers not store the number 0.1 exactly?
+A: Its binary digits never end
+- It is an irrational number
+- It is too close to zero
+- Its last digit is odd
+N: In binary, only fractions with a power of 2 below the line come to an end, such as 1/2 or 3/16. In decimal, 1/3 has the same trouble.
+S: https://en.wikipedia.org/wiki/Binary_number https://en.wikipedia.org/wiki/Floating-point_arithmetic
+
+Q: Who was the first woman to win the Fields Medal in mathematics?
+A: Maryam Mirzakhani
+- Karen Uhlenbeck
+- Maryna Viazovska
+- Ingrid Daubechies
+N: She was born in Tehran and won in 2014. Viazovska followed in 2022, and Uhlenbeck was the first woman to win the Abel Prize.
+S: https://en.wikipedia.org/wiki/Maryam_Mirzakhani https://en.wikipedia.org/wiki/Maryna_Viazovska https://en.wikipedia.org/wiki/Karen_Uhlenbeck
+
+Q: Which Indian mathematician wrote the first known book with rules for calculating with zero and negative numbers?
+A: Brahmagupta
+- Aryabhata
+- Bhaskara II
+- Srinivasa Ramanujan
+N: He wrote it in 628. Most of his rules still stand, but he also held that zero divided by zero is zero.
+S: https://en.wikipedia.org/wiki/Brahmagupta

@@ -1,11 +1,12 @@
 # category: History
 
-Q: The Peace of Westphalia in 1648 formally recognized the independence of which two states?
+Q: The peace treaties signed in Westphalia in 1648 formally recognised the independence of which two states?
 A: The Dutch Republic and Switzerland
 - Portugal and Sweden
 - Prussia and Savoy
 - Venice and Bohemia
-N: The treaties ended both the Thirty Years' War and the Eighty Years' War between Spain and the Dutch.
+N: The settlement ended the Thirty Years' War. Spain recognised the Dutch in a separate treaty signed at Münster in the same year, which ended the Eighty Years' War.
+S: https://en.wikipedia.org/wiki/Peace_of_Westphalia https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster
 
 Q: Which Byzantine emperor's troops recaptured Constantinople from the Latin Empire in 1261?
 A: Michael VIII Palaiologos
@@ -13,13 +14,15 @@ A: Michael VIII Palaiologos
 - John III Vatatzes
 - Basil II
 N: A small force under Alexios Strategopoulos slipped in while the Latin garrison was away. The Palaiologos dynasty then ruled until 1453.
+S: https://en.wikipedia.org/wiki/Reconquest_of_Constantinople https://en.wikipedia.org/wiki/Michael_VIII_Palaiologos
 
 Q: The Taiping Rebellion was led by a man who believed he was the younger brother of whom?
 A: Jesus Christ
 - Confucius
 - The Buddha
 - The Yellow Emperor
-N: Hong Xiuquan had visions after failing the civil service examinations. The war of 1850 to 1864 killed tens of millions.
+N: Hong Xiuquan had visions after failing the civil service examinations. The war of 1850 to 1864 killed at least 20 million people by most estimates.
+S: https://en.wikipedia.org/wiki/Taiping_Rebellion
 
 Q: What did the Defenestration of Prague in 1618 set in motion?
 A: The Thirty Years' War
@@ -27,6 +30,7 @@ A: The Thirty Years' War
 - The War of the Austrian Succession
 - The Great Northern War
 N: Protestant nobles threw two Catholic regents and their secretary from a castle window. All three survived the fall. An earlier defenestration, in 1419, had started the Hussite Wars.
+S: https://en.wikipedia.org/wiki/Defenestrations_of_Prague
 
 Q: Which people destroyed the Neo-Assyrian capital Nineveh in 612 BC, together with the Babylonians?
 A: The Medes
@@ -34,6 +38,7 @@ A: The Medes
 - The Parthians
 - The Phoenicians
 N: The Hittite Empire had been gone for more than 500 years, and the Parthians rose centuries later.
+S: https://en.wikipedia.org/wiki/Fall_of_Nineveh https://en.wikipedia.org/wiki/Hittites https://en.wikipedia.org/wiki/Parthian_Empire
 
 Q: In the Zimmermann Telegram of 1917, Germany offered Mexico the return of which territories?
 A: Texas, New Mexico and Arizona
@@ -41,6 +46,7 @@ A: Texas, New Mexico and Arizona
 - California, Arizona and Utah
 - New Mexico, Colorado and California
 N: California was left out. British codebreakers in Room 40 read the message and passed it to the United States.
+S: https://en.wikipedia.org/wiki/Zimmermann_telegram https://www.archives.gov/milestone-documents/zimmermann-telegram
 
 Q: Which Mongol ruler's army sacked Baghdad in 1258, ending the Abbasid Caliphate there?
 A: Hulagu Khan
@@ -48,6 +54,7 @@ A: Hulagu Khan
 - Kublai Khan
 - Ögedei Khan
 N: Hulagu was a grandson of Genghis Khan. Two years later, part of his army was beaten by the Mamluks at Ain Jalut.
+S: https://en.wikipedia.org/wiki/Siege_of_Baghdad https://en.wikipedia.org/wiki/Hulegu_Khan https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut
 
 Q: The Meiji Restoration of 1868 ended the rule of which shogunate?
 A: Tokugawa
@@ -55,6 +62,7 @@ A: Tokugawa
 - Kamakura
 - Toyotomi
 N: The Tokugawa had governed since 1603. The Toyotomi ruled just before them but never held the title of shogun.
+S: https://en.wikipedia.org/wiki/Tokugawa_shogunate https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi
 
 Q: Which treaty of 1494 divided the newly found lands outside Europe between Spain and Portugal?
 A: Tordesillas
@@ -62,6 +70,7 @@ A: Tordesillas
 - Cateau-Cambrésis
 - Alcáçovas
 N: Its line in the Atlantic explains why Brazil speaks Portuguese. The Treaty of Zaragoza drew the matching line in Asia in 1529.
+S: https://en.wikipedia.org/wiki/Treaty_of_Tordesillas
 
 Q: Who was the last Ptolemaic ruler to reign alongside Cleopatra VII, as her nominal co-ruler?
 A: Her son Caesarion
@@ -69,13 +78,15 @@ A: Her son Caesarion
 - Her father Ptolemy XII
 - Her daughter Cleopatra Selene
 N: Caesarion, or Ptolemy XV, was killed on Octavian's orders in 30 BC. Cleopatra Selene survived and became queen of Mauretania.
+S: https://en.wikipedia.org/wiki/Caesarion https://en.wikipedia.org/wiki/Cleopatra_Selene_II
 
-Q: The Night of the Long Knives in 1934 was directed mainly against the leadership of which organization?
+Q: The Night of the Long Knives in 1934 was directed mainly against the leadership of which organisation?
 A: The SA
 - The SS
 - The Reichswehr
 - The Communist Party
 N: Ernst Röhm and other SA leaders were murdered. The SS carried out much of the killing and gained its independence from the SA.
+S: https://en.wikipedia.org/wiki/Night_of_the_Long_Knives https://encyclopedia.ushmm.org/content/en/article/roehm-purge
 
 Q: Which battle of 1071 opened Anatolia to the Seljuk Turks?
 A: Manzikert
@@ -83,13 +94,15 @@ A: Manzikert
 - Yarmouk
 - Dorylaeum
 N: Emperor Romanos IV Diogenes was captured by Sultan Alp Arslan. Myriokephalon, a century later, ended Byzantine hopes of taking the interior back.
+S: https://en.wikipedia.org/wiki/Battle_of_Manzikert https://en.wikipedia.org/wiki/Battle_of_Myriokephalon
 
 Q: What was the Mississippi Company, whose shares collapsed in 1720?
 A: A French venture run by a Scot, John Law
 - A British rival of the South Sea Company
 - A Spanish slave trading monopoly
 - An American land bank backed by Benjamin Franklin
-N: Law also ran France's first note-issuing bank. The South Sea Bubble burst in London in the same year.
+N: Law also founded a bank that is described as France's first central bank. The South Sea Bubble burst in London in the same year.
+S: https://en.wikipedia.org/wiki/John_Law%27s_Company https://en.wikipedia.org/wiki/South_Sea_Company
 
 Q: Which Roman emperor divided power among four rulers, the system known as the Tetrarchy?
 A: Diocletian
@@ -97,6 +110,7 @@ A: Diocletian
 - Aurelian
 - Septimius Severus
 N: He set it up in 293 and, unusually, retired in 305 to his palace in what is now Split, Croatia.
+S: https://en.wikipedia.org/wiki/Tetrarchy https://en.wikipedia.org/wiki/Diocletian
 
 Q: The Haitian Revolution began in 1791 in the French colony then known by what name?
 A: Saint-Domingue
@@ -104,13 +118,15 @@ A: Saint-Domingue
 - Guadeloupe
 - Santo Domingo
 N: Santo Domingo was the Spanish colony on the eastern side of the same island. Haiti declared independence in 1804.
+S: https://en.wikipedia.org/wiki/Haitian_Revolution
 
 Q: Who commanded the Carthaginian army destroyed at the Metaurus in 207 BC, while bringing help to Hannibal?
 A: Hasdrubal Barca
 - Hamilcar Barca
 - Mago Barca
 - Hanno the Great
-N: Hasdrubal was Hannibal's brother. By Livy's account, Hannibal learned of the defeat when his brother's head was thrown into his camp.
+N: Hasdrubal was Hannibal's brother. Hannibal is said to have learned of the defeat when his brother's head was thrown into his camp.
+S: https://en.wikipedia.org/wiki/Battle_of_the_Metaurus https://en.wikipedia.org/wiki/Hasdrubal_Barca
 
 Q: What was decided at the Berlin Conference of 1884 to 1885?
 A: Rules for European claims in Africa
@@ -118,20 +134,23 @@ A: Rules for European claims in Africa
 - The division of Poland
 - The terms of French reparations to Germany
 N: No African state was represented. The Balkan borders were the business of the Congress of Berlin in 1878.
+S: https://en.wikipedia.org/wiki/Berlin_Conference https://en.wikipedia.org/wiki/Congress_of_Berlin
 
-Q: Which English king agreed to Magna Carta in 1215?
-A: John
-- Henry III
-- Richard I
-- Edward I
-N: The pope annulled it within weeks. Shorter versions were reissued under Henry III, and Edward I confirmed it in 1297.
+Q: What happened to Magna Carta about ten weeks after King John agreed to it in 1215?
+A: The pope declared it void
+- Parliament made it a law
+- The barons publicly burned it
+- The French king endorsed it
+N: Innocent III said that John had been forced to accept it. Revised versions were issued for John's son Henry III, and Edward I made one part of statute law in 1297.
+S: https://en.wikipedia.org/wiki/Magna_Carta
 
 Q: Operation Bagration, launched in June 1944, destroyed which German force?
 A: Army Group Centre
 - Army Group North
 - The Afrika Korps
 - The Sixth Army
-N: The Soviet offensive in Belarus cost Germany more men than Stalingrad, where the Sixth Army was lost.
+N: The Soviet offensive in Belarus has been called the largest defeat in German military history. The Sixth Army had been lost at Stalingrad.
+S: https://en.wikipedia.org/wiki/Operation_Bagration
 
 Q: Which city was the capital of the Aztec Empire?
 A: Tenochtitlan
@@ -139,13 +158,15 @@ A: Tenochtitlan
 - Tikal
 - Tula
 N: It stood on an island in Lake Texcoco, where Mexico City is today. Teotihuacan was already an ancient ruin to the Aztecs.
+S: https://en.wikipedia.org/wiki/Tenochtitlan https://en.wikipedia.org/wiki/Teotihuacan
 
 Q: The Edict of Nantes, issued in 1598 to protect French Protestants, was revoked by which king?
 A: Louis XIV
 - Louis XIII
 - Henry IV
 - Louis XV
-N: Henry IV issued it. Its revocation in 1685 drove perhaps 200,000 Huguenots out of France.
+N: Henry IV issued it. Its revocation in 1685 drove many Huguenots abroad. Estimates often start at about 200,000.
+S: https://en.wikipedia.org/wiki/Edict_of_Fontainebleau https://museeprotestant.org/en/notice/lemigration/
 
 Q: Which Chinese admiral led seven great voyages into the Indian Ocean between 1405 and 1433?
 A: Zheng He
@@ -153,13 +174,15 @@ A: Zheng He
 - Shi Lang
 - Yue Fei
 N: His fleets reached East Africa. Zheng Chenggong, known in the West as Koxinga, drove the Dutch out of Taiwan in 1662.
+S: https://en.wikipedia.org/wiki/Zheng_He https://en.wikipedia.org/wiki/Ming_treasure_voyages https://en.wikipedia.org/wiki/Koxinga
 
-Q: What was the immediate cause of the War of Jenkins' Ear between Britain and Spain in 1739?
-A: Spanish searches of British merchant ships
-- A disputed royal marriage
-- The seizure of Gibraltar
-- A border clash in Canada
-N: Captain Robert Jenkins said a Spanish coast guard had cut off his ear in 1731. The name for the war was coined by Thomas Carlyle in the next century.
+Q: Which British complaint against Spain helped to start the War of Jenkins' Ear in 1739?
+A: Searches of British merchant ships
+- The breaking of a royal engagement
+- A surprise attack on Gibraltar
+- Attacks on settlers in Canada
+N: Captain Robert Jenkins said a Spanish coast guard had cut off his ear in 1731. Historians now give equal weight to Spanish worries about British expansion in North America.
+S: https://en.wikipedia.org/wiki/War_of_Jenkins%27_Ear
 
 Q: Which Soviet leader gave the 'Secret Speech' denouncing Stalin in 1956?
 A: Nikita Khrushchev
@@ -167,13 +190,15 @@ A: Nikita Khrushchev
 - Leonid Brezhnev
 - Nikolai Bulganin
 N: He gave it at the 20th Party Congress. The text leaked within months and helped to stir unrest in Poland and Hungary.
+S: https://en.wikipedia.org/wiki/On_the_Cult_of_Personality_and_Its_Consequences
 
 Q: The Rosetta Stone carries the same decree in Greek, hieroglyphs and which other script?
 A: Demotic
 - Hieratic
 - Coptic
 - Aramaic
-N: Demotic was the everyday Egyptian script of the time. The decree was issued in 196 BC for Ptolemy V.
+N: Demotic was the Egyptian script used for documents. The decree was issued in 196 BC for Ptolemy V.
+S: https://en.wikipedia.org/wiki/Rosetta_Stone
 
 Q: Which general commanded the Union army at Gettysburg in July 1863?
 A: George Meade
@@ -181,20 +206,23 @@ A: George Meade
 - Ulysses S. Grant
 - Ambrose Burnside
 N: Meade had taken over from Hooker three days before the battle. Grant was besieging Vicksburg, which fell on July 4.
+S: https://en.wikipedia.org/wiki/Battle_of_Gettysburg https://en.wikipedia.org/wiki/Siege_of_Vicksburg
 
 Q: The Safavid dynasty made which form of Islam the state religion of Persia?
 A: Twelver Shi'ism
 - Ismaili Shi'ism
 - Hanafi Sunnism
 - Zaydi Shi'ism
-N: Shah Ismail I imposed it from 1501, on a population that was then mostly Sunni.
+N: Shah Ismail I imposed it from 1501, on a population that was mostly Sunni.
+S: https://en.wikipedia.org/wiki/Safavid_Iran https://en.wikipedia.org/wiki/Safavid_conversion_of_Iran_to_Shia_Islam
 
-Q: Which country was the first to give women the vote in national elections, in 1893?
+Q: Which self-governing country was the first to give all women the vote in national elections, in 1893?
 A: New Zealand
 - Finland
 - Norway
 - Australia
-N: Australia followed in 1902, but excluded most Aboriginal people. Finland in 1906 was the first in Europe.
+N: Australia followed in 1902, but excluded almost all people who were not white. Finland in 1906 was the first in Europe.
+S: https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand https://en.wikipedia.org/wiki/Women%27s_suffrage_in_Australia https://en.wikipedia.org/wiki/Women%27s_suffrage
 
 Q: What did the Congress of Vienna create in 1815 to replace the Holy Roman Empire?
 A: The German Confederation
@@ -202,6 +230,7 @@ A: The German Confederation
 - The Confederation of the Rhine
 - The Zollverein
 N: Napoleon had created the Confederation of the Rhine in 1806. Prussia formed the North German Confederation after defeating Austria in 1866.
+S: https://en.wikipedia.org/wiki/German_Confederation https://en.wikipedia.org/wiki/Confederation_of_the_Rhine https://en.wikipedia.org/wiki/North_German_Confederation
 
 Q: Which African kingdom defeated an Italian invasion at Adwa in 1896?
 A: Ethiopia
@@ -209,3 +238,268 @@ A: Ethiopia
 - Dahomey
 - Buganda
 N: Menelik II's victory kept Ethiopia independent. Italy came back in 1935 under Mussolini.
+S: https://en.wikipedia.org/wiki/Battle_of_Adwa https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War
+
+Q: Ramesses II of Egypt made a peace treaty, of which both sides' versions survive, with which people?
+A: The Hittites
+- The Nubians
+- The Assyrians
+- The Libyans
+N: It came after years of conflict that included the indecisive battle of Kadesh. A copy is on display at the headquarters of the United Nations.
+S: https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty
+
+Q: The Linear B tablets found at Knossos and Pylos turned out to be written in which language?
+A: An early form of Greek
+- A relative of Etruscan
+- The lost Minoan language
+- A dialect of Phoenician
+N: Michael Ventris, an architect, worked this out in 1952, after first suspecting a link with Etruscan. The older Linear A, perhaps used for Minoan, is still undeciphered.
+S: https://en.wikipedia.org/wiki/Linear_B https://en.wikipedia.org/wiki/Michael_Ventris https://www.cam.ac.uk/research/news/cracking-the-code-the-decipherment-of-linear-b-60-years-on
+
+Q: Which ruler had his remorse at the bloodshed of his own conquest carved into rock for all to read?
+A: Ashoka
+- Darius I
+- Cyrus the Great
+- Shapur I
+N: The words are in his Rock Edict 13, about the conquest of Kalinga. He says that it led him to devote himself to dharma.
+S: https://en.wikipedia.org/wiki/Ashoka https://en.wikipedia.org/wiki/Edicts_of_Ashoka
+
+Q: Who paid for the fleet with which Sparta finally defeated Athens in the Peloponnesian War?
+A: Persia
+- Macedon
+- Carthage
+- Egypt
+N: The Persian prince Cyrus the Younger became a friend of the Spartan admiral Lysander, who destroyed the Athenian fleet at Aegospotami in 405 BC.
+S: https://en.wikipedia.org/wiki/Peloponnesian_War https://en.wikipedia.org/wiki/Lysander
+
+Q: The Bar Kokhba revolt, which broke out in Judaea in 132, was a rising against the rule of which emperor?
+A: Hadrian
+- Titus
+- Trajan
+- Vespasian
+N: He had planned to rebuild Jerusalem as a Roman colony, Aelia Capitolina. After the war, the province of Judaea was renamed Syria Palaestina.
+S: https://en.wikipedia.org/wiki/Bar_Kokhba_Revolt
+
+Q: Which emperor gave Roman citizenship to nearly all free people in the empire, in 212?
+A: Caracalla
+- Augustus
+- Constantine
+- Marcus Aurelius
+N: The historian Cassius Dio claimed that the real aim was to have more people to tax.
+S: https://en.wikipedia.org/wiki/Constitutio_Antoniniana
+
+Q: Which two powers fought in Central Asia at the battle of the Talas River in 751?
+A: The Abbasids and Tang China
+- The Umayyads and Tang China
+- The Abbasids and the Tibetans
+- The Mongols and Song China
+N: The Abbasids won, with the help of the Karluk Turks. The old story that Chinese prisoners then taught West Asia to make paper is now disputed.
+S: https://en.wikipedia.org/wiki/Battle_of_Talas
+
+Q: According to the writer al-Umari, what did the visit of Mansa Musa of Mali in 1324 do to Cairo?
+A: It lowered the value of gold for years
+- It caused a long shortage of bread
+- It brought an outbreak of plague
+- It ended the city's trade in salt
+N: The king gave gold away freely on his way to Mecca. The historian Warren Schultz has argued that the change in price was within the normal range for Egypt.
+S: https://en.wikipedia.org/wiki/Mansa_Musa
+
+Q: To which god was the temple of Angkor Wat first dedicated?
+A: Vishnu
+- Shiva
+- Brahma
+- Indra
+N: King Suryavarman II had it built in the 12th century. From the late 13th century it was gradually turned into a Buddhist temple, and it is still one today.
+S: https://en.wikipedia.org/wiki/Angkor_Wat
+
+Q: How did the men who founded the Mamluk Sultanate of Egypt first become soldiers?
+A: They were enslaved
+- They were paid as pilgrims
+- They were noble hostages
+- They volunteered for holy war
+N: The word 'mamluk' means 'one who is owned'. They were freed after their training, and their sultanate lasted from 1250 until the Ottoman conquest of 1517.
+S: https://en.wikipedia.org/wiki/Mamluk https://en.wikipedia.org/wiki/Mamluk_Sultanate
+
+Q: Which Catholic city did the Fourth Crusade attack first, because it could not pay Venice for its ships?
+A: Zara
+- Ragusa
+- Ancona
+- Bari
+N: Zara is now Zadar in Croatia. Pope Innocent III had forbidden the attack of 1202, and he excommunicated the army for it.
+S: https://en.wikipedia.org/wiki/Siege_of_Zara
+
+Q: What was England's Statute of Labourers of 1351 meant to do?
+A: Hold wages at their level before the plague
+- Free the serfs who had survived the plague
+- Give empty land to families without any
+- Limit the length of the working day
+N: The Black Death had left workers scarce and able to ask for more. The law also limited their freedom to move in search of better conditions.
+S: https://en.wikipedia.org/wiki/Statute_of_Labourers_1351
+
+Q: What did the white government of Rhodesia press archaeologists to deny about Great Zimbabwe?
+A: That black Africans had built it
+- That a king had ever lived there
+- That gold had been traded there
+- That it was older than the colony
+N: Peter Garlake, the inspector of monuments, argued that the builders were ancestors of the Shona. He was forced to leave the country in 1970.
+S: https://en.wikipedia.org/wiki/Great_Zimbabwe https://en.wikipedia.org/wiki/Peter_Garlake
+
+Q: What had weakened the Inca Empire just before Pizarro reached Cajamarca in 1532?
+A: A war between two royal brothers
+- A long war against the Aztecs
+- A revolt in the silver mines
+- A drought that emptied Cusco
+N: Atahualpa had just defeated his half-brother Huáscar. Their father, Huayna Capac, had died in an epidemic, probably of smallpox.
+S: https://en.wikipedia.org/wiki/Atahualpa https://en.wikipedia.org/wiki/Battle_of_Cajamarca
+
+Q: Why did so much of the silver mined in Spanish America end up in China?
+A: China used silver as its main money
+- Spain owed tribute to the Ming emperor
+- Chinese merchants owned the best mines
+- Chinese pirates captured the treasure fleets
+N: The Ming dynasty's paper money had failed, and officials wanted taxes paid in silver. Spanish galleons carried it from Acapulco to Manila to buy Chinese goods.
+S: https://en.wikipedia.org/wiki/Global_silver_trade_from_the_16th_to_19th_centuries https://en.wikipedia.org/wiki/Manila_galleon
+
+Q: What was Toyotomi Hideyoshi's larger aim when he invaded Korea in 1592?
+A: The conquest of China
+- Control of the spice trade
+- An end to Korean piracy
+- Revenge for the Mongol invasions
+N: The Ming sent armies to help Korea, and the Korean admiral Yi Sun-sin blockaded the Japanese from the sea.
+S: https://en.wikipedia.org/wiki/Toyotomi_Hideyoshi https://en.wikipedia.org/wiki/Imjin_War
+
+Q: Why could the Dutch go on trading with Japan after the Portuguese were expelled in 1639?
+A: They agreed not to do missionary work
+- They supplied the shogun's warships
+- They had married into noble families
+- They were at war with China
+N: From 1641 they were confined to Dejima, a small artificial island at Nagasaki, where guards watched them closely.
+S: https://en.wikipedia.org/wiki/Sakoku https://en.wikipedia.org/wiki/Dejima
+
+Q: Which Mughal emperor brought back the tax on non-Muslims that Akbar had abolished?
+A: Aurangzeb
+- Jahangir
+- Shah Jahan
+- Bahadur Shah I
+N: He imposed the tax, called jizya, again in 1679. Many Hindu rulers and officials of his own court criticised the decision.
+S: https://en.wikipedia.org/wiki/Jizya https://en.wikipedia.org/wiki/Aurangzeb
+
+Q: What did France demand in 1825 in return for recognising Haiti's independence?
+A: Payment for lost property, including slaves
+- The return of its naval bases on the island
+- A French prince on the throne of Haiti
+- Haitian troops for its colonial wars
+N: French warships delivered the demand, for 150 million francs. France's parliament repealed the order of 1825 in 2016, but offered no repayment.
+S: https://en.wikipedia.org/wiki/Haitian_independence_debt
+
+Q: What is thought to be the main cause of the cold 'year without a summer' in 1816?
+A: A volcanic eruption in Indonesia
+- A shift in the course of the Gulf Stream
+- Smoke from the Napoleonic Wars
+- Dust from the tail of a comet
+N: Mount Tambora had erupted in April 1815. The endless rain kept Mary Shelley indoors near Geneva, where a contest in telling ghost stories led her to write 'Frankenstein'.
+S: https://en.wikipedia.org/wiki/Year_Without_a_Summer
+
+Q: Which country fought Brazil, Argentina and Uruguay together from 1865, with disastrous losses?
+A: Paraguay
+- Bolivia
+- Chile
+- Peru
+N: Estimates of the dead run from 7 percent of its people to more than two thirds. It also lost almost all the land it disputed with Brazil and Argentina.
+S: https://en.wikipedia.org/wiki/Paraguayan_War
+
+Q: Why did many Xhosa in southern Africa kill their own cattle in 1856 and 1857?
+A: A prophecy promised that the dead would rise
+- The British had placed a heavy tax on cattle
+- A peace treaty made them give up herding
+- Traders offered high prices for the hides
+N: The young prophet Nongqawuse said that the spirits would then sweep the European settlers into the sea. About 40,000 people starved to death.
+S: https://en.wikipedia.org/wiki/Nongqawuse https://sahistory.org.za/article/cattle-killing-movement
+
+Q: Which was the last country in the Americas to abolish slavery?
+A: Brazil
+- Cuba
+- The United States
+- Venezuela
+N: Princess Isabel signed the 'Golden Law' in 1888 while her father, Pedro II, was in Europe. Slavery in Cuba, then ruled by Spain, had ended in 1886.
+S: https://en.wikipedia.org/wiki/Lei_%C3%81urea https://en.wikipedia.org/wiki/Slavery_in_Cuba
+
+Q: Who really wrote the document for which Alfred Dreyfus was convicted of treason in 1894?
+A: Ferdinand Walsin Esterhazy
+- Hubert-Joseph Henry
+- Georges Picquart
+- Armand du Paty de Clam
+N: Georges Picquart recognised the handwriting, but the army protected Esterhazy, and a military court acquitted him after two days. He later fled to England.
+S: https://en.wikipedia.org/wiki/Dreyfus_affair https://en.wikipedia.org/wiki/Ferdinand_Walsin_Esterhazy
+
+Q: Why did British rule in Hong Kong end in 1997 rather than in some other year?
+A: A 99-year lease on part of it ran out
+- The treaty that ended the Opium War expired
+- China had finished paying off a British loan
+- The people of the colony had voted for it
+N: The lease of 1898 covered only the New Territories. Hong Kong Island and Kowloon had been ceded for ever, but dividing the city was thought impractical.
+S: https://en.wikipedia.org/wiki/Handover_of_Hong_Kong https://en.wikipedia.org/wiki/Convention_for_the_Extension_of_Hong_Kong_Territory
+
+Q: What defeated the Kapp Putsch, an attempt to overthrow the German government in 1920?
+A: A general strike
+- An attack by the regular army
+- The arrival of French troops
+- A mutiny in the navy
+N: The government fled Berlin when the army would not fire on fellow soldiers. Up to 12 million workers then stopped work, and the coup failed within days.
+S: https://en.wikipedia.org/wiki/Kapp_Putsch
+
+Q: Which foreign soldiers took control of the Trans-Siberian Railway in 1918 and fought the Bolsheviks?
+A: The Czechoslovaks
+- The Hungarians
+- The Finns
+- The Serbs
+N: Their Legion was spread along the line on its way out through Vladivostok. It reached Yekaterinburg less than a week after the tsar's family was shot there.
+S: https://en.wikipedia.org/wiki/Czechoslovak_Legion
+
+Q: Who made the secret Sykes–Picot Agreement on the future of Ottoman lands public in 1917?
+A: The Bolsheviks
+- The Ottoman government
+- T. E. Lawrence
+- Woodrow Wilson
+N: They printed it in 'Izvestia' and 'Pravda', and 'The Manchester Guardian' repeated it three days later. One comment was that 'the British were embarrassed, the Arabs dismayed and the Turks delighted'.
+S: https://en.wikipedia.org/wiki/Sykes%E2%80%93Picot_Agreement
+
+Q: What did the United States use to force Britain out of Egypt in the Suez Crisis of 1956?
+A: Britain's need for money
+- A blockade of the canal
+- A threat of rocket attacks
+- A ban on British exports
+N: Washington would not back an IMF loan to support the pound until Britain agreed to withdraw. It was the Soviet Union that threatened rocket attacks.
+S: https://www.imf.org/external/pubs/ft/fandd/2001/09/boughton.htm https://en.wikipedia.org/wiki/Suez_Crisis
+
+Q: To help end the Cuban Missile Crisis, Kennedy secretly agreed to remove American missiles from which country?
+A: Turkey
+- West Germany
+- Iran
+- Japan
+N: Because this part of the deal was secret, Khrushchev seemed simply to have backed down. The missiles were gone by the end of April 1963.
+S: https://en.wikipedia.org/wiki/Cuban_Missile_Crisis
+
+Q: In which country did officers opposed to a long colonial war overthrow a dictatorship in 1974?
+A: Portugal
+- Spain
+- Greece
+- Turkey
+N: The Carnation Revolution led to democracy at home and independence for Angola and Mozambique. The Greek junta also fell in 1974, but because of the crisis in Cyprus.
+S: https://en.wikipedia.org/wiki/Carnation_Revolution https://en.wikipedia.org/wiki/Greek_junta
+
+Q: Who was given five weeks to draw the border between India and Pakistan in 1947?
+A: Cyril Radcliffe
+- Louis Mountbatten
+- Stafford Cripps
+- Archibald Wavell
+N: He was a lawyer who had never been to India before. His line was made public two days after independence.
+S: https://en.wikipedia.org/wiki/Radcliffe_Line https://en.wikipedia.org/wiki/Cyril_Radcliffe,_1st_Viscount_Radcliffe
+
+Q: Who was the only woman to reign over China as emperor in her own right?
+A: Wu Zetian
+- Empress Dowager Cixi
+- Empress Lü
+- Yang Guifei
+N: A rebel leader, Chen Shuozhen, had also declared herself emperor in 653, but she was soon defeated and killed. Cixi held power only as regent.
+S: https://en.wikipedia.org/wiki/Wu_Zetian https://en.wikipedia.org/wiki/Chen_Shuozhen https://en.wikipedia.org/wiki/Empress_Dowager_Cixi

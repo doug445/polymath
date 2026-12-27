@@ -6,6 +6,7 @@ A: 11
 - 10
 - 12
 N: That is ten outfield players and a goalkeeper.
+S: https://en.wikipedia.org/wiki/Association_football
 
 Q: In which sport can you score a touchdown?
 A: American football
@@ -13,6 +14,7 @@ A: American football
 - Basketball
 - Ice hockey
 N: A touchdown is worth six points, with a chance to add one or two more.
+S: https://en.wikipedia.org/wiki/Touchdown
 
 Q: How many points is a basketball shot from behind the arc worth?
 A: Three
@@ -20,6 +22,7 @@ A: Three
 - Two
 - Four
 N: The NBA adopted the three-point line in 1979.
+S: https://en.wikipedia.org/wiki/Three-point_field_goal
 
 Q: How often are the Summer Olympic Games normally held?
 A: Every four years
@@ -27,6 +30,7 @@ A: Every four years
 - Every two years
 - Every five years
 N: The Winter Games are also held every four years, two years apart from the summer ones.
+S: https://en.wikipedia.org/wiki/Summer_Olympic_Games https://en.wikipedia.org/wiki/Winter_Olympic_Games
 
 Q: In which sport do players compete at Wimbledon?
 A: Tennis
@@ -34,6 +38,7 @@ A: Tennis
 - Cricket
 - Badminton
 N: It is the only one of the four Grand Slam tournaments still played on grass.
+S: https://en.wikipedia.org/wiki/Wimbledon_Championships
 
 Q: How many strikes make an out in baseball?
 A: Three
@@ -41,6 +46,7 @@ A: Three
 - Four
 - Five
 N: Four balls, on the other hand, send the batter to first base.
+S: https://en.wikipedia.org/wiki/Strikeout https://en.wikipedia.org/wiki/Base_on_balls
 
 Q: What is it called when a bowler knocks down all ten pins with the first ball?
 A: A strike
@@ -48,6 +54,7 @@ A: A strike
 - A split
 - A gutter ball
 N: Three strikes in a row are called a turkey.
+S: https://en.wikipedia.org/wiki/Strike_(bowling)
 
 Q: Which boxer was born Cassius Clay?
 A: Muhammad Ali
@@ -55,6 +62,7 @@ A: Muhammad Ali
 - George Foreman
 - Mike Tyson
 N: He changed his name in 1964, soon after first winning the heavyweight title.
+S: https://en.wikipedia.org/wiki/Muhammad_Ali
 
 Q: What colour is the jersey worn by the overall leader of the Tour de France?
 A: Yellow
@@ -62,13 +70,15 @@ A: Yellow
 - White
 - Red
 N: Green is for the points leader and white is for the best young rider.
+S: https://en.wikipedia.org/wiki/Tour_de_France
 
-Q: Which country has won the men's FIFA World Cup five times?
+Q: Which country was the first to win the men's FIFA World Cup five times?
 A: Brazil
 - Germany
 - Argentina
 - France
 N: Brazil won in 1958, 1962, 1970, 1994 and 2002.
+S: https://en.wikipedia.org/wiki/Brazil_national_football_team
 
 Q: In golf, what is one stroke under par on a hole called?
 A: A birdie
@@ -76,6 +86,7 @@ A: A birdie
 - An eagle
 - An albatross
 N: An eagle is two under par, and a bogey is one over.
+S: https://en.wikipedia.org/wiki/Par_(score)
 
 Q: Which sport uses a puck?
 A: Ice hockey
@@ -83,6 +94,7 @@ A: Ice hockey
 - Curling
 - Polo
 N: Pucks are often frozen before a game so that they bounce less.
+S: https://en.wikipedia.org/wiki/Hockey_puck
 
 Q: How many rings are on the Olympic flag?
 A: Five
@@ -90,6 +102,7 @@ A: Five
 - Six
 - Seven
 N: They stand for the five inhabited continents, counting the Americas as one.
+S: https://en.wikipedia.org/wiki/Olympic_symbols
 
 Q: Which team did Michael Jordan lead to six NBA titles?
 A: The Chicago Bulls
@@ -97,6 +110,7 @@ A: The Chicago Bulls
 - The Boston Celtics
 - The New York Knicks
 N: They won three in a row twice, from 1991 to 1993 and from 1996 to 1998.
+S: https://en.wikipedia.org/wiki/Michael_Jordan https://en.wikipedia.org/wiki/Chicago_Bulls
 
 Q: How long is a marathon?
 A: 26.2 miles
@@ -104,6 +118,7 @@ A: 26.2 miles
 - 20 miles
 - 31 miles
 N: The exact distance of 42.195 km goes back to the London Olympics of 1908. Half of it is 13.1 miles.
+S: https://en.wikipedia.org/wiki/Marathon
 
 Q: What is the championship game of the NFL called?
 A: The Super Bowl
@@ -111,6 +126,7 @@ A: The Super Bowl
 - The Stanley Cup
 - The Rose Bowl
 N: The winners receive the Vince Lombardi Trophy.
+S: https://en.wikipedia.org/wiki/Super_Bowl
 
 Q: In tennis, what is a score of zero called?
 A: Love
@@ -118,6 +134,7 @@ A: Love
 - Duck
 - Blank
 N: A batter out for zero in cricket has made a duck.
+S: https://en.wikipedia.org/wiki/Tennis_scoring_system https://en.wikipedia.org/wiki/Duck_(cricket)
 
 Q: Which swimmer won eight gold medals at the 2008 Olympics in Beijing?
 A: Michael Phelps
@@ -125,13 +142,15 @@ A: Michael Phelps
 - Ian Thorpe
 - Ryan Lochte
 N: He beat the record of seven golds that Mark Spitz set in 1972. Phelps finished his career with 23.
+S: https://en.wikipedia.org/wiki/Michael_Phelps
 
-Q: Which sprinter from Jamaica holds the men's 100 metres world record?
+Q: Which sprinter set a men's 100 metres world record of 9.58 seconds in 2009?
 A: Usain Bolt
 - Yohan Blake
 - Asafa Powell
 - Carl Lewis
-N: He ran 9.58 seconds in Berlin in 2009.
+N: He ran it at the World Championships and took 0.11 seconds off his own record. Blake and Powell are also from Jamaica.
+S: https://en.wikipedia.org/wiki/Usain_Bolt
 
 Q: In which sport would you perform a slam dunk?
 A: Basketball
@@ -139,13 +158,15 @@ A: Basketball
 - Tennis
 - Water polo
 N: The basket is ten feet, or 3.05 metres, above the floor.
+S: https://en.wikipedia.org/wiki/Slam_dunk https://en.wikipedia.org/wiki/Basketball_court
 
 Q: What piece of equipment do you hit in badminton?
 A: A shuttlecock
 - A puck
 - A tennis ball
 - A cricket ball
-N: It is also called a birdie. The best ones are made with goose feathers.
+N: It is also called a birdie. The feathered kind has about 16 goose or duck feathers set in a round cork base.
+S: https://en.wikipedia.org/wiki/Shuttlecock
 
 Q: Which horse race is held at Churchill Downs in May?
 A: The Kentucky Derby
@@ -153,27 +174,31 @@ A: The Kentucky Derby
 - The Grand National
 - The Melbourne Cup
 N: It is the first leg of the American Triple Crown, before the Preakness and the Belmont.
+S: https://en.wikipedia.org/wiki/Kentucky_Derby
 
 Q: Which city is home to baseball's Red Sox?
 A: Boston
 - Chicago
 - Cincinnati
 - Philadelphia
-N: They play at Fenway Park, which opened in 1912. Chicago has the White Sox, and Cincinnati has the Reds.
+N: They have played at Fenway Park since 1912. It is the oldest ballpark still in use in Major League Baseball.
+S: https://en.wikipedia.org/wiki/Fenway_Park https://en.wikipedia.org/wiki/Boston_Red_Sox
 
 Q: How many holes are played in a full round of golf?
 A: 18
 - 9
 - 12
 - 21
-N: The Old Course at St Andrews settled on 18 in 1764.
+N: The Old Course at St Andrews in Scotland had 22 holes until 1764. Its cut to 18 became the standard.
+S: https://en.wikipedia.org/wiki/Old_Course_at_St_Andrews
 
-Q: In which martial art, now an Olympic sport, do players win by an ippon throw?
+Q: In which Olympic martial art can one very good throw, called an ippon, win the match at once?
 A: Judo
 - Boxing
 - Taekwondo
 - Fencing
 N: Kano Jigoro created it in Japan in 1882. It joined the Olympics in 1964.
+S: https://en.wikipedia.org/wiki/Judo https://en.wikipedia.org/wiki/Judo_rules
 
 Q: Which trophy do National Hockey League teams play for?
 A: The Stanley Cup
@@ -181,6 +206,7 @@ A: The Stanley Cup
 - The Davis Cup
 - The America's Cup
 N: The others are for golf, tennis and sailing.
+S: https://en.wikipedia.org/wiki/Stanley_Cup https://en.wikipedia.org/wiki/Ryder_Cup https://en.wikipedia.org/wiki/Davis_Cup https://en.wikipedia.org/wiki/America's_Cup
 
 Q: What does a referee in soccer show to send a player off?
 A: A red card
@@ -188,6 +214,7 @@ A: A red card
 - A blue card
 - A white flag
 N: Cards were first used at the World Cup of 1970. Two yellows also make a red.
+S: https://en.wikipedia.org/wiki/Penalty_card
 
 Q: Which two sisters have both been ranked number one in women's singles tennis?
 A: Venus and Serena Williams
@@ -195,17 +222,276 @@ A: Venus and Serena Williams
 - Aga and Ula Radwanska
 - Manuela and Katerina Maleeva
 N: They also won 14 Grand Slam doubles titles together.
+S: https://en.wikipedia.org/wiki/Venus_Williams https://en.wikipedia.org/wiki/Serena_Williams
 
-Q: In rowing, what is the person who steers and calls the rhythm called?
+Q: In rowing, what is the person who steers the boat but does not row called?
 A: The cox
 - The stroke
 - The bow
 - The skipper
-N: It is short for coxswain. The stroke is the rower who sets the pace.
+N: It is short for coxswain. The stroke is the rower nearest the stern, who sets the rhythm.
+S: https://en.wikipedia.org/wiki/Coxswain_(rowing) https://en.wikipedia.org/wiki/Glossary_of_rowing_terms
 
 Q: How many players does a volleyball team have on an indoor court?
 A: Six
 - Five
 - Seven
 - Eight
-N: The beach version has two per side.
+N: Olympic beach volleyball has two per side, with no substitutes.
+S: https://en.wikipedia.org/wiki/Volleyball https://en.wikipedia.org/wiki/Beach_volleyball
+
+Q: What is it called when one player scores three goals in a soccer match?
+A: A hat-trick
+- A brace
+- A clean sheet
+- A triple play
+N: The name came from cricket in 1858, for a bowler who took three wickets in a row. A brace is two goals.
+S: https://en.wikipedia.org/wiki/Hat-trick
+
+Q: Which golfer won the Masters in 1997 by 12 strokes, aged only 21?
+A: Tiger Woods
+- Phil Mickelson
+- Jack Nicklaus
+- Arnold Palmer
+N: It was the first of his major titles. His real first name is Eldrick.
+S: https://en.wikipedia.org/wiki/Tiger_Woods https://www.history.com/this-day-in-history/tiger-woods-wins-first-major
+
+Q: Which baseball star was nicknamed 'the Bambino' and 'the Sultan of Swat'?
+A: Babe Ruth
+- Lou Gehrig
+- Joe DiMaggio
+- Mickey Mantle
+N: He began as a star pitcher in Boston, before he became famous as a hitter for the New York Yankees.
+S: https://en.wikipedia.org/wiki/Babe_Ruth
+
+Q: Of which country is sumo wrestling the national sport?
+A: Japan
+- China
+- Thailand
+- South Korea
+N: A wrestler loses if he is forced out of the ring, or if he touches the ground with anything but the soles of his feet.
+S: https://en.wikipedia.org/wiki/Sumo
+
+Q: Which country's rugby team is known as the All Blacks?
+A: New Zealand
+- South Africa
+- Australia
+- Argentina
+N: They perform a haka, a Maori challenge, before every international match. Australia are the Wallabies and South Africa the Springboks.
+S: https://en.wikipedia.org/wiki/New_Zealand_national_rugby_union_team https://www.rugbyworld.com/tournaments/rugby-world-cup/rugby-world-cup-team-nicknames-explained-156098
+
+Q: Who broke the colour bar in Major League Baseball in 1947?
+A: Jackie Robinson
+- Hank Aaron
+- Willie Mays
+- Satchel Paige
+N: He played for the Brooklyn Dodgers. In 1997 his number, 42, was retired by every team in the league.
+S: https://en.wikipedia.org/wiki/Jackie_Robinson
+
+Q: Which soccer player was captain of Argentina when they won the 2022 World Cup?
+A: Lionel Messi
+- Diego Maradona
+- Cristiano Ronaldo
+- Neymar
+N: He scored twice in the final against France, which Argentina won on penalties.
+S: https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final https://en.wikipedia.org/wiki/Lionel_Messi
+
+Q: In which modern country were the ancient Olympic Games held?
+A: Greece
+- Italy
+- Egypt
+- Turkey
+N: They were held at Olympia in honour of Zeus. The winners were given wreaths of olive leaves.
+S: https://en.wikipedia.org/wiki/Ancient_Olympic_Games
+
+Q: In motor racing, what does a black and white chequered flag mean?
+A: The race is over
+- The race has started
+- There is danger ahead
+- One car must stop
+N: In Formula 1 a yellow flag warns of danger, and a red one stops the race.
+S: https://en.wikipedia.org/wiki/Racing_flags https://www.formula1.com/en/latest/article/the-beginners-guide-to-formula-1-flags.T5DqOqbWI6S4Va8Y5yMld
+
+Q: In which city did Jesse Owens win four Olympic gold medals in 1936?
+A: Berlin
+- London
+- Paris
+- Los Angeles
+N: He won the 100 metres, the 200 metres, the long jump and the sprint relay, in the capital of Nazi Germany.
+S: https://en.wikipedia.org/wiki/Jesse_Owens
+
+Q: In which sport did Simone Biles become famous?
+A: Gymnastics
+- Figure skating
+- Swimming
+- Tennis
+N: She has five moves named after her: two on the floor, two on the vault and one on the beam.
+S: https://en.wikipedia.org/wiki/Simone_Biles https://cbsnews.com/news/simone-biles-gymnastics-moves-paris-olympics-record-breaking
+
+Q: Which of these is not part of a triathlon?
+A: Rowing
+- Swimming
+- Cycling
+- Running
+N: The Olympic race is a 1.5 km swim, 40 km on a bicycle and a 10 km run. It was first held at Sydney in 2000.
+S: https://en.wikipedia.org/wiki/Triathlon https://triathlon.org/olympics/history
+
+Q: Which sport made Tony Hawk famous?
+A: Skateboarding
+- Surfing
+- Snowboarding
+- BMX cycling
+N: In 1999 he landed the first '900' in competition, a trick with two and a half turns in the air.
+S: https://en.wikipedia.org/wiki/Tony_Hawk https://www.guinnessworldrecords.com/world-records/first-900-on-a-skateboard
+
+Q: Which swimming stroke is the fastest?
+A: Front crawl
+- Butterfly
+- Backstroke
+- Breaststroke
+N: Swimmers may use any stroke in a freestyle race, but nearly all of them choose this one.
+S: https://en.wikipedia.org/wiki/Front_crawl https://en.wikipedia.org/wiki/Freestyle_swimming
+
+Q: Which baseball team has won the World Series the most times?
+A: The New York Yankees
+- The Los Angeles Dodgers
+- The St. Louis Cardinals
+- The San Francisco Giants
+N: They have more than twice as many titles as the Cardinals, who come second.
+S: https://en.wikipedia.org/wiki/World_Series https://www.mlb.com/news/teams-with-the-most-world-series-titles-c299893938
+
+Q: In which winter sport do players sweep the ice with brooms?
+A: Curling
+- Ice hockey
+- Bobsleigh
+- Speed skating
+N: Sweeping cuts the friction, so that the heavy granite stone slides further and in a straighter line.
+S: https://en.wikipedia.org/wiki/Curling
+
+Q: The winter sport of biathlon combines cross-country skiing with what?
+A: Rifle shooting
+- Ski jumping
+- Speed skating
+- Ice climbing
+N: In most races, each missed target means skiing an extra penalty loop.
+S: https://en.wikipedia.org/wiki/Biathlon
+
+Q: What does the winner of the Indianapolis 500 motor race traditionally drink?
+A: Milk
+- Champagne
+- Orange juice
+- Root beer
+N: It goes back to Louis Meyer, who asked for buttermilk after winning in the 1930s.
+S: https://en.wikipedia.org/wiki/Indianapolis_500
+
+Q: In American football, which player throws most of the passes?
+A: The quarterback
+- The linebacker
+- The kicker
+- The centre
+N: The centre starts each play by passing the ball back to him, which is called the snap.
+S: https://en.wikipedia.org/wiki/Quarterback
+
+Q: What is the winner of the Masters golf tournament given to wear?
+A: A green jacket
+- A yellow jersey
+- A gold crown
+- A red cap
+N: Champions have received one since 1949. They may take it home for a year, and then it is kept at the club.
+S: https://en.wikipedia.org/wiki/Masters_Tournament
+
+Q: Which sport, the most popular in India, is played with a bat, a ball and wickets?
+A: Cricket
+- Baseball
+- Softball
+- Field hockey
+N: Each wicket has three stumps with two small sticks, called bails, balanced on top.
+S: https://en.wikipedia.org/wiki/Cricket_in_India https://en.wikipedia.org/wiki/Cricket
+
+Q: In which game do players throw at a round board and hope to hit the bullseye?
+A: Darts
+- Bowls
+- Quoits
+- Shuffleboard
+N: The bullseye is worth 50, but the triple 20 is worth more. Three of those make 180, the highest score with three throws.
+S: https://en.wikipedia.org/wiki/Darts
+
+Q: In tennis, what is a score of 40-40 called?
+A: Deuce
+- Advantage
+- Match point
+- A tie-break
+N: A player must then get two points ahead to win the game.
+S: https://en.wikipedia.org/wiki/Tennis_scoring_system
+
+Q: What did the first basketball players throw the ball into?
+A: Peach baskets
+- Flour sacks
+- Fishing nets
+- Milk churns
+N: James Naismith had asked for boxes. The baskets still had their bottoms, so the ball had to be fetched out after each score.
+S: https://en.wikipedia.org/wiki/James_Naismith https://en.wikipedia.org/wiki/Basketball
+
+Q: Which country did the United States beat in the 1980 ice hockey match called the 'Miracle on Ice'?
+A: The Soviet Union
+- Canada
+- Sweden
+- Czechoslovakia
+N: The Soviets had won the last four Olympic titles, and the American team was mostly amateurs. The score was 4-3.
+S: https://en.wikipedia.org/wiki/Miracle_on_Ice
+
+Q: The film 'Cool Runnings' is about a bobsleigh team from which country?
+A: Jamaica
+- Kenya
+- Cuba
+- Fiji
+N: The real team made its debut at the Calgary Olympics of 1988, where it crashed on the third of its four runs.
+S: https://en.wikipedia.org/wiki/Cool_Runnings https://en.wikipedia.org/wiki/Jamaica_national_bobsleigh_team
+
+Q: Which tennis champion beat Bobby Riggs in the 'Battle of the Sexes' in 1973?
+A: Billie Jean King
+- Margaret Court
+- Chris Evert
+- Martina Navratilova
+N: Riggs was 55 and she was 29. Four months earlier he had beaten Margaret Court.
+S: https://en.wikipedia.org/wiki/Battle_of_the_Sexes_(tennis) https://en.wikipedia.org/wiki/Margaret_Court
+
+Q: What is a Zamboni used for?
+A: Smoothing an ice rink
+- Mowing a golf course
+- Marking out a soccer field
+- Rolling a tennis court
+N: It shaves the ice and lays down a thin layer of water. Frank Zamboni built the first one in California in 1949.
+S: https://en.wikipedia.org/wiki/Ice_resurfacer
+
+Q: What is the person who carries a golfer's clubs called?
+A: A caddie
+- A jockey
+- A cornerman
+- A linesman
+N: The word comes from the French 'cadet'. A good one also gives advice on how to play each hole.
+S: https://en.wikipedia.org/wiki/Caddie https://golfmonthly.com/features/what-is-a-caddie-in-golf
+
+Q: What is carried in a relay to the opening ceremony of the Olympic Games?
+A: A torch
+- A silver cup
+- A laurel wreath
+- A golden baton
+N: The flame is lit with the rays of the sun and a curved mirror. A backup flame is kept in case of cloud.
+S: https://en.wikipedia.org/wiki/Olympic_flame
+
+Q: Which US state is seen as the birthplace of modern surfing?
+A: Hawaii
+- California
+- Florida
+- Oregon
+N: Duke Kahanamoku, who won Olympic gold medals for swimming, made the sport popular elsewhere.
+S: https://en.wikipedia.org/wiki/Surfing https://en.wikipedia.org/wiki/Duke_Kahanamoku
+
+Q: How long is a standard soccer match, without any added time?
+A: 90 minutes
+- 60 minutes
+- 75 minutes
+- 120 minutes
+N: It has two halves of 45 minutes. If extra time is needed, it is two more periods of 15 minutes.
+S: https://en.wikipedia.org/wiki/Association_football

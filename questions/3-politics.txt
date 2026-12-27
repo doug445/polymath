@@ -1,32 +1,76 @@
 # category: Politics
 
+Q: What did India's Supreme Court decide in the Kesavananda Bharati case of 1973?
+A: Parliament may not destroy the constitution's basic structure
+- The president must sign every single bill that Parliament passes
+- States may leave the union after a referendum
+- Judges must retire when a new government takes office
+N: The judges split 7 to 6. Courts in Bangladesh and Pakistan have also recognised the doctrine.
+S: https://en.wikipedia.org/wiki/Basic_structure_doctrine
+
 Q: How many votes are needed for the UN Security Council to adopt a substantive resolution, if no permanent member vetoes it?
 A: Nine of fifteen
 - Eight of fifteen
 - Ten of fifteen
 - All fifteen
 N: The five permanent members are China, France, Russia, the United Kingdom and the United States. An abstention does not count as a veto.
+S: https://en.wikipedia.org/wiki/United_Nations_Security_Council
+
+Q: Why did Australia make voting compulsory for federal elections in 1924?
+A: Turnout had dropped below 60 percent
+- Too few women were making use of the vote
+- Conscription had been lost by a few votes
+- The states had refused to hold elections
+N: Turnout was 59 percent in 1922 and rose to 91 percent in 1925, the first election under the new rule.
+S: https://en.wikipedia.org/wiki/Electoral_system_of_Australia https://en.wikipedia.org/wiki/Compulsory_voting
 
 Q: What did the US Supreme Court establish in Marbury v. Madison in 1803?
 A: Judicial review of laws
 - Incorporation of the Bill of Rights
 - Federal power to charter a bank
 - The right to appointed counsel
-N: The bank was McCulloch v. Maryland, 1819. The right to counsel in state felony trials was Gideon v. Wainwright, 1963.
+N: Congress's power to charter a bank was upheld in McCulloch v. Maryland, 1819. States had to provide lawyers for poor defendants after Gideon v. Wainwright, 1963.
+S: https://en.wikipedia.org/wiki/Marbury_v._Madison https://en.wikipedia.org/wiki/McCulloch_v._Maryland https://en.wikipedia.org/wiki/Gideon_v._Wainwright
 
-Q: Which electoral system does Germany use for the Bundestag?
+Q: Under Lebanon's power-sharing custom, the president is a Maronite and the prime minister a Sunni. Who is the speaker of parliament?
+A: A Shia Muslim
+- A Druze
+- A Greek Orthodox Christian
+- An Armenian Christian
+N: The rule goes back to the unwritten National Pact of 1943. The deputy speaker is Greek Orthodox.
+S: https://en.wikipedia.org/wiki/National_Pact https://en.wikipedia.org/wiki/Politics_of_Lebanon
+
+Q: Which electoral system did New Zealand use from 1996 in place of first past the post?
 A: Mixed-member proportional
-- First past the post
 - Single transferable vote
+- Alternative vote
 - Two-round majority
-N: Each voter has two votes, one for a local candidate and one for a party list. Parties normally need 5 percent to enter.
+N: It combines local seats with party lists, so that a party's total seats match its share of the vote. The idea began in Germany.
+S: https://en.wikipedia.org/wiki/Electoral_system_of_New_Zealand https://en.wikipedia.org/wiki/Mixed-member_proportional_representation
+
+Q: Where is the constitution of Bosnia and Herzegovina found?
+A: In an annex to a peace agreement
+- In a law of the former Yugoslavia
+- In a resolution of the UN Security Council
+- In a treaty with the European Union
+N: It is Annex 4 of the Dayton Agreement of 1995. The state has a presidency of three members, one Bosniak, one Croat and one Serb.
+S: https://en.wikipedia.org/wiki/Constitution_of_Bosnia_and_Herzegovina https://en.wikipedia.org/wiki/Presidency_of_Bosnia_and_Herzegovina
 
 Q: What does Duverger's law predict?
 A: Plurality voting tends towards two parties
 - Democracies do not fight each other
 - Rich countries stay democratic
 - Bureaucracies grow regardless of work
-N: The second is democratic peace theory, and the last is Parkinson's law.
+N: That democracies do not fight each other is democratic peace theory. That bureaucracies grow regardless of work is Parkinson's law.
+S: https://en.wikipedia.org/wiki/Duverger's_law https://en.wikipedia.org/wiki/Democratic_peace_theory https://en.wikipedia.org/wiki/Parkinson's_Law
+
+Q: Andorra has two heads of state. One is the president of France, and who is the other?
+A: The bishop of Urgell
+- The king of Spain
+- The count of Foix
+- The archbishop of Toulouse
+N: A treaty of 1278 shared Andorra between the bishop and the count of Foix. The count's rights later passed to the French crown and then to the presidents.
+S: https://en.wikipedia.org/wiki/Co-princes_of_Andorra
 
 Q: Which article of the North Atlantic Treaty says that an attack on one member is an attack on all?
 A: Article 5
@@ -34,6 +78,15 @@ A: Article 5
 - Article 4
 - Article 10
 N: It has been invoked once, after the attacks of 11 September 2001. Article 4 provides for consultations.
+S: https://en.wikipedia.org/wiki/North_Atlantic_Treaty
+
+Q: Why is the meaning of New Zealand's Treaty of Waitangi of 1840 still argued over?
+A: The Māori and English texts say different things
+- The original document was lost in a fire
+- No Māori chief ever agreed to sign it
+- The British Parliament refused for years to ratify it
+N: The English text gives the Crown sovereignty. The Māori text uses 'kawanatanga', a word closer to governorship.
+S: https://en.wikipedia.org/wiki/Treaty_of_Waitangi
 
 Q: Which body elects the president of the European Commission, after a proposal by the European Council?
 A: The European Parliament
@@ -41,6 +94,15 @@ A: The European Parliament
 - The Court of Justice
 - The Committee of the Regions
 N: The Parliament must elect the candidate by a majority of all its members, not only of those present.
+S: https://en.wikipedia.org/wiki/President_of_the_European_Commission
+
+Q: What did South Africa's Truth and Reconciliation Commission require from those who asked for amnesty?
+A: Full disclosure of politically motivated crimes
+- A public apology to each victim
+- Payment of damages to the families of all victims
+- A promise never to hold public office
+N: The crime also had to be in proportion to its political aim. The commission could free people from both criminal and civil cases.
+S: https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)
 
 Q: Which US constitutional amendment limits a president to being elected twice?
 A: The 22nd
@@ -48,6 +110,15 @@ A: The 22nd
 - The 25th
 - The 12th
 N: It was ratified in 1951, after Franklin Roosevelt's four wins. The 25th deals with succession and disability.
+S: https://en.wikipedia.org/wiki/Twenty-second_Amendment_to_the_United_States_Constitution https://en.wikipedia.org/wiki/Twenty-fifth_Amendment_to_the_United_States_Constitution
+
+Q: According to Max Weber, what does a state successfully claim within its territory?
+A: A monopoly on the legitimate use of force
+- The undivided loyalty of one single nation
+- The final ownership of all land
+- The right to speak for God
+N: He said so in the lecture 'Politics as a Vocation'. He also named three grounds of authority: tradition, charisma and law.
+S: https://en.wikipedia.org/wiki/Monopoly_on_violence https://en.wikipedia.org/wiki/Politics_as_a_Vocation
 
 Q: In the United Kingdom, what is the Salisbury Convention?
 A: The Lords do not block manifesto bills
@@ -55,6 +126,15 @@ A: The Lords do not block manifesto bills
 - The prime minister must sit in the Commons
 - Ministers resign if they mislead Parliament
 N: It dates from 1945, when a Conservative majority in the Lords faced a Labour government.
+S: https://en.wikipedia.org/wiki/Salisbury_Convention
+
+Q: What did Edmund Burke tell the voters of Bristol in 1774 that a member of Parliament owes them?
+A: His own judgment
+- Obedience to their instructions
+- A full account of his spending
+- A share of government contracts
+N: He said that Parliament is not a congress of ambassadors from hostile interests. He lost the seat in 1780, after backing free trade with Ireland.
+S: https://press-pubs.uchicago.edu/founders/print_documents/v1ch13s7.html https://en.wikipedia.org/wiki/Edmund_Burke
 
 Q: What does the Overton window describe?
 A: The range of ideas the public will accept
@@ -62,20 +142,47 @@ A: The range of ideas the public will accept
 - The gap between exit polls and results
 - The first hundred days of a government
 N: It is named after Joseph Overton of the Mackinac Center, a think tank in Michigan.
+S: https://en.wikipedia.org/wiki/Overton_window https://en.wikipedia.org/wiki/Mackinac_Center_for_Public_Policy
 
-Q: Which country has direct democracy in which 100,000 signatures can force a vote on amending the constitution?
+Q: What does Robert Michels's 'iron law' of 1911 say about large organisations?
+A: Even democratic ones end up ruled by a few
+- They always spend the whole of their budget
+- They split once they pass a certain size
+- They promote people beyond their ability
+N: He based it on Europe's socialist parties, where leaders ruled in spite of a democratic creed. He later became a supporter of Mussolini.
+S: https://en.wikipedia.org/wiki/Iron_law_of_oligarchy
+
+Q: In which country can 100,000 signatures force a national vote on changing the constitution?
 A: Switzerland
 - Denmark
 - Austria
 - Iceland
 N: An amendment then needs a double majority, of voters and of cantons.
+S: https://en.wikipedia.org/wiki/Voting_in_Switzerland
 
-Q: Who wrote 'The Prince', dedicated to a member of the Medici family?
-A: Niccolò Machiavelli
-- Francesco Guicciardini
-- Baldassare Castiglione
-- Girolamo Savonarola
-N: It was written around 1513 and printed in 1532, after his death. Castiglione wrote 'The Book of the Courtier'.
+Q: What is the 'security dilemma' in international relations?
+A: Arming for defence makes rivals feel less safe and arm too
+- Small states must choose between two strong allies
+- Secret services cannot reveal the threats that they have found out
+- Democracies must limit freedom in order to protect it
+N: John Herz gave it the name in 1950. It suggests how states can drift into conflict although none of them wants one.
+S: https://en.wikipedia.org/wiki/Security_dilemma https://en.wikipedia.org/wiki/John_H._Herz
+
+Q: Machiavelli dedicated 'The Prince' to a member of which family, whose regime had just had him tortured and banished?
+A: Medici
+- Borgia
+- Sforza
+- Este
+N: Cesare Borgia appears in the book as an example, not as its patron. It was written in 1513 and printed only in 1532, after Machiavelli's death.
+S: https://en.wikipedia.org/wiki/The_Prince
+
+Q: In Thucydides, which people are told that the strong do what they can and the weak suffer what they must?
+A: The Melians
+- The Spartans
+- The Corinthians
+- The Syracusans
+N: Athens wanted the neutral island of Melos to submit. After a siege it killed the men and enslaved the women and children.
+S: https://en.wikipedia.org/wiki/Siege_of_Melos
 
 Q: How many US senators must vote to convict for a president to be removed after impeachment?
 A: Two thirds of those present
@@ -83,6 +190,15 @@ A: Two thirds of those present
 - Three fifths of those present
 - Three quarters of all senators
 N: The House impeaches by simple majority. No president has been convicted. Andrew Johnson survived by one vote in 1868.
+S: https://en.wikipedia.org/wiki/Impeachment_in_the_United_States https://en.wikipedia.org/wiki/Impeachment_of_Andrew_Johnson https://www.usa.gov/impeachment https://www.senate.gov/about/powers-procedures/impeachment.htm
+
+Q: In the ancient Indian 'Arthashastra', who is a king's natural enemy?
+A: The ruler of the neighbouring state
+- The richest merchant in his capital city
+- The high priest of the kingdom
+- The eldest son of the king
+N: By the same logic the neighbour's neighbour is a natural friend. The text was rediscovered only in 1905.
+S: https://en.wikipedia.org/wiki/Rajamandala https://en.wikipedia.org/wiki/Arthashastra
 
 Q: Which court tries individuals for genocide and war crimes under the Rome Statute?
 A: The International Criminal Court
@@ -90,6 +206,15 @@ A: The International Criminal Court
 - The Permanent Court of Arbitration
 - The European Court of Human Rights
 N: The International Court of Justice also sits in The Hague, but it settles disputes between states.
+S: https://en.wikipedia.org/wiki/International_Criminal_Court https://en.wikipedia.org/wiki/International_Court_of_Justice
+
+Q: Ibn Khaldun explained the rise and fall of dynasties by 'asabiyyah'. What is it?
+A: Group solidarity
+- Divine favour
+- Command of trade
+- Skill in warfare
+N: He thought it strongest among nomads. It weakens as civilisation advances, until a more united group takes over.
+S: https://en.wikipedia.org/wiki/Asabiyyah https://en.wikipedia.org/wiki/Muqaddimah
 
 Q: What was the main effect of the UK's Parliament Act of 1911?
 A: It ended the Lords' veto over most bills
@@ -97,6 +222,15 @@ A: It ended the Lords' veto over most bills
 - It created life peerages
 - It abolished rotten boroughs
 N: It followed the Lords' rejection of the People's Budget of 1909. The Lords can still block a bill to extend a Parliament beyond its term.
+S: https://en.wikipedia.org/wiki/Parliament_Acts_1911_and_1949
+
+Q: What reason must a state give when it declares a foreign diplomat 'persona non grata'?
+A: None at all
+- Proof of a crime
+- Evidence of spying
+- A breach of protocol
+N: The Vienna Convention lets a host state do this at any time and without having to explain its decision.
+S: https://en.wikipedia.org/wiki/Persona_non_grata
 
 Q: What is a constructive vote of no confidence?
 A: Removing a government only by electing a new one
@@ -104,41 +238,95 @@ A: Removing a government only by electing a new one
 - A confidence vote called by the government itself
 - A no-confidence vote against one minister
 N: Germany adopted it in 1949 to avoid the instability of the Weimar years. It brought Helmut Kohl to power in 1982.
+S: https://en.wikipedia.org/wiki/Constructive_vote_of_no_confidence https://en.wikipedia.org/wiki/1982_vote_of_no_confidence_in_the_government_of_Helmut_Schmidt
+
+Q: What does the legal principle 'uti possidetis juris' tell newly independent states to do?
+A: Keep the old administrative borders
+- Pay the debts of the former ruler
+- Hold a referendum on independence
+- Return land to its first inhabitants
+N: Spanish American states used it, and the International Court of Justice applied it to Burkina Faso and Mali in 1986. The phrase comes from Roman property law.
+S: https://en.wikipedia.org/wiki/Uti_possidetis_juris https://en.wikipedia.org/wiki/Uti_possidetis https://icj-cij.org/node/100989
 
 Q: Which political thinker argued for the separation of powers in 'The Spirit of the Laws'?
 A: Montesquieu
 - Rousseau
 - Hobbes
 - Bodin
-N: It came out in 1748 and strongly influenced the American framers, Madison above all.
+N: It came out in 1748 and strongly influenced the American framers. Madison called its author the oracle who is always consulted on this subject.
+S: https://en.wikipedia.org/wiki/The_Spirit_of_Law https://avalon.law.yale.edu/18th_century/fed47.asp
 
-Q: In which country is the Knesset the parliament?
-A: Israel
-- Turkey
-- Lebanon
-- Jordan
-N: It has 120 members in a single chamber, elected from national party lists.
+Q: Why would a British MP ask to become steward of the Chiltern Hundreds?
+A: To leave the House of Commons
+- To enter the House of Lords
+- To chair a select committee
+- To avoid a vote on a bill
+N: MPs are not formally allowed to resign. They take an unpaid Crown post instead, which disqualifies them from sitting.
+S: https://en.wikipedia.org/wiki/Resignation_from_the_House_of_Commons_of_the_United_Kingdom
+
+Q: Why does Israel's parliament, the Knesset, have 120 members?
+A: It copies the size of the ancient Great Assembly
+- It gives ten seats to each of the twelve tribes
+- It has one seat for each electoral district
+- That many people signed the independence declaration
+N: The name comes from the same assembly of scribes and sages. There are no districts, because the whole country votes as one constituency.
+S: https://en.wikipedia.org/wiki/Knesset https://en.wikipedia.org/wiki/Israeli_Declaration_of_Independence
+
+Q: What does the 'notwithstanding clause' let Canadian legislatures do?
+A: Override some Charter rights for up to five years
+- Ignore a federal tax for a single year
+- Leave the federation after a referendum
+- Remove a judge by a two-thirds vote
+N: The override can be renewed. It cannot touch democratic rights such as the vote.
+S: https://en.wikipedia.org/wiki/Section_33_of_the_Canadian_Charter_of_Rights_and_Freedoms
 
 Q: What did the US Voting Rights Act formula struck down in Shelby County v. Holder (2013) determine?
 A: Which places needed federal approval of voting changes
 - How House seats are shared among states
 - Who can use a provisional ballot
 - How much candidates may spend
-N: Section 5 preclearance stayed on the books, but without the formula in Section 4(b) it covers almost no one.
+N: The Court left Section 5, on federal approval, in place. Without the formula in Section 4(b) it covers nobody unless Congress writes a new one.
+S: https://en.wikipedia.org/wiki/Shelby_County_v._Holder
 
-Q: What is the term for a state ruled by religious authorities?
-A: Theocracy
-- Plutocracy
-- Autarky
-- Gerontocracy
-N: Plutocracy is rule by the wealthy, and gerontocracy is rule by the old. Autarky is economic self-sufficiency.
+Q: Who dismissed Australia's prime minister Gough Whitlam in 1975?
+A: The governor-general
+- Queen Elizabeth II
+- The High Court
+- The Senate
+N: Sir John Kerr acted after the Senate had held up the budget. He put the opposition leader, Malcolm Fraser, in office until an election.
+S: https://en.wikipedia.org/wiki/1975_Australian_constitutional_crisis
+
+Q: What may a coastal state do in its exclusive economic zone, beyond its territorial sea?
+A: Reserve the marine resources for itself
+- Close the zone to foreign ships
+- Charge a toll on every ship passing through
+- Ban foreign aircraft from the zone
+N: The zone can reach 200 nautical miles from the coast. Its surface counts as international waters, so the state does not have full sovereignty there.
+S: https://en.wikipedia.org/wiki/Exclusive_economic_zone
+
+Q: Which country created the first parliamentary ombudsman, in 1809?
+A: Sweden
+- The Netherlands
+- Switzerland
+- Britain
+N: The office was set up after a king had been deposed, to guard citizens' rights independently of the government. Finland followed about a century later.
+S: https://en.wikipedia.org/wiki/Ombudsman https://en.wikipedia.org/wiki/Parliamentary_Ombudsman
 
 Q: Which treaty created the European Union under that name?
 A: The Maastricht Treaty
 - The Treaty of Rome
 - The Treaty of Lisbon
 - The Treaty of Nice
-N: It was signed in 1992 and took effect in November 1993. The Treaty of Rome had created the European Economic Community in 1957.
+N: It was signed in 1992 and took effect in November 1993. The Treaty of Rome, signed in 1957, had set up the European Economic Community.
+S: https://en.wikipedia.org/wiki/Maastricht_Treaty https://en.wikipedia.org/wiki/Treaty_of_Rome
+
+Q: Which body in Iran decides who may stand for president?
+A: The Guardian Council
+- The Assembly of Experts
+- The Expediency Council
+- The Supreme Court
+N: It has six clerics and six jurists, and it can also veto laws passed by parliament.
+S: https://en.wikipedia.org/wiki/Guardian_Council
 
 Q: Who was the first woman to be elected prime minister of any country?
 A: Sirimavo Bandaranaike
@@ -146,20 +334,47 @@ A: Sirimavo Bandaranaike
 - Golda Meir
 - Margaret Thatcher
 N: She took office in Ceylon, now Sri Lanka, in 1960. Gandhi followed in 1966, Meir in 1969 and Thatcher in 1979.
+S: https://en.wikipedia.org/wiki/Sirimavo_Bandaranaike https://en.wikipedia.org/wiki/Indira_Gandhi https://en.wikipedia.org/wiki/Golda_Meir https://en.wikipedia.org/wiki/Margaret_Thatcher
+
+Q: Why are presidents of Mexico limited to a single term?
+A: One man had been re-elected too many times
+- The United States demanded it in a peace treaty
+- The Church asked for it in return for support
+- A court ruled that second terms were unlawful
+N: The man was Porfirio Díaz, and a revolution followed. The slogan against him was 'Effective suffrage, no re-election'.
+S: https://en.wikipedia.org/wiki/President_of_Mexico https://en.wikipedia.org/wiki/Francisco_I._Madero
 
 Q: Under the US Constitution, where must bills for raising revenue begin?
 A: The House of Representatives
 - The Senate
 - The Treasury
 - Either chamber
-N: This is the Origination Clause. The Senate may amend such bills, and it often replaces almost the entire text.
+N: This is the Origination Clause. The Senate may amend such bills, and in 2013 it used a minor House bill to carry its own budget deal.
+S: https://en.wikipedia.org/wiki/Origination_Clause
 
-Q: What does a filibuster in the US Senate need to be ended by cloture on ordinary legislation?
-A: Sixty votes
-- Fifty-one votes
-- Sixty-seven votes
-- Fifty-five votes
+Q: What is the D'Hondt method used for?
+A: Sharing out seats among parties
+- Drawing the borders of districts
+- Counting postal votes
+- Choosing members of a jury
+N: Thomas Jefferson had described the same method in 1792, for sharing House seats among the states. It tends to favour larger parties.
+S: https://en.wikipedia.org/wiki/D'Hondt_method
+
+Q: How many votes does it take to end a filibuster against an ordinary bill in the 100-member US Senate?
+A: Sixty
+- Fifty-one
+- Fifty-five
+- Sixty-seven
 N: The threshold was two thirds of those voting until 1975. Nominations have needed only a majority since changes in 2013 and 2017.
+S: https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate https://www.senate.gov/about/powers-procedures/filibusters-cloture.htm
+
+Q: What did the Marquis de Condorcet find can happen when a majority chooses among three options?
+A: A beats B, B beats C, yet C beats A
+- The option that most people hate always wins
+- The first option on the list always wins
+- Every voter ends up with a second choice
+N: This can happen even when every single voter is consistent. Kenneth Arrow later proved a much more general result.
+S: https://en.wikipedia.org/wiki/Condorcet_paradox https://plato.stanford.edu/entries/arrows-theorem/
 
 Q: Which country's upper house is the Rajya Sabha?
 A: India
@@ -167,6 +382,15 @@ A: India
 - Pakistan
 - Bangladesh
 N: State legislatures elect most of its members. The lower house is the Lok Sabha.
+S: https://en.wikipedia.org/wiki/Rajya_Sabha
+
+Q: Which territory voted in 1982 to leave the European Communities, and left in 1985?
+A: Greenland
+- The Faroe Islands
+- The Isle of Man
+- Svalbard
+N: A quarrel over fishing was the main cause. The Faroe Islands never joined, although Denmark did.
+S: https://en.wikipedia.org/wiki/Greenland_and_the_European_Union https://en.wikipedia.org/wiki/Faroe_Islands_and_the_European_Union
 
 Q: Which policy did Willy Brandt pursue towards the Eastern Bloc?
 A: Ostpolitik
@@ -174,6 +398,15 @@ A: Ostpolitik
 - Glasnost
 - Weltpolitik
 N: He won the Nobel Peace Prize in 1971. Weltpolitik was the foreign policy of Kaiser Wilhelm II.
+S: https://en.wikipedia.org/wiki/Ostpolitik https://en.wikipedia.org/wiki/Weltpolitik
+
+Q: How does Malaysia get a new king?
+A: Nine state rulers elect one of themselves for five years
+- The eldest child of the last king inherits the throne
+- Parliament elects a member of one royal family
+- The prime minister names one for life
+N: In practice the office goes round the nine royal houses in turn.
+S: https://en.wikipedia.org/wiki/King_of_Malaysia
 
 Q: What was the purpose of the Federalist Papers?
 A: To win ratification of the US Constitution
@@ -181,27 +414,63 @@ A: To win ratification of the US Constitution
 - To oppose the Alien and Sedition Acts
 - To defend the Louisiana Purchase
 N: Hamilton, Madison and Jay wrote the 85 essays under the shared name Publius.
+S: https://en.wikipedia.org/wiki/The_Federalist_Papers
+
+Q: If no candidate wins a majority in the US Electoral College, how does the House of Representatives choose the president?
+A: Each state delegation has one vote
+- Each member has one vote
+- Each party has one vote
+- Each state votes in line with its population
+N: John Quincy Adams won in this way in 1825, although Andrew Jackson had more popular and electoral votes. The Senate chooses the vice president.
+S: https://en.wikipedia.org/wiki/Contingent_election https://en.wikipedia.org/wiki/1824_United_States_presidential_election
 
 Q: Which country left the Commonwealth in 1961 after criticism of its racial policy, and rejoined in 1994?
 A: South Africa
 - Rhodesia
 - Fiji
 - Pakistan
-N: It left on becoming a republic. Pakistan and Fiji have also been out and back in, but for other reasons.
+N: It left on becoming a republic. Pakistan walked out in 1972 after other members recognised Bangladesh, and Fiji was expelled after a coup in 1987.
+S: https://en.wikipedia.org/wiki/Member_states_of_the_Commonwealth_of_Nations https://en.wikipedia.org/wiki/Commonwealth_of_Nations_membership_criteria https://www.upi.com/Archives/1989/09/15/Pakistan-to-rejoin-British-Commonwealth/4404621835200/
 
-Q: What is the name for drawing electoral districts to favour one party?
-A: Gerrymandering
+Q: Julius Nyerere called his socialism in Tanzania 'ujamaa'. What does the Swahili word mean?
+A: Familyhood
+- Self-rule
+- Hard work
+- Equal shares
+N: People were asked to live and farm together in villages. This began as a voluntary scheme, but from 1973 to 1975 many were moved by force.
+S: https://en.wikipedia.org/wiki/Ujamaa https://www.marxists.org/subject/africa/nyerere/biography.htm
+
+Q: What is the name for electoral districts that hold very unequal numbers of voters for each representative?
+A: Malapportionment
+- Gerrymandering
 - Logrolling
 - Pork-barrelling
-- Malapportionment
-N: The word joins Elbridge Gerry, governor of Massachusetts, and a salamander-shaped district of 1812. Malapportionment means districts of unequal population.
+N: Gerrymandering is drawing the shape of districts to favour one side. It is named after Elbridge Gerry, governor of Massachusetts, and a district like a salamander.
+S: https://en.wikipedia.org/wiki/Apportionment_(politics) https://en.wikipedia.org/wiki/Gerrymandering
 
-Q: Which principle of the EU says that decisions should be taken as close to the citizen as possible?
+Q: Which country's election in 2008 produced the first national parliament with a majority of women?
+A: Rwanda
+- Sweden
+- Cuba
+- Norway
+N: The constitution of 2003 reserves 24 of the 80 seats in the lower house for women. They also won enough of the open seats to pass half.
+S: https://en.wikipedia.org/wiki/2008_Rwandan_parliamentary_election https://en.wikipedia.org/wiki/Constitution_of_Rwanda https://www.pbs.org/wnet/wideangle/uncategorized/rwanda-elects-worlds-first-majority-female-parliament/3481
+
+Q: Which principle of European Union law says that decisions should be taken as closely as possible to the citizen?
 A: Subsidiarity
 - Proportionality
 - Conditionality
 - Direct effect
-N: The word comes from Catholic social teaching, notably a papal encyclical of 1931.
+N: The idea was already a part of Catholic social teaching. Pope Pius XI called for it in an encyclical of 1931.
+S: https://en.wikipedia.org/wiki/Subsidiarity_in_European_Union_law https://en.wikipedia.org/wiki/Quadragesimo_anno
+
+Q: What was new about the constitution that Ecuador adopted in 2008?
+A: It gave legal rights to nature
+- It abolished the armed forces
+- It banned private banks
+- It chose its president by lot
+N: It speaks of Pachamama, or Mother Nature. Any person may call on the authorities to enforce these rights.
+S: https://en.wikipedia.org/wiki/Rights_of_nature_in_Ecuador
 
 Q: Which of these offices does France's constitution allow to dissolve the National Assembly?
 A: The president
@@ -209,3 +478,28 @@ A: The president
 - The president of the Senate
 - The Constitutional Council
 N: The president cannot do so again within a year of the elections that follow. Emmanuel Macron used the power in June 2024.
+S: https://www.conseil-constitutionnel.fr/en/constitution-of-4-october-1958 https://en.wikipedia.org/wiki/2024_French_legislative_election
+
+Q: Sun Yat-sen added two branches of government to the usual three. One was for examinations, and what was the other for?
+A: Supervising officials
+- Directing the army
+- Managing the economy
+- Guiding religion
+N: He took both ideas from imperial China, which examined its civil servants and used censors to watch them. Taiwan's government grew out of this plan.
+S: https://en.wikipedia.org/wiki/Control_Yuan https://en.wikipedia.org/wiki/Examination_Yuan
+
+Q: Which way of filling public offices did Aristotle and most Athenians think truly democratic?
+A: Drawing lots
+- Holding elections
+- Passing them from father to son
+- Setting examinations
+N: Elections were thought to favour the few. Athens still elected its generals.
+S: https://en.wikipedia.org/wiki/Sortition https://en.wikipedia.org/wiki/Athenian_democracy
+
+Q: In French politics, what is 'cohabitation'?
+A: A president and a prime minister from opposing camps
+- Two parties that share a single list of candidates
+- A minister who also serves as a mayor
+- A joint sitting of both houses of parliament
+N: The president then keeps mostly to foreign policy and defence. A referendum in 2000 cut the president's term to five years, partly to make this less likely.
+S: https://en.wikipedia.org/wiki/Cohabitation_(government) https://en.wikipedia.org/wiki/2000_French_constitutional_referendum

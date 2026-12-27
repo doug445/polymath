@@ -5,7 +5,8 @@ A: Anna Karenina
 - War and Peace
 - Madame Bovary
 - Fathers and Sons
-N: Tolstoy published it in instalments from 1875. Jared Diamond later borrowed the 'Anna Karenina principle' for his work on domestication.
+N: Tolstoy published it in instalments from 1875. Jared Diamond made the 'Anna Karenina principle' popular, to explain why so few wild animals have been domesticated.
+S: https://www.gutenberg.org/ebooks/1399 https://en.wikipedia.org/wiki/Anna_Karenina https://en.wikipedia.org/wiki/Anna_Karenina_principle
 
 Q: In Dante's 'Inferno', whom does Satan chew at the very bottom of Hell, along with Brutus and Cassius?
 A: Judas Iscariot
@@ -13,6 +14,7 @@ A: Judas Iscariot
 - Pontius Pilate
 - Count Ugolino
 N: Traitors to their benefactors suffer the worst punishment. Ugolino is in the same circle, gnawing on an archbishop's skull.
+S: https://en.wikipedia.org/wiki/Inferno_(Dante) https://en.wikipedia.org/wiki/Ugolino_della_Gherardesca
 
 Q: Which writer created the fictional Yoknapatawpha County?
 A: William Faulkner
@@ -20,13 +22,15 @@ A: William Faulkner
 - Eudora Welty
 - Thomas Wolfe
 N: It is modelled on Lafayette County in Mississippi, and appears in 'The Sound and the Fury' and 'Absalom, Absalom!'.
+S: https://en.wikipedia.org/wiki/Yoknapatawpha_County https://en.wikipedia.org/wiki/The_Sound_and_the_Fury
 
-Q: Which play by Samuel Beckett has two tramps called Vladimir and Estragon?
+Q: Which play by Samuel Beckett has two main characters called Vladimir and Estragon?
 A: Waiting for Godot
 - Endgame
 - Krapp's Last Tape
 - Happy Days
-N: Beckett wrote it in French first. A critic described it as a play in which 'nothing happens, twice'.
+N: Beckett wrote it in French first. The critic Vivian Mercier called it a play in which 'nothing happens, twice', because the second act is a variation of the first.
+S: https://en.wikipedia.org/wiki/Waiting_for_Godot https://en.wikipedia.org/wiki/Vivian_Mercier
 
 Q: What is the metre of Homer's epics?
 A: Dactylic hexameter
@@ -34,6 +38,7 @@ A: Dactylic hexameter
 - Trochaic tetrameter
 - Elegiac couplets
 N: Virgil used the same metre for the 'Aeneid'. Elegiac couplets alternate a hexameter with a shorter line.
+S: https://en.wikipedia.org/wiki/Dactylic_hexameter https://en.wikipedia.org/wiki/Elegiac_couplet
 
 Q: Which author wrote 'One Hundred Years of Solitude'?
 A: Gabriel García Márquez
@@ -41,6 +46,7 @@ A: Gabriel García Márquez
 - Julio Cortázar
 - Carlos Fuentes
 N: It follows the Buendía family in the town of Macondo. All four writers belonged to the Latin American Boom.
+S: https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude https://en.wikipedia.org/wiki/Latin_American_Boom
 
 Q: Whose poem 'The Waste Land' was cut heavily by Ezra Pound before publication in 1922?
 A: T. S. Eliot
@@ -48,6 +54,7 @@ A: T. S. Eliot
 - W. B. Yeats
 - Wallace Stevens
 N: Eliot dedicated the poem to Pound as 'il miglior fabbro', the better craftsman.
+S: https://en.wikipedia.org/wiki/The_Waste_Land
 
 Q: In 'Moby-Dick', what is the name of Captain Ahab's ship?
 A: The Pequod
@@ -55,6 +62,7 @@ A: The Pequod
 - The Essex
 - The Hispaniola
 N: The Rachel picks up Ishmael at the end. The Essex was a real ship sunk by a whale, and the Hispaniola sails in 'Treasure Island'.
+S: https://en.wikipedia.org/wiki/Moby-Dick https://en.wikipedia.org/wiki/Treasure_Island
 
 Q: Which Shakespeare play has the stage direction 'Exit, pursued by a bear'?
 A: The Winter's Tale
@@ -62,13 +70,15 @@ A: The Winter's Tale
 - Cymbeline
 - As You Like It
 N: The victim is Antigonus, who has just left the baby Perdita on the coast of Bohemia.
+S: https://en.wikipedia.org/wiki/The_Winter%27s_Tale
 
-Q: Who wrote 'The Tale of Genji' around the year 1010?
+Q: Who wrote 'The Tale of Genji' in the early 11th century?
 A: Murasaki Shikibu
 - Sei Shonagon
 - Matsuo Basho
 - Ono no Komachi
-N: It is often called the world's first novel. Sei Shonagon, who served at the same court, wrote 'The Pillow Book'.
+N: It is often called the first novel, though that is debated. Her rival Sei Shonagon, who served another empress of the same emperor, wrote 'The Pillow Book'.
+S: https://en.wikipedia.org/wiki/The_Tale_of_Genji https://en.wikipedia.org/wiki/Sei_Sh%C5%8Dnagon
 
 Q: Which novel by Dostoevsky contains the chapter 'The Grand Inquisitor'?
 A: The Brothers Karamazov
@@ -76,6 +86,7 @@ A: The Brothers Karamazov
 - The Idiot
 - Demons
 N: Ivan tells it to his brother Alyosha: Christ returns to Seville and is arrested by the Inquisition.
+S: https://en.wikipedia.org/wiki/The_Grand_Inquisitor
 
 Q: Which writer refused the Nobel Prize in Literature in 1964?
 A: Jean-Paul Sartre
@@ -83,6 +94,7 @@ A: Jean-Paul Sartre
 - Boris Pasternak
 - André Gide
 N: Sartre refused all official honours. Pasternak was forced by the Soviet authorities to decline in 1958.
+S: https://en.wikipedia.org/wiki/1964_Nobel_Prize_in_Literature https://en.wikipedia.org/wiki/Boris_Pasternak
 
 Q: 'Things Fall Apart' by Chinua Achebe takes its title from a poem by whom?
 A: W. B. Yeats
@@ -90,6 +102,7 @@ A: W. B. Yeats
 - Rudyard Kipling
 - William Blake
 N: The poem is 'The Second Coming'. The novel follows Okonkwo, an Igbo leader, as British rule arrives.
+S: https://en.wikipedia.org/wiki/Things_Fall_Apart
 
 Q: Who is the narrator of 'The Great Gatsby'?
 A: Nick Carraway
@@ -97,6 +110,7 @@ A: Nick Carraway
 - Tom Buchanan
 - Jordan Baker
 N: Nick is Daisy's cousin and Gatsby's neighbour in West Egg.
+S: https://en.wikipedia.org/wiki/The_Great_Gatsby
 
 Q: Which poet guides Dante through Hell and most of Purgatory?
 A: Virgil
@@ -104,6 +118,7 @@ A: Virgil
 - Homer
 - Statius
 N: As a pagan he cannot enter Paradise, where Beatrice takes over. Statius joins them during the climb in Purgatory.
+S: https://en.wikipedia.org/wiki/Divine_Comedy https://en.wikipedia.org/wiki/Purgatorio https://www.gutenberg.org/ebooks/1001
 
 Q: Mary Ann Evans wrote under which name?
 A: George Eliot
@@ -111,13 +126,15 @@ A: George Eliot
 - Currer Bell
 - Isak Dinesen
 N: She wrote 'Middlemarch'. George Sand was Aurore Dupin, Currer Bell was Charlotte Brontë, and Isak Dinesen was Karen Blixen.
+S: https://en.wikipedia.org/wiki/George_Eliot https://en.wikipedia.org/wiki/George_Sand https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB https://en.wikipedia.org/wiki/Karen_Blixen
 
 Q: In Kafka's 'The Metamorphosis', what is Gregor Samsa's job?
 A: Travelling salesman
 - Bank clerk
 - Land surveyor
 - Schoolteacher
-N: The bank clerk is Josef K. of 'The Trial', and the land surveyor is K. of 'The Castle'.
+N: Josef K. of 'The Trial' works in a bank, and the land surveyor is K. of 'The Castle'.
+S: https://en.wikipedia.org/wiki/The_Metamorphosis https://en.wikipedia.org/wiki/The_Trial https://en.wikipedia.org/wiki/The_Castle_(novel)
 
 Q: Which ancient playwright wrote 'Medea' and 'The Bacchae'?
 A: Euripides
@@ -125,6 +142,7 @@ A: Euripides
 - Aeschylus
 - Aristophanes
 N: 'The Bacchae' won first prize after his death. Aristophanes, a comic writer, made fun of him in 'The Frogs'.
+S: https://en.wikipedia.org/wiki/Euripides https://en.wikipedia.org/wiki/The_Bacchae https://en.wikipedia.org/wiki/The_Frogs
 
 Q: What is the subject of Primo Levi's 'If This Is a Man'?
 A: His imprisonment in Auschwitz
@@ -132,6 +150,7 @@ A: His imprisonment in Auschwitz
 - The Italian campaign in Ethiopia
 - The trial of Adolf Eichmann
 N: Levi was a chemist, and that work helped him survive. His book 'The Periodic Table' has a chapter for each of 21 elements.
+S: https://en.wikipedia.org/wiki/If_This_Is_a_Man https://en.wikipedia.org/wiki/Primo_Levi https://en.wikipedia.org/wiki/The_Periodic_Table_(short_story_collection)
 
 Q: Which novel by George Eliot is subtitled 'A Study of Provincial Life'?
 A: Middlemarch
@@ -139,6 +158,7 @@ A: Middlemarch
 - Adam Bede
 - The Mill on the Floss
 N: Virginia Woolf called it 'one of the few English novels written for grown-up people'.
+S: https://en.wikipedia.org/wiki/Middlemarch
 
 Q: Which epic poem is written in Old English?
 A: Beowulf
@@ -146,6 +166,7 @@ A: Beowulf
 - Piers Plowman
 - The Song of Roland
 N: It survives in a single manuscript that was scorched by fire in 1731. Gawain and Piers Plowman are in Middle English.
+S: https://en.wikipedia.org/wiki/Beowulf https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight https://en.wikipedia.org/wiki/Piers_Plowman
 
 Q: Which Argentine author wrote 'The Library of Babel' and 'The Garden of Forking Paths'?
 A: Jorge Luis Borges
@@ -153,13 +174,15 @@ A: Jorge Luis Borges
 - Ernesto Sabato
 - Manuel Puig
 N: He was made director of Argentina's National Library in 1955, about when he lost his sight.
+S: https://en.wikipedia.org/wiki/The_Library_of_Babel https://en.wikipedia.org/wiki/The_Garden_of_Forking_Paths https://en.wikipedia.org/wiki/Jorge_Luis_Borges
 
 Q: Which Joyce novel takes place in Dublin on 16 June 1904?
 A: Ulysses
 - Finnegans Wake
 - A Portrait of the Artist as a Young Man
 - Stephen Hero
-N: The date is now celebrated as Bloomsday, after Leopold Bloom. Joyce first went out with Nora Barnacle on that day.
+N: The date is now celebrated as Bloomsday, after Leopold Bloom. Joyce chose it because of his first romantic meeting with Nora Barnacle, his future wife.
+S: https://en.wikipedia.org/wiki/Bloomsday https://en.wikipedia.org/wiki/Nora_Barnacle
 
 Q: What is a 'roman à clef'?
 A: A novel about real people under invented names
@@ -167,20 +190,23 @@ A: A novel about real people under invented names
 - A novel about a young person growing up
 - A novel published in instalments
 N: The phrase means 'novel with a key'. A novel in letters is epistolary, and a novel of growing up is a Bildungsroman.
+S: https://en.wikipedia.org/wiki/Roman_%C3%A0_clef https://en.wikipedia.org/wiki/Epistolary_novel https://en.wikipedia.org/wiki/Bildungsroman
 
 Q: Which Russian poet wrote 'Requiem', about the years of Stalin's Terror?
 A: Anna Akhmatova
 - Marina Tsvetaeva
 - Zinaida Gippius
 - Bella Akhmadulina
-N: She waited for months outside a Leningrad prison for news of her son. Friends memorized the poem, because writing it down was dangerous.
+N: She waited for months outside a Leningrad prison for news of her son. It was too dangerous to publish, so for years only close friends knew of it.
+S: https://en.wikipedia.org/wiki/Requiem_(Anna_Akhmatova)
 
 Q: Which novel begins 'It was a bright cold day in April, and the clocks were striking thirteen'?
 A: Nineteen Eighty-Four
 - Brave New World
 - Fahrenheit 451
 - A Clockwork Orange
-N: George Orwell wrote much of it on the Scottish island of Jura while ill with tuberculosis.
+N: George Orwell wrote much of it on the Scottish island of Jura, and finished the first draft in bed, ill with tuberculosis.
+S: https://interestingliterature.com/2021/08/orwell-bright-cold-day-april-clocks-striking-thirteen-meaning-analysis/ https://en.wikipedia.org/wiki/Nineteen_Eighty-Four
 
 Q: In the 'Odyssey', which people offer food that makes sailors forget their way home?
 A: The Lotus-eaters
@@ -188,6 +214,7 @@ A: The Lotus-eaters
 - The Phaeacians
 - The Cicones
 N: The Laestrygonians ate the sailors instead. The Phaeacians were the ones who finally brought Odysseus home.
+S: https://en.wikipedia.org/wiki/Lotus-eaters https://en.wikipedia.org/wiki/Laestrygonians https://en.wikipedia.org/wiki/Phaeacians
 
 Q: Which author wrote 'The Master and Margarita', in which the Devil visits Moscow?
 A: Mikhail Bulgakov
@@ -195,13 +222,15 @@ A: Mikhail Bulgakov
 - Andrei Bely
 - Yevgeny Zamyatin
 N: He worked on it until his death in 1940. It was first published, with cuts, in 1966 and 1967. Zamyatin wrote 'We'.
+S: https://en.wikipedia.org/wiki/The_Master_and_Margarita https://en.wikipedia.org/wiki/Yevgeny_Zamyatin
 
 Q: Which poet wrote 'Do Not Go Gentle into That Good Night'?
 A: Dylan Thomas
 - Philip Larkin
 - Robert Graves
 - Seamus Heaney
-N: It is a villanelle, a strict form of nineteen lines with two refrains. He wrote it as his father was dying.
+N: It is a villanelle, a strict form of nineteen lines with two refrains. It is often said to be about his dying father, who in fact lived until 1952, five years after it was written.
+S: https://en.wikipedia.org/wiki/Do_not_go_gentle_into_that_good_night
 
 Q: Which of these books by Cervantes came out in two parts, ten years apart?
 A: Don Quixote
@@ -209,3 +238,260 @@ A: Don Quixote
 - La Galatea
 - Persiles and Sigismunda
 N: The parts date from 1605 and 1615. In between, someone using the name Avellaneda published a fake sequel, and Cervantes mocks it in part two.
+S: https://en.wikipedia.org/wiki/Don_Quixote https://en.wikipedia.org/wiki/La_Galatea
+
+Q: Ferdowsi's 'Shahnameh', the national epic of Persia, is known for using few words from which language?
+A: Arabic
+- Turkish
+- Greek
+- Sanskrit
+N: About 9 per cent of its vocabulary does come from there, and scholars dispute whether he avoided such words on purpose. With some 50,000 couplets, it is more than three times as long as the 'Iliad'.
+S: https://en.wikipedia.org/wiki/Shahnameh
+
+Q: The Arabic titles of the three novels in Naguib Mahfouz's 'Cairo Trilogy' are all names of what?
+A: Streets
+- Mosques
+- Cafés
+- Daughters
+N: Members of the same merchant's family live in each of them. The story runs from the 1919 revolution against British rule almost to the end of the Second World War.
+S: https://en.wikipedia.org/wiki/Cairo_Trilogy
+
+Q: In prison, Ngũgĩ wa Thiong'o decided to stop writing in English. Which language did he choose instead?
+A: Gikuyu
+- Swahili
+- Luo
+- Amharic
+N: He wrote 'Devil on the Cross', the first modern novel in the language, on prison toilet paper.
+S: https://en.wikipedia.org/wiki/Ng%C5%A9g%C4%A9_wa_Thiong%27o
+
+Q: In a haiku, what is a 'kigo'?
+A: A word that suggests the season
+- A word that cuts the poem in two
+- A first line of five syllables
+- A picture painted beside the text
+N: The moon counts as an autumn word, because autumn nights are often clear. The cutting word is called a 'kireji'.
+S: https://en.wikipedia.org/wiki/Kigo https://en.wikipedia.org/wiki/Kireji
+
+Q: Which of China's great classic novels follows the decline of a wealthy family?
+A: Dream of the Red Chamber
+- Water Margin
+- Journey to the West
+- Romance of the Three Kingdoms
+N: Cao Xueqin's own family had served the Manchu emperors and then lost its position. The book has nearly 40 major characters and over 400 others.
+S: https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber https://en.wikipedia.org/wiki/Classic_Chinese_Novels
+
+Q: In Lu Xun's story 'Diary of a Madman', what does the narrator come to believe about the people of his village?
+A: They are cannibals
+- They are ghosts
+- They are foreign spies
+- They are his own children
+N: It is usually read as an attack on traditional society. The diary form was inspired by a story by Gogol.
+S: https://en.wikipedia.org/wiki/Diary_of_a_Madman_(Lu_Xun_short_story)
+
+Q: Whose letters home frame the whole story of Mary Shelley's 'Frankenstein'?
+A: An Arctic explorer's
+- A village priest's
+- A prison doctor's
+- A Swiss innkeeper's
+N: Captain Walton writes to his sister in England. Inside his account Victor Frankenstein tells his story, and inside that the creature tells his own.
+S: https://www.gutenberg.org/ebooks/84 https://en.wikipedia.org/wiki/Frankenstein
+
+Q: In Conrad's 'Heart of Darkness', where is Marlow when he tells his story to his friends?
+A: On a boat on the Thames
+- On a steamer on the Congo
+- In a hotel in Brussels
+- In a prison in Marseilles
+N: He begins by reminding them that Britain, too, was once a wild place at the edge of an empire, when the Romans came. Conrad himself had worked on a Congo steamer in 1890.
+S: https://www.gutenberg.org/ebooks/219 https://en.wikipedia.org/wiki/Heart_of_Darkness
+
+Q: 'Wide Sargasso Sea' by Jean Rhys tells the earlier life of a character from which novel?
+A: Jane Eyre
+- Rebecca
+- Great Expectations
+- Vanity Fair
+N: She is the 'madwoman in the attic', shown here as Antoinette Cosway, an heiress in Jamaica. Her English husband renames her Bertha.
+S: https://en.wikipedia.org/wiki/Wide_Sargasso_Sea
+
+Q: In Gogol's 'Dead Souls', why does Chichikov buy serfs who have already died?
+A: To borrow money against them
+- To claim their unpaid wages
+- To free their families
+- To send them to the army on paper
+N: A census was rare, so landowners went on paying tax on dead serfs who still existed on paper. Gogol burned the second part of the novel shortly before his own death.
+S: https://en.wikipedia.org/wiki/Dead_Souls
+
+Q: What form does Vladimir Nabokov's novel 'Pale Fire' take?
+A: A poem with a commentary
+- The transcript of a trial
+- An exchange of love letters
+- A dictionary with long entries
+N: The poem of 999 lines is by the invented John Shade. The foreword, notes and index are by his neighbour Charles Kinbote, who tells stories of his own in them.
+S: https://en.wikipedia.org/wiki/Pale_Fire
+
+Q: Georges Perec wrote the whole of his novel 'La Disparition' without using what?
+A: The letter E
+- Punctuation
+- Verbs
+- Names of people
+N: Gilbert Adair kept to the same rule in the English translation, 'A Void'. The Spanish translators left out the letter A instead.
+S: https://en.wikipedia.org/wiki/A_Void
+
+Q: With which event does Homer's 'Iliad' end?
+A: The funeral of Hector
+- The death of Achilles
+- The burning of Troy
+- The return of Helen to Sparta
+N: The poem covers only a short time near the end of a ten-year war, and it never mentions the wooden horse.
+S: https://en.wikipedia.org/wiki/Iliad
+
+Q: What is the subject of Virgil's poem the 'Georgics'?
+A: Farming
+- Sailing
+- Hunting
+- Marriage
+N: One book is about livestock and half of another is about bees, as a model for human society. Virgil wrote it between the 'Eclogues' and the 'Aeneid'.
+S: https://en.wikipedia.org/wiki/Georgics
+
+Q: Which Roman poet was banished by Augustus to a town on the Black Sea?
+A: Ovid
+- Horace
+- Catullus
+- Propertius
+N: He blamed 'a poem and a mistake', but would not say what the mistake was. The town, Tomis, is now Constanța in Romania.
+S: https://en.wikipedia.org/wiki/Ovid
+
+Q: In the 'Epic of Gilgamesh', which animal steals the plant that would have made the hero young again?
+A: A snake
+- A raven
+- A lion
+- A scorpion
+N: It sheds its skin as it leaves. Utnapishtim, who had survived a great flood sent by the gods, told Gilgamesh where to find the plant.
+S: https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
+
+Q: In Kalidasa's Sanskrit play 'Shakuntala', what must the king see before he can remember his wife?
+A: A ring
+- A portrait
+- A letter
+- A scar
+N: A curse has made him forget her, and the ring turns up inside a fish. In 1789 it became the first Indian drama translated into a Western language.
+S: https://en.wikipedia.org/wiki/Shakuntala_(play)
+
+Q: Which Portuguese writer worked under dozens of invented names, each with its own life story and style?
+A: Fernando Pessoa
+- José Saramago
+- Luís de Camões
+- Eça de Queirós
+N: He called them 'heteronyms', because 'pseudonyms' did not do justice to their independent minds. The main three were Alberto Caeiro, Álvaro de Campos and Ricardo Reis.
+S: https://en.wikipedia.org/wiki/Fernando_Pessoa
+
+Q: Whose voyage is celebrated in 'The Lusiads', the national epic of Portugal?
+A: Vasco da Gama
+- Ferdinand Magellan
+- Bartolomeu Dias
+- Christopher Columbus
+N: Camões borrowed the gods of classical epic: Venus helps the Portuguese, while Bacchus, who is linked with the east, tries to stop them.
+S: https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas
+
+Q: Which French poet gave up literature at about 20 and later traded in coffee and guns in Ethiopia?
+A: Arthur Rimbaud
+- Paul Verlaine
+- Charles Baudelaire
+- Stéphane Mallarmé
+N: Verlaine, his lover, had shot him in the wrist in Brussels in 1873, and went to prison for it.
+S: https://en.wikipedia.org/wiki/Arthur_Rimbaud
+
+Q: Which ruler is the 'Ozymandias' of Shelley's poem?
+A: Ramesses II
+- Nebuchadnezzar II
+- Cyrus the Great
+- Xerxes I
+N: Ozymandias was his Greek name. Shelley wrote the sonnet in a friendly competition with Horace Smith, who used the same subject.
+S: https://en.wikipedia.org/wiki/Ozymandias
+
+Q: In Chekhov's 'The Cherry Orchard', who finally buys the family's estate?
+A: The son of a serf
+- A railway company
+- A retired general
+- The children's governess
+N: Lopakhin's father and grandfather were not even allowed into its kitchen. Chekhov called the play a comedy, but Stanislavski staged it as a tragedy.
+S: https://www.gutenberg.org/ebooks/7986 https://en.wikipedia.org/wiki/The_Cherry_Orchard
+
+Q: Which tale was not in the Arabic manuscripts of 'The Thousand and One Nights', but was added by its French translator?
+A: Aladdin
+- The Three Apples
+- Qamar al-Zaman and Budur
+- The Tale of the Hunchback
+N: Antoine Galland heard it from Hanna Diyab, a Syrian storyteller. Although it feels Middle Eastern, it opens in 'one of the cities of China'.
+S: https://en.wikipedia.org/wiki/Aladdin https://en.wikipedia.org/wiki/The_Three_Apples https://en.wikipedia.org/wiki/Galland_Manuscript https://lancaster.ac.uk/jais/volume/docs/vol1/1_050-64_GROTZ06.PDF
+
+Q: Derek Walcott's poem 'Omeros' brings figures from Homer to which Caribbean island?
+A: Saint Lucia
+- Jamaica
+- Trinidad
+- Barbados
+N: Achille and Hector are fishermen there, and Helen is a housemaid. The island was once called 'the Helen of the West Indies', because Britain and France fought over it so often.
+S: https://en.wikipedia.org/wiki/Omeros
+
+Q: Which Toni Morrison novel was inspired by a mother who killed her daughter to save her from slavery?
+A: Beloved
+- Sula
+- Jazz
+- Song of Solomon
+N: The woman was Margaret Garner, who escaped from Kentucky to Ohio in 1856 and was about to be captured.
+S: https://en.wikipedia.org/wiki/Beloved_(novel)
+
+Q: Which technique puts a character's private thoughts into the voice of a third-person narrator?
+A: Free indirect speech
+- Unreliable narration
+- Dramatic irony
+- Pathetic fallacy
+N: Goethe and Jane Austen are said to be the first novelists to use it consistently. Flaubert took it much further in 'Madame Bovary'.
+S: https://en.wikipedia.org/wiki/Free_indirect_speech
+
+Q: In Juan Rulfo's novel 'Pedro Páramo', what is strange about the people of the town of Comala?
+A: They are dead
+- They never sleep
+- They cannot speak
+- They are all twins
+N: The narrator goes there to find his father, as he promised his dying mother. Gabriel García Márquez claimed that he could recite the whole book.
+S: https://en.wikipedia.org/wiki/Pedro_P%C3%A1ramo
+
+Q: Longfellow's 'The Song of Hiawatha' uses the same metre as which epic?
+A: The Kalevala
+- The Nibelungenlied
+- The Song of Roland
+- The Mahabharata
+N: The rhythm is natural in Finnish, where words are stressed on the first syllable. Elias Lönnrot had put that epic together from folk poetry.
+S: https://en.wikipedia.org/wiki/The_Song_of_Hiawatha https://en.wikipedia.org/wiki/Kalevala
+
+Q: Orhan Pamuk's murder mystery 'My Name Is Red' is set among which artists of the Ottoman Empire?
+A: Miniature painters
+- Carpet weavers
+- Court musicians
+- Shadow puppeteers
+N: The quarrel behind the murder is about copying Western painting. The narrators include the corpse, a drawing of a dog and the colour red.
+S: https://en.wikipedia.org/wiki/My_Name_Is_Red
+
+Q: Omar Khayyam is now known for the 'Rubaiyat'. What was he famous as during his own lifetime?
+A: A mathematician
+- A general
+- A court musician
+- A travelling preacher
+N: He solved cubic equations by geometry. Scholars doubt how many of the poems are his, and Edward FitzGerald's English version of 1859 made them famous.
+S: https://en.wikipedia.org/wiki/Omar_Khayyam
+
+Q: Bertolt Brecht's 'alienation effect' was meant to stop audiences from doing what?
+A: Identifying with the characters
+- Talking during the performance
+- Laughing at serious moments
+- Guessing how the play will end
+N: He wanted people to judge the action with a clear head. Actors may show that they know they are being watched, as if there were no 'fourth wall'.
+S: https://en.wikipedia.org/wiki/Distancing_effect https://en.wikipedia.org/wiki/Bertolt_Brecht
+
+Q: In Wole Soyinka's 'Death and the King's Horseman', what is the horseman expected to do after the king dies?
+A: Kill himself
+- Take the throne
+- Marry the queen
+- Go into exile
+N: His spirit is needed to help the king's spirit reach the afterlife. The play is based on a real case in colonial Nigeria, where colonial officials stepped in.
+S: https://en.wikipedia.org/wiki/Death_and_the_King%27s_Horseman

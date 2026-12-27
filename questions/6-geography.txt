@@ -6,6 +6,7 @@ A: Iran
 - Azerbaijan
 - Turkmenistan
 N: Five countries border the Caspian: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan.
+S: https://en.wikipedia.org/wiki/Caspian_Sea https://en.wikipedia.org/wiki/Iran
 
 Q: Which two countries are doubly landlocked, surrounded only by landlocked countries?
 A: Liechtenstein and Uzbekistan
@@ -13,6 +14,7 @@ A: Liechtenstein and Uzbekistan
 - Lesotho and San Marino
 - Luxembourg and Kyrgyzstan
 N: From either one, you must cross at least two borders to reach a coast on the open ocean.
+S: https://en.wikipedia.org/wiki/Landlocked_country
 
 Q: What is the capital of Kazakhstan?
 A: Astana
@@ -20,13 +22,15 @@ A: Astana
 - Tashkent
 - Bishkek
 N: It replaced Almaty in 1997. It was called Nur-Sultan from 2019 to 2022.
+S: https://en.wikipedia.org/wiki/Astana
 
 Q: Which river flows through Vienna, Bratislava, Budapest and Belgrade?
 A: The Danube
 - The Elbe
 - The Sava
 - The Tisza
-N: It passes through ten countries, more than any other river. The Sava joins it at Belgrade.
+N: It runs through or along ten countries, and no other river passes so many national capitals. The Sava joins it at Belgrade.
+S: https://en.wikipedia.org/wiki/Danube https://en.wikipedia.org/wiki/Sava
 
 Q: The Strait of Malacca separates the Malay Peninsula from which island?
 A: Sumatra
@@ -34,6 +38,7 @@ A: Sumatra
 - Java
 - Sulawesi
 N: It is one of the busiest shipping lanes in the world. The Sunda Strait separates Sumatra from Java.
+S: https://en.wikipedia.org/wiki/Strait_of_Malacca https://en.wikipedia.org/wiki/Sunda_Strait
 
 Q: Which African country has a capital named after an American president?
 A: Liberia
@@ -41,6 +46,7 @@ A: Liberia
 - Ghana
 - The Gambia
 N: Monrovia is named after James Monroe. The country was settled from the 1820s by free Black Americans and freed slaves.
+S: https://en.wikipedia.org/wiki/Monrovia https://en.wikipedia.org/wiki/Liberia
 
 Q: What is the deepest lake in the world?
 A: Lake Baikal
@@ -48,6 +54,7 @@ A: Lake Baikal
 - The Caspian Sea
 - Lake Superior
 N: It is about 1,640 metres deep and holds around a fifth of the world's unfrozen fresh surface water. Tanganyika is second.
+S: https://en.wikipedia.org/wiki/Lake_Baikal https://en.wikipedia.org/wiki/Lake_Tanganyika
 
 Q: Which South American capital lies closest to the equator?
 A: Quito
@@ -55,13 +62,15 @@ A: Quito
 - Caracas
 - Lima
 N: The equator passes a little north of the city. At about 2,850 metres, Quito is also one of the highest capitals.
+S: https://en.wikipedia.org/wiki/Quito
 
 Q: The Atacama Desert is dry mainly because of the Andes and which ocean current?
 A: The Humboldt Current
 - The Benguela Current
 - The Canary Current
 - The Brazil Current
-N: The cold water keeps the air stable, so rain rarely forms. The Benguela Current does the same for the Namib.
+N: The cold water keeps the air stable, so rain rarely forms. The Benguela Current has a similar effect on the Namib.
+S: https://en.wikipedia.org/wiki/Atacama_Desert https://en.wikipedia.org/wiki/Humboldt_Current https://en.wikipedia.org/wiki/Namib
 
 Q: Which country has the most time zones, counting its overseas territories?
 A: France
@@ -69,6 +78,7 @@ A: France
 - The United States
 - The United Kingdom
 N: France uses twelve, from French Polynesia to Wallis and Futuna. Russia and the United States use eleven each.
+S: https://en.wikipedia.org/wiki/List_of_time_zones_by_country https://en.wikipedia.org/wiki/Time_in_France
 
 Q: Kaliningrad, a Russian exclave, lies between which two countries?
 A: Poland and Lithuania
@@ -76,6 +86,7 @@ A: Poland and Lithuania
 - Latvia and Estonia
 - Poland and Germany
 N: It was the German city of Königsberg, where Immanuel Kant spent almost his whole life.
+S: https://en.wikipedia.org/wiki/Kaliningrad_Oblast https://en.wikipedia.org/wiki/K%C3%B6nigsberg
 
 Q: Which line of longitude does the International Date Line roughly follow?
 A: 180°
@@ -83,6 +94,7 @@ A: 180°
 - 90° W
 - 90° E
 N: It bends around Kiribati, which moved it in 1995 so that the whole country would share the same day.
+S: https://en.wikipedia.org/wiki/International_Date_Line https://en.wikipedia.org/wiki/Kiribati
 
 Q: Which mountain range forms the traditional border between Europe and Asia in Russia?
 A: The Urals
@@ -90,6 +102,7 @@ A: The Urals
 - The Carpathians
 - The Sayan Mountains
 N: They run about 2,500 kilometres from the Arctic towards Kazakhstan.
+S: https://en.wikipedia.org/wiki/Ural_Mountains
 
 Q: Which is the largest island in the Mediterranean?
 A: Sicily
@@ -97,6 +110,7 @@ A: Sicily
 - Cyprus
 - Crete
 N: Sardinia is only slightly smaller. Cyprus, Corsica and Crete come next.
+S: https://en.wikipedia.org/wiki/List_of_islands_in_the_Mediterranean
 
 Q: Which two rivers meet at Khartoum?
 A: The Blue Nile and the White Nile
@@ -104,6 +118,7 @@ A: The Blue Nile and the White Nile
 - The Niger and the Benue
 - The Congo and the Ubangi
 N: The Blue Nile rises in Ethiopia and brings most of the water in the flood season.
+S: https://en.wikipedia.org/wiki/Khartoum https://en.wikipedia.org/wiki/Blue_Nile
 
 Q: In which country is the ancient city of Petra?
 A: Jordan
@@ -111,6 +126,7 @@ A: Jordan
 - Egypt
 - Lebanon
 N: The Nabataeans carved it into sandstone. Syria has Palmyra, and Lebanon has Baalbek.
+S: https://en.wikipedia.org/wiki/Petra https://en.wikipedia.org/wiki/Palmyra https://en.wikipedia.org/wiki/Baalbek
 
 Q: Which country's territory includes the Galápagos Islands?
 A: Ecuador
@@ -118,6 +134,7 @@ A: Ecuador
 - Chile
 - Colombia
 N: Darwin spent five weeks there in 1835. Easter Island belongs to Chile.
+S: https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands https://en.wikipedia.org/wiki/Easter_Island
 
 Q: What is a wadi?
 A: A valley that is dry except after rain
@@ -125,13 +142,15 @@ A: A valley that is dry except after rain
 - An underground irrigation channel
 - A salt flat on the coast
 N: A crescent dune is a barchan, an underground channel is a qanat, and a salt flat is a sabkha.
+S: https://en.wikipedia.org/wiki/Wadi https://en.wikipedia.org/wiki/Barchan https://en.wikipedia.org/wiki/Qanat https://en.wikipedia.org/wiki/Sabkha
 
 Q: Which country has the longest coastline in the world?
 A: Canada
 - Indonesia
 - Russia
 - Australia
-N: It is about 200,000 kilometres with the Arctic islands. Any such figure depends on how finely you measure.
+N: Published figures run from about 202,000 to 243,000 kilometres. No coast has a single true length: it grows as you measure more finely.
+S: https://en.wikipedia.org/wiki/Geography_of_Canada https://en.wikipedia.org/wiki/Coastline_paradox https://www.guinnessworldrecords.com/world-records/65957-longest-coastline
 
 Q: Which city lies on two continents, divided by the Bosporus?
 A: Istanbul
@@ -139,13 +158,15 @@ A: Istanbul
 - Izmir
 - Suez
 N: Çanakkale stands on the Dardanelles, the other of the two Turkish Straits.
+S: https://en.wikipedia.org/wiki/Istanbul https://en.wikipedia.org/wiki/Turkish_Straits https://en.wikipedia.org/wiki/%C3%87anakkale
 
 Q: Mauna Kea in Hawaii beats Everest by which measure?
 A: Height from base to peak
 - Height above sea level
 - Distance from Earth's centre
-- Prominence above the next pass
+- Thinness of the summit air
 N: It rises over 10,000 metres from the sea floor. The point farthest from Earth's centre is the top of Chimborazo in Ecuador.
+S: https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes https://en.wikipedia.org/wiki/Chimborazo
 
 Q: Which country is completely surrounded by South Africa?
 A: Lesotho
@@ -153,13 +174,15 @@ A: Lesotho
 - Botswana
 - Zimbabwe
 N: Eswatini also borders Mozambique. All of Lesotho lies more than 1,000 metres above sea level.
+S: https://en.wikipedia.org/wiki/Geography_of_Lesotho https://en.wikipedia.org/wiki/Eswatini
 
 Q: Which language family do Finnish and Hungarian belong to?
 A: Uralic
 - Indo-European
 - Turkic
 - Dravidian
-N: Estonian and the Sami languages belong to it too. Finnish and Hungarian split thousands of years ago and are far from mutually intelligible.
+N: Estonian and the Sami languages belong to it too. Linguists put the age of the family at 4,000 years or more.
+S: https://en.wikipedia.org/wiki/Uralic_languages https://en.wikipedia.org/wiki/Proto-Uralic_language
 
 Q: The Darién Gap, a break in the Pan-American Highway, lies between which countries?
 A: Panama and Colombia
@@ -167,6 +190,7 @@ A: Panama and Colombia
 - Guatemala and Mexico
 - Colombia and Venezuela
 N: About 100 kilometres of swamp and rainforest have never been crossed by a road.
+S: https://en.wikipedia.org/wiki/Dari%C3%A9n_Gap
 
 Q: Which is the most populous country in Africa?
 A: Nigeria
@@ -174,13 +198,15 @@ A: Nigeria
 - Egypt
 - The Democratic Republic of the Congo
 N: It has more than 220 million people. Ethiopia is second.
+S: https://en.wikipedia.org/wiki/Nigeria https://en.wikipedia.org/wiki/Ethiopia
 
 Q: What was Ho Chi Minh City called before 1976?
 A: Saigon
 - Hanoi
 - Hue
 - Da Nang
-N: It was the capital of South Vietnam and was renamed in 1976. Hue was the imperial capital.
+N: It was the capital of South Vietnam until 1975. Hue was the imperial capital under the Nguyen dynasty.
+S: https://en.wikipedia.org/wiki/Fall_of_Saigon https://en.wikipedia.org/wiki/Hu%E1%BA%BF
 
 Q: Which sea has been shrinking since the 1960s because its rivers were diverted to grow cotton?
 A: The Aral Sea
@@ -188,6 +214,7 @@ A: The Aral Sea
 - The Sea of Azov
 - The Caspian Sea
 N: The Amu Darya and Syr Darya used to feed it. A dam has partly revived the northern section in Kazakhstan.
+S: https://en.wikipedia.org/wiki/Aral_Sea
 
 Q: Which strait lies between Russia and Alaska?
 A: The Bering Strait
@@ -195,17 +222,276 @@ A: The Bering Strait
 - The Hudson Strait
 - The La Pérouse Strait
 N: The islands of Big and Little Diomede stand in the middle, under four kilometres apart, with the date line between them.
+S: https://en.wikipedia.org/wiki/Bering_Strait https://en.wikipedia.org/wiki/Diomede_Islands
 
 Q: Which European capital is the farthest north?
 A: Reykjavik
 - Helsinki
 - Oslo
 - Tallinn
-N: It lies at 64 degrees north. Helsinki, at 60 degrees, is the northernmost capital on the European mainland.
+N: It lies at 64 degrees north. Helsinki, at 60 degrees, comes next, just ahead of Oslo.
+S: https://en.wikipedia.org/wiki/Reykjav%C3%ADk https://en.wikipedia.org/wiki/Helsinki https://en.wikipedia.org/wiki/Oslo
 
 Q: Which country administers Svalbard?
 A: Norway
 - Denmark
 - Russia
 - Iceland
-N: A treaty of 1920 lets citizens of all signatory states live and work there. The Global Seed Vault is on its main island.
+N: A treaty of 1920 lets citizens of all signatory states live and work there. The Global Seed Vault is on Spitsbergen, one of its islands.
+S: https://en.wikipedia.org/wiki/Svalbard https://en.wikipedia.org/wiki/Svalbard_Treaty https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault
+
+Q: Bolivia still keeps a navy, although it lost its coast in a war of 1879 to 1884 to which country?
+A: Chile
+- Peru
+- Argentina
+- Paraguay
+N: Peru was Bolivia's ally and lost as well. The navy patrols Lake Titicaca and the country's rivers.
+S: https://en.wikipedia.org/wiki/Bolivian_Navy https://en.wikipedia.org/wiki/War_of_the_Pacific
+
+Q: What explains the long, thin shape of The Gambia?
+A: It follows both banks of a river
+- It was built along a colonial railway
+- It fills a gap between two mountain ranges
+- It joins a chain of coastal lagoons
+N: Legend says that British ships set the border by the range of their cannon. In fact a Franco-British commission surveyed it.
+S: https://en.wikipedia.org/wiki/The_Gambia https://en.wikipedia.org/wiki/Geography_of_the_Gambia
+
+Q: Why does Namibia have the Caprivi Strip, a narrow arm of land reaching far to the east?
+A: Germany wanted access to the Zambezi
+- Britain wanted a railway to the Congo
+- Portugal wanted to link its two colonies
+- South Africa wanted the diamond fields there
+N: Germany gained it from Britain in 1890 and hoped for a route to the Indian Ocean. The Victoria Falls, downstream, made that impossible.
+S: https://en.wikipedia.org/wiki/Caprivi_Strip
+
+Q: The narrow Wakhan Corridor gives Afghanistan a short border with which country?
+A: China
+- Kyrgyzstan
+- Kazakhstan
+- Mongolia
+N: It was drawn in the 19th century to keep the British and Russian empires apart.
+S: https://en.wikipedia.org/wiki/Wakhan_Corridor https://en.wikipedia.org/wiki/Afghanistan%E2%80%93China_border
+
+Q: The Wallace Line, which divides Asian animals from Australian ones, passes between which two islands?
+A: Bali and Lombok
+- Java and Bali
+- Sumatra and Java
+- Timor and New Guinea
+N: When the sea was low in the ice ages, Bali was joined to mainland Asia, but the deep channel to its east stayed under water.
+S: https://en.wikipedia.org/wiki/Wallace_Line https://en.wikipedia.org/wiki/Lombok_Strait https://en.wikipedia.org/wiki/Sundaland
+
+Q: Which South American country has Dutch as its official language?
+A: Suriname
+- Guyana
+- Uruguay
+- Paraguay
+N: By a treaty of 1667 the Dutch kept it, while the English kept New Amsterdam, now New York.
+S: https://en.wikipedia.org/wiki/Suriname https://en.wikipedia.org/wiki/Treaty_of_Breda_(1667)
+
+Q: The main language of Madagascar is most closely related to languages spoken where?
+A: Borneo
+- Mozambique
+- Arabia
+- Southern India
+N: Its nearest relative is Ma'anyan, spoken around the Barito River in the south of the island.
+S: https://en.wikipedia.org/wiki/Malagasy_language
+
+Q: Which European language has no known living relatives?
+A: Basque
+- Albanian
+- Maltese
+- Welsh
+N: Most scholars see it as the last survivor of the languages spoken in Europe before the Indo-European ones came. Maltese is a Semitic language.
+S: https://en.wikipedia.org/wiki/Basque_language https://en.wikipedia.org/wiki/Maltese_language
+
+Q: Which great river crosses the equator twice?
+A: The Congo
+- The Amazon
+- The Nile
+- The Niger
+N: Its basin lies on both sides of the line, so it is usually the rainy season somewhere and the flow stays steady.
+S: https://en.wikipedia.org/wiki/Congo_River
+
+Q: Where does the Okavango River end?
+A: In an inland delta
+- In the Atlantic Ocean
+- In the Indian Ocean
+- In Lake Malawi
+N: It spreads out over the Kalahari sands of Botswana, where plants and the hot air take nearly all of its water.
+S: https://en.wikipedia.org/wiki/Okavango_Delta https://en.wikipedia.org/wiki/Okavango_River
+
+Q: The strait of Bab-el-Mandeb joins the Red Sea to which body of water?
+A: The Gulf of Aden
+- The Gulf of Oman
+- The Gulf of Aqaba
+- The Persian Gulf
+N: The name is often translated as 'Gate of Tears', probably because the strait was so dangerous for ships. Yemen lies on one side, Djibouti and Eritrea on the other.
+S: https://en.wikipedia.org/wiki/Bab_al-Mandab_Strait https://www.nationalgeographic.com/history/article/bab-al-mandan-red-sea-suez-shipping-crisis-houthis-gaza
+
+Q: With which country does France share its longest land border?
+A: Brazil
+- Spain
+- Belgium
+- Germany
+N: The border is that of French Guiana, which is part of France. It is about 730 kilometres long, against 623 for the one with Spain.
+S: https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border https://en.wikipedia.org/wiki/French_Guiana
+
+Q: What mainly drives India's summer monsoon?
+A: Land heating up faster than the sea
+- Snowmelt pouring off the Himalayas
+- Typhoons moving in from the Pacific
+- Cold currents along the western coast
+N: The hot air over the land rises and leaves low pressure, which draws in moist air from the Indian Ocean.
+S: https://en.wikipedia.org/wiki/Monsoon_of_South_Asia https://www.metoffice.gov.uk/blog/2025/met-office-explains-what-are-monsoons
+
+Q: Why did Nigeria choose Abuja to replace Lagos as its capital?
+A: It was central and ethnically neutral
+- It had been the old colonial capital
+- It stood on the country's largest oilfield
+- It was already the largest city in the north
+N: Lagos lies in the far south-west, in Yoruba country. The government moved in December 1991 to a city that had been built for the purpose.
+S: https://en.wikipedia.org/wiki/Abuja https://en.wikipedia.org/wiki/Lagos https://en.wikipedia.org/wiki/Yoruba_people
+
+Q: Which country do its own people call Sakartvelo?
+A: Georgia
+- Armenia
+- Albania
+- Azerbaijan
+N: The name comes from the central region of Kartli. Armenians call their own country Hayastan.
+S: https://en.wikipedia.org/wiki/Names_of_Georgia https://en.wikipedia.org/wiki/Name_of_Armenia
+
+Q: Which African capital was called Lourenço Marques under colonial rule?
+A: Maputo
+- Luanda
+- Harare
+- Kinshasa
+N: The name was that of a 16th-century Portuguese navigator. Harare used to be Salisbury, and Kinshasa was Léopoldville.
+S: https://en.wikipedia.org/wiki/Maputo https://en.wikipedia.org/wiki/Harare https://en.wikipedia.org/wiki/Kinshasa
+
+Q: In the classic model of the demographic transition, what falls first as a country develops?
+A: The death rate
+- The birth rate
+- Life expectancy
+- The share of people in towns
+N: Births stay high for some time afterwards, and that gap is what makes the population grow so fast.
+S: https://en.wikipedia.org/wiki/Demographic_transition
+
+Q: In Walter Christaller's theory of how towns are spaced, what shape are the market areas?
+A: Hexagons
+- Circles
+- Squares
+- Triangles
+N: Circles cannot cover a plane without gaps or overlaps. Hexagons can, and he judged them the most efficient pattern.
+S: https://en.wikipedia.org/wiki/Central_place_theory https://gistbok-ltb.ucgis.org/current/print/concept/DM-02-009
+
+Q: What does the Mercator projection keep true, which made it so useful to sailors?
+A: Angles
+- Areas
+- Distances
+- Shortest routes
+N: A course with a constant bearing is a straight line on it. The price is that Greenland looks as large as Africa, which is really about 14 times larger.
+S: https://en.wikipedia.org/wiki/Mercator_projection
+
+Q: On a map, an isohyet joins places with the same what?
+A: Rainfall
+- Temperature
+- Air pressure
+- Depth of water
+N: The lines for the other three are the isotherm, the isobar and the isobath.
+S: https://en.wikipedia.org/wiki/Contour_line
+
+Q: What created the steep, tower-like hills around Guilin in southern China?
+A: Water dissolving limestone
+- Wind wearing away sandstone
+- Glaciers grinding down granite
+- Lava cooling into tall columns
+N: Ha Long Bay in Vietnam is a similar landscape that the sea has flooded.
+S: https://en.wikipedia.org/wiki/Guilin https://en.wikipedia.org/wiki/Tower_karst https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay
+
+Q: The island of Socotra, known for its strange dragon's blood trees, belongs to which country?
+A: Yemen
+- Somalia
+- Oman
+- Djibouti
+N: It lies closer to the Horn of Africa than to the Arabian mainland. The trees are named after their red resin.
+S: https://en.wikipedia.org/wiki/Socotra https://en.wikipedia.org/wiki/Dracaena_cinnabari
+
+Q: A ship passing through the Panama Canal from the Atlantic to the Pacific travels mainly in which direction?
+A: South-east
+- South-west
+- North-west
+- Due west
+N: The isthmus curves here, so the Pacific entrance lies farther east than the Atlantic one.
+S: https://en.wikipedia.org/wiki/Panama_Canal
+
+Q: Which indigenous language is official in Paraguay and is spoken mostly by people who are not indigenous?
+A: Guaraní
+- Quechua
+- Aymara
+- Mapudungun
+N: Most Paraguayans speak it, although only about 2 percent of the population is indigenous. The constitution of 1992 put it beside Spanish.
+S: https://en.wikipedia.org/wiki/Languages_of_Paraguay https://en.wikipedia.org/wiki/Paraguay https://en.wikipedia.org/wiki/Indigenous_peoples_in_Paraguay
+
+Q: An agreement signed in 2022 gave Canada a land border with which European country?
+A: Denmark
+- Norway
+- Iceland
+- France
+N: It divided tiny Hans Island, off Greenland. In the friendly 'whisky war' before it, each side had left flags and bottles there for the other.
+S: https://en.wikipedia.org/wiki/Hans_Island https://en.wikipedia.org/wiki/Whisky_War
+
+Q: What made the Pacific island of Nauru one of the richest countries per head in the 1970s?
+A: Phosphate mining
+- Offshore oil wells
+- Pearl fishing
+- Coconut plantations
+N: The deposits formed from the droppings of seabirds. They were almost used up by 2000, and mining had stripped about 80 percent of the island.
+S: https://en.wikipedia.org/wiki/Geography_of_Nauru https://en.wikipedia.org/wiki/Phosphate_mining_in_Banaba_and_Nauru https://devpolicy.org/nauru-riches-to-rags-to-riches-20210412/
+
+Q: Which of these Asian rivers does not rise on the Tibetan Plateau?
+A: The Chao Phraya
+- The Mekong
+- The Yangtze
+- The Indus
+N: It begins in Thailand, where the Ping and the Nan meet, and flows south through Bangkok.
+S: https://en.wikipedia.org/wiki/Chao_Phraya_River https://en.wikipedia.org/wiki/Tibetan_Plateau https://en.wikipedia.org/wiki/Mekong https://en.wikipedia.org/wiki/Yangtze
+
+Q: Why do most buildings in Yakutsk, in Siberia, stand on stilts?
+A: So their heat does not thaw the ground
+- So that spring floods can pass beneath
+- So that snow cannot block the doors
+- So that they can sway in earthquakes
+N: The city is built on permafrost. Where it softens, foundations sink and walls crack.
+S: https://gulfnews.com/world/europe/siberian-region-fights-to-preserve-permafrost-as-planet-warms-1.1543984722609 https://en.wikipedia.org/wiki/Yakutsk
+
+Q: Why does neither Egypt nor Sudan claim the desert area of Bir Tawil?
+A: It would weaken their claim to better land
+- A treaty reserves it for desert nomads
+- The United Nations governs it for them
+- Old nuclear tests have left it poisoned
+N: Two colonial boundaries cross here. Each country backs the line that gives it the Hala'ib Triangle on the Red Sea, and that line hands Bir Tawil to the other.
+S: https://en.wikipedia.org/wiki/Bir_Tawil https://en.wikipedia.org/wiki/Halaib_Triangle
+
+Q: If you could dig from Madrid straight through the centre of the Earth, in which country would you come out?
+A: New Zealand
+- Australia
+- Japan
+- Indonesia
+N: You would arrive in the North Island. Most of Spain, though, has open ocean on the opposite side.
+S: https://en.wikipedia.org/wiki/Weber,_New_Zealand https://en.wikipedia.org/wiki/Dannevirke https://www.geodatos.net/en/antipodes/spain
+
+Q: The word 'gentrification' was coined in the 1960s to describe changes in which city?
+A: London
+- New York
+- Paris
+- Berlin
+N: The sociologist Ruth Glass used it in 1964, when the middle classes were moving into working-class districts.
+S: https://en.wikipedia.org/wiki/Gentrification
+
+Q: Why is Jakarta sinking so quickly?
+A: Groundwater is pumped from beneath it
+- Oil has been drained from beneath it
+- An earthquake fault is pulling it down
+- A layer of salt is dissolving under it
+N: Not long ago only about a quarter of homes had piped water, and most of the others pumped it from wells. The weight of the buildings adds to the problem.
+S: https://www.nationalgeographic.com/environment/article/indonesias-giant-capital-city-is-sinking-can-the-governments-plan-save-it https://en.wikipedia.org/wiki/Jakarta

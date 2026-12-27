@@ -98,6 +98,8 @@ func parsePack(src string) (name string, qs []question, err error) {
 			n++
 		case tag == "N:" && q.Note == "":
 			q.Note = rest
+		case tag == "S:" && n > 0:
+			// Where the facts come from: for people who check the pack.
 		default:
 			return "", nil, fail(fmt.Sprintf("unexpected %q", s))
 		}

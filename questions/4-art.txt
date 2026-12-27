@@ -5,7 +5,16 @@ A: Caravaggio
 - Artemisia Gentileschi
 - Guido Reni
 - Jusepe de Ribera
-N: He killed Ranuccio Tomassoni in a brawl. He died in 1610, on his way back to seek a pardon.
+N: He killed Ranuccio Tomassoni in a brawl. He died in 1610 on his way back to Rome, after years of seeking a papal pardon.
+S: https://en.wikipedia.org/wiki/Caravaggio https://en.wikipedia.org/wiki/Tenebrism
+
+Q: The Benin Bronzes come from a kingdom that lay in which modern country?
+A: Nigeria
+- Benin
+- Ghana
+- Cameroon
+N: The kingdom was in today's Edo State, not in the Republic of Benin. British forces took most of the objects in 1897.
+S: https://en.wikipedia.org/wiki/Benin_Bronzes
 
 Q: Which composer's Third Symphony was first meant to honour Napoleon?
 A: Beethoven
@@ -13,6 +22,15 @@ A: Beethoven
 - Schubert
 - Berlioz
 N: Beethoven struck out the dedication when Napoleon made himself emperor. It was published as the 'Eroica'.
+S: https://en.wikipedia.org/wiki/Symphony_No._3_(Beethoven)
+
+Q: What do the people of Djenné in Mali do to their Great Mosque almost every year?
+A: Cover it with fresh mud plaster
+- Replace the thatch on its towers
+- Whitewash its outer walls with lime
+- Repaint the verses above its doors
+N: The rainy season wears the surface away. The bundles of palm sticks that stand out from the walls serve as scaffolding.
+S: https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9 https://artsandculture.google.com/story/iAVBFtM7yl3Rtw
 
 Q: Velázquez's 'Las Meninas' shows the household of which king?
 A: Philip IV of Spain
@@ -20,6 +38,15 @@ A: Philip IV of Spain
 - Charles I of England
 - Louis XIV of France
 N: The king and queen appear as a reflection in the mirror. The Infanta Margarita stands in the centre.
+S: https://en.wikipedia.org/wiki/Las_Meninas
+
+Q: Why do the players leave one by one at the end of Haydn's 'Farewell' Symphony?
+A: To hint that they wanted to go home
+- To mourn the death of a young prince
+- To show that candles had become too dear
+- To mark the retirement of the composer
+N: Prince Esterházy had stayed too long at his summer palace, while most of the players' wives were in Eisenstadt. The court left the next day.
+S: https://en.wikipedia.org/wiki/Symphony_No._45_(Haydn)
 
 Q: Which architect designed the dome of Florence Cathedral?
 A: Filippo Brunelleschi
@@ -27,6 +54,15 @@ A: Filippo Brunelleschi
 - Michelangelo
 - Donato Bramante
 N: It was built without a full wooden centring, using a herringbone pattern of bricks. Michelangelo worked on the dome of St Peter's.
+S: https://en.wikipedia.org/wiki/Florence_Cathedral https://engineering.princeton.edu/news/2020/05/18/double-helix-masonry-researchers-uncover-secret-italian-renaissance-domes https://en.wikipedia.org/wiki/St._Peter's_Basilica
+
+Q: Édouard Manet made several paintings of the execution of which ruler?
+A: Maximilian of Mexico
+- Charles I of England
+- Louis XVI of France
+- Joachim Murat of Naples
+N: He was shot in 1867, after Napoleon III of France had withdrawn the troops who propped him up. Manet drew on Goya's 'The Third of May 1808'.
+S: https://en.wikipedia.org/wiki/The_Execution_of_Emperor_Maximilian https://en.wikipedia.org/wiki/Maximilian_I_of_Mexico https://www.nationalgallery.org.uk/paintings/edouard-manet-the-execution-of-maximilian
 
 Q: In music, what is a fugue built on?
 A: A subject taken up by each voice in turn
@@ -34,13 +70,31 @@ A: A subject taken up by each voice in turn
 - Alternation between a soloist and an orchestra
 - A theme followed by separate variations
 N: A repeated bass is a ground or passacaglia. Bach's 'The Art of Fugue' explores a single subject in many ways.
+S: https://en.wikipedia.org/wiki/Fugue https://en.wikipedia.org/wiki/Ostinato https://en.wikipedia.org/wiki/The_Art_of_Fugue
+
+Q: For what kind of place did Mark Rothko paint his Seagram Murals, before he withdrew from the commission?
+A: A restaurant
+- A hospital
+- A chapel
+- A theatre
+N: He came to dislike the idea of his paintings as decoration for wealthy diners. He gave nine of them to the Tate in 1969.
+S: https://en.wikipedia.org/wiki/Mark_Rothko https://en.wikipedia.org/wiki/Seagram_murals https://www.tate.org.uk/visit/tate-modern/display/in-the-studio/mark-rothko-seagram-murals
 
 Q: Which movement did Georges Braque found together with Picasso?
 A: Cubism
 - Fauvism
 - Surrealism
 - Futurism
-N: The name came from a critic who mocked Braque's 'little cubes' in 1908. Braque had been a Fauve before that.
+N: The critic Louis Vauxcelles wrote in 1908 that Braque reduced everything 'to cubes'. Braque had been a Fauve before that.
+S: https://en.wikipedia.org/wiki/Cubism https://en.wikipedia.org/wiki/Georges_Braque
+
+Q: Why was the blue pigment ultramarine so expensive for painters of the Renaissance?
+A: Its stone came all the way from Afghanistan
+- It was extracted from thousands of sea snails
+- It had to be ground from large, pure sapphires
+- Its recipe was known only to a guild in Venice
+N: It was made from lapis lazuli, and its name means 'beyond the sea'. Painters often kept it for the robes of the Virgin Mary.
+S: https://en.wikipedia.org/wiki/Ultramarine https://www.scientificamerican.com/blog/symbiartic/pinch-of-pigment-the-richness-of-ultramarine/
 
 Q: Which opera is the last part of Wagner's 'Ring' cycle?
 A: Götterdämmerung
@@ -48,13 +102,31 @@ A: Götterdämmerung
 - Die Walküre
 - Parsifal
 N: The order is Das Rheingold, Die Walküre, Siegfried, Götterdämmerung. Parsifal is a separate work and his last opera.
+S: https://en.wikipedia.org/wiki/Der_Ring_des_Nibelungen https://en.wikipedia.org/wiki/Parsifal
+
+Q: What question did Leland Stanford want Eadweard Muybridge to settle with his camera?
+A: Whether a galloping horse leaves the ground
+- Whether a falling cat turns over in the air
+- Whether a bird flaps both its wings together
+- Whether a sprinter lands on the heel or toes
+N: It does, but with its feet gathered under the body, not stretched out as painters had shown it.
+S: https://spectrum.ieee.org/june-1878-muybridge-photographs-a-galloping-horse https://en.wikipedia.org/wiki/The_Horse_in_Motion
 
 Q: Who painted 'The Garden of Earthly Delights'?
 A: Hieronymus Bosch
 - Pieter Bruegel the Elder
 - Jan van Eyck
 - Matthias Grünewald
-N: The triptych hangs in the Prado in Madrid. Philip II of Spain was a keen collector of Bosch.
+N: The triptych hangs in the Prado in Madrid. Philip II of Spain acquired many of Bosch's paintings.
+S: https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights https://en.wikipedia.org/wiki/Hieronymus_Bosch
+
+Q: Which choral work is the young Mozart said to have written down from memory after a service in the Sistine Chapel?
+A: Allegri's Miserere
+- Pergolesi's Stabat Mater
+- Palestrina's Pope Marcellus Mass
+- Monteverdi's Vespers of 1610
+N: His father told the story in a letter in 1770. Some doubt it, because the piece was already known in London, which Mozart had visited.
+S: https://en.wikipedia.org/wiki/Miserere_(Allegri)
 
 Q: What technique did Leonardo use to soften the outlines in the 'Mona Lisa'?
 A: Sfumato
@@ -62,20 +134,47 @@ A: Sfumato
 - Grisaille
 - Pentimento
 N: The word comes from the Italian for smoke. Impasto is thick paint, and grisaille is painting in greys.
+S: https://en.wikipedia.org/wiki/Sfumato https://en.wikipedia.org/wiki/Impasto https://en.wikipedia.org/wiki/Grisaille
+
+Q: Why did the Dutch painter Han van Meegeren confess in 1945 that he had forged a work by Vermeer?
+A: To escape a charge of helping the Nazis
+- To take revenge on a dishonest art dealer
+- To stop a museum from destroying it
+- To claim a reward offered by the state
+N: The fake had gone to Hermann Göring, so he was accused of plundering Dutch treasures, a crime that could carry the death penalty.
+S: https://en.wikipedia.org/wiki/Han_van_Meegeren
 
 Q: Which composer wrote 'The Rite of Spring', whose premiere in 1913 caused an uproar in Paris?
 A: Igor Stravinsky
 - Sergei Prokofiev
 - Claude Debussy
 - Maurice Ravel
-N: Nijinsky's choreography for the Ballets Russes offended the audience at least as much as the music.
+N: The noise began during the introduction and grew when the stamping dancers appeared. Nijinsky had made the choreography for the Ballets Russes.
+S: https://en.wikipedia.org/wiki/The_Rite_of_Spring
+
+Q: Which German silent film has shadows and streaks of light painted straight onto its sets?
+A: The Cabinet of Dr. Caligari
+- Metropolis
+- Nosferatu
+- Pandora's Box
+N: The designers wanted a dark and unreal look. The town in the film is itself painted on canvas.
+S: https://en.wikipedia.org/wiki/The_Cabinet_of_Dr._Caligari
 
 Q: Katsushika Hokusai's 'The Great Wave' belongs to a series of views of what?
 A: Mount Fuji
 - The Tokaido road
 - The city of Edo
 - Lake Biwa
-N: The mountain is the small peak in the hollow of the wave. Hiroshige made the best-known series on the Tokaido road.
+N: The mountain is the small, snow-capped peak in the background. Hiroshige made the best-known series on the Tokaido road.
+S: https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa https://en.wikipedia.org/wiki/The_Fifty-three_Stations_of_the_T%C5%8Dkaid%C5%8D
+
+Q: In Raphael's 'The School of Athens', which philosopher points up to the sky?
+A: Plato
+- Aristotle
+- Socrates
+- Pythagoras
+N: Aristotle, beside him, stretches his hand out over the earth. The pointing figure is believed to have the features of Leonardo da Vinci.
+S: https://en.wikipedia.org/wiki/The_School_of_Athens
 
 Q: Which sculptor made 'The Ecstasy of Saint Teresa' in Rome?
 A: Gian Lorenzo Bernini
@@ -83,13 +182,31 @@ A: Gian Lorenzo Bernini
 - Donatello
 - Alessandro Algardi
 N: It is in the church of Santa Maria della Vittoria. Bernini also designed the colonnade of St Peter's Square.
+S: https://en.wikipedia.org/wiki/Ecstasy_of_Saint_Teresa https://en.wikipedia.org/wiki/St._Peter's_Square
+
+Q: What was Lev Kuleshov's film experiment with a single actor's face meant to show?
+A: Viewers take meaning from the order of shots
+- Close-ups make any actor seem more guilty
+- Audiences remember a face better than a plot
+- Actors must feel an emotion to convey it
+N: The same blank face was joined to shots of a bowl of soup and of a girl in a coffin, and viewers saw hunger or grief. A repeat of the test in 1992 did not find the effect.
+S: https://en.wikipedia.org/wiki/Kuleshov_effect
 
 Q: Who directed the film 'Citizen Kane'?
 A: Orson Welles
 - John Ford
 - Howard Hawks
 - Frank Capra
-N: Welles was 25 when he made it. It won a single Oscar, for its screenplay. Ford's 'How Green Was My Valley' won best picture that year.
+N: Welles was 25 when he filmed it in 1940. It won a single Oscar, for its screenplay. Ford's 'How Green Was My Valley' won best picture that year.
+S: https://en.wikipedia.org/wiki/Citizen_Kane https://en.wikipedia.org/wiki/Orson_Welles https://en.wikipedia.org/wiki/How_Green_Was_My_Valley_(film)
+
+Q: What kind of instrument is the kora, played by the griots of West Africa?
+A: A harp with a gourd for its body
+- A xylophone with wooden bars
+- A drum with a skin at each end
+- A flute cut from a length of cane
+N: It usually has 21 strings. Most of its players prefer the word 'jali' to 'griot', which is French.
+S: https://en.wikipedia.org/wiki/Kora_(instrument)
 
 Q: Which school of design did Walter Gropius found in Weimar in 1919?
 A: The Bauhaus
@@ -97,13 +214,31 @@ A: The Bauhaus
 - The Wiener Werkstätte
 - The Deutscher Werkbund
 N: It moved to Dessau and then to Berlin, where it closed in 1933 under pressure from the Nazis.
+S: https://en.wikipedia.org/wiki/Bauhaus
+
+Q: Who is said to have founded kabuki theatre, which later became a stage for men only?
+A: A woman who danced in Kyoto
+- A Zen monk from Kamakura
+- A retired samurai from Edo
+- A puppet master from Osaka
+N: Izumo no Okuni began to perform in a dry river bed around 1603. Women were banned from the kabuki stage in 1629.
+S: https://en.wikipedia.org/wiki/Kabuki https://en.wikipedia.org/wiki/Izumo_no_Okuni
 
 Q: What did twelve-tone composition, developed by Arnold Schoenberg, set out to avoid?
 A: Favouring any one note as a tonal centre
 - Using more than twelve bars per phrase
 - Writing for instruments of fixed pitch
 - Repeating any rhythm within a movement
-N: All twelve notes of the chromatic scale are used in a fixed row. Berg and Webern were his most famous pupils.
+N: All twelve notes of the chromatic scale are used in a fixed row. Berg and Webern, his pupils, took up the method.
+S: https://en.wikipedia.org/wiki/Twelve-tone_technique https://en.wikipedia.org/wiki/Arnold_Schoenberg
+
+Q: What were Truffaut, Godard and Rohmer before they became leading directors of the French New Wave?
+A: Film critics
+- Stage actors
+- War reporters
+- Set designers
+N: They wrote for the magazine 'Cahiers du cinéma'. Truffaut attacked the French cinema of the day in an essay of 1954.
+S: https://en.wikipedia.org/wiki/French_New_Wave https://encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/new-wave
 
 Q: Picasso's 'Guernica' responds to an air raid carried out mainly by which country's air force?
 A: Germany
@@ -111,6 +246,15 @@ A: Germany
 - Portugal
 - The Soviet Union
 N: The Condor Legion, with Italian aircraft in support, bombed the Basque town in April 1937 on behalf of Franco.
+S: https://en.wikipedia.org/wiki/Guernica_(Picasso) https://en.wikipedia.org/wiki/Bombing_of_Guernica
+
+Q: What holds the colours of a true fresco to the wall?
+A: The lime plaster
+- Egg yolk
+- Linseed oil
+- Animal glue
+N: The pigments are mixed with water only and sink into the wet plaster, which fixes them as it dries. Blues worked badly this way and were often added later on the dry wall.
+S: https://en.wikipedia.org/wiki/Fresco https://en.wikipedia.org/wiki/Buon_fresco
 
 Q: Which Greek order of columns has capitals decorated with acanthus leaves?
 A: Corinthian
@@ -118,20 +262,47 @@ A: Corinthian
 - Doric
 - Tuscan
 N: Ionic capitals have scrolls, called volutes. Tuscan is a plain Roman order.
+S: https://en.wikipedia.org/wiki/Corinthian_order https://en.wikipedia.org/wiki/Ionic_order https://en.wikipedia.org/wiki/Tuscan_order https://en.wikipedia.org/wiki/Classical_order
+
+Q: Which composer's opera did 'Pravda' condemn in 1936 under the headline 'Muddle Instead of Music'?
+A: Dmitri Shostakovich
+- Sergei Prokofiev
+- Aram Khachaturian
+- Sergei Rachmaninoff
+N: The opera was 'Lady Macbeth of Mtsensk'. Stalin had seen it at the Bolshoi two days earlier and left before the end.
+S: https://en.wikipedia.org/wiki/Muddle_Instead_of_Music
 
 Q: Who composed the opera 'Dido and Aeneas'?
 A: Henry Purcell
 - George Frideric Handel
 - Claudio Monteverdi
 - Thomas Arne
-N: It dates from the 1680s. 'Dido's Lament' is sung over a repeating bass that descends by half steps.
+N: It dates from the 1680s. 'Dido's Lament' is sung over a repeating bass that descends by semitones.
+S: https://en.wikipedia.org/wiki/Dido_and_Aeneas https://en.wikipedia.org/wiki/Dido's_Lament
 
-Q: Which jazz musician recorded 'A Love Supreme'?
+Q: Which people carved the colossal stone heads found at San Lorenzo and La Venta in Mexico?
+A: The Olmec
+- The Toltec
+- The Zapotec
+- The Mixtec
+N: They are thought to be portraits of rulers. The boulders came from mountains far away, and it is not known how they were moved.
+S: https://en.wikipedia.org/wiki/Olmec_colossal_heads
+
+Q: Whose album of 1965 is 'A Love Supreme'?
 A: John Coltrane
 - Miles Davis
 - Charles Mingus
 - Thelonious Monk
 N: He recorded it in a single day in December 1964, with McCoy Tyner, Jimmy Garrison and Elvin Jones.
+S: https://en.wikipedia.org/wiki/A_Love_Supreme
+
+Q: Which architect built the Süleymaniye Mosque in Istanbul and the Selimiye Mosque in Edirne?
+A: Mimar Sinan
+- Sedefkar Mehmed Agha
+- Ustad Ahmad Lahori
+- Isidore of Miletus
+N: He came from a Christian family and was a military engineer first. His pupil Mehmed Agha built the Blue Mosque.
+S: https://en.wikipedia.org/wiki/Mimar_Sinan https://en.wikipedia.org/wiki/Sedefkar_Mehmed_Agha
 
 Q: What is Marcel Duchamp's 'Fountain' of 1917?
 A: A urinal signed R. Mutt
@@ -139,6 +310,15 @@ A: A urinal signed R. Mutt
 - A rack for drying bottles
 - A copy of the Mona Lisa with a moustache
 N: The others are also by Duchamp. The original 'Fountain' was lost, and museums show replicas that he authorized.
+S: https://en.wikipedia.org/wiki/Fountain_(Duchamp) https://en.wikipedia.org/wiki/Bicycle_Wheel https://en.wikipedia.org/wiki/Bottle_Rack https://en.wikipedia.org/wiki/L.H.O.O.Q.
+
+Q: Which music from abroad made a deep impression on Debussy at the Paris Exposition of 1889?
+A: Javanese gamelan
+- Indian sitar music
+- Japanese court music
+- Chinese opera
+N: Echoes of its scales and textures are heard in 'Pagodes', a piano piece of 1903, and in his String Quartet.
+S: https://en.wikipedia.org/wiki/Claude_Debussy
 
 Q: Which artist painted the ceiling of Würzburg's Residence, one of the largest frescoes in the world?
 A: Giovanni Battista Tiepolo
@@ -146,13 +326,31 @@ A: Giovanni Battista Tiepolo
 - Andrea Pozzo
 - Peter Paul Rubens
 N: He painted it above Balthasar Neumann's staircase in 1752 and 1753. Rubens decorated the Banqueting House in London.
+S: https://en.wikipedia.org/wiki/W%C3%BCrzburg_Residence https://www.residenz-wuerzburg.de/englisch/residenz/treppe.htm https://en.wikipedia.org/wiki/Banqueting_House
+
+Q: Whose portrait led to the destruction of Diego Rivera's mural at Rockefeller Center in New York?
+A: Vladimir Lenin
+- Karl Marx
+- Leon Trotsky
+- Joseph Stalin
+N: Nelson Rockefeller asked for the face of an unknown man instead, and Rivera refused. He painted a new version in Mexico City in 1934.
+S: https://www.pbs.org/wgbh/americanexperience/features/rockefellers-rivera https://en.wikipedia.org/wiki/Man_at_the_Crossroads
 
 Q: In painting, what is a 'vanitas'?
 A: A still life about the shortness of life
 - A self-portrait of the artist at work
 - A flattering portrait of a patron
 - A nude shown with a mirror
-N: Skulls, snuffed candles and wilting flowers are typical. The genre flourished in the Dutch Republic in the 17th century.
+N: Skulls and snuffed candles are typical, often among flowers, books and jewels. The genre was popular with Dutch painters of the 17th century.
+S: https://www.tate.org.uk/art/art-terms/v/vanitas https://en.wikipedia.org/wiki/Vanitas https://en.wikipedia.org/wiki/Still_life
+
+Q: Where was Olivier Messiaen's 'Quartet for the End of Time' first performed?
+A: In a prisoner-of-war camp
+- In a London air-raid shelter
+- In the ruins of a cathedral
+- In a hospital for the blind
+N: It is for clarinet, violin, cello and piano. The composer himself played the piano in January 1941, before about 400 prisoners and guards.
+S: https://en.wikipedia.org/wiki/Quatuor_pour_la_fin_du_temps
 
 Q: Which Russian composer was also a chemist who published on aldehydes?
 A: Alexander Borodin
@@ -160,6 +358,15 @@ A: Alexander Borodin
 - Mily Balakirev
 - Nikolai Rimsky-Korsakov
 N: His opera 'Prince Igor' was left unfinished and was completed by Rimsky-Korsakov and Glazunov.
+S: https://en.wikipedia.org/wiki/Alexander_Borodin https://en.wikipedia.org/wiki/Prince_Igor
+
+Q: Why was the wreck behind Géricault's 'The Raft of the Medusa' a scandal for the French government?
+A: The captain owed his post to politics
+- The ship had been sold to the enemy
+- The cargo was stolen royal treasure
+- The king had been warned of a storm
+N: The captain, a royalist back from exile, had scarcely sailed in twenty years. Géricault interviewed survivors and studied the dead in morgues.
+S: https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa https://en.wikipedia.org/wiki/Hugues_Duroy_de_Chaumareys
 
 Q: Which architect designed Fallingwater in Pennsylvania?
 A: Frank Lloyd Wright
@@ -167,6 +374,15 @@ A: Frank Lloyd Wright
 - Philip Johnson
 - Richard Neutra
 N: The house stands over a waterfall and dates from the 1930s. Wright had worked for Sullivan as a young man.
+S: https://en.wikipedia.org/wiki/Fallingwater https://en.wikipedia.org/wiki/Frank_Lloyd_Wright
+
+Q: From where did Chinese potters of the 14th century import cobalt for their blue-and-white porcelain?
+A: Persia
+- Japan
+- Java
+- Korea
+N: At Jingdezhen it was valued at about twice the price of gold. Chinese sources began to be developed from the 16th century.
+S: https://en.wikipedia.org/wiki/Blue_and_white_pottery
 
 Q: Which artist wrapped the Reichstag in fabric in 1995, together with Jeanne-Claude?
 A: Christo
@@ -174,6 +390,15 @@ A: Christo
 - Anselm Kiefer
 - Richard Serra
 N: The couple campaigned for permission for more than twenty years. The Arc de Triomphe was wrapped in 2021, after both had died.
+S: https://en.wikipedia.org/wiki/Wrapped_Reichstag https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude https://en.wikipedia.org/wiki/L'Arc_de_Triomphe,_Wrapped
+
+Q: In Holbein's 'The Ambassadors', what does the stretched shape at the men's feet turn out to be?
+A: A skull
+- A lute
+- A serpent
+- A crown
+N: It takes its true form only when seen from one side. There is a lute on the shelf, with a broken string, a symbol of discord.
+S: https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)
 
 Q: What does the marking 'pizzicato' tell a violinist to do?
 A: Pluck the strings
@@ -181,13 +406,31 @@ A: Pluck the strings
 - Mute the strings
 - Slide between notes
 N: Playing with the wood is col legno, using a mute is con sordino, and sliding is glissando.
+S: https://en.wikipedia.org/wiki/Pizzicato https://en.wikipedia.org/wiki/Col_legno https://en.wikipedia.org/wiki/Mute_(music) https://en.wikipedia.org/wiki/Glissando
+
+Q: What advantage did Talbot's calotype have over the daguerreotype?
+A: One negative could give many prints
+- Its pictures showed much finer detail
+- It could record colours as well as tones
+- It worked without any chemicals at all
+N: A daguerreotype was a unique image, but a sharper one. The fibres of Talbot's paper negatives made his prints slightly fuzzy.
+S: https://en.wikipedia.org/wiki/Calotype https://en.wikipedia.org/wiki/Daguerreotype
 
 Q: Who painted 'A Sunday Afternoon on the Island of La Grande Jatte'?
 A: Georges Seurat
 - Paul Signac
 - Camille Pissarro
 - Gustave Caillebotte
-N: It is made of small dots of colour, a method Seurat called chromoluminarism. It hangs in Chicago.
+N: It is made of small dots of pure colour, meant to mix in the eye of the viewer and not on the palette. It hangs in Chicago.
+S: https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte
+
+Q: In equal temperament, which of these intervals keeps its pure, simple ratio?
+A: The octave
+- The perfect fifth
+- The perfect fourth
+- The major third
+N: The fifth is narrowed by only about two hundredths of a semitone, but the major third is nearly fourteen hundredths too wide.
+S: https://en.wikipedia.org/wiki/Musical_temperament https://en.wikipedia.org/wiki/Perfect_fifth https://en.wikipedia.org/wiki/Major_third https://www.sfu.ca/sonic-studio-webdav/cmns/Handbook5/handbook/Equal_Temperament.html
 
 Q: Artemisia Gentileschi is famous for painting which biblical heroine beheading a general?
 A: Judith
@@ -195,6 +438,15 @@ A: Judith
 - Salome
 - Esther
 N: Judith killed Holofernes. Jael killed the general Sisera with a tent peg, and Salome only asked for a head.
+S: https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Naples) https://en.wikipedia.org/wiki/Jael https://en.wikipedia.org/wiki/Salome https://about.jstor.org/blog/the-original-femme-fatale/
+
+Q: Which choreographer made the ballet 'Appalachian Spring' to music by Aaron Copland?
+A: Martha Graham
+- Agnes de Mille
+- Isadora Duncan
+- Merce Cunningham
+N: The title comes from a poem by Hart Crane. Copland had simply called it 'Ballet for Martha'. Agnes de Mille made 'Rodeo' with him.
+S: https://en.wikipedia.org/wiki/Appalachian_Spring https://en.wikipedia.org/wiki/Rodeo_(ballet) https://www.wfmt.com/2016/11/14/choreographer-martha-graham-named-aaron-coplands-iconic-american-classic-appalachian-spring/
 
 Q: Which film by Akira Kurosawa tells one crime from several conflicting points of view?
 A: Rashomon
@@ -202,10 +454,52 @@ A: Rashomon
 - Ran
 - Yojimbo
 N: It won the Golden Lion in Venice in 1951 and gave its name to the 'Rashomon effect'. 'Ran' is based on 'King Lear'.
+S: https://en.wikipedia.org/wiki/Rashomon https://en.wikipedia.org/wiki/Rashomon_effect https://en.wikipedia.org/wiki/Ran_(film)
+
+Q: In Hitchcock's 'Rope', why does the camera sometimes move in until an actor's back fills the screen?
+A: To hide a change of film in the camera
+- To conceal which guest is the murderer
+- To let the actors change their costumes
+- To suggest that someone is being watched
+N: The camera held only about ten minutes of film, and Hitchcock shot the story in long, unbroken takes.
+S: https://openjournals.uwaterloo.ca/index.php/kinema/article/download/1207/1504 https://theasc.com/articles/alfred-hitchcock-rope https://en.wikipedia.org/wiki/Rope_(film)
 
 Q: Which composer wrote the 'Goldberg Variations'?
 A: Johann Sebastian Bach
 - Domenico Scarlatti
 - Georg Philipp Telemann
 - Joseph Haydn
-N: Glenn Gould's recordings of 1955 and 1981 made it famous with a modern public. Goldberg was a young harpsichordist.
+N: Goldberg was a young harpsichordist who may have been the first to play it. Glenn Gould recorded it in 1955 and again in 1981.
+S: https://en.wikipedia.org/wiki/Goldberg_Variations https://en.wikipedia.org/wiki/Johann_Gottlieb_Goldberg https://en.wikipedia.org/wiki/Glenn_Gould
+
+Q: What problem do pendentives solve in a building?
+A: Setting a round dome on a square base
+- Bringing daylight into a deep, narrow crypt
+- Carrying a voice to the back of a hall
+- Draining rain from a wide, flat roof
+N: They are curved triangles that fill the corners. Hagia Sophia, completed in 537, was the first great example.
+S: https://en.wikipedia.org/wiki/Pendentive https://en.wikipedia.org/wiki/Hagia_Sophia
+
+Q: Which musician wrote the score for Satyajit Ray's first film, 'Pather Panchali'?
+A: Ravi Shankar
+- Vilayat Khan
+- Ali Akbar Khan
+- Bismillah Khan
+N: Vilayat Khan scored Ray's 'The Music Room' and Ali Akbar Khan his 'Devi'. From 'Teen Kanya' in 1961 Ray composed his own scores.
+S: https://en.wikipedia.org/wiki/Pather_Panchali https://en.wikipedia.org/wiki/Satyajit_Ray https://en.wikipedia.org/wiki/Jalsaghar https://en.wikipedia.org/wiki/Devi_(1960_film) https://satyajitray.org/music-of-satyajit-ray/
+
+Q: Rodin first designed 'The Thinker' as part of which larger work?
+A: The Gates of Hell
+- The Burghers of Calais
+- The Monument to Balzac
+- The Monument to Victor Hugo
+N: The figure sat above the doors, was called 'The Poet' and, according to the Musée Rodin, stood for Dante. 'The Kiss' came from the same work.
+S: https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker https://en.wikipedia.org/wiki/The_Thinker https://en.wikipedia.org/wiki/The_Kiss_(Rodin_sculpture)
+
+Q: Which dynasty built the palaces of the Alhambra in Granada?
+A: The Nasrids
+- The Umayyads
+- The Almohads
+- The Almoravids
+N: They ruled the last Muslim state in Spain, which fell in 1492. Their motto, 'There is no victor but God', is repeated on the walls.
+S: https://en.wikipedia.org/wiki/Alhambra
