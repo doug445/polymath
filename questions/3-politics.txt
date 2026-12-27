@@ -1,0 +1,211 @@
+# category: Politics
+
+Q: How many votes are needed for the UN Security Council to adopt a substantive resolution, if no permanent member vetoes it?
+A: Nine of fifteen
+- Eight of fifteen
+- Ten of fifteen
+- All fifteen
+N: The five permanent members are China, France, Russia, the United Kingdom and the United States. An abstention does not count as a veto.
+
+Q: What did the US Supreme Court establish in Marbury v. Madison in 1803?
+A: Judicial review of laws
+- Incorporation of the Bill of Rights
+- Federal power to charter a bank
+- The right to appointed counsel
+N: The bank was McCulloch v. Maryland, 1819. The right to counsel in state felony trials was Gideon v. Wainwright, 1963.
+
+Q: Which electoral system does Germany use for the Bundestag?
+A: Mixed-member proportional
+- First past the post
+- Single transferable vote
+- Two-round majority
+N: Each voter has two votes, one for a local candidate and one for a party list. Parties normally need 5 percent to enter.
+
+Q: What does Duverger's law predict?
+A: Plurality voting tends towards two parties
+- Democracies do not fight each other
+- Rich countries stay democratic
+- Bureaucracies grow regardless of work
+N: The second is democratic peace theory, and the last is Parkinson's law.
+
+Q: Which article of the North Atlantic Treaty says that an attack on one member is an attack on all?
+A: Article 5
+- Article 2
+- Article 4
+- Article 10
+N: It has been invoked once, after the attacks of 11 September 2001. Article 4 provides for consultations.
+
+Q: Which body elects the president of the European Commission, after a proposal by the European Council?
+A: The European Parliament
+- The Council of the EU
+- The Court of Justice
+- The Committee of the Regions
+N: The Parliament must elect the candidate by a majority of all its members, not only of those present.
+
+Q: Which US constitutional amendment limits a president to being elected twice?
+A: The 22nd
+- The 20th
+- The 25th
+- The 12th
+N: It was ratified in 1951, after Franklin Roosevelt's four wins. The 25th deals with succession and disability.
+
+Q: In the United Kingdom, what is the Salisbury Convention?
+A: The Lords do not block manifesto bills
+- The monarch never enters the Commons
+- The prime minister must sit in the Commons
+- Ministers resign if they mislead Parliament
+N: It dates from 1945, when a Conservative majority in the Lords faced a Labour government.
+
+Q: What does the Overton window describe?
+A: The range of ideas the public will accept
+- The time in which a treaty can be ratified
+- The gap between exit polls and results
+- The first hundred days of a government
+N: It is named after Joseph Overton of the Mackinac Center, a think tank in Michigan.
+
+Q: Which country has direct democracy in which 100,000 signatures can force a vote on amending the constitution?
+A: Switzerland
+- Denmark
+- Austria
+- Iceland
+N: An amendment then needs a double majority, of voters and of cantons.
+
+Q: Who wrote 'The Prince', dedicated to a member of the Medici family?
+A: Niccolò Machiavelli
+- Francesco Guicciardini
+- Baldassare Castiglione
+- Girolamo Savonarola
+N: It was written around 1513 and printed in 1532, after his death. Castiglione wrote 'The Book of the Courtier'.
+
+Q: How many US senators must vote to convict for a president to be removed after impeachment?
+A: Two thirds of those present
+- A simple majority
+- Three fifths of those present
+- Three quarters of all senators
+N: The House impeaches by simple majority. No president has been convicted. Andrew Johnson survived by one vote in 1868.
+
+Q: Which court tries individuals for genocide and war crimes under the Rome Statute?
+A: The International Criminal Court
+- The International Court of Justice
+- The Permanent Court of Arbitration
+- The European Court of Human Rights
+N: The International Court of Justice also sits in The Hague, but it settles disputes between states.
+
+Q: What was the main effect of the UK's Parliament Act of 1911?
+A: It ended the Lords' veto over most bills
+- It gave votes to women over 30
+- It created life peerages
+- It abolished rotten boroughs
+N: It followed the Lords' rejection of the People's Budget of 1909. The Lords can still block a bill to extend a Parliament beyond its term.
+
+Q: What is a constructive vote of no confidence?
+A: Removing a government only by electing a new one
+- A no-confidence vote that dissolves parliament
+- A confidence vote called by the government itself
+- A no-confidence vote against one minister
+N: Germany adopted it in 1949 to avoid the instability of the Weimar years. It brought Helmut Kohl to power in 1982.
+
+Q: Which political thinker argued for the separation of powers in 'The Spirit of the Laws'?
+A: Montesquieu
+- Rousseau
+- Hobbes
+- Bodin
+N: It came out in 1748 and strongly influenced the American framers, Madison above all.
+
+Q: In which country is the Knesset the parliament?
+A: Israel
+- Turkey
+- Lebanon
+- Jordan
+N: It has 120 members in a single chamber, elected from national party lists.
+
+Q: What did the US Voting Rights Act formula struck down in Shelby County v. Holder (2013) determine?
+A: Which places needed federal approval of voting changes
+- How House seats are shared among states
+- Who can use a provisional ballot
+- How much candidates may spend
+N: Section 5 preclearance stayed on the books, but without the formula in Section 4(b) it covers almost no one.
+
+Q: What is the term for a state ruled by religious authorities?
+A: Theocracy
+- Plutocracy
+- Autarky
+- Gerontocracy
+N: Plutocracy is rule by the wealthy, and gerontocracy is rule by the old. Autarky is economic self-sufficiency.
+
+Q: Which treaty created the European Union under that name?
+A: The Maastricht Treaty
+- The Treaty of Rome
+- The Treaty of Lisbon
+- The Treaty of Nice
+N: It was signed in 1992 and took effect in November 1993. The Treaty of Rome had created the European Economic Community in 1957.
+
+Q: Who was the first woman to be elected prime minister of any country?
+A: Sirimavo Bandaranaike
+- Indira Gandhi
+- Golda Meir
+- Margaret Thatcher
+N: She took office in Ceylon, now Sri Lanka, in 1960. Gandhi followed in 1966, Meir in 1969 and Thatcher in 1979.
+
+Q: Under the US Constitution, where must bills for raising revenue begin?
+A: The House of Representatives
+- The Senate
+- The Treasury
+- Either chamber
+N: This is the Origination Clause. The Senate may amend such bills, and it often replaces almost the entire text.
+
+Q: What does a filibuster in the US Senate need to be ended by cloture on ordinary legislation?
+A: Sixty votes
+- Fifty-one votes
+- Sixty-seven votes
+- Fifty-five votes
+N: The threshold was two thirds of those voting until 1975. Nominations have needed only a majority since changes in 2013 and 2017.
+
+Q: Which country's upper house is the Rajya Sabha?
+A: India
+- Nepal
+- Pakistan
+- Bangladesh
+N: State legislatures elect most of its members. The lower house is the Lok Sabha.
+
+Q: Which policy did Willy Brandt pursue towards the Eastern Bloc?
+A: Ostpolitik
+- Realpolitik
+- Glasnost
+- Weltpolitik
+N: He won the Nobel Peace Prize in 1971. Weltpolitik was the foreign policy of Kaiser Wilhelm II.
+
+Q: What was the purpose of the Federalist Papers?
+A: To win ratification of the US Constitution
+- To argue for independence from Britain
+- To oppose the Alien and Sedition Acts
+- To defend the Louisiana Purchase
+N: Hamilton, Madison and Jay wrote the 85 essays under the shared name Publius.
+
+Q: Which country left the Commonwealth in 1961 after criticism of its racial policy, and rejoined in 1994?
+A: South Africa
+- Rhodesia
+- Fiji
+- Pakistan
+N: It left on becoming a republic. Pakistan and Fiji have also been out and back in, but for other reasons.
+
+Q: What is the name for drawing electoral districts to favour one party?
+A: Gerrymandering
+- Logrolling
+- Pork-barrelling
+- Malapportionment
+N: The word joins Elbridge Gerry, governor of Massachusetts, and a salamander-shaped district of 1812. Malapportionment means districts of unequal population.
+
+Q: Which principle of the EU says that decisions should be taken as close to the citizen as possible?
+A: Subsidiarity
+- Proportionality
+- Conditionality
+- Direct effect
+N: The word comes from Catholic social teaching, notably a papal encyclical of 1931.
+
+Q: Which of these offices does France's constitution allow to dissolve the National Assembly?
+A: The president
+- The prime minister
+- The president of the Senate
+- The Constitutional Council
+N: The president cannot do so again within a year of the elections that follow. Emmanuel Macron used the power in June 2024.

@@ -1,0 +1,396 @@
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"net/http/httptest"
+	"net/url"
+	"os"
+	"path/filepath"
+	"strings"
+	"testing"
+	"time"
+
+	"github.com/coder/websocket"
+)
+
+func open(t *testing.T, dir string) *library {
+	t.Helper()
+	packs, memory := "", ""
+	if dir != "" {
+		packs, memory = filepath.Join(dir, "questions"), filepath.Join(dir, "seen.json")
+	}
+	l, err := openLibrary(packs, memory)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return l
+}
+
+func TestBuiltinQuestions(t *testing.T) {
+	l := open(t, "")
+	if len(l.topics) < boardSize {
+		t.Fatalf("only %d categories", len(l.topics))
+	}
+	seen := map[string]bool{}
+	longest, total := 0, 0
+	for _, tp := range l.topics {
+		if len(tp.Qs) < 24 {
+			t.Errorf("%s has only %d questions", tp.Name, len(tp.Qs))
+		}
+		for _, q := range tp.Qs {
+			if seen[q.Text] {
+				t.Errorf("asked twice: %s", q.Text)
+			}
+			seen[q.Text] = true
+			total++
+			if len(q.Options[0]) == max(len(q.Options[0]), len(q.Options[1]), len(q.Options[2]), len(q.Options[3])) {
+				longest++
+			}
+		}
+	}
+	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
+	// "Pick the longest answer" must not be a winning strategy.
+	if longest*100 > total*45 {
+		t.Error("that is too many")
+	}
+}
+
+func TestPackErrors(t *testing.T) {
+	const c = "# category: X\n"
+	if _, qs, err := parsePack(c + "# a remark\nQ: a\nA: b\n- c\n- d\n- e\nN: n\n"); err != nil || len(qs) != 1 {
+		t.Fatal("refused a good pack:", err)
+	}
+	for _, src := range []string{
+		"Q: a\nA: b\n- c\n- d\n- e\nN: n",          // no category
+		c + "Q: a\nA: b\n- c\n- d\nN: n",           // an option short
+		c + "Q: a\nA: b\n- c\n- d\n- B\nN: n",      // the same option twice
+		c + "Q: a\nA: b\n- c\n- d\n- e",            // no note
+		c + "A: b\n- c\n- d\n- e\nN: n",            // no question
+		c + "Q: a\nA: b\n- c\n- d\n- e\n- f\nN: n", // one too many
+		c + "Q: a\nX: b",
+	} {
+		if _, _, err := parsePack(src); err == nil {
+			t.Errorf("accepted %q", src)
+		}
+	}
+}
+
+func TestOwnPacks(t *testing.T) {
+	dir := t.TempDir()
+	l := open(t, dir)
+	before := len(l.topics)
+	q := func(s string) question { return question{Text: s, Options: [4]string{"a", "b", "c", "d"}, Note: "n"} }
+	if _, n, err := l.add("Roman Law / II", []question{q("one"), q("two"), q("ONE")}); err != nil || n != 2 {
+		t.Fatalf("added %d, %v", n, err)
+	}
+	if _, n, err := l.add("history", []question{q("three")}); err != nil || n != 1 {
+		t.Fatalf("widened by %d, %v", n, err)
+	}
+	if err := os.WriteFile(filepath.Join(dir, "questions", "broken.txt"), []byte("nonsense"), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	l = open(t, dir) // after a restart
+	if len(l.topics) != before+1 {
+		t.Fatalf("%d categories, want %d", len(l.topics), before+1)
+	}
+	if _, tp := l.find("roman law / ii"); tp == nil || len(tp.Qs) != 2 || tp.Qs[0] != q("one") {
+		t.Fatal("the new category did not survive")
+	}
+	if _, tp := l.find("History"); len(tp.Qs) != 31 {
+		t.Fatalf("History has %d questions", len(tp.Qs))
+	}
+}
+
+func TestNoRepeats(t *testing.T) {
+	dir := t.TempDir()
+	got := map[string]bool{}
+	n := len(open(t, "").topics[0].Qs)
+	for i := range n {
+		q := open(t, dir).draw(0) // reopened each time: the memory is on disk
+		if got[q.Text] {
+			t.Fatalf("repeat after %d of %d", i, n)
+		}
+		got[q.Text] = true
+	}
+	open(t, dir).draw(0) // used up: starts over instead of failing
+}
+
+// seated returns a game with two players; states[i] is what seat i last saw.
+func seated(t *testing.T) (*game, [2]*player, *[2]view) {
+	t.Helper()
+	g := newGame(open(t, ""), loadRecords(""))
+	var states [2]view
+	var ps [2]*player
+	for i := range ps {
+		_, ps[i] = g.join(i == 0, []string{"h", "g"}[i], []string{"Ann", "Bob"}[i], func(m any) { states[i] = m.(view) }, func() {})
+	}
+	return g, ps, &states
+}
+
+func TestFullGame(t *testing.T) {
+	g, ps, states := seated(t)
+	do := func(seat int, a action) { g.act(seat, ps[seat], a) }
+	do(1, action{T: "start"})
+	if g.phase != phaseLobby {
+		t.Fatal("the guest started the game")
+	}
+	do(0, action{T: "config", Rounds: 8, Secs: 20})
+	do(0, action{T: "start"})
+	for r := 1; r <= 8; r++ {
+		if g.phase != phasePick || g.round != r {
+			t.Fatalf("round %d: phase %s, round %d", r, g.phase, g.round)
+		}
+		do(1-g.picker, action{T: "pick", Cat: r - 1})
+		if g.phase != phasePick {
+			t.Fatal("picked out of turn")
+		}
+		if r > 1 {
+			do(g.picker, action{T: "pick", Cat: 0})
+			if g.phase != phasePick {
+				t.Fatal("picked a used-up category")
+			}
+		}
+		picker := g.picker
+		do(picker, action{T: "pick", Cat: r - 1})
+		for i := range states {
+			if b, _ := json.Marshal(states[i]); states[i].Question.Correct != -1 || strings.Contains(string(b), g.q.Note) {
+				t.Fatal("the answer leaked before the reveal")
+			}
+		}
+		right := g.correct()
+		do(0, action{T: "answer", Choice: right, Round: r - 1})
+		if ps[0].choice != -1 {
+			t.Fatal("accepted an answer meant for another round")
+		}
+		before := ps[0].score
+		do(0, action{T: "answer", Choice: right, Round: r})
+		do(0, action{T: "answer", Choice: (right + 1) % 4, Round: r})
+		if states[1].Players[0].Choice != -1 || !states[1].Players[0].Locked {
+			t.Fatal("the opponent should see only that the answer is locked in")
+		}
+		do(1, action{T: "answer", Choice: (right + 1) % 4, Round: r})
+		want := basePoints + speedPoints - 1 // answered within milliseconds
+		if picker == 0 {
+			want += pickPoints
+		}
+		if r == 8 {
+			want += pieBonus
+		}
+		if got := ps[0].score - before; got < want || got > want+1 {
+			t.Fatalf("round %d scored %d, want about %d", r, got, want)
+		}
+		if states[0].Question.Correct != right || states[0].Question.Note == "" {
+			t.Fatal("the reveal does not show the answer")
+		}
+		do(0, action{T: "next", Round: r})
+		do(1, action{T: "next", Round: r})
+	}
+	if g.phase != phaseOver {
+		t.Fatalf("phase %s after the last round", g.phase)
+	}
+	a, b := states[0].Players[0], states[0].Players[1]
+	if a.Record.Wins != 1 || a.Record.Losses != 0 || a.Record.Best != a.Score || b.Record.Losses != 1 || b.Score != 0 {
+		t.Fatalf("records: %+v, %+v", a.Record, b.Record)
+	}
+	if a.Record.Cats["Politics"] != (tally{1, 1}) || b.Record.Cats["Politics"] != (tally{1, 0}) {
+		t.Fatal("categories were not recorded")
+	}
+	do(0, action{T: "rematch"})
+	do(1, action{T: "rematch"})
+	if g.phase != phasePick || ps[0].score != 0 || states[0].Players[0].Record.Wins != 1 {
+		t.Fatal("the rematch did not start clean")
+	}
+}
+
+func TestBoardAndWriting(t *testing.T) {
+	g, ps, states := seated(t)
+	last := func() view { g.mu.Lock(); defer g.mu.Unlock(); return states[0] }
+	release := make(chan struct{})
+	var asked order
+	g.write = func(o order) (string, []question, error) {
+		asked = o
+		<-release
+		var qs []question
+		for _, s := range []string{"x", "y", "z"} {
+			qs = append(qs, question{s, [4]string{"1", "2", "3", "4"}, "n"})
+		}
+		return "Jazz", qs, nil
+	}
+	g.act(1, ps[1], action{T: "write", Topic: "jazz", Count: 20})
+	if g.writing {
+		t.Fatal("the guest spent the host's account")
+	}
+	g.act(0, ps[0], action{T: "write", Topic: " jazz ", Count: 20})
+	if !last().Writing || states[1].News != "" || states[1].Library != nil {
+		t.Fatal("only the host should see the work on the library")
+	}
+	g.act(0, ps[0], action{T: "board", Cat: 7})
+	g.act(0, ps[0], action{T: "start"})
+	if g.phase != phaseLobby {
+		t.Fatal("started with seven categories")
+	}
+	close(release)
+	for i := 0; last().Writing; i++ {
+		if i > 100 {
+			t.Fatal("the writing never ended")
+		}
+		time.Sleep(5 * time.Millisecond)
+	}
+	if v := last(); v.NewsBad || len(v.Library) != 9 || v.Library[8] != (topicView{"Jazz", 3, -1}) || asked.Topic != "jazz" || asked.Category != "" {
+		t.Fatalf("library %+v, news %q, order %+v", v.Library, v.News, asked)
+	}
+	g.act(0, ps[0], action{T: "board", Cat: 8})
+	g.act(0, ps[0], action{T: "start"})
+	if g.phase != phasePick || states[1].Categories[7] != "Jazz" {
+		t.Fatalf("phase %s with %v", g.phase, states[1].Categories)
+	}
+}
+
+func TestTip(t *testing.T) {
+	g, ps, states := seated(t)
+	g.act(0, ps[0], action{T: "start"})
+	g.act(g.picker, ps[g.picker], action{T: "pick", Cat: 2})
+	g.act(0, ps[0], action{T: "tip", Round: 1})
+	g.act(0, ps[0], action{T: "tip", Round: 1})
+	tip := states[0].Players[0].Tip
+	if len(tip) != 2 || tip[0] == tip[1] || tip[0] == g.correct() || tip[1] == g.correct() {
+		t.Fatalf("tip %v with the answer at %d", tip, g.correct())
+	}
+	if ps[0].score != -tipCost || ps[0].tips != 1 {
+		t.Fatalf("score %d after %d tips", ps[0].score, ps[0].tips)
+	}
+	if states[1].Players[0].Tip != nil {
+		t.Fatal("the opponent can see the tip")
+	}
+	g.act(0, ps[0], action{T: "answer", Choice: tip[0], Round: 1})
+	if ps[0].choice != -1 {
+		t.Fatal("accepted an answer that the tip had ruled out")
+	}
+	g.act(0, ps[0], action{T: "answer", Choice: g.correct(), Round: 1})
+	g.act(0, ps[0], action{T: "tip", Round: 1})
+	if ps[0].tips != 1 {
+		t.Fatal("sold a tip after the answer")
+	}
+}
+
+func TestClockAndDisconnect(t *testing.T) {
+	g, ps, _ := seated(t)
+	phase := func() string { g.mu.Lock(); defer g.mu.Unlock(); return g.phase }
+	g.pickTime = 30 * time.Millisecond
+	g.act(0, ps[0], action{T: "start"})
+	time.Sleep(120 * time.Millisecond)
+	if phase() != phaseQuestion {
+		t.Fatal("an idle picker should get a random category")
+	}
+	g.leave(1, ps[1])
+	g.act(0, ps[0], action{T: "answer", Choice: 0, Round: 1})
+	g.mu.Lock()
+	g.timeout()
+	g.mu.Unlock()
+	if phase() != phaseReveal || ps[1].marks[0] != -1 {
+		t.Fatal("no answer should count as a miss")
+	}
+	g.revealTime = 20 * time.Millisecond
+	time.Sleep(80 * time.Millisecond)
+	if phase() != phaseReveal {
+		t.Fatal("the game went on without the guest")
+	}
+	_, p := g.join(false, "g", "Bob", func(any) {}, func() {})
+	if len(p.marks) != 1 {
+		t.Fatal("the guest lost their game by reconnecting")
+	}
+	g.leave(1, ps[1]) // the old connection ends late
+	time.Sleep(80 * time.Millisecond)
+	if phase() == phaseReveal {
+		t.Fatal("the game did not resume")
+	}
+}
+
+func TestRecordsPersist(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "records.json")
+	r := loadRecords(path)
+	r.of("Will").Wins = 3
+	if err := r.save(); err != nil {
+		t.Fatal(err)
+	}
+	if loadRecords(path).of("will").Wins != 3 {
+		t.Fatal("the record was lost")
+	}
+}
+
+func TestSocket(t *testing.T) {
+	tb := newTable(open(t, ""), loadRecords(""))
+	srv := httptest.NewServer(tb.handler())
+	defer srv.Close()
+	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+	defer cancel()
+	dial := func(code, host, id, name string) (*websocket.Conn, error) {
+		q := url.Values{"code": {code}, "host": {host}, "id": {id}, "name": {name}}
+		c, _, err := websocket.Dial(ctx, srv.URL+"/ws?"+q.Encode(), nil)
+		return c, err
+	}
+	if _, err := dial("nope", "", "x", "x"); err == nil {
+		t.Fatal("accepted a wrong code")
+	}
+	if _, err := dial(tb.code, "nope", "x", "x"); err == nil {
+		t.Fatal("accepted a wrong host key")
+	}
+	h, err := dial(tb.code, tb.hostKey, "h", "Same")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer h.CloseNow()
+	gst, err := dial(tb.code, "", "g", "same")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer gst.CloseNow()
+	_, b, err := gst.Read(ctx)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var v view
+	if json.Unmarshal(b, &v) != nil || v.You != 1 || v.Invite != "" || v.Players[1].Name != "same 2" {
+		t.Fatalf("the guest saw %s", b)
+	}
+	third, err := dial(tb.code, "", "other", "Eve")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, _, err = third.Read(ctx); websocket.CloseStatus(err) != 4002 {
+		t.Fatalf("a third player got %v", err)
+	}
+}
+
+func TestIdleConnectionStaysUp(t *testing.T) {
+	tb := newTable(open(t, ""), loadRecords(""))
+	tb.pingEvery = 100 * time.Millisecond
+	srv := httptest.NewServer(tb.handler())
+	defer srv.Close()
+	c, _, err := websocket.Dial(context.Background(), srv.URL+"/ws?id=g&code="+tb.code, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.CloseNow()
+	ctx, cancel := context.WithTimeout(context.Background(), time.Second)
+	defer cancel()
+	if _, _, err := c.Read(ctx); err != nil {
+		t.Fatal(err)
+	}
+	// Nothing more is due, so this read should last until our own time limit.
+	if _, _, err := c.Read(ctx); ctx.Err() == nil {
+		t.Fatal("the server dropped a quiet connection:", err)
+	}
+}
+
+func TestCheckInvite(t *testing.T) {
+	if _, err := checkInvite(" https://a-b.trycloudflare.com/?code=ABC \n"); err != nil {
+		t.Error(err)
+	}
+	for _, s := range []string{"", "hello", "javascript:alert(1)//?code=1", "https://x.com/", "file:///etc/passwd?code=1"} {
+		if _, err := checkInvite(s); err == nil {
+			t.Errorf("accepted %q", s)
+		}
+	}
+}

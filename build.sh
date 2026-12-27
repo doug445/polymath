@@ -1,0 +1,31 @@
+#!/bin/sh
+# Builds every download into dist/. Needs Go 1.27 or newer.
+# Usage: ./build.sh [version]
+set -eu
+cd "$(dirname "$0")"
+v=${1:-$(git describe --tags --always --dirty 2>/dev/null || echo dev)}
+rm -rf dist
+mkdir dist
+build() { # os arch file
+	CGO_ENABLED=0 GOOS=$1 GOARCH=$2 go build -trimpath -ldflags "-s -w -X main.version=$v" -o "dist/$3" .
+}
+build windows amd64 polymath-windows.exe & a=$!
+build linux amd64 polymath-linux-x64 & b=$!
+build linux arm64 polymath-linux-arm64 & c=$!
+wait $a
+wait $b
+wait $c
+
+# The licenses of everything linked into the programs.
+go list -deps -f '{{with .Module}}{{if not .Main}}{{.Path}} {{.Version}} {{.Dir}}{{end}}{{end}}' . | sort -u |
+	while read -r path version dir; do
+		printf '==== %s %s ====\n\n' "$path" "$version"
+		found=
+		for f in "$dir"/LICENSE* "$dir"/LICENCE* "$dir"/COPYING*; do
+			[ -f "$f" ] && cat "$f" && found=1
+		done
+		[ "$found" ] || { echo "no license file for $path" >&2; exit 1; }
+		echo
+	done >dist/THIRD-PARTY-LICENSES.txt
+(cd dist && sha256sum -- * >SHA256SUMS)
+ls -l dist

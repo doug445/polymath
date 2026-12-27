@@ -1,0 +1,211 @@
+# category: Science
+
+Q: Which particle's discovery at CERN was announced on 4 July 2012?
+A: The Higgs boson
+- The top quark
+- The W boson
+- The tau neutrino
+N: The W boson was also found at CERN, in 1983. The top quark and the tau neutrino were found at Fermilab.
+
+Q: What sets the Chandrasekhar limit, about 1.4 solar masses?
+A: The greatest mass of a stable white dwarf
+- The least mass for hydrogen fusion
+- The greatest mass of a neutron star
+- The least mass of a black hole
+N: Above it, electron degeneracy pressure can no longer hold the star up. For neutron stars, the similar bound is the Tolman–Oppenheimer–Volkoff limit.
+
+Q: Which organelle has its own circular DNA and is thought to descend from a free-living bacterium?
+A: The mitochondrion
+- The ribosome
+- The Golgi apparatus
+- The lysosome
+N: Lynn Margulis championed this endosymbiotic theory in 1967. Chloroplasts have the same kind of origin.
+
+Q: What does the Michaelis constant of a simple enzyme equal?
+A: The substrate concentration at half the maximum rate
+- The maximum rate per enzyme molecule
+- The enzyme concentration at equilibrium
+- The temperature of greatest activity
+N: The maximum rate per enzyme molecule is a separate number, called the turnover number or k-cat.
+
+Q: Which element has the highest melting point of all metals?
+A: Tungsten
+- Osmium
+- Rhenium
+- Tantalum
+N: It melts at about 3,420 °C. Its symbol W comes from wolfram.
+
+Q: Noether's theorem ties each continuous symmetry of a physical system to what?
+A: A conserved quantity
+- A fundamental force
+- An increase in entropy
+- A quantum number of spin
+N: Symmetry in time gives conservation of energy, and symmetry in space gives conservation of momentum. Emmy Noether proved it in 1915.
+
+Q: In which layer of the atmosphere is most of Earth's ozone found?
+A: The stratosphere
+- The troposphere
+- The mesosphere
+- The thermosphere
+N: About 90 percent is there. By absorbing ultraviolet light, it makes the stratosphere warmer with height.
+
+Q: What did the Michelson–Morley experiment of 1887 fail to detect?
+A: Earth's motion through the ether
+- The mass of the electron
+- Gravitational waves
+- The bending of starlight by the Sun
+N: It is often called the most famous null result in physics. Special relativity later made the ether unnecessary.
+
+Q: Which of these numbers was proved transcendental first?
+A: e
+- π
+- The square root of 2
+- The golden ratio
+N: Hermite proved it for e in 1873 and Lindemann for π in 1882. The other two are algebraic, so they are not transcendental at all.
+
+Q: What kind of bond joins the two strands of a DNA double helix?
+A: Hydrogen bonds
+- Phosphodiester bonds
+- Disulfide bonds
+- Peptide bonds
+N: Phosphodiester bonds run along each strand, which is why the strands can separate without breaking.
+
+Q: Which moon of Saturn has lakes of liquid methane and ethane?
+A: Titan
+- Enceladus
+- Rhea
+- Iapetus
+N: The Huygens probe landed there in 2005. Enceladus is known for its plumes of water.
+
+Q: The K–Pg boundary, which marks the end of the non-avian dinosaurs, is rich in which element?
+A: Iridium
+- Uranium
+- Platinum
+- Beryllium
+N: Iridium is rare in Earth's crust but common in asteroids. The crater was later identified at Chicxulub in Mexico.
+
+Q: What is the function of telomerase?
+A: Extending the ends of chromosomes
+- Unwinding the double helix
+- Joining fragments of the lagging strand
+- Copying RNA from a DNA template
+N: The others are the work of helicase, ligase and RNA polymerase. Telomerase is active in most cancers.
+
+Q: In the ABO system, which blood type has neither A nor B antigens on its red cells?
+A: O
+- AB
+- A
+- B
+N: O negative cells can therefore be given to almost anyone. For plasma it is the other way round: AB is the universal donor.
+
+Q: Gödel's first incompleteness theorem applies to consistent formal systems that can do what?
+A: Express basic arithmetic
+- Prove their own consistency
+- Decide every statement
+- Describe plane geometry
+N: Such a system always contains true statements that it cannot prove. Tarski showed that elementary geometry, by contrast, is complete and decidable.
+
+Q: Which scientist worked out the relation between a Cepheid star's period and its brightness?
+A: Henrietta Swan Leavitt
+- Annie Jump Cannon
+- Cecilia Payne-Gaposchkin
+- Edwin Hubble
+N: Hubble used her relation to show that Andromeda lies far outside the Milky Way.
+
+Q: What is the main source of Earth's magnetic field?
+A: Moving liquid iron in the outer core
+- Permanent magnetism of the solid inner core
+- Magnetized rock in the crust
+- Electric currents in the ionosphere
+N: The inner core is far too hot to be a permanent magnet, because iron loses its magnetism above about 770 °C.
+
+Q: Which gas makes up most of the atmosphere of Mars?
+A: Carbon dioxide
+- Nitrogen
+- Argon
+- Methane
+N: It is about 95 percent carbon dioxide, like Venus. But the pressure on Mars is under 1 percent of Earth's.
+
+Q: A reaction that absorbs heat can still be spontaneous if what is true?
+A: Entropy rises enough
+- A catalyst is present
+- The activation energy is zero
+- The pressure stays constant
+N: Spontaneity depends on Gibbs energy, ΔG = ΔH − TΔS. A catalyst changes only the speed.
+
+Q: Which vitamin's deficiency causes scurvy?
+A: Vitamin C
+- Vitamin D
+- Vitamin B1
+- Vitamin K
+N: It is needed to make stable collagen. Lack of B1 causes beriberi, and lack of D causes rickets.
+
+Q: What do we call a problem whose proposed solutions can be checked in polynomial time?
+A: A problem in NP
+- An undecidable problem
+- A problem outside P
+- An exponential problem
+N: Every problem in P is also in NP. Whether the two classes are equal is a Millennium Prize problem worth a million dollars.
+
+Q: Which of these animals is most closely related to whales?
+A: The hippopotamus
+- The manatee
+- The sea lion
+- The elephant
+N: Whales lie within the even-toed ungulates. Manatees are closer to elephants, and sea lions are carnivorans.
+
+Q: Besides position and momentum, which pair of quantities is linked by an uncertainty relation?
+A: Energy and time
+- Charge and mass
+- Temperature and pressure
+- Speed and charge
+N: The energy–time relation is why short-lived particles have a blurred mass.
+
+Q: Which is the most abundant element in Earth's crust by mass?
+A: Oxygen
+- Silicon
+- Aluminium
+- Iron
+N: Oxygen is about 46 percent, bound up in silicates and oxides. For the planet as a whole, iron comes first.
+
+Q: The half-life of carbon-14 is closest to which of these?
+A: 5,700 years
+- 570 years
+- 57,000 years
+- 570,000 years
+N: That makes the method useful back to about 50,000 years. Dinosaur bones are far too old for it.
+
+Q: What was the first antibiotic to be effective against tuberculosis, isolated in 1943?
+A: Streptomycin
+- Penicillin
+- Tetracycline
+- Vancomycin
+N: Albert Schatz isolated it in Selman Waksman's laboratory. Only Waksman received the Nobel Prize, which remains a sore point.
+
+Q: Which quantity does the area under a velocity–time graph represent?
+A: Displacement
+- Acceleration
+- Momentum
+- Power
+N: Acceleration is the slope of the same graph.
+
+Q: Which planet rotates on its axis in the opposite direction to most others and has a day longer than its year?
+A: Venus
+- Mercury
+- Uranus
+- Neptune
+N: Venus turns once in about 243 Earth days and orbits the Sun in about 225.
+
+Q: Prions, which cause Creutzfeldt–Jakob disease, are made of what?
+A: Misfolded protein
+- Single-stranded RNA
+- Double-stranded DNA
+- Modified lipid
+N: They spread by making normal copies of the protein misfold. Stanley Prusiner won the 1997 Nobel Prize for the idea.
+
+Q: Which mathematician proved Fermat's Last Theorem in the 1990s?
+A: Andrew Wiles
+- Grigori Perelman
+- Terence Tao
+- Gerd Faltings
+N: Perelman proved the Poincaré conjecture. Wiles repaired a gap in his first proof with the help of Richard Taylor.

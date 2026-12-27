@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polymath</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="start">
+<main class="card">
+  <img src="icon.svg" alt="" width="72" height="72">
+  <h1>Polymath</h1>
+  <p class="muted">Hard trivia for two. One of you hosts, the other joins with a link.</p>
+  <label for="name">Your name</label>
+  <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
+  <button id="host" class="primary">Host a game</button>
+  <div class="or"><span>or</span></div>
+  <form id="join">
+    <label for="link">Invite link from the host</label>
+    <input id="link" autocomplete="off" spellcheck="false" placeholder="https://….trycloudflare.com/?code=…">
+    <button>Join the game</button>
+  </form>
+  <p id="error" class="error" role="alert"></p>
+</main>
+<script src="start.js"></script>
+</body>
+</html>

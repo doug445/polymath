@@ -1,0 +1,211 @@
+# category: Ideas
+
+Q: In Plato's allegory of the cave, what do the prisoners take for reality?
+A: Shadows on a wall
+- Reflections in water
+- Voices from above
+- Dreams they share
+N: The allegory is in Book VII of the 'Republic'. The freed prisoner's climb to the sunlight stands for education.
+
+Q: Which philosopher said he had been woken from his 'dogmatic slumber' by David Hume?
+A: Immanuel Kant
+- Baruch Spinoza
+- G. W. F. Hegel
+- Gottfried Leibniz
+N: Hume's doubts about causation led Kant to write the 'Critique of Pure Reason'.
+
+Q: What is the 'veil of ignorance' in the work of John Rawls?
+A: Choosing principles without knowing your own place in society
+- The public's lack of knowledge about government
+- The limits of what science can explain
+- A ruler's duty to hide unpleasant facts
+N: It is in 'A Theory of Justice' (1971). Rawls argued that people in that position would protect the worst off.
+
+Q: Which economist described the market as led by an 'invisible hand'?
+A: Adam Smith
+- David Ricardo
+- John Stuart Mill
+- Thomas Malthus
+N: The phrase appears just once in 'The Wealth of Nations' and once in 'The Theory of Moral Sentiments'.
+
+Q: What does comparative advantage, as set out by Ricardo, show?
+A: Trade can pay even if one country is better at everything
+- Trade pays only if each country is best at something
+- Large countries gain more from trade than small ones
+- Exports are worth more to a country than imports
+N: What counts is the relative cost of production. His example was English cloth and Portuguese wine.
+
+Q: Which fallacy assumes the very thing it sets out to prove?
+A: Begging the question
+- Ad hominem
+- The straw man
+- The false dilemma
+N: Its Latin name is petitio principii. In everyday speech, the phrase is now often used to mean 'raises the question'.
+
+Q: Who wrote that life in the state of nature is 'solitary, poor, nasty, brutish, and short'?
+A: Thomas Hobbes
+- John Locke
+- Edmund Burke
+- Jean-Jacques Rousseau
+N: It is in 'Leviathan' (1651), written during the upheaval of the English Civil War. Rousseau took nearly the opposite view.
+
+Q: In the prisoner's dilemma, what is the only Nash equilibrium of a single round?
+A: Both players defect
+- Both players cooperate
+- One defects and one cooperates
+- Each chooses at random
+N: Both would do better by cooperating, and that is the dilemma. Cooperation can arise when the game is repeated.
+
+Q: What did Karl Popper consider the mark of a scientific theory?
+A: It can be proved false
+- It can be verified by experience
+- It is the simplest explanation
+- It is accepted by experts
+N: Verification was the test of the logical positivists. The importance of the community's consensus is closer to Thomas Kuhn.
+
+Q: Which school of philosophy did Zeno of Citium found in Athens?
+A: Stoicism
+- Epicureanism
+- Cynicism
+- Scepticism
+N: It was named after a painted porch, the Stoa Poikile. The Zeno of the paradoxes was a different man, from Elea.
+
+Q: What does Occam's razor recommend?
+A: Not assuming more than is needed
+- Rejecting claims that cannot be tested
+- Trusting the oldest source
+- Dividing problems into small parts
+N: It is named after William of Ockham, a 14th-century Franciscan friar. The last option is one of Descartes' rules.
+
+Q: Which two mathematicians independently developed calculus in the 17th century?
+A: Newton and Leibniz
+- Pascal and Fermat
+- Euler and Bernoulli
+- Descartes and Huygens
+N: The quarrel over priority was bitter. We mostly use Leibniz's notation today.
+
+Q: What did Jeremy Bentham's Panopticon allow?
+A: One guard to watch every prisoner unseen
+- Prisoners to earn their early release
+- The public to visit prisons freely
+- Judges to observe trials from a distance
+N: Michel Foucault made it a symbol of modern discipline. Bentham's own preserved body is on display at University College London.
+
+Q: Which psychologist ran the obedience experiments in which people believed they were giving electric shocks?
+A: Stanley Milgram
+- Philip Zimbardo
+- Solomon Asch
+- B. F. Skinner
+N: In the best-known version, about 65 percent went all the way to the top of the scale. Asch studied conformity.
+
+Q: In Buddhism, what is the cause of suffering according to the Second Noble Truth?
+A: Craving
+- Ignorance of scripture
+- Injustice
+- The body
+N: The third truth is that suffering can end, and the fourth sets out the Eightfold Path.
+
+Q: Which economist urged governments to spend during slumps, in a book of 1936?
+A: John Maynard Keynes
+- Friedrich Hayek
+- Milton Friedman
+- Irving Fisher
+N: The book is 'The General Theory of Employment, Interest and Money'. Hayek was his great rival.
+
+Q: What is a categorical imperative, for Kant?
+A: A command that holds whatever your aims are
+- A rule that produces the most happiness
+- A law passed by a legitimate state
+- A duty owed only to one's family
+N: One version says to act only on principles that you could will to be universal laws.
+
+Q: The probability that at least two of 23 people share a birthday is closest to which figure?
+A: 50 percent
+- 6 percent
+- 23 percent
+- 90 percent
+N: There are 253 pairs to consider, which is why it is higher than most people expect. With 41 people, it passes 90 percent.
+
+Q: Which 20th-century thinker wrote of 'the banality of evil' after watching a trial in Jerusalem?
+A: Hannah Arendt
+- Simone Weil
+- Theodor Adorno
+- Elie Wiesel
+N: She covered the trial of Adolf Eichmann for 'The New Yorker' in 1961.
+
+Q: What does Bayes' theorem tell you how to do?
+A: Update a probability in light of evidence
+- Find the average of many trials
+- Prove that two events are unrelated
+- Estimate the size of a population
+N: It was published in 1763, two years after the death of Thomas Bayes, a Presbyterian minister.
+
+Q: Which philosopher's book proclaims 'God is dead' in the mouth of a madman?
+A: Friedrich Nietzsche
+- Arthur Schopenhauer
+- Ludwig Feuerbach
+- Søren Kierkegaard
+N: The passage is in 'The Gay Science' (1882). It is as much a warning about the loss of shared values as a celebration.
+
+Q: What is a 'moral hazard' in economics?
+A: Taking more risk because someone else bears the cost
+- Selling goods that are harmful to buyers
+- Making a profit from inside information
+- Only the riskiest people buying insurance
+N: The last option is adverse selection. Both follow from one side knowing more than the other.
+
+Q: Which paradox asks when a heap of sand stops being a heap as grains are removed?
+A: The sorites paradox
+- The liar paradox
+- The ship of Theseus
+- Buridan's ass
+N: The name comes from the Greek word for heap. The puzzle is about vague words, such as 'bald' or 'tall'.
+
+Q: Which term did Thomas Kuhn make famous for a change in the basic framework of a science?
+A: Paradigm shift
+- Creative destruction
+- Cognitive dissonance
+- Cultural hegemony
+N: The others belong to Joseph Schumpeter, Leon Festinger and Antonio Gramsci, in that order.
+
+Q: Which Enlightenment writer edited the 'Encyclopédie' with d'Alembert?
+A: Denis Diderot
+- Voltaire
+- The Baron d'Holbach
+- The Marquis de Condorcet
+N: It first appeared between 1751 and 1772. Voltaire, Rousseau and d'Holbach all contributed articles.
+
+Q: What does Cantor's diagonal argument show?
+A: There are more real numbers than whole numbers
+- There are more fractions than whole numbers
+- There are infinitely many primes
+- There is no largest whole number
+N: Fractions can be matched one to one with the whole numbers, so those two infinities are the same size.
+
+Q: Which ancient philosopher taught Alexander the Great?
+A: Aristotle
+- Plato
+- Socrates
+- Diogenes
+N: Aristotle had studied under Plato, who had studied under Socrates. Alexander was 13 when the lessons began.
+
+Q: Which ethical theory judges an act by its consequences for overall wellbeing?
+A: Utilitarianism
+- Deontology
+- Virtue ethics
+- Contractualism
+N: Bentham and Mill are its classic defenders. Deontology judges acts by duties and rules.
+
+Q: What did Alan Turing prove about the halting problem in 1936?
+A: No program can solve it for every case
+- It can be solved only by a quantum computer
+- It can be solved, but very slowly
+- It is equivalent to factoring large numbers
+N: No general method can tell whether an arbitrary program will finish. Alonzo Church reached a related result in the same year.
+
+Q: Which Chinese text, credited to Laozi, is the foundation of Taoism?
+A: The Tao Te Ching
+- The Analects
+- The Art of War
+- The I Ching
+N: The Analects record the sayings of Confucius. Historians doubt that Laozi was a single person.

@@ -1,0 +1,47 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go vet ./...
+      - run: go test ./...
+      - name: The Windows program opens its window and quits with it
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:CGO_ENABLED = 0
+          go build -o polymath.exe .
+          if ($LASTEXITCODE) { exit 1 }
+          $p = Start-Process .\polymath.exe -PassThru -RedirectStandardOutput out.txt -RedirectStandardError err.txt
+          $edge = $null
+          foreach ($i in 1..60) {
+            Start-Sleep -Milliseconds 500
+            $edge = Get-CimInstance Win32_Process -Filter "Name='msedge.exe'" |
+              Where-Object { $_.CommandLine -match '--app=http://127\.0\.0\.1' -and $_.CommandLine -notmatch '--type=' }
+            if ($edge) { break }
+          }
+          Get-Content out.txt, err.txt
+          if (-not $edge) { throw 'no Edge window' }
+          $url = (Select-String -Path out.txt -Pattern 'Your window: (\S+)').Matches[0].Groups[1].Value
+          $page = Invoke-WebRequest ($url -replace '#.*') -UseBasicParsing
+          if ($page.Content -notmatch 'Host a game') { throw 'the start screen is missing' }
+          Start-Sleep -Seconds 11
+          if ($p.HasExited) { throw 'quit while its window was still open' }
+          $edge | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
+          if (-not $p.WaitForExit(10000)) { throw 'still running after its window closed' }
+          'Window opened, page served, quit with the window.'

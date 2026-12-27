@@ -1,0 +1,141 @@
+package main
+
+import (
+	"context"
+	"crypto/rand"
+	"crypto/subtle"
+	"embed"
+	"encoding/json"
+	"io/fs"
+	"net/http"
+	"time"
+
+	"github.com/coder/websocket"
+	"github.com/coder/websocket/wsjson"
+)
+
+//go:embed web
+var webFS embed.FS
+
+// table is one hosted game plus the two secrets that guard it. The code is in
+// the invite; the host key never leaves the host's computer.
+type table struct {
+	game    *game
+	code    string
+	hostKey string
+
+	// pingEvery is how often a connection is checked, and how long it has to answer.
+	pingEvery time.Duration
+}
+
+func newTable(l *library, r *records) *table {
+	return &table{game: newGame(l, r), code: rand.Text()[:12], hostKey: rand.Text(), pingEvery: 8 * time.Second}
+}
+
+func same(a, b string) bool { return subtle.ConstantTimeCompare([]byte(a), []byte(b)) == 1 }
+
+func secure(h http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Security-Policy", "default-src 'self'; frame-ancestors 'none'; base-uri 'none'")
+		w.Header().Set("Referrer-Policy", "no-referrer")
+		w.Header().Set("X-Content-Type-Options", "nosniff")
+		w.Header().Set("Cache-Control", "no-cache")
+		h.ServeHTTP(w, r)
+	})
+}
+
+func staticFiles() http.Handler {
+	sub, err := fs.Sub(webFS, "web")
+	if err != nil {
+		panic(err)
+	}
+	return http.FileServerFS(sub)
+}
+
+// handler is everything the internet can reach: the game page and its socket.
+func (t *table) handler() http.Handler {
+	mux := http.NewServeMux()
+	mux.Handle("GET /", staticFiles())
+	mux.HandleFunc("GET /ws", t.socket)
+	return secure(mux)
+}
+
+func (t *table) socket(w http.ResponseWriter, r *http.Request) {
+	q := r.URL.Query()
+	if !same(q.Get("code"), t.code) {
+		http.Error(w, "wrong code", http.StatusForbidden)
+		return
+	}
+	host := q.Get("host") != ""
+	if host && !same(q.Get("host"), t.hostKey) {
+		http.Error(w, "wrong host key", http.StatusForbidden)
+		return
+	}
+	// Accept also refuses pages from other origins.
+	c, err := websocket.Accept(w, r, nil)
+	if err != nil {
+		return
+	}
+	defer c.CloseNow()
+	c.SetReadLimit(1024)
+	ctx, cancel := context.WithCancel(context.Background())
+	defer cancel()
+
+	// The game calls send while holding its lock, so it must never block. A
+	// client too slow to drain 32 messages is dropped, and reconnects.
+	out := make(chan any, 32)
+	send := func(m any) {
+		select {
+		case out <- m:
+		default:
+			cancel()
+		}
+	}
+	kick := func() {
+		go func() {
+			_ = c.Close(4001, "opened in another window")
+			cancel()
+		}()
+	}
+	seat, p := t.game.join(host, q.Get("id"), q.Get("name"), send, kick)
+	if seat < 0 {
+		_ = c.Close(4002, "table is full")
+		return
+	}
+	defer t.game.leave(seat, p)
+
+	go func() {
+		defer cancel()
+		ping := time.NewTicker(t.pingEvery)
+		defer ping.Stop()
+		for {
+			var step func(context.Context) error
+			select {
+			case <-ctx.Done():
+				return
+			case m := <-out:
+				step = func(ctx context.Context) error { return wsjson.Write(ctx, c, m) }
+			case <-ping.C:
+				step = c.Ping
+			}
+			// The time limit is for the step alone, not for the wait before it.
+			sctx, done := context.WithTimeout(ctx, t.pingEvery)
+			err := step(sctx)
+			done()
+			if err != nil {
+				return
+			}
+		}
+	}()
+
+	for {
+		_, b, err := c.Read(ctx)
+		if err != nil {
+			return
+		}
+		var a action
+		if json.Unmarshal(b, &a) == nil {
+			t.game.act(seat, p, a)
+		}
+	}
+}

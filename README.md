@@ -1,0 +1,86 @@
+# Polymath
+
+Hard trivia for two, over the internet. One of you hosts, the other joins with a link. It runs on Linux and Windows 11, and the guest can also just use a browser.
+
+![A question in Polymath](docs/question.png)
+
+There are 240 questions in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are meant for well-read adults, except for sports, which is easy on purpose. Every answer comes with a note on the why.
+
+## Play
+
+Get the program from the [latest release](https://github.com/doug445/polymath/releases/latest):
+
+- **Windows 11:** `polymath-windows.exe`. It is not signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
+- **Linux:** `polymath-linux-x64`, or `polymath-linux-arm64` for ARM. Make it executable with `chmod +x`.
+
+**To join,** start it, paste the invite link, and click **Join the game**. You need nothing else: no account, no open port, no firewall change. Opening the link in a browser works just as well.
+
+**To host,** you need `cloudflared` once, Cloudflare's free tunnel helper. It also needs no account.
+
+- Linux: `./get-cloudflared.sh`
+- Windows: `winget install --id Cloudflare.cloudflared`
+
+Then start Polymath, click **Host a game**, and send your friend the link. Keep the program running while you play. The link works for that one session.
+
+A console window stays open next to the game. That is the program itself; closing it quits.
+
+On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` for the rest.
+
+## Rules
+
+- You take turns choosing a category, and both answer the same question. Each category comes up equally often.
+- A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick.
+- Your first right answer in a category fills its wedge. All eight wedges add 200.
+- A tip takes away two wrong answers. It costs 30 points, whether or not you then get it right.
+
+Keys: `A` to `D` answer, `T` buys a tip, `Enter` goes on, `M` turns the sound off or on.
+
+The game shows accuracy, average time, streaks, your record and win/loss ratio, best score, and strong and weak areas. Records are kept by name on the host's computer, so let the same person host if you want one history.
+
+If someone loses the connection, the game waits for them and goes on where it was.
+
+## More questions
+
+The host can search the categories in the lobby and choose which eight are in play.
+
+### Written by Claude
+
+Type a topic in the search field and click **Write a new category**, or type the name of an existing category to add to it. Claude writes the questions, checks facts with web search, and the game saves them for good. This takes a few minutes, and you can play meanwhile.
+
+It needs a one-time sign-in on the host's computer, and usage is billed to your Claude Console account:
+
+```sh
+ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
+```
+
+Only the host can do this. The guest cannot spend your credit. Read through new packs if you care about accuracy, because Claude can be wrong.
+
+### Written by you
+
+Put a text file in `~/.config/polymath/questions/` (Windows: `%AppData%\polymath\questions\`) and start the game again. A new name makes a new category, and an existing name adds to that one. A category needs three questions to be playable. The right answer goes first; the game shuffles them.
+
+```
+# category: Jazz
+
+Q: Which instrument did Charles Mingus play?
+A: Double bass
+- Trombone
+- Drums
+- Tenor saxophone
+N: He also played piano, on the album 'Mingus Plays Piano'.
+```
+
+Found a wrong answer in the built-in questions? They are in [`questions/`](questions). Please open an issue.
+
+## How it works
+
+It is one Go program with the interface built in. The host's copy runs the game and is the only one that knows the answers; the guest's window gets them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. The invite carries a random code, and there is room for one guest.
+
+```sh
+go test ./...   # tests
+./build.sh      # all downloads, into dist/
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

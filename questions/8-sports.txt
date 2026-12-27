@@ -1,0 +1,211 @@
+# category: Sports
+
+Q: How many players from one team are on the field in a soccer match at the start?
+A: 11
+- 9
+- 10
+- 12
+N: That is ten outfield players and a goalkeeper.
+
+Q: In which sport can you score a touchdown?
+A: American football
+- Baseball
+- Basketball
+- Ice hockey
+N: A touchdown is worth six points, with a chance to add one or two more.
+
+Q: How many points is a basketball shot from behind the arc worth?
+A: Three
+- One
+- Two
+- Four
+N: The NBA adopted the three-point line in 1979.
+
+Q: How often are the Summer Olympic Games normally held?
+A: Every four years
+- Every year
+- Every two years
+- Every five years
+N: The Winter Games are also held every four years, two years apart from the summer ones.
+
+Q: In which sport do players compete at Wimbledon?
+A: Tennis
+- Golf
+- Cricket
+- Badminton
+N: It is the only one of the four Grand Slam tournaments still played on grass.
+
+Q: How many strikes make an out in baseball?
+A: Three
+- Two
+- Four
+- Five
+N: Four balls, on the other hand, send the batter to first base.
+
+Q: What is it called when a bowler knocks down all ten pins with the first ball?
+A: A strike
+- A spare
+- A split
+- A gutter ball
+N: Three strikes in a row are called a turkey.
+
+Q: Which boxer was born Cassius Clay?
+A: Muhammad Ali
+- Joe Frazier
+- George Foreman
+- Mike Tyson
+N: He changed his name in 1964, soon after first winning the heavyweight title.
+
+Q: What colour is the jersey worn by the overall leader of the Tour de France?
+A: Yellow
+- Green
+- White
+- Red
+N: Green is for the points leader and white is for the best young rider.
+
+Q: Which country has won the men's FIFA World Cup five times?
+A: Brazil
+- Germany
+- Argentina
+- France
+N: Brazil won in 1958, 1962, 1970, 1994 and 2002.
+
+Q: In golf, what is one stroke under par on a hole called?
+A: A birdie
+- A bogey
+- An eagle
+- An albatross
+N: An eagle is two under par, and a bogey is one over.
+
+Q: Which sport uses a puck?
+A: Ice hockey
+- Lacrosse
+- Curling
+- Polo
+N: Pucks are often frozen before a game so that they bounce less.
+
+Q: How many rings are on the Olympic flag?
+A: Five
+- Four
+- Six
+- Seven
+N: They stand for the five inhabited continents, counting the Americas as one.
+
+Q: Which team did Michael Jordan lead to six NBA titles?
+A: The Chicago Bulls
+- The Los Angeles Lakers
+- The Boston Celtics
+- The New York Knicks
+N: They won three in a row twice, from 1991 to 1993 and from 1996 to 1998.
+
+Q: How long is a marathon?
+A: 26.2 miles
+- 13.1 miles
+- 20 miles
+- 31 miles
+N: The exact distance of 42.195 km goes back to the London Olympics of 1908. Half of it is 13.1 miles.
+
+Q: What is the championship game of the NFL called?
+A: The Super Bowl
+- The World Series
+- The Stanley Cup
+- The Rose Bowl
+N: The winners receive the Vince Lombardi Trophy.
+
+Q: In tennis, what is a score of zero called?
+A: Love
+- Nil
+- Duck
+- Blank
+N: A batter out for zero in cricket has made a duck.
+
+Q: Which swimmer won eight gold medals at the 2008 Olympics in Beijing?
+A: Michael Phelps
+- Mark Spitz
+- Ian Thorpe
+- Ryan Lochte
+N: He beat the record of seven golds that Mark Spitz set in 1972. Phelps finished his career with 23.
+
+Q: Which sprinter from Jamaica holds the men's 100 metres world record?
+A: Usain Bolt
+- Yohan Blake
+- Asafa Powell
+- Carl Lewis
+N: He ran 9.58 seconds in Berlin in 2009.
+
+Q: In which sport would you perform a slam dunk?
+A: Basketball
+- Volleyball
+- Tennis
+- Water polo
+N: The basket is ten feet, or 3.05 metres, above the floor.
+
+Q: What piece of equipment do you hit in badminton?
+A: A shuttlecock
+- A puck
+- A tennis ball
+- A cricket ball
+N: It is also called a birdie. The best ones are made with goose feathers.
+
+Q: Which horse race is held at Churchill Downs in May?
+A: The Kentucky Derby
+- The Belmont Stakes
+- The Grand National
+- The Melbourne Cup
+N: It is the first leg of the American Triple Crown, before the Preakness and the Belmont.
+
+Q: Which city is home to baseball's Red Sox?
+A: Boston
+- Chicago
+- Cincinnati
+- Philadelphia
+N: They play at Fenway Park, which opened in 1912. Chicago has the White Sox, and Cincinnati has the Reds.
+
+Q: How many holes are played in a full round of golf?
+A: 18
+- 9
+- 12
+- 21
+N: The Old Course at St Andrews settled on 18 in 1764.
+
+Q: In which martial art, now an Olympic sport, do players win by an ippon throw?
+A: Judo
+- Boxing
+- Taekwondo
+- Fencing
+N: Kano Jigoro created it in Japan in 1882. It joined the Olympics in 1964.
+
+Q: Which trophy do National Hockey League teams play for?
+A: The Stanley Cup
+- The Ryder Cup
+- The Davis Cup
+- The America's Cup
+N: The others are for golf, tennis and sailing.
+
+Q: What does a referee in soccer show to send a player off?
+A: A red card
+- A yellow card
+- A blue card
+- A white flag
+N: Cards were first used at the World Cup of 1970. Two yellows also make a red.
+
+Q: Which two sisters have both been ranked number one in women's singles tennis?
+A: Venus and Serena Williams
+- Karolina and Kristyna Pliskova
+- Aga and Ula Radwanska
+- Manuela and Katerina Maleeva
+N: They also won 14 Grand Slam doubles titles together.
+
+Q: In rowing, what is the person who steers and calls the rhythm called?
+A: The cox
+- The stroke
+- The bow
+- The skipper
+N: It is short for coxswain. The stroke is the rower who sets the pace.
+
+Q: How many players does a volleyball team have on an indoor court?
+A: Six
+- Five
+- Seven
+- Eight
+N: The beach version has two per side.
