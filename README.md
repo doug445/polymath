@@ -15,12 +15,7 @@ Get the program from the [latest release](https://github.com/doug445/polymath/re
 
 **To join,** start it, paste the invite link, and click **Join the game**. You need nothing else: no account, no open port, no firewall change. Opening the link in a browser works just as well.
 
-**To host,** you need `cloudflared` once, Cloudflare's free tunnel helper. It also needs no account.
-
-- Linux: `./get-cloudflared.sh`
-- Windows: `winget install --id Cloudflare.cloudflared`
-
-Then start Polymath, click **Host a game**, and send your friend the link. Keep the program running while you play. The link works for that one session.
+**To host,** start it, click **Host a game**, and send your friend the link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play. The link works for that one session.
 
 A console window stays open next to the game. That is the program itself; closing it quits.
 

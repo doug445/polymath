@@ -90,14 +90,15 @@ type game struct {
 	deadline time.Time // of the current phase; zero when there is none
 	gen      int
 
-	invite    string
-	inviteErr string
+	invite     string
+	inviteErr  string
+	inviteNews string // what is happening until there is one
 
 	pickTime, revealTime time.Duration
 }
 
 func newGame(l *library, r *records) *game {
-	g := &game{lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
+	g := &game{inviteNews: "Creating your invite link. This takes a few seconds.", lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
 		pickTime: 45 * time.Second, revealTime: 60 * time.Second}
 	for i, t := range l.topics {
 		if len(g.board) < boardSize && len(t.Qs) >= minQuestions {
@@ -497,6 +498,13 @@ func (g *game) keepRecords() {
 	}
 }
 
+func (g *game) setProgress(s string) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	g.inviteNews = s
+	g.broadcast()
+}
+
 func (g *game) setInvite(url, problem string) {
 	g.mu.Lock()
 	defer g.mu.Unlock()
@@ -561,6 +569,7 @@ type view struct {
 	Question   *questionView  `json:"question"`
 	Invite     string         `json:"invite"`
 	InviteErr  string         `json:"inviteErr"`
+	InviteNews string         `json:"inviteNews"`
 }
 
 func (g *game) broadcast() {
@@ -578,7 +587,7 @@ func (g *game) view(seat int) view {
 		v.RemainMs = max(0, time.Until(g.deadline).Milliseconds())
 	}
 	if seat == 0 {
-		v.Invite, v.InviteErr = g.invite, g.inviteErr
+		v.Invite, v.InviteErr, v.InviteNews = g.invite, g.inviteErr, g.inviteNews
 		if g.phase == phaseLobby {
 			v.Writing, v.News, v.NewsBad = g.writing, g.news, g.newsBad
 			for i, t := range g.lib.topics {

@@ -3,9 +3,14 @@ package main
 import (
 	"bufio"
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
+	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"net"
+	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"
@@ -17,23 +22,17 @@ import (
 
 var tunnelURL = regexp.MustCompile(`https://[a-z0-9-]+\.trycloudflare\.com`)
 
-const tunnelHelp = "Internet play needs Cloudflare's free tunnel helper, cloudflared, on the host's computer. " +
-	"Windows: winget install --id Cloudflare.cloudflared. Linux: ./get-cloudflared.sh. Then host again."
-
-var errNoCloudflared = errors.New(tunnelHelp)
-
-func findCloudflared() (string, error) {
+// findCloudflared returns Cloudflare's tunnel helper if this computer has it:
+// installed by the player, or fetched by us before.
+func findCloudflared() string {
 	exe := "cloudflared"
 	if runtime.GOOS == "windows" {
 		exe += ".exe"
 	}
 	if p, err := exec.LookPath(exe); err == nil {
-		return p, nil
+		return p
 	}
-	var dirs []string
-	if self, err := os.Executable(); err == nil {
-		dirs = append(dirs, filepath.Dir(self))
-	}
+	dirs := []string{filepath.Join(configDir(), "bin")}
 	if home, err := os.UserHomeDir(); err == nil {
 		dirs = append(dirs, filepath.Join(home, ".local", "bin"))
 	}
@@ -43,12 +42,90 @@ func findCloudflared() (string, error) {
 		}
 	}
 	for _, d := range dirs {
-		p := filepath.Join(d, exe)
-		if st, err := os.Stat(p); err == nil && !st.IsDir() {
-			return p, nil
+		if p, err := exec.LookPath(filepath.Join(d, exe)); err == nil {
+			return p
 		}
 	}
-	return "", errNoCloudflared
+	return ""
+}
+
+const cloudflaredRelease = "https://api.github.com/repos/cloudflare/cloudflared/releases/latest"
+
+// fetchCloudflared downloads the helper from Cloudflare's own release into dir
+// and checks it against the digest that GitHub publishes.
+func fetchCloudflared(ctx context.Context, release, dir string, progress func(string)) (string, error) {
+	ctx, cancel := context.WithTimeout(ctx, 10*time.Minute)
+	defer cancel()
+	get := func(url string) (*http.Response, error) {
+		req, err := http.NewRequestWithContext(ctx, "GET", url, nil)
+		if err != nil {
+			return nil, err
+		}
+		r, err := http.DefaultClient.Do(req)
+		if err == nil && r.StatusCode != http.StatusOK {
+			r.Body.Close()
+			err = fmt.Errorf("%s answered %s", req.URL.Host, r.Status)
+		}
+		return r, err
+	}
+	r, err := get(release)
+	if err != nil {
+		return "", err
+	}
+	defer r.Body.Close()
+	var rel struct {
+		Assets []struct {
+			Name, Digest string
+			Size         int64
+			URL          string `json:"browser_download_url"`
+		}
+	}
+	if err := json.NewDecoder(r.Body).Decode(&rel); err != nil {
+		return "", err
+	}
+	name, exe := "cloudflared-"+runtime.GOOS+"-"+runtime.GOARCH, "cloudflared"
+	if runtime.GOOS == "windows" {
+		name, exe = name+".exe", exe+".exe"
+	}
+	for _, a := range rel.Assets {
+		want, ok := strings.CutPrefix(a.Digest, "sha256:")
+		if a.Name != name || !ok {
+			continue
+		}
+		progress(fmt.Sprintf("Downloading Cloudflare's tunnel helper (%d MB). This happens only once.", (a.Size+500_000)/1_000_000))
+		f, err := get(a.URL)
+		if err != nil {
+			return "", err
+		}
+		defer f.Body.Close()
+		if err := os.MkdirAll(dir, 0o700); err != nil {
+			return "", err
+		}
+		tmp, err := os.CreateTemp(dir, "download-*")
+		if err != nil {
+			return "", err
+		}
+		defer os.Remove(tmp.Name()) // does nothing once it is renamed
+		sum := sha256.New()
+		_, err = io.Copy(io.MultiWriter(tmp, sum), f.Body)
+		if err = errors.Join(err, tmp.Close()); err != nil {
+			return "", err
+		}
+		if got := hex.EncodeToString(sum.Sum(nil)); got != want {
+			return "", errors.New("the download was damaged")
+		}
+		p := filepath.Join(dir, exe)
+		return p, errors.Join(os.Chmod(tmp.Name(), 0o700), os.Rename(tmp.Name(), p))
+	}
+	return "", fmt.Errorf("Cloudflare has no download for %s on %s", runtime.GOOS, runtime.GOARCH)
+}
+
+// stopped explains why cloudflared gave up, from the last line it wrote.
+func stopped(last string) error {
+	if strings.Contains(last, "status 429") {
+		return errors.New("Cloudflare is refusing new tunnels from your network because too many were opened. Wait a while, then host again")
+	}
+	return fmt.Errorf("the tunnel helper stopped: %s", last)
 }
 
 // waitForName returns once Cloudflare's own name server knows the tunnel, about
@@ -73,11 +150,16 @@ func waitForName(ctx context.Context, host string) {
 }
 
 // openTunnel publishes a local port at a random https address until ctx ends.
-// onExit is called if the tunnel stops by itself after it was up.
-func openTunnel(ctx context.Context, port int, onExit func()) (string, error) {
-	bin, err := findCloudflared()
-	if err != nil {
-		return "", err
+// It fetches the tunnel helper first if this computer lacks it. onExit is
+// called if the tunnel stops by itself after it was up.
+func openTunnel(ctx context.Context, port int, progress func(string), onExit func()) (string, error) {
+	bin := findCloudflared()
+	if bin == "" {
+		var err error
+		if bin, err = fetchCloudflared(ctx, cloudflaredRelease, filepath.Join(configDir(), "bin"), progress); err != nil {
+			return "", fmt.Errorf("could not get Cloudflare's tunnel helper: %w. Check your connection and host again", err)
+		}
+		progress("Creating your invite link. This takes a few seconds.")
 	}
 	// An empty config keeps a config.yml of the user's own out of it.
 	conf := filepath.Join(configDir(), "cloudflared-empty.yml")
@@ -105,7 +187,7 @@ func openTunnel(ctx context.Context, port int, onExit func()) (string, error) {
 		sc.Buffer(nil, 1<<20)
 		for sc.Scan() {
 			line := sc.Text()
-			if strings.Contains(line, " ERR ") {
+			if line != "" {
 				last = line
 			}
 			if url == "" {
@@ -128,7 +210,7 @@ func openTunnel(ctx context.Context, port int, onExit func()) (string, error) {
 		return url, nil // it runs on until the caller's ctx ends
 	case last := <-exited:
 		cancel()
-		return "", fmt.Errorf("cloudflared stopped: %s", last)
+		return "", stopped(last)
 	case <-time.After(45 * time.Second):
 		cancel()
 		return "", errors.New("the tunnel did not come up in 45 seconds; check your firewall or VPN, then host again")

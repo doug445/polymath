@@ -211,7 +211,11 @@ func (a *app) host() (string, error) {
 		return a.hostURL, nil
 	}
 	go func() {
-		invite(openTunnel(a.ctx, port, func() {
+		progress := func(s string) {
+			fmt.Println(s)
+			t.game.setProgress(s)
+		}
+		invite(openTunnel(a.ctx, port, progress, func() {
 			invite("", fmt.Errorf("the tunnel stopped; quit and host again"))
 		}))
 	}()

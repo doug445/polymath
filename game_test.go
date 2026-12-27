@@ -2,11 +2,16 @@ package main
 
 import (
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"encoding/json"
+	"fmt"
+	"net/http"
 	"net/http/httptest"
 	"net/url"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"testing"
 	"time"
@@ -392,5 +397,52 @@ func TestCheckInvite(t *testing.T) {
 		if _, err := checkInvite(s); err == nil {
 			t.Errorf("accepted %q", s)
 		}
+	}
+}
+
+func TestFetchCloudflared(t *testing.T) {
+	const body = "pretend program"
+	digest := ""
+	var srv *httptest.Server
+	srv = httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.URL.Path == "/file" {
+			fmt.Fprint(w, body)
+			return
+		}
+		name := "cloudflared-" + runtime.GOOS + "-" + runtime.GOARCH
+		if runtime.GOOS == "windows" {
+			name += ".exe"
+		}
+		fmt.Fprintf(w, `{"assets":[{"name":"other","digest":"sha256:00","browser_download_url":"x"},{"name":%q,"digest":"sha256:%s","size":38000000,"browser_download_url":"%s/file"}]}`, name, digest, srv.URL)
+	}))
+	defer srv.Close()
+	dir, said := filepath.Join(t.TempDir(), "bin"), ""
+	fetch := func() (string, error) {
+		return fetchCloudflared(context.Background(), srv.URL, dir, func(s string) { said = s })
+	}
+	digest = strings.Repeat("0", 64)
+	if _, err := fetch(); err == nil {
+		t.Fatal("kept a download with the wrong digest")
+	}
+	if left, _ := os.ReadDir(dir); len(left) != 0 {
+		t.Fatal("left a damaged download behind")
+	}
+	sum := sha256.Sum256([]byte(body))
+	digest = hex.EncodeToString(sum[:])
+	p, err := fetch()
+	if err != nil {
+		t.Fatal(err)
+	}
+	if b, _ := os.ReadFile(p); string(b) != body || !strings.Contains(said, "38 MB") {
+		t.Fatalf("got %q after saying %q", b, said)
+	}
+}
+
+func TestTunnelProblems(t *testing.T) {
+	if err := stopped("quick tunnel provisioning failed with status 429"); !strings.Contains(err.Error(), "Wait a while") {
+		t.Error(err)
+	}
+	if err := stopped("some other reason"); !strings.Contains(err.Error(), "some other reason") {
+		t.Error(err)
 	}
 }

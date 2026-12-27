@@ -264,7 +264,7 @@ const stages = {
             el("input", { id: "invite", readOnly: true, value: state.invite, onfocus: (e) => e.target.select() }),
             el("button", { id: "copy", onclick: copyInvite }, copied ? "Copied" : "Copy")))
       : state.inviteErr ? el("p", { class: "error" }, state.inviteErr)
-      : el("p", { class: "muted" }, "Creating your invite link. This takes a few seconds."));
+      : el("p", { class: "busy", role: "status" }, state.inviteNews));
     return [
       el("h2", {}, them() ? `${theirName()} is here` : host ? "Invite your friend" : "Joining the game"),
       invite,
