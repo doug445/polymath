@@ -1,6 +1,11 @@
 #!/bin/sh
 # Builds every download into dist/. Needs Go 1.27 or newer.
 # Usage: ./build.sh [version]
+#
+# rsrc_windows_amd64.syso puts the logo in the Windows program. To remake it:
+#   go run github.com/tc-hib/go-winres@v0.3.3 simply --arch amd64 --manifest none \
+#     --icon docs/polymath.ico --product-name Polymath --file-description Polymath \
+#     --original-filename polymath-windows.exe
 set -eu
 cd "$(dirname "$0")"
 v=${1:-$(git describe --tags --always --dirty 2>/dev/null || echo dev)}

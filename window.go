@@ -36,6 +36,7 @@ func openWindow(url string) (<-chan struct{}, error) {
 		if cmd.Start() != nil {
 			continue
 		}
+		go ownWindow(cmd.Process.Pid)
 		gone := make(chan struct{})
 		started := time.Now()
 		go func() {

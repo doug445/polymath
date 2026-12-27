@@ -27,6 +27,7 @@ jobs:
           $env:CGO_ENABLED = 0
           go build -o polymath.exe .
           if ($LASTEXITCODE) { exit 1 }
+          if ((Get-Item polymath.exe).VersionInfo.ProductName -ne 'Polymath') { throw 'no icon and name in the program' }
           $p = Start-Process .\polymath.exe -PassThru -RedirectStandardOutput out.txt -RedirectStandardError err.txt
           $edge = $null
           foreach ($i in 1..60) {
