@@ -236,6 +236,6 @@ func openTunnel(ctx context.Context, port int, progress func(string), onExit fun
 		return "", stopped(last)
 	case <-time.After(45 * time.Second):
 		cancel()
-		return "", errors.New("the tunnel did not come up in 45 seconds; check your firewall or VPN, then host again")
+		return "", fmt.Errorf("the tunnel did not come up in 45 seconds; check your firewall or VPN, then host again. The tunnel helper's last message: %s", <-exited)
 	}
 }
