@@ -1,0 +1,235 @@
+package main
+
+import (
+	"bytes"
+	"cmp"
+	"context"
+	"encoding/json"
+	"errors"
+	"fmt"
+	"maps"
+	"net/http"
+	"net/url"
+	"slices"
+	"strings"
+	"time"
+)
+
+// Two friends' apps swap the questions they have added to the built-in ones.
+// The guest's app asks the host's every few seconds while they are connected:
+// it says which questions it knows, and each side sends what the other lacks.
+
+type pack struct {
+	Topic     string     `json:"topic"`
+	Questions []question `json:"questions"`
+}
+
+type swap struct {
+	Have  []string `json:"have"` // keys of all added questions ever seen here
+	Packs []pack   `json:"packs"`
+}
+
+const (
+	maxSwap  = 400    // questions in one message; the rest follow in the next
+	maxAdded = 20_000 // questions a library takes from friends
+)
+
+var errNotSharing = errors.New("your friend is not sharing questions")
+
+// offer returns added questions that the other side does not know yet.
+func (l *library) offer(have []string) []pack {
+	knows := map[string]bool{}
+	for _, k := range have {
+		knows[k] = true
+	}
+	packs, n := []pack{}, 0
+	for _, t := range l.topics {
+		p := pack{Topic: t.Name}
+		for _, q := range t.Qs {
+			if k := q.key(); l.own[k] && !knows[k] && n < maxSwap {
+				p.Questions = append(p.Questions, q)
+				n++
+			}
+		}
+		if len(p.Questions) > 0 {
+			packs = append(packs, p)
+		}
+	}
+	return packs
+}
+
+// take saves questions from a friend, and says what was new. Questions that
+// were here before and got deleted stay away.
+func (l *library) take(packs []pack) (string, error) {
+	var news []string
+	var problem error
+	for _, p := range packs {
+		name := clean(p.Topic, 80)
+		if name == "" {
+			continue
+		}
+		var qs []question
+		for _, q := range p.Questions {
+			q.Text, q.Note = clean(q.Text, 600), clean(q.Note, 1000)
+			for i := range q.Options {
+				q.Options[i] = clean(q.Options[i], 200)
+			}
+			if q.check() == nil && !l.known[q.key()] && len(l.own)+len(qs) < maxAdded {
+				qs = append(qs, q)
+			}
+		}
+		if len(qs) == 0 {
+			continue
+		}
+		t, n, err := l.add(name, qs)
+		problem = cmp.Or(problem, err)
+		if n > 0 {
+			news = append(news, fmt.Sprintf("%s (%d)", t.Name, n))
+		}
+	}
+	return strings.Join(news, ", "), problem
+}
+
+func (l *library) have() []string { return slices.Sorted(maps.Keys(l.known)) }
+
+// swap answers a guest's app.
+func (g *game) swap(in swap) (swap, error) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if !g.sharing {
+		return swap{}, errNotSharing
+	}
+	from := "your friend"
+	if g.seats[1] != nil {
+		from = g.seats[1].name
+	}
+	got, err := g.lib.take(in.Packs)
+	if got != "" && !g.writing {
+		g.news, g.newsBad = fmt.Sprintf("New questions from %s: %s.", from, got), false
+		if err != nil {
+			g.news, g.newsBad = g.news+" They could not be saved, so they last only until you quit: "+err.Error(), true
+		}
+	}
+	out := swap{Have: g.lib.have(), Packs: g.lib.offer(in.Have)}
+	var gave []string
+	for _, p := range out.Packs {
+		gave = append(gave, fmt.Sprintf("%s (%d)", p.Topic, len(p.Questions)))
+	}
+	if gave != nil {
+		g.gave = strings.Join(gave, ", ")
+	}
+	if got != "" || gave != nil {
+		g.broadcast()
+	}
+	return out, nil
+}
+
+func (t *table) swapHandler(w http.ResponseWriter, r *http.Request) {
+	if !same(r.URL.Query().Get("code"), t.code) {
+		http.Error(w, "wrong code", http.StatusForbidden)
+		return
+	}
+	var in swap
+	if err := json.NewDecoder(http.MaxBytesReader(w, r.Body, 4<<20)).Decode(&in); err != nil {
+		http.Error(w, "not understood", http.StatusBadRequest)
+		return
+	}
+	out, err := t.game.swap(in)
+	if err != nil {
+		http.Error(w, err.Error(), http.StatusConflict)
+		return
+	}
+	writeJSON(w, out)
+}
+
+// swapOnce is the guest's side. It reports whether anything changed hands, in
+// which case there may be more. theirs is what the host knew the last time.
+func swapOnce(ctx context.Context, link string, theirs []string, use func(func(*library)) bool) (now []string, more bool, err error) {
+	u, err := url.Parse(link)
+	if err != nil {
+		return nil, false, err
+	}
+	var out swap
+	if !use(func(l *library) {
+		out.Have = l.have()
+		if theirs != nil {
+			out.Packs = l.offer(theirs)
+		}
+	}) {
+		return theirs, false, nil
+	}
+	body, err := json.Marshal(out)
+	if err != nil {
+		return nil, false, err
+	}
+	b, status, err := fetch(ctx, "POST", u.Scheme+"://"+u.Host+"/swap?"+url.Values{"code": {u.Query().Get("code")}}.Encode(), body)
+	switch {
+	case err != nil:
+		return theirs, false, err
+	case status == http.StatusNotFound || status == http.StatusMethodNotAllowed:
+		return nil, false, errOldHost
+	case status == http.StatusConflict:
+		return nil, false, nil // perhaps later
+	case status != http.StatusOK:
+		return theirs, false, fmt.Errorf("the game's address answered %d", status)
+	}
+	var in swap
+	if err := json.NewDecoder(bytes.NewReader(b)).Decode(&in); err != nil {
+		return theirs, false, err
+	}
+	if in.Have == nil {
+		in.Have = []string{}
+	}
+	use(func(l *library) {
+		got, err := l.take(in.Packs)
+		if got != "" {
+			fmt.Println("New questions from your friend:", got)
+		}
+		if err != nil {
+			fmt.Println("They could not be saved:", err)
+		}
+		more = got != "" || len(l.offer(in.Have)) > 0
+	})
+	return in.Have, more, nil
+}
+
+// swapWith keeps swapping with the host of this game until it is gone.
+func (a *app) swapWith(link string) {
+	ctx, stop := context.WithCancel(a.ctx)
+	a.mu.Lock()
+	if a.stopSwap != nil {
+		a.stopSwap() // an earlier game
+	}
+	a.stopSwap = stop
+	a.mu.Unlock()
+	// Once we host, the library belongs to our own game.
+	use := func(do func(*library)) bool {
+		a.mu.Lock()
+		defer a.mu.Unlock()
+		if a.hostURL != "" || !a.me.sharing() {
+			return false
+		}
+		do(a.lib)
+		return true
+	}
+	go func() {
+		defer stop()
+		sleep(ctx, 3*time.Second) // until our player has taken their seat
+		var theirs []string
+		for failed := 0; ctx.Err() == nil && failed < 10; {
+			now, more, err := swapOnce(ctx, link, theirs, use)
+			theirs = now
+			if err == errOldHost {
+				return
+			}
+			if err != nil {
+				failed++
+			} else {
+				failed = 0
+			}
+			if !more {
+				sleep(ctx, 15*time.Second)
+			}
+		}
+	}()
+}

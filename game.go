@@ -73,6 +73,9 @@ type game struct {
 	writing  bool
 	news     string // how the last request to Claude went
 	newsBad  bool
+	sharing  bool       // swap added questions with a guest's app
+	share    func(bool) // remembers that setting
+	gave     string     // what the guest's app got
 	records  *records
 	seats    [2]*player
 	phase    string
@@ -110,16 +113,23 @@ func newGame(l *library, r *records) *game {
 }
 
 func cleanName(s, fallback string) string {
-	s = strings.Map(func(r rune) rune {
+	if s = clean(s, 18); s == "" {
+		return fallback
+	}
+	return s
+}
+
+// clean makes one line of at most n printable characters.
+func clean(s string, n int) string {
+	return shorten(strings.Map(func(r rune) rune {
+		if unicode.IsSpace(r) {
+			return ' '
+		}
 		if !unicode.IsPrint(r) {
 			return -1
 		}
 		return r
-	}, s)
-	if s = shorten(s, 18); s == "" {
-		return fallback
-	}
-	return s
+	}, s), n)
 }
 
 func shorten(s string, n int) string {
@@ -241,6 +251,7 @@ type action struct {
 
 	Quiet   bool `json:"quiet"`
 	NoMusic bool `json:"noMusic"`
+	On      bool `json:"on"`
 }
 
 func (g *game) act(seat int, p *player, a action) {
@@ -327,6 +338,12 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		if g.seats[0].ready && g.seats[1].ready {
 			g.start()
 		}
+	case "share":
+		if seat != 0 || g.share == nil {
+			return false
+		}
+		g.sharing = a.On
+		g.share(a.On)
 	case "audio":
 		r := g.records.of(p.name)
 		r.Quiet, r.NoMusic = a.Quiet, a.NoMusic
@@ -394,6 +411,7 @@ func (g *game) start() {
 	for i := range g.left {
 		g.left[i] = g.rounds / boardSize
 	}
+	g.gave = "" // old news by the next lobby
 	g.round = 1
 	g.picker = g.first
 	g.first = 1 - g.first
@@ -587,6 +605,8 @@ type view struct {
 	Writing    bool           `json:"writing"`
 	News       string         `json:"news"`
 	NewsBad    bool           `json:"newsBad"`
+	Sharing    bool           `json:"sharing"`
+	Gave       string         `json:"gave"` // to the guest
 	Left       [boardSize]int `json:"left"`
 	Rounds     int            `json:"rounds"`
 	Secs       int            `json:"secs"`
@@ -618,11 +638,14 @@ func (g *game) view(seat int) view {
 	if seat == 0 {
 		v.Invite, v.InviteErr, v.InviteNews, v.Permanent = g.invite, g.inviteErr, g.inviteNews, g.permanent
 		if g.phase == phaseLobby {
-			v.Writing, v.News, v.NewsBad = g.writing, g.news, g.newsBad
+			v.Writing, v.News, v.NewsBad, v.Sharing = g.writing, g.news, g.newsBad, g.sharing
 			for i, t := range g.lib.topics {
 				v.Library = append(v.Library, topicView{t.Name, len(t.Qs), slices.Index(g.board, i)})
 			}
 		}
+	}
+	if seat == 1 && g.phase == phaseLobby {
+		v.Gave = g.gave
 	}
 	for _, i := range g.board {
 		v.Categories = append(v.Categories, g.lib.topics[i].Name)

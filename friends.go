@@ -33,6 +33,8 @@ type me struct {
 	Name    string   `json:"name"`
 	Code    string   `json:"code"`    // in all our invites; whoever has it can join
 	Friends []friend `json:"friends"` // hosts we have joined, latest first
+
+	NoSharing bool `json:"noSharing"` // of added questions
 }
 
 type friend struct {
@@ -70,6 +72,21 @@ func (m *me) setName(s string) {
 	defer m.mu.Unlock()
 	if s = cleanName(s, ""); s != "" && s != m.Name {
 		m.Name = s
+		m.save()
+	}
+}
+
+func (m *me) sharing() bool {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	return !m.NoSharing
+}
+
+func (m *me) setSharing(on bool) {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	if m.NoSharing == on {
+		m.NoSharing = !on
 		m.save()
 	}
 }

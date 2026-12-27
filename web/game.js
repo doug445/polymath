@@ -249,6 +249,9 @@ function library() {
         el("label", { for: "amount" }, "Questions"),
         el("select", { id: "amount", onchange: (e) => { amount = +e.target.value; } }, [10, 20, 30].map((n) => el("option", { value: n, selected: n === amount }, n)))),
       el("button", { id: "write", disabled: !want || state.writing }, exact ? `Add more to ${exact.name}` : "Write a new category")),
+    el("label", { class: "check" },
+      el("input", { id: "sharing", type: "checkbox", checked: state.sharing, onchange: (e) => act("share", { on: e.target.checked }) }),
+      "Swap added questions with your friend's Polymath app"),
     state.news && el("p", { id: "news", role: "status", class: state.newsBad ? "error" : state.writing ? "busy" : "good" }, state.news));
 }
 
@@ -297,6 +300,7 @@ const stages = {
       host ? el("div", { class: "row" }, el("button", { id: "go", class: "primary", disabled: !them() || state.categories.length !== 8, onclick: () => act("start") }, "Start the game"),
                  el("span", { class: "muted" }, !them() ? "You can start once your friend has joined." : state.categories.length !== 8 ? "Choose eight categories below." : ""))
            : el("p", { class: "muted" }, `${theirName()} starts the game.`),
+      state.gave && el("p", { class: "good" }, `New questions from ${theirName()}, saved in your Polymath app: ${state.gave}.`),
       host && library(),
       el("ul", { class: "rules" },
         el("li", {}, "You take turns choosing a category. Both of you answer the same question."),

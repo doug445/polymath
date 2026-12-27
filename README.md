@@ -57,6 +57,12 @@ ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.co
 
 Only the host can do this. The guest cannot spend your credit. Read through new packs if you care about accuracy, because Claude can be wrong.
 
+### Shared between friends
+
+When you play with the app on both sides, the two apps swap added questions: each gets what the other has and saves it for good. This starts a few seconds after the guest joins and goes on while you play, so a category that Claude writes in the lobby reaches your friend too. If you delete a pack, it does not come back from your friend.
+
+To turn this off, clear **Swap added questions with friends** on the start screen, or the same box under the categories in the lobby. A guest who plays in a browser gets no questions, because there is nowhere to save them.
+
 ### Written by you
 
 Put a text file in `~/.config/polymath/questions/` (Windows: `%AppData%\polymath\questions\`) and start the game again. A new name makes a new category, and an existing name adds to that one. A category needs three questions to be playable. The right answer goes first; the game shuffles them.

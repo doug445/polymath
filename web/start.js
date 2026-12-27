@@ -63,6 +63,7 @@ async function start() {
     const me = await (await fetch(`/${token}/me`)).json();
     $("name").value ||= me.name;
     $("friends").replaceChildren(...me.friends.map(friendRow));
+    $("sharing").checked = me.sharing;
     known = me.friends.length;
     if (known) $("who").textContent = `Join ${me.friends.map((f) => f.name || "your friend").join(", ")} again, without a new link`;
     show(known ? "saved" : "new"); // whoever joined last time probably wants to again
@@ -73,6 +74,7 @@ async function start() {
 }
 
 for (const e of document.querySelectorAll("[name=what]")) e.addEventListener("change", () => show(e.value));
+$("sharing").addEventListener("change", (e) => fetch(`/${token}/sharing`, { method: "POST", body: new URLSearchParams({ on: e.target.checked ? "1" : "0" }) }));
 $("host").addEventListener("click", () => go("host"));
 $("join").addEventListener("submit", (e) => {
   e.preventDefault();

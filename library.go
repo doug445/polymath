@@ -137,10 +137,23 @@ type library struct {
 	packs  string // folder of the player's own packs; "" for none
 	seen   map[string]bool
 	memory string // file that remembers seen across games; "" for none
+
+	own    map[string]bool // questions from the player's own packs, by key
+	known  map[string]bool // the same, plus those deleted since
+	ledger string          // file that remembers known; "" for none
 }
 
 func openLibrary(packs, memory string) (*library, error) {
-	l := &library{packs: packs, memory: memory, seen: map[string]bool{}}
+	l := &library{packs: packs, memory: memory, seen: map[string]bool{}, own: map[string]bool{}, known: map[string]bool{}}
+	if memory != "" {
+		l.ledger = filepath.Join(filepath.Dir(memory), "known.json")
+	}
+	var known []string
+	if loadJSON(l.ledger, &known) {
+		for _, k := range known {
+			l.known[k] = true
+		}
+	}
 	files, err := fs.Glob(builtin, "questions/*.txt")
 	if err != nil {
 		return nil, err
@@ -169,7 +182,8 @@ func openLibrary(packs, memory string) (*library, error) {
 				log.Printf("skipped %s: %v", f, err) // one bad pack must not stop the game
 				continue
 			}
-			l.merge(name, qs)
+			_, added := l.merge(name, qs)
+			l.mine(added)
 		}
 	}
 	if b, err := os.ReadFile(memory); err == nil {
@@ -215,9 +229,23 @@ func (l *library) merge(name string, qs []question) (*topic, []question) {
 	return t, added
 }
 
+// mine notes that these questions are the player's own.
+func (l *library) mine(qs []question) {
+	n := len(l.known)
+	for _, q := range qs {
+		l.own[q.key()], l.known[q.key()] = true, true
+	}
+	if len(l.known) > n {
+		if err := saveJSON(l.ledger, l.have()); err != nil {
+			log.Println("could not save", l.ledger+":", err)
+		}
+	}
+}
+
 // add merges new questions and saves them as a pack of the player's own.
 func (l *library) add(name string, qs []question) (*topic, int, error) {
 	t, added := l.merge(name, qs)
+	l.mine(added)
 	if len(added) == 0 || l.packs == "" {
 		return t, len(added), nil
 	}
@@ -230,8 +258,12 @@ func (l *library) add(name string, qs []question) (*topic, int, error) {
 		}
 		return '-'
 	}, t.Name), "-")
-	f := filepath.Join(l.packs, slug+"-"+time.Now().Format("20060102-150405")+".txt")
-	return t, len(added), os.WriteFile(f, []byte(formatPack(t.Name, added)), 0o600)
+	f, err := os.CreateTemp(l.packs, shorten(slug, 40)+"-"+time.Now().Format("20060102-150405")+"-*.txt")
+	if err != nil {
+		return t, len(added), err
+	}
+	_, err = f.WriteString(formatPack(t.Name, added))
+	return t, len(added), errors.Join(err, f.Close())
 }
 
 // draw returns an unseen question. When a category is used up, it starts over.

@@ -125,8 +125,9 @@ type app struct {
 
 	records *records
 
-	mu      sync.Mutex
-	hostURL string
+	mu       sync.Mutex
+	hostURL  string
+	stopSwap context.CancelFunc
 }
 
 func (a *app) hosting() bool {
@@ -155,7 +156,7 @@ func (a *app) launcher() (string, error) {
 		for _, f := range a.me.friends() {
 			friends = append(friends, map[string]string{"id": mailbox(f.Code), "name": f.Name})
 		}
-		writeJSON(w, map[string]any{"name": a.me.name(), "friends": friends})
+		writeJSON(w, map[string]any{"name": a.me.name(), "friends": friends, "sharing": a.me.sharing()})
 	})
 	// friendCode finds the friend that the page names by mailbox.
 	friendCode := func(r *http.Request) string {
@@ -180,9 +181,11 @@ func (a *app) launcher() (string, error) {
 	action("host", func(*http.Request) (string, error) { return a.host() })
 	action("join", func(r *http.Request) (string, error) { return a.join(r.Context(), r.FormValue("link")) })
 	action("find", func(r *http.Request) (string, error) {
-		return a.me.find(r.Context(), relay, friendCode(r), 8*time.Second)
+		code := friendCode(r)
+		return a.join(r.Context(), permanentSite+"#"+code)
 	})
 	action("forget", func(r *http.Request) (string, error) { a.me.forget(friendCode(r)); return "", nil })
+	action("sharing", func(r *http.Request) (string, error) { a.me.setSharing(r.FormValue("on") == "1"); return "", nil })
 	port, err := listen("127.0.0.1:0", secure(mux))
 	return fmt.Sprintf("http://127.0.0.1:%d/start.html#%s", port, a.token), err
 }
@@ -190,6 +193,14 @@ func (a *app) launcher() (string, error) {
 // join takes either kind of link. With the permanent one it waits until the
 // host has a game up.
 func (a *app) join(ctx context.Context, link string) (string, error) {
+	link, err := a.locate(ctx, link)
+	if err == nil {
+		a.swapWith(link)
+	}
+	return link, err
+}
+
+func (a *app) locate(ctx context.Context, link string) (string, error) {
 	if m := permanentLink.FindStringSubmatch(strings.TrimSpace(link)); m != nil {
 		fmt.Println("Looking for the game. If your friend is not hosting yet, this waits.")
 		a.me.remember(friend{Code: m[1]}) // even if nobody hosts right now
