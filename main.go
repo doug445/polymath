@@ -8,6 +8,7 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
+	"io"
 	"net"
 	"net/http"
 	"net/url"
@@ -49,21 +50,28 @@ func main() {
 	lan := flag.Bool("lan", false, "")
 	noWindow := flag.Bool("no-window", false, "")
 	showVersion := flag.Bool("version", false, "")
+	inApp := flag.Bool("app", false, "") // the Mac app shows the window; we quit when it does
 	flag.Usage = func() { fmt.Fprint(os.Stderr, usage) }
 	flag.Parse()
 	if *showVersion {
 		fmt.Println("polymath", version)
 		return
 	}
-	if err := run(*lan, *noWindow, flag.Args()); err != nil {
+	if err := run(*lan, *noWindow || *inApp, *inApp, flag.Args()); err != nil {
 		fmt.Fprintln(os.Stderr, "polymath:", err)
 		os.Exit(1)
 	}
 }
 
-func run(lan, noWindow bool, args []string) error {
+func run(lan, noWindow, inApp bool, args []string) error {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
+	if inApp {
+		go func() { // ends however the app ends, even if it crashes
+			_, _ = io.Copy(io.Discard, os.Stdin)
+			stop()
+		}()
+	}
 
 	lib, err := openLibrary(filepath.Join(configDir(), "questions"), filepath.Join(configDir(), "seen.json"))
 	if err != nil {

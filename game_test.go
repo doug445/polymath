@@ -1,12 +1,16 @@
 package main
 
 import (
+	"archive/tar"
+	"bytes"
+	"compress/gzip"
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"io/fs"
 	"net/http"
 	"net/http/httptest"
@@ -560,7 +564,11 @@ func TestCheckInvite(t *testing.T) {
 }
 
 func TestFetchCloudflared(t *testing.T) {
-	const body = "pretend program"
+	const program = "pretend program"
+	body := program
+	if runtime.GOOS == "darwin" {
+		body = tgz(t, "cloudflared", program)
+	}
 	digest := ""
 	var srv *httptest.Server
 	srv = httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -569,8 +577,11 @@ func TestFetchCloudflared(t *testing.T) {
 			return
 		}
 		name := "cloudflared-" + runtime.GOOS + "-" + runtime.GOARCH
-		if runtime.GOOS == "windows" {
+		switch runtime.GOOS {
+		case "windows":
 			name += ".exe"
+		case "darwin":
+			name += ".tgz"
 		}
 		fmt.Fprintf(w, `{"assets":[{"name":"other","digest":"sha256:00","browser_download_url":"x"},{"name":%q,"digest":"sha256:%s","size":38000000,"browser_download_url":"%s/file"}]}`, name, digest, srv.URL)
 	}))
@@ -592,8 +603,34 @@ func TestFetchCloudflared(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if b, _ := os.ReadFile(p); string(b) != body || !strings.Contains(said, "38 MB") {
+	if b, _ := os.ReadFile(p); string(b) != program || !strings.Contains(said, "38 MB") {
 		t.Fatalf("got %q after saying %q", b, said)
+	}
+}
+
+func tgz(t *testing.T, name, body string) string {
+	t.Helper()
+	var b bytes.Buffer
+	z := gzip.NewWriter(&b)
+	w := tar.NewWriter(z)
+	err := w.WriteHeader(&tar.Header{Name: name, Mode: 0o755, Size: int64(len(body))})
+	_, err2 := io.WriteString(w, body)
+	if err := errors.Join(err, err2, w.Close(), z.Close()); err != nil {
+		t.Fatal(err)
+	}
+	return b.String()
+}
+
+func TestUnpack(t *testing.T) {
+	p := filepath.Join(t.TempDir(), "x")
+	for name, ok := range map[string]bool{"cloudflared": true, "other": false} {
+		if err := os.WriteFile(p, []byte(tgz(t, name, "program")), 0o600); err != nil {
+			t.Fatal(err)
+		}
+		err := unpack(p, "cloudflared")
+		if b, _ := os.ReadFile(p); (err == nil) != ok || ok && string(b) != "program" {
+			t.Errorf("%s: %q, %v", name, b, err)
+		}
 	}
 }
 

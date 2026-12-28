@@ -1,7 +1,9 @@
 package main
 
 import (
+	"archive/tar"
 	"bufio"
+	"compress/gzip"
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
@@ -85,8 +87,11 @@ func fetchCloudflared(ctx context.Context, release, dir string, progress func(st
 		return "", err
 	}
 	name, exe := "cloudflared-"+runtime.GOOS+"-"+runtime.GOARCH, "cloudflared"
-	if runtime.GOOS == "windows" {
+	switch runtime.GOOS {
+	case "windows":
 		name, exe = name+".exe", exe+".exe"
+	case "darwin":
+		name += ".tgz"
 	}
 	for _, a := range rel.Assets {
 		want, ok := strings.CutPrefix(a.Digest, "sha256:")
@@ -115,10 +120,43 @@ func fetchCloudflared(ctx context.Context, release, dir string, progress func(st
 		if got := hex.EncodeToString(sum.Sum(nil)); got != want {
 			return "", errors.New("the download was damaged")
 		}
+		if strings.HasSuffix(name, ".tgz") {
+			if err := unpack(tmp.Name(), exe); err != nil {
+				return "", err
+			}
+		}
 		p := filepath.Join(dir, exe)
 		return p, errors.Join(os.Chmod(tmp.Name(), 0o700), os.Rename(tmp.Name(), p))
 	}
 	return "", fmt.Errorf("Cloudflare has no download for %s on %s", runtime.GOOS, runtime.GOARCH)
+}
+
+// unpack replaces a .tgz with the one file we want from it.
+func unpack(path, want string) error {
+	f, err := os.Open(path)
+	if err != nil {
+		return err
+	}
+	defer f.Close()
+	z, err := gzip.NewReader(f)
+	if err != nil {
+		return err
+	}
+	for t := tar.NewReader(z); ; {
+		h, err := t.Next()
+		if err != nil {
+			return fmt.Errorf("no %s in the download: %w", want, err)
+		}
+		if h.Name != want {
+			continue
+		}
+		b, err := io.ReadAll(t)
+		if err != nil {
+			return err
+		}
+		f.Close()
+		return os.WriteFile(path, b, 0o700)
+	}
 }
 
 // stopped explains why cloudflared gave up, from the last line it wrote.

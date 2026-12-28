@@ -1,5 +1,6 @@
 #!/bin/sh
-# Builds every download into dist/. Needs Go 1.27 or newer.
+# Builds the Windows and Linux downloads into dist/. Needs Go 1.27 or newer.
+# The .dmg needs a Mac: see mac/build.sh.
 # Usage: ./build.sh [version]
 #
 # rsrc_windows_amd64.syso puts the logo in the Windows program. To remake it:

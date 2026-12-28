@@ -58,5 +58,8 @@ func openWindow(url string) (<-chan struct{}, error) {
 			return nil, exec.Command("flatpak", append([]string{"run", id}, args...)...).Start()
 		}
 	}
+	if runtime.GOOS == "darwin" { // only without the Mac app, which has its own window
+		return nil, exec.Command("open", url).Start()
+	}
 	return nil, exec.Command("xdg-open", url).Start()
 }

@@ -2,15 +2,17 @@ name: test
 on:
   push:
     branches: [main]
+    tags: ['v*'] # for the .dmg of a release, which only a Mac can build
   pull_request:
 permissions:
   contents: read
 jobs:
   test:
+    if: github.ref_type != 'tag'
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        os: [ubuntu-latest, ubuntu-24.04-arm, windows-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
@@ -20,6 +22,15 @@ jobs:
           go-version-file: go.mod
       - run: go vet ./...
       - run: go test ./...
+      - name: install.sh installs the latest release
+        if: runner.os == 'Linux'
+        run: |
+          export HOME=$RUNNER_TEMP/home && mkdir "$HOME"
+          sh ./install.sh && sh ./install.sh
+          "$HOME/.local/bin/polymath" -version
+          test "$(grep -c '\.local/bin' "$HOME/.bashrc" "$HOME/.profile" 2>/dev/null | cut -d: -f2 | paste -sd+ | bc)" -le 1
+          grep -q "^Exec=\"$HOME/.local/bin/polymath\"$" "$HOME/.local/share/applications/polymath.desktop"
+          test -s "$HOME/.local/share/icons/hicolor/scalable/apps/polymath.svg"
       - name: The Windows program opens its window and quits with it
         if: runner.os == 'Windows'
         shell: pwsh
@@ -76,3 +87,32 @@ jobs:
           if (-not $permanent) { throw 'no permanent link' }
           if (-not $ok) { throw 'the invite link does not open' }
           'Helper downloaded, tunnel opened, invite link works.'
+  mac: # an Intel one, because GitHub is often short of the others
+    runs-on: macos-15-intel
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the version comes from the tag
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go vet ./... && go test ./...
+      - run: mac/build.sh
+      - run: mac/test.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: polymath-macos
+          path: dist/polymath-macos.dmg
+          if-no-files-found: error
+  mac-arm: # the same .dmg on Apple silicon
+    needs: mac
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: polymath-macos
+          path: dist
+      - run: mac/test.sh
