@@ -47,7 +47,7 @@ Download the new release and replace the old program. Nothing needs setting up a
   `install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath # ARM64` 
   `install -m 755 ~/Downloads/polymath-linux-x86 ~/.local/bin/polymath # x86`
 
-  To update windows: download the new polymath.exe and save to your games folder or desktop. Your stats and friends are kept.
+  To update windows: download the new polymath-windows.exe and save to your games folder or desktop. Your stats and friends are kept.
 
 ## Rules
 
