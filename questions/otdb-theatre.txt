@@ -1,0 +1,172 @@
+# category: Theatre (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Which of these plays was famously first performed posthumously after the playwright committed suicide?
+A: 4.48 Psychosis
+- Hamilton
+- Much Ado About Nothing
+- The Birthday Party
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the lyrics for Leonard Bernstein's 1957 Brodway musical West Side Story?
+A: Stephen Sondheim
+- Himself
+- Oscar Hammerstein
+- Richard Rodgers
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actor has NOT portrayed Billy Flynn in the musical "Chicago"?
+A: Christopher Walken
+- David Hasselhoff
+- Jerry Springer
+- Patrick Swayze
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who serves as the speaker of the prologue in Shakespeare's Romeo and Juliet?
+A: Chorus
+- Montague
+- Refrain
+- Capulet
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which musical has won the most Tony awards?
+A: The Producers
+- Hamilton
+- Chicago
+- Phantom of the Opera
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which Shakespearean play will you find the suicide of Ophelia?
+A: Hamlet
+- Macbeth
+- Othello
+- King Lear
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Shakespeare play features the stage direction "Enter a messenger, with two heads and a hand"?
+A: Titus Andronicus
+- Othello
+- Macbeth
+- King Lear
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What play is the quote "Hell is other people" from?
+A: No Exit
+- The Devil and the Good Lord
+- The Condemned of Altona
+- The Flies
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played Marquis de Lafayette and Thomas Jefferson in the original Broadway run of Hamilton?
+A: Daveed Diggs
+- Lin-Manuel Miranda
+- Javier Muñoz
+- Wayne Brady
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the play "Macbeth" written?
+A: 1606
+- 1605
+- 1723
+- 1628
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Jeff Wayne's Musical Version of War of the Worlds, the chances of anything coming from Mars are...
+A: A million to one
+- A billion to one
+- A trillion to one
+- A hundred to one
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: After England, more Shakespeare plays are set in this present day country than in any other.
+A: Italy
+- United States
+- Greece
+- France
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Les Misérables, who is Prison Code 24601?
+A: Jean Valjean
+- Marius Pontmercy
+- Javert
+- Jean Claude Van Damme
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played "Charlie Price" in the musical "Kinky Boots" on Broadway in New York from May 26th - Aug 6th 2017?
+A: Brendon Urie
+- Ed Sheeren
+- Tom Cruise
+- Dallon Weekes
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Andrew Lloyd Webber musical "Cats" is based off a book of poems written by which author?
+A: T.S. Elliot
+- Andrew Lloyd Webber
+- Emily Dickenson
+- Robert Frost
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The musical "Dirty Rotten Scoundrels" is set in what country?
+A: France
+- USA
+- Germany
+- Sweden
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Macbeth, the eyes of what animals were used in the Witches' cauldron?
+A: Newts
+- Humans
+- Sharks
+- Squids
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a piece from the 1950's musical West Side Story?
+A: The Back Alley
+- Maria
+- Tonight
+- Mambo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Broadway's first "long-run" musical?
+A: The Elves
+- Wicked
+- Hamilton
+- The Book of Mormon
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The World Chess Championship in Chess, Act 1 is set in which Italian city?
+A: Merano
+- Venice
+- Milan
+- Rome
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these musicals won the Tony Award for Best Musical?
+A: Rent
+- The Color Purple
+- American Idiot
+- Newsies
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which Shakespeare play does the character Marcellus say, "Something is rotten in the state of Denmark"?
+A: Hamlet
+- Macbeth
+- King Lear
+- Twelfth Night
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was George Bizet's last opera?
+A: Carmen
+- Don Rodrigue
+- Grisélidis
+- Les pêcheurs de perles
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the musical director for the award winning musical "Hamilton"?
+A: Alex Lacamoire
+- Lin-Manuel Miranda
+- Renee Elise-Goldberry
+- Leslie Odom Jr.
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

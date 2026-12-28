@@ -1,0 +1,1908 @@
+# category: History (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Who was a military strategist in the Eastern Zhou period?
+A: Sun Tzu
+- Lu Bu
+- Genghis Khan
+- Vlad The Impaler
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Hong Kong was a part of which country's territory before Britain regained it in 1945?
+A: Japan
+- China
+- Phillipines
+- French Indonesia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was found in 1946 by two young shepards near a cave?
+A: Dead Sea Scrolls
+- The Blackbeard Chest
+- Sheep
+- The First Oaxaca Cave Sleeper
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which infamous European traitor was known as "the last person to enter Parliament with honest intentions"?
+A: Guy Fawkes
+- Robert Catesby
+- Francis Tresham
+- Everard Digby
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the British hand-over sovereignty of Hong Kong back to China?
+A: 1997
+- 1999
+- 1841
+- 1900
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which one of these cities did the Great Stink of 1858 occur?
+A: London
+- Berlin
+- New York
+- Moscow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did construction of the Suez Canal finish?
+A: 1869
+- 1859
+- 1860
+- 1850
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What disease crippled President Franklin D. Roosevelt and led him to help the nation find a cure?
+A: Polio
+- Cancer
+- Meningitis
+- HIV
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the United States formally declare war on Japan, entering World War II?
+A: December 8, 1941
+- June 6, 1944
+- June 22, 1941
+- September 1, 1939
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the bloodiest event in United States history, in terms of casualties?
+A: Battle of Antietam
+- Pearl Harbor
+- September 11th
+- D-Day
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who crowned Charlemagne as Holy Roman Emperor on Christmas Day in 800?
+A: Pope Leo III
+- Pope Urban IV
+- Pope Stephen V
+- Pope Valentine
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On what day did Germany invade Poland?
+A: September 1, 1939
+- December 7, 1941
+- June 22, 1941
+- July 7, 1937
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the Battle of Verdun take place?
+A: 1916
+- 1917
+- 1915
+- 1918
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Jamaica receive its independence from England?
+A: 1962
+- 1492
+- 1963
+- 1987
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the mnemonic device for remembering the fates of the wives of Henry VIII?
+A: Divorced, Beheaded, Died, Divorced, Beheaded, Survived
+- Beheaded, Died, Divorced, Divorced, Beheaded, Survived
+- Died, Beheaded, Divorced, Beheaded, Survived, Divorced
+- Survived, Beheaded, Died, Divorced, Divorced, Beheaded
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the video game company Electronic Arts founded?
+A: 1982
+- 1999
+- 1981
+- 2005
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which building was set aflame on August 24th, 1812?
+A: The White House
+- Parliament Building
+- Grand National Assembly Building
+- Palace of the Nation
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Assyrian kings did NOT rule during the Neo-Assyrian Empire?
+A: Shamshi-Adad III
+- Shalmaneser V
+- Esharhaddon
+- Ashur-nasir-pal II
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In World War I, what was the name of the alliance of Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria?
+A: The Central Powers
+- The Axis Powers
+- The Federation of Empires
+- Authoritarian Alliance
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the last colony the UK ceded marking the end of the British Empire?
+A: Hong Kong
+- India
+- Australia
+- Ireland
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What date was the first flight of the P-40 Warhawk?
+A: October 14 1938
+- August 21 1939
+- January 12 1940
+- June 1 1939
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country was an allied power in World War II?
+A: Soviet Union
+- Italy
+- Germany
+- Japan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the Vietnam War end?
+A: 1975
+- 1978
+- 1967
+- 1969
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the last Roman emperor in the Year of Four Emperors (69 AD)?
+A: Vespasian
+- Vitellius
+- Otho
+- Galba
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Joseph Smith was the founder of what religion?
+A: Mormonism
+- Buddhism
+- Christianity
+- Hinduism
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the US Navy spy ship which was attacked and captured by North Korean forces in 1968?
+A: USS Pueblo
+- USS North Carolina
+- USS Constitution
+- USS Indianapolis
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did Skoal, a smokeless Tobacco company, release their first line of Pouches, known as "Skoal Bandits"?
+A: 1983
+- 1934
+- 1984
+- 1822
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: After his loss at the Battle of Waterloo, Napoleon Bonaparte was exiled to which island?
+A: St. Helena
+- Elba
+- Corsica
+- Canary
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Roman Emperor led the Roman Empire to reach its maximum territorial extent?
+A: Trajan
+- Julius Caesar
+- Claudius
+- Constantine the Great
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the main developer of the Suez Canal?
+A: Ferdinand de Lesseps
+- Louis-Eugène Cavaignac
+- John Milton
+- Johann Lukas von Hildebrandt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The assassination of which royal led to the start of World War I?
+A: Archduke Franz Ferdinand
+- Louis Mountbatten
+- King Charles I
+- Nicholas II
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Adolf Hitler was born on which date?
+A: April 20, 1889
+- June 12, 1889
+- February 6, 1889
+- April 16, 1889
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Arab Spring was a series of protests and rebellions that began in which of these Arab nations?
+A: Tunisia
+- Morocco
+- Syria
+- Egypt
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which U.S. president was said to have been too honest to lie to his father about chopping down a cherry tree?
+A: George Washington
+- Abraham Lincoln
+- Thomas Jefferson
+- James Monroe
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who famously coined the phrase "I think, therefore I am"?
+A: Descartes
+- Plato
+- Aristotle
+- Shakespeare
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first man to travel into outer space?
+A: Yuri Gagarin
+- Virgil Ivan "Gus" Grissom
+- Neil Armstrong
+- Buzz Aldrin
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Pianist Frédéric Chopin was a composer of which musical era?
+A: Romantic
+- Classic
+- Baroque
+- Renaissance
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Apollo mission was the last one in NASA's Apollo program?
+A: Apollo 17
+- Apollo 13
+- Apollo 11
+- Apollo 15
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The creator of the Enigma Cypher and Machine was of what nationality?
+A: German
+- American
+- British
+- Polish
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Fallingwater House, located in Pennsylvania, was designed by which architect?
+A: Frank Lloyd Wright
+- Antoni Gaudi
+- Frank Gehry
+- Le Corbusier
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is believed to have been the first European to 'discover' the land of New Zealand?
+A: Abel Tasman
+- Christopher Columbus
+- Jeanne Baré
+- John Cabot
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All of the following are names of the Seven Warring States EXCEPT:
+A: Zhai (翟)
+- Zhao (趙)
+- Qin (秦)
+- Qi (齊)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not in the Indo-European language family?
+A: Finnish
+- English
+- Hindi
+- Russian
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What number does the Roman numeral "D" stand for?
+A: 500
+- 100
+- 1000
+- 50
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year did the First World War begin?
+A: 1914
+- 1930
+- 1917
+- 1939
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first wife of King Henry VIII?
+A: Catherine of Aragon
+- Jane Seymour
+- Anne Boleyn
+- Anne of Cleves
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country gifted the Statue of Liberty to the United States of America?
+A: France
+- Spain
+- England
+- Germany
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what dialogue did Socrates defend himself to the court of Athens?
+A: The Apology
+- The Euthyphro
+- The Laws
+- The Republic
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Battle of Hastings was fought in which year?
+A: 1066
+- 911
+- 1204
+- 1420
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first President of the People's Republic of China?
+A: Mao Zedong
+- Liu Shaoqi
+- Dong Biwu
+- Li Xiannian
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year is considered to be the year that the British Empire ended?
+A: 1997
+- 1986
+- 1981
+- 1971
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was Hannibal?
+A: Carthaginian general
+- British serial killer
+- French explorer
+- Greek philosopher
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many sonatas did Ludwig van Beethoven write?
+A: 32
+- 50
+- 31
+- 21
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During the Roman Triumvirate of 42 BCE, what region of the Roman Republic was given to Lepidus?
+A: Hispania
+- Italia
+- Gallia
+- Asia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these rulers did not belong to the Habsburg dynasty?
+A: Philip V
+- Charles V
+- Philip II
+- Francis Joseph
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Australian Prime Minister disappeared in 1967 and was never found?
+A: Harold Holt
+- Paul Keating
+- Edmund Barton
+- Scott Morrison
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the capital of South Vietnam before the Vietnam War?
+A: Saigon
+- Ho Chi Minh City
+- Hanoi
+- Hue
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which WWII tank ace is credited with having destroyed the most tanks?
+A: Kurt Knispel
+- Michael Wittmann
+- Walter Kniep
+- Otto Carius
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the Battle of the Bulge end?
+A: January 25, 1945
+- August 6, 1945
+- December 7, 1941
+- December 16, 1944
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the Crisis of the Third Century begin?
+A: 235 AD
+- 235 BC
+- 242 AD
+- 210 AD
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these founding fathers of the United States of America later became president?
+A: James Monroe
+- Alexander Hamilton
+- Samuel Adams
+- Roger Sherman
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: America's Strategic Defense System during the Cold War was nicknamed after this famous movie.
+A: Star Wars
+- Jaws
+- Blade Runner
+- Alien
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which U.S. President was famously 'attacked' by a swimming rabbit?
+A: Jimmy Carter
+- Ronald Reagan
+- Lydon B. Johnson
+- Gerald Ford
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did L. L. Zamenhof first publish "Unua Libro", the first publication describing his international language Esperanto?
+A: 1887
+- 1897
+- 1905
+- 1915
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The main objective of the German operation "Case Blue" during World War II was originally to capture what?
+A: Caucasus
+- Stalingrad
+- Crimea
+- Voronezh
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the leader of the Communist Party of Yugoslavia ?
+A: Josip Broz Tito
+- Karadjordje Petrovic
+- Milos Obilic
+- Aleskandar Petrovic
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Lithuania declare independence from the Soviet Union?
+A: March 11th, 1990
+- December 25th, 1991
+- December 5th, 1991
+- April 20th, 1989
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The coat of arms of the King of Spain contains the arms from the monarchs of Castille, Leon, Aragon and which other former Iberian kingdom?
+A: Navarre
+- Galicia
+- Granada
+- Catalonia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Finland's 100th year of being independent?
+A: 2017
+- 2016
+- 2018
+- 2015
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the code name for the German invasion of the Soviet Union in WW2?
+A: Operation Barbarossa
+- Operation Kaiserschlact
+- Operation Unthinkable
+- Operation Molotov
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the United States National Security Agency established?
+A: November 4, 1952
+- July 26, 1908
+- July 1, 1973
+- November 25, 2002
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How old was the famous King Tutankhamen (Tut) when he died?
+A: 19
+- 21
+- 15
+- 30
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the French Revolution begin?
+A: 1789
+- 1823
+- 1756
+- 1799
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the Battle of Agincourt take place?
+A: 1415
+- 1463
+- 1401
+- 1422
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 1845, a series of wars named after which indigenous people began in New Zealand?
+A: Māori
+- Papuans
+- Aborigines
+- Polynesians
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first recorded object to ever reach space?
+A: Bumper-WAC
+- American Manhole Cover
+- Sputnik I
+- Sputnik II
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How old was Lyndon B. Johnson when he assumed the role of President of the United States?
+A: 55
+- 50
+- 60
+- 54
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The son of which pope supposedly held a lecherous fête involving 50 courtesans in the papal palace?
+A: Alexander VI
+- Innocent V
+- Urban II
+- Pius III
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the famous 45 foot tall Hollywood sign first erected?
+A: 1923
+- 1903
+- 1913
+- 1933
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the British Prime Minister at the outbreak of the Second World War in 1939?
+A: Neville Chamberlain
+- Stanley Baldwin
+- Winston Churchill
+- Ramsay MacDonald
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Norway become free from Sweden?
+A: 1905
+- 1925
+- 1814
+- 1834
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is attributed credit for recording the epic poem The Odyssey?
+A: Homer
+- Aristotle
+- Odysseus
+- Socrates
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the first Pizza Hut restaurant opened?
+A: 1958
+- 1976
+- 1965
+- 1942
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What historical event was Tchaikovsky's 1812 Overture referencing?
+A: The Napoleonic Wars
+- The American War of 1812
+- The Russian Revolution
+- The Charge of the Light Brigade (Crimean War)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the Italian firearms manufacturer Beretta founded?
+A: 1526
+- 1776
+- 1923
+- 1998
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many women joined the United States Armed Services during World War II?
+A: 350,000
+- 225,000
+- 100,000
+- 500,000
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Presidents of the United States was assassinated?
+A: William McKinley
+- Lyndon Johnson
+- Chester Arthur
+- Franklin Roosevelt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the unofficial name for Germany between 1919 and 1933?
+A: Weimar Republic
+- German Democratic Republic
+- Federal Republic of Germany
+- Oesterreich
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which U.S. President was in office when the Gulf War began?
+A: George H. W. Bush
+- Richard Nixon
+- George W. Bush
+- Ronald Regan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During which American Civil War campaign did Union troops dig a tunnel beneath Confederate troops to detonate explosives underneath them?
+A: Siege of Petersburg
+- Siege of Vicksburg
+- Antietam Campaign
+- Gettysburg Campagin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which king was killed at the Battle of Bosworth Field in 1485?
+A: Richard III
+- Edward V
+- Henry VII
+- James I
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 1547 who became the 1st Tsar of Russia
+A: Ivan the Terrible
+- Alexis of Russia
+- Mikhail Romanov
+- Peter the Great
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Genghis Khan's real name?
+A: Temüjin
+- Möngke
+- Ögedei
+- Temür
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Tsar Bomba, the most powerful nuclear bomb ever tested, had a yield of 50 megatons but theoretically had a maximum yield of how much?
+A: 100 Megatons
+- 200 Megatons
+- 75 Megatons
+- 150 Megatons
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the President of the United States during the signing of the Gadsden Purchase?
+A: Franklin Pierce
+- Andrew Johnson
+- Abraham Lincoln
+- James Polk
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first president born in the independent United States?
+A: Martin Van Buren
+- John Adams
+- George Washington
+- James Monroe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: John Moses Browning, the designer of the M1918 BAR (Browning Automatic Rifle) was a part of which religion?
+A: Mormon
+- Catholic
+- Jewish
+- Atheist
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the spy ring that helped the United States win the Revolutionary War?
+A: Culper Ring
+- New York Spy Ring
+- Washington's Spies
+- Unnamed
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The first Legoland park was opened in 1968 in which of these cities?
+A: Billund, Denmark
+- Carlsbad, California
+- Winter Haven, Florida
+- Nagoya, Japan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Nazi General was known as the "Desert Fox"?
+A: Erwin Rommel
+- Gerd von Rundstadt
+- Wilhelm Keitel
+- Heinz Guderian
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During World War I, which nation's monarchs were blood related?
+A: England, Germany, Russia
+- France, Russia, Germany
+- Serbia, Russia, Croatia
+- Germany, Spain, Austria
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which English king was married to Eleanor of Aquitaine?
+A: Henry II
+- Richard I
+- Henry I
+- Henry V
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which American civilization is the source of the belief that the world would end or drastically change on December 21st, 2012?
+A: The Mayans
+- The Incas
+- The Aztecs
+- The Navajos
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Louis was known as 'The Sun King of France'?
+A: Louis XIV
+- Louis XIII
+- Louis XV
+- Louis XVI
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In addition to his career as an astrologer and "prophet", Nostradamus published a 1555 treatise that included a section on what?
+A: Making jams and jellies
+- Teaching parrots to talk
+- Cheating at card games
+- Digging graves
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who invented the "Flying Shuttle" in 1738; one of the key developments in the industrialization of weaving?
+A: John Kay
+- James Hargreaves
+- Richard Arkwright
+- John Deere
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Napoleon Bonaparte crowned emperor of the French?
+A: December 2nd 1804
+- July 3rd 1802
+- March 8th 1803
+- October 15th 1804
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many times was Albert Einstein married in his lifetime?
+A: Twice
+- Five
+- Thrice
+- Once
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the United States Declaration of Independence signed?
+A: 1776
+- 1775
+- 1774
+- 1777
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first mammal successfully launched into Earth's orbit?
+A: Laika, the dog
+- Ham, the chimpanzee
+- Baker, the monkey
+- Belka, the dog
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries was sea charted in 1500 by the Portuguese maritime explorations?
+A: Brazil
+- India
+- Mozambique
+- Madagascar
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the "Siege of Leningrad" lifted during World War II?
+A: January 1944
+- September 1943
+- November 1943
+- March 1944
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Las Vegas casino was originally constructed and operated by mobster Bugsy Siegel?
+A: The Flamingo
+- The MGM Grand
+- The Sands
+- The Sahara
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the famous Apache leader who died in 1909 at the age of 70?
+A: Geronimo
+- Sitting Bull
+- Red Cloud
+- Crazy Horse
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Physicists aided Nazi Germany in their production of a nuclear weapon?
+A: Werner Heisenberg
+- John von Neumann
+- Albert Einstein
+- Max Planck
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 15th century conflicts between the Houses of York and Lancaster are known as the Wars of the what?
+A: Wars of the Roses
+- Wars of the Lillies
+- Wars of the Daffodils
+- Wars of the Tulips
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Seven Wonders of the World, which wonder is the only that has survived to this day?
+A: Great Pyramid of Giza
+- Colossus of Rhodes
+- Lighthouse of Alexandria
+- Statue of Zeus at Olympia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the German offensive operation in October 1941 to take Moscow before winter?
+A: Operation Typhoon
+- Operation Sunflower
+- Operation Barbarossa
+- Case Blue
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to scholarly estimates, what percentage of the world population at the time died due to Tamerlane's conquests?
+A: 5%
+- 1%
+- 3%
+- <1%
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the planned invasion of Japan towards the end of World War II?
+A: Operation Downfall
+- Operation Boarding Party
+- Operation Ironclad
+- Operation Aflame
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was not one of Joseph Stalin's ten blows during World War II?
+A: Vistula-Oder Offensive
+- Crimean Offensive
+- Leningrad-Novgorod Offensive
+- Operation Bagration
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what prison was Adolf Hitler held in 1924?
+A: Landsberg Prison
+- Spandau Prison
+- Ebrach Abbey
+- Hohenasperg
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many years did the Hundred Years' War last?
+A: 116
+- 100
+- 90
+- 101
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The United States Army Air Corps became the United States Air Force on what date?
+A: September 18, 1947
+- December 14, 1946
+- October 27, 1945
+- November 08, 1944
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did Texas secede from Mexico?
+A: 1836
+- 1838
+- 1845
+- 1844
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was Canada founded in?
+A: 1867
+- 1798
+- 1859
+- 1668
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of his six wives was Henry VIII married to the longest?
+A: Catherine of Aragon
+- Anne Boleyn
+- Jane Seymour
+- Catherine Parr
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: After the 1516 Battle of Marj Dabiq, the Ottoman Empire took control of Jerusalem from which sultanate?
+A: Mamluk
+- Ayyubid
+- Ummayyad
+- Seljuq
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the hull NO. of the Fletcher class destroyer Fletcher?
+A: DD-445
+- DD-992
+- DD-444
+- DD-446
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which aircraft carrier did the Doolitte Raid launch from on April 18, 1942 during World War II?
+A: USS Hornet
+- USS Enterprise
+- USS Lexington
+- USS Saratoga
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following years is commonly referred to as the "Year Without a Summer"?
+A: 1816
+- 1823
+- 1813
+- 1808
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country had an "Orange Revolution" between 2004 and 2005?
+A: Ukraine
+- Belarus
+- Latvia
+- Lithuania
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the original name of New York City?
+A: New Amsterdam
+- New London
+- New Paris
+- New Rome
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where was Abraham Lincoln when he was assassinated by John Wilkes Booth in 1865?
+A: At the theatre
+- On a boat
+- On his horse
+- In bed
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Against which country did the Dutch Republic fight the Eighty Years' War?
+A: Spain
+- France
+- England
+- Portugal
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the code name for the Allied invasion of Southern France on August 15th, 1944?
+A: Operation Dragoon
+- Operation Overlord
+- Operation Market Garden
+- Operation Torch
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following snipers has the highest amount of confirmed kills?
+A: Simo Häyhä
+- Chris Kyle
+- Vasily Zaytsev
+- Craig Harrison
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The pantheon in Rome was used to worship what god?
+A: Any god they wanted
+- Athena
+- Zeus
+- Both Athena and Zeus
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these positions did the astronomer and physicist Isaac Newton not hold?
+A: Surveyor to the City of London
+- Professor of Mathematics
+- Warden of the Royal Mint
+- Member of Parliament
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the Boxing Day earthquake & tsunami occur in the Indian Ocean?
+A: 2004
+- 2006
+- 2008
+- 2002
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year did the Tokyo Subway Sarin Attack occur?
+A: 1995
+- 2001
+- 2011
+- 1991
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these theoretical phycisists first predicted the existence of antimatter?
+A: Paul Dirac
+- Niels Bohr
+- Albert Einstein
+- Werner Heisenberg
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which U.S. president took part in the Potsdam Conference, where the Allies reached a peace settlement with Germany?
+A: Harry S. Truman
+- Dwight D. Eisenhower
+- Franklin D. Roosevelt
+- Herbert Hoover
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did Australia become a federation?
+A: 1901
+- 1910
+- 1899
+- 1911
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The seed drill was invented by which British inventor?
+A: Jethro Tull
+- Charles Babbage
+- Isaac Newton
+- J.J Thomson
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The catastrophic nuclear accident that occurred in Ukraine in 1986 occurred at which power plant?
+A: Chernobyl
+- Ignalina
+- Mayak
+- Kursk
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which King of England was faced with the Peasants' Revolt in 1381?
+A: Richard II
+- Edward III
+- Edward II
+- Henry IV
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What were the first states to break away from Yugoslavia?
+A: Slovenia, Croatia
+- Macedonia, Montenegro
+- Slovenia, Macedonia
+- Montenegro, Slovenia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What did Albert Einstein win the Nobel Prize for in 1921?
+A: Photoelectric Effect
+- Relativity
+- Wave-Particle Duality
+- Zero-Point Energy
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During the Mongolian invasions of Japan, what were the Mongol boats mostly stopped by?
+A: Typhoons
+- Tornados
+- Economic depression
+- Samurai
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Thirty Years War ended with which treaty?
+A: Peace of Westphalia
+- Treaty of Versailles
+- Treaty of Paris
+- Peace of Prague
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country were potatoes originally grown?
+A: Peru
+- United States
+- Ireland
+- New Zealand
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Under which name was Rodrigo Borgia made Pope?
+A: Alexander VI
+- Rodrigo I
+- John Paul II
+- Pius VII
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did William the Conqueror take control of England?
+A: 1066
+- 1123
+- 1205
+- 901
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was "The Gadget", the first nuclear device to be detonated, tested?
+A: July 16, 1945
+- June 22, 1945
+- August 6, 1945
+- April 5, 1945
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the only US President to be elected four times?
+A: Franklin Roosevelt
+- Theodore Roosevelt
+- George Washington
+- Abraham Lincoln
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: One of the deadliest pandemics, the "Spanish Flu", killed off what percentage of the human world population at the time?
+A: 3 to 6 percent
+- 6 to 10 percent
+- 1 to 3 percent
+- less than 1 percent
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who tutored Alexander the Great?
+A: Aristotle
+- Socrates
+- Plato
+- King Philip
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who led France during the "Reign of Terror" ?
+A: Maximilien Robespierre
+- Napoleon Bonaparte
+- Jean-Paul Marat
+- Louis XVI
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Adolf Hitler appointed as Chancellor of Germany?
+A: January 30, 1933
+- September 1, 1939
+- February 27, 1933
+- October 6, 1939
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country attacked the USS Liberty on June 8, 1967?
+A: Israel
+- Syria
+- Saudi Arabia
+- Iran
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In relation to the British Occupation in Ireland, what does the IRA stand for.
+A: Irish Republican Army
+- Irish Rebel Alliance
+- Irish Reformation Army
+- Irish-Royal Alliance
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who assassinated Archduke Franz Ferdinand?
+A: Gavrilo Princip
+- Nedeljko Čabrinović
+- Oskar Potiorek
+- Ferdinand Cohen-Blind
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the national hero of the Philippines who inspired and lead the Philippine Revolution against colonial Spain?
+A: José Rizal
+- Simón Bolívar
+- Benito Juárez
+- José de San Martín
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which day did ARPANET suffer a 4 hour long network crash?
+A: October 27, 1980
+- November 21, 1969
+- October 29, 1969
+- December 9, 1991
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the ship which was only a few miles away from the RMS Titanic when it struck an iceberg on April 14, 1912?
+A: Californian
+- Carpathia
+- Cristol
+- Commerce
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these 1900s tanks were designed and built BEFORE the others?
+A: Renault FT
+- M4 Sherman
+- Panzer IV
+- Cromwell
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During the Spanish Civil War (1936), Francisco Franco fought for which political faction?
+A: Nationalist Spain
+- Republican Spain
+- Popular Front
+- Papal State
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the oldest US state?
+A: Delaware
+- Rhode Island
+- Maine
+- Virginia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the bloodiest single-day battle during the American Civil War?
+A: The Battle of Antietam
+- The Siege of Vicksburg
+- The Battle of Gettysburg
+- The Battles of Chancellorsville
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When Christopher Columbus sailed to America, what was the first region he arrived in?
+A: The Bahamas Archipelago
+- Florida
+- Isthmus of Panama
+- Nicaragua
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the First World War end?
+A: 1918
+- 1914
+- 1916
+- 1912
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which dictator killed the most people?
+A: Mao Zedong
+- Joseph Stalin
+- Adolf Hitler
+- Kim Il Sung
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the Canada's first capital?
+A: Kingston
+- Toronto
+- Ottawa
+- Montreal
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What age was King Henry V when he died?
+A: 35
+- 62
+- 87
+- 73
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Toussaint Louverture led a successful slave revolt in which country?
+A: Haiti
+- France
+- Cuba
+- United States
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Korean War started in what year?
+A: 1950
+- 1945
+- 1960
+- 1912
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The gunpowder plot was a well-known failed assassination attempt against which of England's then reigning monarchs?
+A: James I
+- Elizabeth I
+- Charles II
+- Charles I
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Soviet revolutionaries was exiled from the USSR and later assassinated in 1940 for criticizing Stalinism?
+A: Leon Trotsky
+- Lev Kamenev
+- Mikhail Kalinin
+- Vladimir Lenin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the last emperor of Mexico?
+A: Ferdinand Maximilian
+- Andrés Manuel López Obrador
+- Napoleon III
+- Agustín de Iturbide
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Norway get its constitution?
+A: 1814
+- 1932
+- 1905
+- 1854
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During what war did the "Cuban Missile Crisis" occur?
+A: Cold War
+- World War I
+- World War II
+- Revolutionary War
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The minigun was designed in 1960 by which manufacturer.
+A: General Electric
+- Colt Firearms
+- Heckler & Koch
+- Sig Sauer
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which day did the attempted coup d'etat of 1991 in the Soviet Union begin?
+A: August 19
+- August 21
+- December 26
+- December 24
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the first permanent English settlement in America?
+A: Jamestown
+- New York
+- St. John's
+- Plymouth
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the North American Video Game Crash occur?
+A: 1983
+- 1982
+- 1993
+- 1970
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: List the following Iranic empires in chronological order:
+A: Median, Achaemenid, Parthian, Sassanid
+- Median, Achaemenid, Sassanid, Parthian
+- Achaemenid, Median, Parthian, Sassanid
+- Achaemenid, Median, Sassanid, Parthian
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which day did construction start on "The Pentagon", the headquarters for the United States Department of Defense?
+A: September 11, 1941
+- June 15, 1947
+- January 15, 1943
+- September 2, 1962
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What did the abbreviation "RMS" stand for in the RMS Titanic in 1912?
+A: Royal Mail Ship
+- Royal Majesty Service
+- Regular Maritime Schedule
+- Regulated Maelstrom Sensor
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Prime Minister of the United Kingdom for most of World War II?
+A: Winston Churchill
+- Neville Chamberlain
+- Harold Macmillan
+- Edward Heath
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which British monarch was also known as "William of Orange"?
+A: William III
+- William I
+- William II
+- William IV
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the transfer of disease, crops, and people across the Atlantic shortly after the discovery of the Americas called?
+A: The Columbian Exchange
+- Triangle Trade
+- Transatlantic Slave Trade
+- The Silk Road
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the People's Republic of China founded?
+A: October 1, 1949
+- April 3, 1947
+- May 7, 1945
+- December 6, 1950
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 1961, an American B-52 aircraft crashed and nearly detonated two 4mt nuclear bombs over which US city?
+A: Goldsboro, North Carolina
+- Hicksville, New York
+- Jacksonville, Florida
+- Conway, Arkansas
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did O, Canada officially become the national anthem?
+A: 1980
+- 1950
+- 1920
+- 1880
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT classified as a Semetic language?
+A: Sumerian
+- Maltese
+- Akkadian
+- Mandaic
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the total length of the Titanic?
+A: 882 ft | 268.8 m
+- 759 ft | 231.3 m
+- 1042 ft | 317.6 m
+- 825 ft | 251.5 m
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The ancient city of Chichén Itzá was built by which civilization?
+A: Mayans
+- Aztecs
+- Incas
+- Toltecs
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the creator of the soft drink, Dr. Pepper?
+A: Charles Alderton
+- James Wellington
+- Johnson Hinsin
+- Boris Heviltik
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the SS or Schutzstaffel established?
+A: April 4th, 1925
+- September 1st, 1941
+- March 8th, 1935
+- February 21st, 1926
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the last natural case of smallpox documented?
+A: 1977
+- 1982
+- 1980
+- 1990
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name given to the series of confrontations between the UK and Iceland over North Atlantic fishing rights?
+A: The Cod Wars
+- The Lobster Wars
+- The Halibut Wars
+- The Mackerel Wars
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Hagia Sophia was commissioned by which emperor of the Byzantine Empire?
+A: Justinian I
+- Constantine IV
+- Arcadius
+- Theodosius the Great
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Southeast Asian country was formerly known as 'Lan Xang'?
+A: Laos
+- Cambodia
+- Vietnam
+- Thailand
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Canada leave the confederation to become their own nation?
+A: July 1st, 1867
+- July 1st, 1763
+- July 1st, 1832
+- July 1st, 1902
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Greek god was the god of the Sun?
+A: Helios
+- Zeus
+- Hades
+- Poseidon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries was the first to send an object into space?
+A: Germany
+- USA
+- Russia
+- China
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did Kentucky become the 15th state to join the union?
+A: 1792
+- 1782
+- 1798
+- 1788
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Second Boer War in 1899 was fought where?
+A: South Africa
+- Argentina
+- Nepal
+- Bulgaria
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Vesuvius destroy the city of Pompeii?
+A: 79 AD
+- 62 AD
+- 31 BC
+- 54 BC
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Spitfire L.F. Mk IX had what engine?
+A: Merlin 66
+- Griffon 65
+- Merlin 50
+- Merlin X
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first Chancellor of a united Germany in 1871?
+A: Otto Von Bismark
+- Kaiser Wilhelm
+- Fredrick the 2nd
+- Robert Koch
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which years did the Battle of Gallipoli take place?
+A: 1915 - 1916
+- 1914 - 1918
+- 1914 - 1915
+- 1915 - 1918
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What happened on June 6, 1944?
+A: D-Day
+- Atomic bombings of Hiroshima and Nagasaki
+- Attack on Pearl Harbor
+- The Liberation of Paris
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the year 1900, what were the most popular first names given to boy and girl babies born in the United States?
+A: John and Mary
+- Joseph and Catherine
+- William and Elizabeth
+- George and Anne
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following physicists did NOT work on the Manhattan project?
+A: Murray Gell-Mann
+- Richard Feynman
+- J. Robert Oppenheimer
+- John Von-Neumann
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first man to travel into outer space twice?
+A: Gus Grissom
+- Vladimir Komarov
+- Charles Conrad
+- Yuri Gagarin
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country did the Eureka Rebellion, an 1856 battle against colonial rule, take place in?
+A: Australia
+- India
+- Canada
+- Brazil
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What nationality was sultan Saladin?
+A: Kurdish
+- Arab
+- Egyptian
+- Syrian
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How long did the Warsaw Uprising during World War II last?
+A: 63 Days
+- 20 Days
+- 55 Days
+- 224 Days
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the city of Rome, Italy founded?
+A: 753 BCE
+- 902 BCE
+- 524 BCE
+- 697 BCE
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: With which Greek philosopher would you associate the phrase, "I know that I know nothing"?
+A: Socrates
+- Aristotle
+- Plato
+- Pythagoras
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Irish village in County Mayo built a tourism industry on the back of an alleged appearance by the Virgin Mary in 1879?
+A: Knock
+- Ballycastle
+- Swinford
+- Turlough
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which countries participated in the Lobster War?
+A: France and Brazil
+- Canada and Norway
+- Australia and New Zealand
+- United States and England
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What event marked the start of World War II?
+A: Invasion of Poland (1939)
+- Invasion of Russia (1942)
+- Battle of Britain (1940)
+- Invasion of Normandy (1944)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Joseph Stalin had a criminal past doing what?
+A: Robbing Trains
+- Murder for Hire
+- Tax Evasion
+- Identity Fraud
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where was Portuguese explorer Ferdinand Magellan killed in 1521?
+A: The Phillipines
+- Canary Islands
+- Guam
+- Argentina
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following battles is often considered as marking the beginning of the fall of the Western Roman Empire?
+A: Battle of Adrianople
+- Battle of Thessalonica
+- Battle of Pollentia
+- Battle of Constantinople
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Bohdan Khmelnytsky was which of the following?
+A: Leader of the Ukrainian Cossacks
+- General Secretary of the Communist Party of the USSR
+- Prince of Wallachia
+- Grand Prince of Novgorod
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Spain was formed in 1469 with the marriage of Isabella I of Castile and Ferdinand II of what other Iberian kingdom?
+A: Aragon
+- Galicia
+- León
+- Navarre
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the Berlin Wall fall?
+A: 1989
+- 1987
+- 1991
+- 1993
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Herero genocide was perpetrated in Africa by which of the following colonial nations?
+A: Germany
+- Britain
+- Belgium
+- France
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The ontological argument for the proof of God's existence is first attributed to whom?
+A: Anselm of Canterbury
+- René Descartes
+- Immanuel Kant
+- Aristotle
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where and when was the first cardboard box made for industrial use?
+A: England, 1817
+- United States, 1817
+- England, 1917
+- United States, 1917
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: As poverty and racial tensions pushed African-Americans out of the southern US, many of them moved north in an event known as what?
+A: The Great Migration
+- The Great Awakening
+- The Harlem Renaissance
+- The Resettlement
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: From 1940 to 1942, what was the capital-in-exile of Free France ?
+A: Brazzaville
+- Algiers
+- Paris
+- Tunis
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What did the first vending machines in the early 1880's dispense?
+A: Post cards
+- Alcohol
+- Cigarettes
+- Sodas
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these facilities was not present on the Titanic?
+A: Fainting room
+- Turkish bath
+- Kennel
+- Squash court
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where was Napoleon Bonaparte born?
+A: Corsica
+- Normandy
+- Brittany
+- Paris
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Bohemian Revolt (1618-1620) started after Protestants in Prague did what to their Catholic Lords Regents?
+A: Threw them out of a window
+- Insulted their mothers
+- Locked them in stockades
+- Hung them.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the chemical that was dropped on Vietnam during the Vietnam war?
+A: Agent Orange
+- Phosgene
+- Mustard Gas
+- Hydrogen Cyanide
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the Grand Patriotic War in the USSR concluded?
+A: May 9th, 1945
+- September 2nd, 1945
+- August 9th, 1945
+- December 11th, 1945
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who assassinated President James A. Garfield?
+A: Charles Guiteau
+- Sirhan Sirhan
+- Leon Czolgosz
+- John Wilkes Booth
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The fraudelent doctor John R. Brinkley acummulated great fame and wealth in the early 1900s offering what service?
+A: Goat testicles transplant
+- Pig blood transfusion
+- Cow liver transplant
+- Turkey breast implants
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Nation did NOT have a Colony in modern-day North America?
+A: Portugal
+- Spain
+- Sweden
+- Netherlands
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year was Constantinople conquered by the Turks?
+A: 1453
+- 1435
+- 1454
+- 1440
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the leader of Sweden in the Great Northern War?
+A: Charles XII
+- Per Albin Hansson
+- Peter the Great
+- Gustavus Adolphus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Little Entente was an alliance formed against which nation?
+A: Hungary
+- Germany
+- France
+- Prussia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before the American colonies switched to the Gregorian calendar in 1752, on what date did their new year start?
+A: March 25th
+- June 1st
+- September 25th
+- December 1st
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the War of the Pacific (1879 - 1883), Bolivia lost its access to the Pacific Ocean after being defeated by which South American country?
+A: Chile
+- Peru
+- Brazil
+- Argentina
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Napoleon Bonaparte's name before he changed it?
+A: Napoleone di Buonaparte
+- Naapolion van Bonijpaart
+- Napoleão do Boaparte
+- Napoleona de Buenoparte
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The crown of the Empire State Building was originally built for what purpose?
+A: Airship Dock
+- Lightning Rod
+- Antennae
+- Flag Pole
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the African-American cultural explosion centered in upper Manhattan during the 1920s and 1930s?
+A: Harlem Renaissance
+- Inwood Renaissance
+- Bed-Stuy Renaissance
+- Upper East Renaissance
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which naval battle was considered the turning point of the Pacific Ocean Theater during World War 2?
+A: Battle of Midway
+- Attack on Truk Island
+- Attack on Pearl Harbor
+- Battle of the Coral Sea
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Spanish Peninsular War start?
+A: 1808
+- 1806
+- 1810
+- 1809
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the real name of the Albanian national leader Skanderbeg?
+A: Gjergj Kastrioti
+- Diturak Zhulati
+- Iskander Bejko
+- Mirash Krasniki
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first emperor of Rome?
+A: Augustus
+- Julius Caesar
+- Pompey Magnus
+- Claudius
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did Neil Armstrong and Buzz Aldrin land on the moon?
+A: 1969
+- 1965
+- 1966
+- 1973
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of one of the surviving palaces of Henry VIII located near Richmond, London?
+A: Hampton Court
+- St James's Palace
+- Buckingham Palace
+- Coughton Court
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year were the Marian Reforms instituted in the Roman Republic?
+A: 107 BCE
+- 42 BCE
+- 264 BCE
+- 102 CE
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries was NOT a part of the Soviet Union?
+A: Afghanistan
+- Turkmenistan
+- Kazakhstan
+- Uzbekistan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which historical conflict killed the most people?
+A: World War II
+- Taiping Rebellion
+- Three Kingdoms War
+- Mongol conquests
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the Gregorian Calendar first adopted?
+A: 1582
+- 1623
+- 1501
+- 1555
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which day did World War I begin?
+A: July 28
+- January 28
+- June 28
+- April 28
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Panama Canal was finished under the administration of which U.S. president?
+A: Woodrow Wilson
+- Franklin Delano Roosevelt
+- Herbert Hoover
+- Theodore Roosevelt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the aim of the "Umbrella Revolution" in Hong Kong in 2014?
+A: Genuine universal suffrage
+- Gaining Independence
+- Go back under British Rule
+- Lower taxes
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Boeing B-29 that dropped the 'Little Boy' atomic bomb on Hiroshima?
+A: Enola Gay
+- Necessary Evil
+- The Great Artiste
+- Full House
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What day did the Battle of Gettysburg begin?
+A: July 1, 1863
+- September 17, 1862
+- July 21, 1861
+- Apr 30, 1863
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The term Luddite originally applied to disgruntled workers in which industry?
+A: Textile
+- Farming
+- Mining
+- Ceramics
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first explorer to sail to North America?
+A: Leif Erikson
+- Christopher Columbus
+- Amerigo Vespucci
+- Ferdinand Magellan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During the Wars of the Roses (1455 - 1487) which Englishman was dubbed "the Kingmaker"?
+A: Richard Neville
+- Richard III
+- Henry V
+- Thomas Warwick
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Battle of the Somme in World War I took place in which country?
+A: France
+- Germany
+- Italy
+- Austria
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,0 +1,354 @@
+# category: Animals (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: To which biological phylum do all mammals, birds and reptiles belong?
+A: Chordata
+- Echinodermata
+- Annelida
+- Placazoa
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the average amount of chinchillas born into a single litter?
+A: 2-3
+- 10-15
+- 5-8
+- 15-18
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Decapods" are an order of ten-footed crustaceans. Which of these are NOT decapods?
+A: Krill
+- Lobsters
+- Shrimp
+- Crabs
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of animal is a natterjack?
+A: Toad
+- Bird
+- Fish
+- Insect
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the collective noun for rats?
+A: Mischief
+- Pack
+- Race
+- Drift
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the scales on all snakes and most lizards are made of?
+A: Keratin
+- Ecdysis
+- Epidermis
+- Ankyloglossia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Chronic Wasting Disease (CWD) exclusively infects members of which family of animals?
+A: Cervids
+- Hominids
+- Felids
+- Canids
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these species is not extinct?
+A: Komodo dragon
+- Japanese sea lion
+- Tasmanian tiger
+- Saudi gazelle
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which species is a "mountain chicken"?
+A: Frog
+- Chicken
+- Horse
+- Fly
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The now extinct species "Thylacine" was native to where?
+A: Tasmania, Australia
+- Baluchistan, Pakistan
+- Wallachia, Romania
+- Oregon, United States
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are rhino's horn made of?
+A: Keratin
+- Bone
+- Ivory
+- Skin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A carnivorous animal eats flesh, what does a nucivorous animal eat?
+A: Nuts
+- Nothing
+- Fruit
+- Seaweed
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name of the Common Chimpanzee?
+A: Pan troglodytes
+- Gorilla gorilla
+- Pan paniscus
+- Panthera leo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name of the cheetah?
+A: Acinonyx jubatus
+- Panthera onca
+- Lynx rufus
+- Felis catus
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is another name for the "Poecilotheria Metallica Tarantula"?
+A: Gooty
+- Hopper
+- Silver Stripe
+- Woebegone
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the family that the domestic cat is a member of?
+A: Felidae
+- Felinae
+- Felis
+- Cat
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: About how much of their body weight in food do sea otters eat every day?
+A: 25%
+- 10%
+- 80%
+- 45%
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Unlike on most salamanders, this part of a newt is flat?
+A: Tail
+- Head
+- Teeth
+- Feet
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does "hippopotamus" mean and in what langauge?
+A: River Horse (Greek)
+- River Horse (Latin)
+- Fat Pig (Greek)
+- Fat Pig (Latin)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these animals is NOT a lizard?
+A: Tuatara
+- Komodo Dragon
+- Gila Monster
+- Green Iguana
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What scientific suborder does the family Hyaenidae belong to?
+A: Feliformia
+- Haplorhini
+- Caniformia
+- Ciconiiformes
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of creature is a Bonobo?
+A: Ape
+- Lion
+- Parrot
+- Wildcat
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name for the Bald Eagle?
+A: Haliaeetus Leucocephalus
+- Tyto Alba
+- Cyanocitta Cristata
+- Aquila Chrysaetos
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Gray Wolf's scientific name?
+A: Canis Lupus
+- Canis Aureus
+- Canis Latrans
+- Canis Lupus Lycaon
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is true when alligators are behaving territorially?
+A: They bellow while showing their tail and neck
+- Open their jaws while making a clicking noise
+- They run full force at the threat
+- Slap their tails on the ground
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name for the "Polar Bear"?
+A: Ursus Maritimus
+- Polar Bear
+- Ursus Spelaeus
+- Ursus Arctos
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Cashmere is the wool from which kind of animal?
+A: Goat
+- Sheep
+- Camel
+- Llama
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What color/colour is a polar bear's skin?
+A: Black
+- White
+- Pink
+- Green
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animal was part of an Russian domestication experiment in 1959?
+A: Foxes
+- Pigeons
+- Bears
+- Alligators
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.
+A: Pugs
+- Bulldogs
+- Boxers
+- Chihuahua
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the copper-rich protein that creates the blue blood in the Antarctic octopus?
+A: Hemocyanin
+- Cytochrome
+- Iron
+- Methionine
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the fastest animal?
+A: Peregrine Falcon
+- Golden Eagle
+- Cheetah
+- Horsefly
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the Ethiopian Wolf before they knew it was related to wolves?
+A: Simien Jackel
+- Ethiopian Coyote
+- Amharic Fox
+- Canis Simiensis
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the collective noun for vultures?
+A: Wake
+- Ambush
+- Building
+- Gaze
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What bird is born with claws on its wing digits?
+A: Hoatzin
+- Cormorant
+- Cassowary
+- Secretary bird
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many known living species of hyenas are there?
+A: 4
+- 8
+- 2
+- 6
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the world's longest venomous snake?
+A: King Cobra
+- Green Anaconda
+- Inland Taipan
+- Yellow Bellied Sea Snake
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which species of Brown Bear is not extinct?
+A: Syrian Brown Bear
+- California Grizzly Bear
+- Atlas Bear
+- Mexican Grizzly Bear
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: For what reason would a spotted hyena "laugh"?
+A: Nervousness
+- Excitement
+- Aggression
+- Exhaustion
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What scientific family does the Aardwolf belong to?
+A: Hyaenidae
+- Canidae
+- Felidae
+- Eupleridae
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The dish Fugu, is made from what family of fish?
+A: Pufferfish
+- Bass
+- Salmon
+- Mackerel
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the collective noun for bears?
+A: Sloth
+- Drove
+- Tribe
+- Husk
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the common term for bovine spongiform encephalopathy (BSE)?
+A: Mad Cow disease
+- Weil's disease
+- Milk fever
+- Foot-and-mouth disease
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name of the Budgerigar?
+A: Melopsittacus undulatus
+- Nymphicus hollandicus
+- Pyrrhura molinae
+- Ara macao
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is a colony of polyps and not a jellyfish?
+A: Portuguese Man-of-War
+- Sea Wasp
+- Irukandji
+- Sea Nettle
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the national bird of Bahrain?
+A: Bulbul
+- Hummingbird
+- Falcon
+- Sparrow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which dog breed is named after a region in Croatia
+A: Dalmatian
+- Pekingnese
+- Chihuahua
+- Pomeranian
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a venomous snake?
+A: Reticulated python
+- Malayan Krait
+- Yellow bellied sea snake
+- Black mamba
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the average lifespan of a domestic rabbit?
+A: 8-12 years
+- 1-2 years
+- 4-7 years
+- 14-20 years
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name for a male bee that comes from an unfertilized egg?
+A: Drone
+- Soldier
+- Worker
+- Male
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

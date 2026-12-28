@@ -1,0 +1,340 @@
+# category: Board Games (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: What Magic: The Gathering card's flavor text is just 'Ribbit.'?
+A: Turn to Frog
+- Spore Frog
+- Bloated Toad
+- Frogmite
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which card is on the cover of the Beta rulebook of "Magic: The Gathering"?
+A: Bog Wraith
+- Island
+- Rock Hydra
+- Elvish Archers
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Magic: The Gathering, which of the following was the first publicly released foil card?
+A: Lightning Dragon
+- Revenant
+- Beast of Burden
+- Dirtcowl Wurm
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What happens when you roll 3 doubles in a row in Monopoly?
+A: Go to jail
+- Get paid $200
+- Pay $200
+- Move to Free Parking
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type is "Magic Drain" in Yugioh! Trading Card Game?
+A: Counter Trap
+- Normal Trap
+- Quick-Play Spell
+- Field Spell
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the card game Magic: the Gathering first introduced?
+A: 1993
+- 1987
+- 1998
+- 2003
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following tabletop games is the oldest?
+A: Go
+- Chess
+- Mahjong
+- Shogi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Board Game, Settlers of Catan, a die roll of what number causes the Robber to attack?
+A: 7
+- 3
+- 10
+- 1
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which board game was first released on February 6th, 1935?
+A: Monopoly
+- Risk
+- Clue
+- Candy Land
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a color of mana in Magic: The Gathering?
+A: Yellow
+- White
+- Green
+- Blue
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The board game, Nightmare was released in what year?
+A: 1991
+- 1992
+- 1989
+- 1995
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Chess, the Queen has the combined movement of which two pieces?
+A: Bishop and Rook
+- Rook and King
+- Knight and Bishop
+- King and Knight
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: About how many Slinkys were sold in their first 60 years (from 1945 to 2005)?
+A: 300 Million
+- 100 Million
+- 450 Million
+- 1 Billion
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most challenging monster in the Dungeons & Dragons 5th Edition Monster Manual?
+A: Tarrasque
+- Beholder
+- Displacer Beast
+- Lich
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the development code name for the "Urza's Destiny" expansion for "Magic: The Gathering", released in 1999?
+A: Chimichanga
+- Burrito
+- Taquito
+- Enchilada
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When Magic: The Gathering was first solicited, which of the following was it originally titled?
+A: Mana Clash
+- Magic
+- Magic Clash
+- Mana Duels
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the sum of all the tiles in a standard box of Scrabble?
+A: 187
+- 207
+- 197
+- 177
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the development code name for the "Weatherlight" expansion for "Magic: The Gathering", released in 1997?
+A: Mocha Latte
+- Decaf
+- Frappuccino
+- Macchiato
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: At the start of a standard game of the Monopoly, if you throw a double six, which square would you land on?
+A: Electric Company
+- Water Works
+- Chance
+- Community Chest
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first official world chess champion?
+A: Wilhelm Steinitz
+- José Raúl Capablanca
+- Emanuel Lasker
+- Bobby Fischer
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The board game "Monopoly" is a variation of what board game?
+A: The Landlord's Game
+- Territorial Dispute
+- Property Feud
+- The Monopolist's Game
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Yu-Gi-Oh, how does a player perform an Xyz Summon?
+A: Overlay at least 2 Monsters of the Same Level
+- Activate a Spell and Send Monsters to the Graveyard
+- Add the Monsters' Levels Together to Match the Xyz Monster
+- Banish A Number of Monsters From Your Hand And Deck
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many points is the Z tile worth in Scrabble?
+A: 10
+- 8
+- 5
+- 6
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Magic: The Gathering, what term for blocking was established in the Portal set?
+A: Intercepting
+- Blocking
+- Resisting
+- Shielding
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Magic: The Gathering, what was a tribute card to Jamie Wakefield's late wife Marilyn, who loved horses?
+A: Timbermare
+- Loyal Pegasus
+- Vryn Wingmare
+- Sungrace Pegasus
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the world's oldest board game?
+A: Senet
+- Chess
+- Checkers
+- Go
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In standard Monopoly, what's the rent if you land on Park Place with no houses?
+A: $35
+- $30
+- $50
+- $45
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Magic: The Gathering", during the design for Planar Chaos, what color did the developers think of adding in as the sixth color?
+A: Purple
+- Brown
+- Pink
+- Orange
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Pokemon is #39 in the National Pokedex?
+A: Jigglypuff
+- Pikachu
+- Psyduck
+- Fearow
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main character in the VHS tape included in the board game Nightmare?
+A: The Gatekeeper
+- The Kryptkeeper
+- The Monster
+- The Nightmare
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cards from "Magic: The Gathering" has a flavor text that begins with "Oi oi oi"?
+A: Uthden Troll
+- Lotleth Troll
+- Albino Troll
+- Harvester Troll
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do you declare in Rīchi Mahjong when you've drawn your winning tile?
+A: Tsumo
+- Ron
+- Rīchi
+- Kan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cities is NOT featured in the Pandemic board game?
+A: Berlin
+- Ho Chi Minh City
+- Lagos
+- Karachi
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Europa Universalis is a strategy video game based on which French board game?
+A: Europa Universalis
+- Europe and the Universe
+- Europa!
+- Power in Europe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Magic: The Gathering, what card's flavor text is "Catch!"?
+A: Lava Axe
+- Stone-Throwing Devils
+- Ember Shot
+- Throwing Knife
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Magic: The Gathering", what instant card has the highest converted mana cost?
+A: Blinkmoth Infusion
+- Vitalizing Wind
+- Chant of Vitu-Ghazi
+- Assert Authority
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which ability from the "Magic: The Gathering" Scars of Mirrodin expansion involves having at least three artifacts in play?
+A: Metalcraft
+- Affinity
+- Imprint
+- Living Weapon
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On a standard Monopoly board, how much do you have to pay for Tennessee Ave?
+A: $180
+- $200
+- $160
+- $220
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Dice Tower network of board game podcasts and videos is run by which individual?
+A: Tom Vasel
+- Jason LeVine
+- Borth Sampson
+- Uncle Pennybags
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What letter is used to refer to blue mana in the card game Magic The Gathering?
+A: U
+- B
+- L
+- E
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many rooms are there, not including the hallways and the set of stairs, in the board game "Clue"?
+A: 9
+- 1
+- 6
+- 10
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What special item did the creators of Cards Against Humanity ship for their Black Friday pack?
+A: Bull Feces
+- A Card Expansion
+- A Racist Toy
+- Cat Urine
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following characters is not in the board game Clue?
+A: Mister Indigo
+- Colonel Mustard
+- Reverend Green
+- Miss Scarlet
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character class in Dungeons and Dragons 5th edition gains it's powers from making a pact with a being of higher power?
+A: Warlock
+- Wizard
+- Sorceror
+- Cleric
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In poker, "EV" means what?
+A: Expected Value
+- Equity Value
+- Equivalent Variation
+- Equity Variation
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was world chess champion between 1894 and 1921
+A: Emanuel Lasker
+- José Raúl Capablanca
+- Wilhelm Steinitz
+- Bobby Fischer
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The board game "Ra" was designed by which designer?
+A: Reiner Knizia
+- Bruno Cathala
+- Uwe Rosenburg
+- Allison Kline
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Some of the "Fallen Empires" cards from "Magic: The Gathering" were misprinted on the backs of which other card game?
+A: Wyvern
+- Pokemon
+- Dominion
+- Yu-Gi-Oh
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

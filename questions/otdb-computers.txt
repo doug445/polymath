@@ -1,0 +1,711 @@
+# category: Computers (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: The internet domain .fm is the country-code top-level domain for which Pacific Ocean island nation?
+A: Micronesia
+- Fiji
+- Tuvalu
+- Marshall Islands
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these names was an actual codename for a cancelled Microsoft project?
+A: Neptune
+- Enceladus
+- Pollux
+- Saturn
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many cores does the Intel i7-6950X have?
+A: 10
+- 12
+- 8
+- 4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the online streaming service "Mixer" launch?
+A: 2016
+- 2013
+- 2009
+- 2011
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Dutch computer scientist Mark Overmars is known for creating which game development engine?
+A: Game Maker
+- Stencyl
+- Construct
+- Torque 2D
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the term MIME stand for, in regards to computing?
+A: Multipurpose Internet Mail Extensions
+- Mail Internet Mail Exchange
+- Multipurpose Interleave Mail Exchange
+- Mail Interleave Method Exchange
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name given to Android 4.3?
+A: Jelly Bean
+- Lollipop
+- Nutella
+- Froyo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which operating system was released first?
+A: Mac OS
+- Windows
+- Linux
+- OS/2
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?
+A: Heartbleed
+- Shellshock
+- Corrupted Blood
+- Shellscript
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The acronym "RIP" stands for which of these?
+A: Routing Information Protocol
+- Runtime Instance Processes
+- Regular Interval Processes
+- Routine Inspection Protocol
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is largely considered the precursor to the USB format?
+A: PS/2
+- SVGA
+- PCIe
+- FireWire
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many bits make up the significand portion of a single precision floating point number?
+A: 23
+- 8
+- 53
+- 15
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who invented the "Spanning Tree Protocol"?
+A: Radia Perlman
+- Paul Vixie
+- Vint Cerf
+- Michael Roberts
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does RAID stand for?
+A: Redundant Array of Independent Disks
+- Rapid Access for Indexed Devices
+- Range of Applications with Identical Designs
+- Randomized Abstract Identification Description
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the number of keys on a standard Windows Keyboard?
+A: 104
+- 64
+- 94
+- 76
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the International System of Quantities refer 1024 bytes as?
+A: Kibibyte
+- Kylobyte
+- Kilobyte
+- Kelobyte
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the default theme that is installed with Windows XP?
+A: Luna
+- Neptune
+- Whistler
+- Bliss
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does "LCD" stand for?
+A: Liquid Crystal Display
+- Language Control Design
+- Last Common Difference
+- Long Continuous Design
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How fast is USB 3.1 Gen 2 theoretically?
+A: 10 Gb/s
+- 5 Gb/s
+- 8 Gb/s
+- 1 Gb/s
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which internet company began life as an online bookstore called 'Cadabra'?
+A: Amazon
+- eBay
+- Overstock
+- Shopify
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In computing terms, typically what does CLI stand for?
+A: Command Line Interface
+- Common Language Input
+- Control Line Interface
+- Common Language Interface
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the server hosting industry IaaS stands for...
+A: Infrastructure as a Service
+- Internet as a Service
+- Internet and a Server
+- Infrastructure as a Server
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Originally used in PCM adapters, what frequency is the standard for sampling audio in the Compact Disc Digital Audio format?
+A: 44.1 kHz
+- 32.0 kHz
+- 1.5 MHz
+- 20.5 kHz
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the maximum value of a 32-bit signed binary integer?
+A: 2,147,483,647
+- 255
+- 2048
+- 9,223,372,036,854,775,807
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the term GPU stand for?
+A: Graphics Processing Unit
+- Gaming Processor Unit
+- Graphite Producing Unit
+- Graphical Proprietary Unit
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In programming, the ternary operator is mostly defined with what symbol(s)?
+A: ?:
+- ??
+- if then
+- ?
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Whistler was the codename of this Microsoft Operating System.
+A: Windows XP
+- Windows 2000
+- Windows 7
+- Windows 95
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many Hz does the video standard PAL support?
+A: 50
+- 59
+- 60
+- 25
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Linus Torvalds created which of these?
+A: Linux
+- Microsoft Windows
+- Python
+- Wikipedia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Laserjet and inkjet printers are both examples of what type of printer?
+A: Non-impact printer
+- Impact printer
+- Daisywheel printer
+- Dot matrix printer
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these is not an official development name for a Ubuntu release?
+A: Mystic Mansion
+- Trusty Tahr
+- Utopic Unicorn
+- Wily Werewolf
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is not a layer in the OSI model for data communications?
+A: Connection Layer
+- Application Layer
+- Transport Layer
+- Physical Layer
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Bitcoin's block size limit in 2010?
+A: 1 MB
+- 1GB
+- 1 KB
+- 1 TB
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of sound chip does the Super Nintendo Entertainment System (SNES) have?
+A: ADPCM Sampler
+- FM Synthesizer
+- Programmable Sound Generator (PSG)
+- PCM Sampler
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which kind of algorithm is Ron Rivest not famous for creating?
+A: Secret sharing scheme
+- Hashing algorithm
+- Asymmetric encryption
+- Stream cipher
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first company to use the term "Golden Master"?
+A: Apple
+- IBM
+- Microsoft
+- Google
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which RAID array type is associated with data mirroring?
+A: RAID 1
+- RAID 0
+- RAID 10
+- RAID 5
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the process that sends one qubit of information using two bits of classical information?
+A: Quantum Teleportation
+- Super Dense Coding
+- Quantum Entanglement
+- Quantum Programming
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the image that features as the default background wallpaper for Windows XP?
+A: Bliss
+- Azul
+- Red moon desert
+- Tulips
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What did the name of the Tor Anonymity Network orignially stand for?
+A: The Onion Router
+- The Only Router
+- The Orange Router
+- The Ominous Router
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: While Apple was formed in California, in which western state was Microsoft founded?
+A: New Mexico
+- Washington
+- Colorado
+- Arizona
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In programming, what do you call functions with the same name but different implementations?
+A: Overloading
+- Overriding
+- Abstracting
+- Inheriting
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Approximately how many Apple I personal computers were created?
+A: 200
+- 100
+- 500
+- 1000
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Australia, Japan, and Southeast Asia are in which ITU Region?
+A: Region 3
+- Region 1
+- Region 2
+- Region 4
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first commerically available computer processor?
+A: Intel 4004
+- Intel 486SX
+- TMS 1000
+- AMD AM386
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the acronym CDN stand for in terms of networking?
+A: Content Delivery Network
+- Content Distribution Network
+- Computational Data Network
+- Compressed Data Network
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the first Bulgarian personal computer?
+A: IMKO-1
+- Pravetz 82
+- Pravetz 8D
+- IZOT 1030
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these people was NOT a founder of Apple Inc?
+A: Jonathan Ive
+- Steve Jobs
+- Ronald Wayne
+- Steve Wozniak
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which day did the World Wide Web go online?
+A: December 20, 1990
+- December 17, 1996
+- November 12, 1990
+- November 24, 1995
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which programming language was developed by Sun Microsystems in 1995?
+A: Java
+- Python
+- Solaris OS
+- C++
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the codename of the eighth generation Intel Core micro-architecture launched in October 2017?
+A: Coffee Lake
+- Sandy Bridge
+- Skylake
+- Broadwell
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first Android version specifically optimized for tablets?
+A: Honeycomb
+- Eclair
+- Froyo
+- Marshmellow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In HTML, which non-standard tag used to be be used to make elements scroll across the viewport?
+A: <marquee></marquee>
+- <scroll></scroll>
+- <move></move>
+- <slide></slide>
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Generally, which component of a computer draws the most power?
+A: Video Card
+- Hard Drive
+- Processor
+- Power Supply
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which computer hardware device is the BIOS chip located?
+A: Motherboard
+- Hard Disk Drive
+- Central Processing Unit
+- Graphics Processing Unit
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Moore's law originally stated that the number of transistors on a microprocessor chip would double every...
+A: Year
+- Four Years
+- Two Years
+- Eight Years
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What five letter word is the motto of the IBM Computer company?
+A: Think
+- Click
+- Logic
+- Pixel
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is not a key value of Agile software development?
+A: Comprehensive documentation
+- Individuals and interactions
+- Customer collaboration
+- Responding to change
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Cherry MX mechanical keyboard switches is both tactile and clicky?
+A: Cherry MX Blue
+- Cherry MX Black
+- Cherry MX Red
+- Cherry MX Brown
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Harvard architecture for micro-controllers added which additional bus?
+A: Instruction
+- Address
+- Data
+- Control
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The computer OEM manufacturer Clevo, known for its Sager notebook line, is based in which country?
+A: Taiwan
+- United States
+- Germany
+- China (People's Republic of)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which data structure does FILO apply to?
+A: Stack
+- Queue
+- Heap
+- Tree
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the correct term for the metal object in between the CPU and the CPU fan within a computer system?
+A: Heat Sink
+- CPU Vent
+- Temperature Decipator
+- Heat Vent
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many bytes are in a single Kibibyte?
+A: 1024
+- 2400
+- 1000
+- 1240
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: .at is the top-level domain for what country?
+A: Austria
+- Argentina
+- Australia
+- Angola
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The name of technology company HP stands for what?
+A: Hewlett-Packard
+- Howard Packmann
+- Husker-Pollosk
+- Hellman-Pohl
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?
+A: Cheetah
+- Puma
+- Tiger
+- Leopard
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What port does HTTP run on?
+A: 80
+- 53
+- 443
+- 23
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following physical typologies are used with Ethernet Networks?
+A: Star
+- Ring
+- Mesh
+- Hex
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the programming language "C#" released?
+A: 2000
+- 1998
+- 1999
+- 2001
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The teapot often seen in many 3D modeling applications is called what?
+A: Utah Teapot
+- Pixar Teapot
+- 3D Teapot
+- Tennessee Teapot
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In CSS, which of these values CANNOT be used with the "position" property?
+A: center
+- static
+- absolute
+- relative
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All of the following programs are classified as raster graphics editors EXCEPT:
+A: Inkscape
+- Paint.NET
+- GIMP
+- Adobe Photoshop
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What vulnerability ranked #1 on the OWASP Top 10 in 2013?
+A: Injection
+- Broken Authentication
+- Cross-Site Scripting
+- Insecure Direct Object References
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is the name for the failed key escrow device introduced by the National Security Agency in 1993?
+A: Clipper Chip
+- Enigma Machine
+- Skipjack
+- Nautilus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these programming languages is a low-level language?
+A: Assembly
+- Python
+- C#
+- Pascal
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following computer components can be built using only NAND gates?
+A: ALU
+- CPU
+- RAM
+- Register
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the 'S' in the RSA encryption algorithm stand for?
+A: Shamir
+- Secure
+- Schottky
+- Stable
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Unix Time is defined as the number of seconds that have elapsed since when?
+A: Midnight, January 1, 1970
+- Midnight, July 4, 1976
+- Midnight on the creator of Unix's birthday
+- Midnight, July 4, 1980
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What major programming language does Unreal Engine 4 use?
+A: C++
+- Assembly
+- C#
+- ECMAScript
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the main CPU is the Sega Mega Drive / Sega Genesis?
+A: Motorola 68000
+- Zilog Z80
+- Yamaha YM2612
+- Intel 8088
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the programming language "Python", which of these statements would display the string "Hello World" correctly?
+A: print("Hello World")
+- console.log("Hello World")
+- echo "Hello World"
+- printf("Hello World")
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to DeMorgan's Theorem, the Boolean expression (AB)' is equivalent to:
+A: A' + B'
+- A'B + B'A
+- A'B'
+- AB' + AB
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: America Online (AOL) started out as which of these online service providers?
+A: Quantum Link
+- CompuServe
+- Prodigy
+- GEnie
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What internet protocol was documented in RFC 1459?
+A: IRC
+- HTTP
+- HTTPS
+- FTP
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is the oldest of these computers by release date?
+A: TRS-80
+- Commodore 64
+- ZX Spectrum
+- Apple 3
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is known as "the brain" of the Computer?
+A: Central Processing Unit
+- Motherboard
+- Graphics Processing Unit
+- Keyboard
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the security vulnerability found in Bash in 2014?
+A: Shellshock
+- Heartbleed
+- Bashbug
+- Stagefright
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the founder of Palantir?
+A: Peter Thiel
+- Mark Zuckerberg
+- Marc Benioff
+- Jack Dorsey
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the DOS in Microsoft's first operating system "MS-DOS" stand for?
+A: Disk Operating System
+- Dumb Operating System
+- Driver Oriented System
+- Diskless Operating System
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a computer science algorithm?
+A: Float Sort
+- Bubble Sort
+- Merge Sort
+- Quick Sort
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Lenovo acquired IBM's personal computer division, including the ThinkPad line of laptops and tablets, in what year?
+A: 2005
+- 1999
+- 2002
+- 2008
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is a personal computer made by the Japanese company Fujitsu?
+A: FM-7
+- PC-9801
+- Xmillennium
+- MSX
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the original author of the realtime physics engine called PhysX?
+A: NovodeX
+- Ageia
+- Nvidia
+- AMD
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Nvidia's headquarters are based in which Silicon Valley city?
+A: Santa Clara
+- Palo Alto
+- Cupertino
+- Mountain View
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name given to layer 4 of the Open Systems Interconnection (ISO) model?
+A: Transport
+- Session
+- Data link
+- Network
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does AD stand for in relation to Windows Operating Systems?
+A: Active Directory
+- Alternative Drive
+- Automated Database
+- Active Department
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: .rs is the top-level domain for what country?
+A: Serbia
+- Romania
+- Russia
+- Rwanda
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which coding language was the #1 programming language in terms of usage on GitHub in 2015?
+A: JavaScript
+- C#
+- Python
+- PHP
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following languages is used as a scripting language in the Unity 3D game engine?
+A: C#
+- Java
+- C++
+- Objective-C
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: CMOS is tech used for constructing integrated circuits. What does CMOS stand for?
+A: Complementary metal–oxide–semiconductor
+- Complementary magnetic-ohms-semiconductor
+- Computer-made operating system
+- Computer-made oscillating static
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

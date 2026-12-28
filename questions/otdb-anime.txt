@@ -1,0 +1,886 @@
+# category: Anime (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Akatsuki's subclass in "Log Horizon" is what?
+A: Tracker
+- Assassin
+- Scribe
+- Apprentice
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the creator of the manga series "One Piece"?
+A: Eiichiro Oda
+- Yoshihiro Togashi
+- Hayao Miyazaki
+- Masashi Kishimoto
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Highschool DxD", what is the name of the item some humans are born with?
+A: Sacred Gear
+- Imperial Arm
+- Hallowed Relic
+- Blessed Artifact
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What song plays in the ending credits of the anime "Ergo Proxy"?
+A: Paranoid Android
+- Sadistic Summer
+- Bittersweet Symphony
+- Mad World
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Ikki Kurogane is known by what nickname at the beginning of "Chivalry of a Failed Knight"?
+A: Worst One
+- Another One
+- Blazer
+- Princess
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Krusty is the guild master of which guild in "Log Horizon"?
+A: D. D. D
+- Silver Sword
+- West Wind Brigade
+- Oceanic Systems (Marine Agency)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which studio animated Soul Eater?
+A: Bones
+- Kyoto Animation
+- xebec
+- Production I.G
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On what date did the original "Fruits Basket" anime air in Japan?
+A: July 5th, 2001
+- November 1st, 2006
+- December 27th, 2001
+- October 11th, 2001
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these names are not a character of JoJo's Bizarre Adventure?
+A: JoJo Kikasu
+- Jean-Pierre Polnareff
+- George Joestar
+- Risotto Nero
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the first episode of Soul Eater released?
+A: 2008
+- 2003
+- 2005
+- 2011
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Director of the 1988 Anime film "Grave of the Fireflies"?
+A: Isao Takahata
+- Hayao Miyazaki
+- Satoshi Kon
+- Sunao Katabuchi
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote and directed the animated movie "Spirited Away" (2001)?
+A: Hayao Miyazaki
+- Isao Takahata
+- Mamoru Hosoda
+- Hidetaka Miyazaki
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the infamous pachinko machine from "Kaiji"?
+A: The Bog
+- The Devil
+- The Undefeated
+- The Dragon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these anime have over 7,500 episodes?
+A: Sazae-san
+- Naruto
+- One Piece
+- Chibi Maruko-chan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Naruto manga, what is the last name of Tsunade?
+A: Senju
+- Haruno
+- Uzumaki
+- Yamanaka
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the superhero anime, "One Punch Man", what is the main protagonist's Hero name?
+A: Caped Baldy
+- Strong Fist
+- Mad Boxer
+- Justice Puncher
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the school in the anime and manga "Gosick"?
+A: St. Marguerite
+- St. Augustine
+- St. Mary
+- St. Bernadette
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What colour hair does the main character of the Yu-Gi-Oh! original anime series have?
+A: Red, black and yellow
+- Red, yellow and green
+- Red, black and green
+- Red, purple and blue
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio animated "Psycho Pass"?
+A: Production I.G
+- Kyoto Animation
+- Shaft
+- Trigger
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How does the character Dragowizard, Qinus Axia's from the anime "Buddyfight" differ between the Japanese and English dubs?
+A: Different Gender
+- Different Body Proportions
+- Different Backstory
+- Different Appearance
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the protagonist of the 2017 anime "Land of the Lustrous"?
+A: Phosphophyllite
+- Watermelon Tourmaline
+- Cinnabar
+- Padparadscha
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "One Piece", who confirms the existence of the legendary treasure, One Piece?
+A: Edward "Whitebeard" Newgate
+- Former Marine Fleet Admiral Sengoku
+- Pirate King Gol D Roger
+- Silvers Rayleigh
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voices "Shou Suzuki" in the English dub of "Mob Psycho 100"?
+A: Casey Mongillo
+- Ben Diskin
+- Chris Niosi
+- David Naughton
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Dragon Ball Z, who was the first character to go Super Saiyan 2?
+A: Gohan
+- Goku
+- Vegeta
+- Trunks
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime, "Super Sonico", what is Super Sonico's favorite food?
+A: Macroons
+- Ice Cream
+- Pizza
+- Chips
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which person from "JoJo's Bizarre Adventure" does NOT house a reference to a band, artist, or song earlier than 1980?
+A: Giorno Giovanna
+- Josuke Higashikata
+- Jolyne Cujoh
+- Johnny Joestar
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What sport is being played in the Anime Eyeshield 21?
+A: American Football
+- Baseball
+- Football
+- Basketball
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio animated "Hidamari Sketch"?
+A: Shaft
+- Trigger
+- Kyoto Animation
+- Production I.G
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main character in One Piece?
+A: Luffy
+- Shanks
+- Zoro
+- Smoker
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "To Love-Ru" Manga was started in what year?
+A: 2006
+- 2007
+- 2004
+- 2005
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 2011 TV anime series, "THE iDOLM@STER", what was the name of Iori's stuffed toy bunny?
+A: Charles
+- Bubsy
+- Kero
+- Usagi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the popular Vocaloid: Hatsune Miku come out?
+A: 2007
+- 2000
+- 2008
+- 2010
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first Legendary Pokemon to be defeated by Ash Ketchum in the Pokémon anime?
+A: Articuno
+- Darkrai
+- Latios
+- Regice
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The main protagonist of the fifth part of JoJo's Bizarre Adventure is which of the following?
+A: Giorno Giovanna
+- Guido Mista
+- Jonathan Joestar
+- Joey JoJo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Pokémon Chronicles, why was Misty afraid of Gyarados?
+A: She crawled into it's mouth as a baby.
+- She found it scary.
+- She was badly injured from it.
+- It is part Bug.
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Sailor Moon" series, what is Sailor Jupiter's civilian name?
+A: Makoto Kino
+- Minako Aino
+- Usagi Tsukino
+- Rei Hino
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "One Piece", which one of the following is NOT an Ancient Weapon?
+A: Jupiter
+- Uranus
+- Poseidon
+- Pluton
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What studio animated Ouran High School Host Club?
+A: Bones
+- Production I.G
+- Kyoto Animation
+- xebec
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which song was the callsign for Stefan Verdemann's KWFM radio station in Urasawa Naoki's "Monster"?
+A: Over the Rainbow
+- What a Wonderful World
+- When You Wish Upon A Star
+- Singing In The Rain
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime, Full Metal Panic!, who is Kaname's best friend?
+A: Kyoko Tokiwa
+- Melissa Mao
+- Ren Mikihara
+- Teletha "Tessa" Testarossa
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did "Attack on Titan" Season 2 begin airing?
+A: 2017
+- 2018
+- 2019
+- 2020
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Haikyuu!!, who is not a member of Karasuno VBC?
+A: Shigeru Yahaba
+- Tadashi Yamaguchi
+- Hisashi Kinoshita
+- Kazuhito Narita
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Jewelpet Sunshine", what is the song that plays when Kanon and her friends bust out of prison?
+A: I Don't Want to Miss a Thing
+- Eye Of The Tiger
+- Born to be Wild
+- Ruby Ring
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Re:Zero" manga series, which of the following Sin Archbishops eats Rem's existence?
+A: Ley Batenkaitos
+- Roy Alphard
+- Petelgeuse Romanee-Conti
+- Louis Arneb
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was "JoJo's Bizarre Adventure: Phantom Blood" first released?
+A: 1987
+- 2013
+- 1983
+- 1995
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Shakugan no Shana" what was the Shana usually referred as?
+A: Flame-Haired Burning-Eyed Hunter
+- Flame Haze
+- Flame-Haired Burning-Eyed Haze
+- Shana
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Hunter x Hunter", what are members in Killua's family known for being?
+A: Assassins
+- Bandits
+- Hunters
+- Ninjas
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Toaru Majutsu no Index" anime, Touma Kamijou is a level 0 esper that has the ability to do what?
+A: Dispell any esper or magical powers
+- Teleport
+- Make telepathic communications
+- Create electricity from his own body
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Toriko", which of the following foods is knowingly compatible with Toriko?
+A: Poison Potato
+- Mors Oil
+- Alpacookie
+- Parmesansho Fruit
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "JoJo's Bizarre Adventure: Stardust Crusaders", what is the last name of the protagonist Jotaro?
+A: Kujo
+- Cujoh
+- Joestar
+- Higashikata
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which studio made Cowboy Bebop?
+A: Sunrise
+- Bones
+- Madhouse
+- Pierriot
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio animated "To Love-Ru"?
+A: Xebec
+- Trigger
+- Sunrise
+- Kyoto Animation
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these Manga titles was not created by Urasawa Naoki?
+A: My Father's Journal
+- Billy Bat
+- 20th Century Boys
+- Monster
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Dragon Ball" franchise, what is the name of Goku's brother?
+A: Raditz
+- Gohan
+- Vegeta
+- Bardock
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio produced the anime adaptation of "xxxHolic"?
+A: Production I.G
+- Sunrise
+- Xebec
+- Kyoto Animation
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "One Piece", who is the girl who overcame her enslaved past and became an agent of an army to fight the corrupt government?
+A: Koala
+- Boa Hancock
+- Nico Robin
+- Emporio Ivankov
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Author of the manga Monster Hunter Orage?
+A: Hiro Mashima
+- Shin Yamamoto
+- Keiichi Hikami
+- Hirohiko Araki
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What studio animated Fullmetal Alchemist?
+A: Bones
+- Trigger
+- Pierrot
+- xebec
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the series JoJo's Bizarre Adventure, which main character makes the greatest number of recurring appearances?
+A: Jotaro Kujo
+- Giorno Giovanna
+- Joseph Joestar
+- Josuke Higashikata
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which studio animated Afro Samurai?
+A: Gonzo
+- Kyoto Animation
+- xebec
+- Production I.G
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the last line muttered in the anime film "The End of Evangelion"?
+A: "How disgusting."
+- "Idiot, I won't let you kill me!"
+- "Nothing."
+- "Goddammit, Shinji."
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio produced "Log Horizon"?
+A: Satelite
+- Sunrise
+- Xebec
+- Production I.G
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: My Hero Academia's main character Midoriya goes by what superhero name?
+A: Deku
+- All Might
+- Saitama
+- Kona
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Toriko", which of the following Heavenly Kings has an enhanced sense of Hearing?
+A: Zebra
+- Coco
+- Sunny
+- Toriko
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio produced "Sword Art Online"?
+A: A-1 Pictures
+- Production I.G
+- Silver Link
+- Kyoto Animation
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is not a world in the anime "Buddyfight"?
+A: Ancient Dragon World
+- Dragon World
+- Star Dragon World
+- Darkness Dragon World
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In JoJo's Bizarre Adventure, which character is able to accelerate time?
+A: Enrico Pucci
+- Jotaro Kujo
+- Jolyne Cujoh
+- Kujo Jotaro
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Author of the manga Uzumaki?
+A: Junji Ito
+- Noboru Takahashi
+- Akira Toriyama
+- Masashi Kishimoto
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime Initial D, how does Takumi Fujiwara describe a drift?
+A: '. . . the front tires slide so the car won't face the inside'
+- '. . . the wheels lose traction, making the car slide sideways'
+- '. . . the car oversteers through a curve, causing it to turn faster'
+- '. . . you turn a lot'
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Love Live: School Idol Project" what pseudonym does Kotori Minami use in her job as a maid?
+A: Minalinsky
+- Stanoytchev
+- Kuznetsov
+- Aqours
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Medaka Kurokami from "Medaka Box" has what abnormality?
+A: The End
+- Perfection
+- Sandbox
+- Fairness
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Aoi Miyamori is the production manager of what anime in "Shirobako"?
+A: The Third Aerial Girls Squad
+- Exodus!
+- Andes Chucky
+- Angel Beats!
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Japanese music group was formed to produce theme music for the anime "Guilty Crown"?
+A: Egoist
+- Goose house
+- Babymetal
+- Garnidelia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Highschool of the Dead", where did Komuro and Saeko establish to meet after the bus explosion?
+A: Eastern Police Station
+- The Center Mall
+- Komuro's House
+- On The Main Bridge
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the stands from "JoJo's Bizarre Adventure" mimics the likeness of a tomato?
+A: Pearl Jam
+- Red Hot Chili Pepper
+- Cream Starter
+- Nut King Call
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these characters is from "Legendz : Tale of the Dragon Kings"?
+A: Shiron
+- Jack
+- Axia
+- Drum
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voices the character "Reigen" in the English dub of "Mob Psycho 100"?
+A: Chris Niosi
+- Max Mittelman
+- Kyle McCarley
+- Casey Mongillo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the reason for the banning of episode 35 of the "Pokémon Original Series" Anime?
+A: Gun Usage
+- Flashing Images
+- Jynx
+- Strong Violence
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Hunter x Hunter", which of the following is NOT a type of Nen aura?
+A: Restoration
+- Emission
+- Transmutation
+- Specialization
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "One Piece", what does "the Pirate King" mean to the captain of the Straw Hat Pirates?
+A: Freedom
+- Promise
+- Adventure
+- Friendship
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "To Love-Ru" series, how many Trans-weapons were created?
+A: 3
+- 1
+- 2
+- 4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which JoJo's Bizarre Adventure character possesses the Stand named Silver Chariot?
+A: Jean Pierre Polnareff
+- Noriaki Kakyoin
+- Hol Horse
+- Hermes Costello
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime, "Hunter X Hunter", what is the main protagonist's name?
+A: Gon
+- Gin
+- Gan
+- Gen
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character in Touhou is able to control dolls?
+A: Alice Margatroid
+- Marisa Kirisame
+- Clownpiece
+- Flandre Scarlet
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime "Mr. Osomatsu", how many brothers does Osomatsu-san have?
+A: 5
+- 6
+- 7
+- 4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime Assassination Classroom what is the class that Korosensei teaches?
+A: Class 3-E
+- Class 3-A
+- Class 3-B
+- Class 3-D
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The main protagonist of the fourth part of JoJo's Bizarre Adventure is which of the following?
+A: Josuke Higashikata
+- Yoshikage kira
+- Koichi Hirose
+- Joey JoJo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the device that allows for infinite energy in the anime "Dimension W"?
+A: Coils
+- Wires
+- Collectors
+- Tesla
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following anime of the mecha genre began airing in 1982?
+A: The Super Dimension Fortress Macross
+- Mobile Suit Gundam
+- Armored Trooper VOTOMS
+- Neon Genesis Evangelion
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which anime did Seiji Kishi NOT direct?
+A: Another
+- Humanity Has Declined
+- Assassination Classroom
+- Danganronpa: The Animation
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime series "Full Metal Alchemist", what do Alchemists consider the greatest taboo?
+A: Human Transmutation
+- Transmuting Lead Into Gold
+- Using Alchemy For Crime
+- Preforming Without A Permit
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the manga "Ping Pong" begin serialization?
+A: 1996
+- 2014
+- 2010
+- 2003
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The main antagonist of the second part of JoJo's Bizarre Adventure is which of the following?
+A: Kars
+- Erina Joestar
+- Santana
+- Wired Beck
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The heroine of "Humanity Has Declined" is a mediator between humans and what?
+A: Fairies
+- Elves
+- The Earth
+- Animals
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Little Witch Academia", what is Shiny Chariot's alias at Luna Nova Academy?
+A: Ursula Callistis
+- Croix Meridies
+- Miranda Holbrook
+- Anne Finnelan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The character Plum from "No Game No Life" is of what race?
+A: Dhampir
+- Flügel
+- Imanity
+- Seiren
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the anime "Himouto! Umaru-chan" air?
+A: 2015
+- 2014
+- 2012
+- 2013
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is One Punch Man voiced by in the Japanese version.
+A: Makoto Furukawa
+- Zach Aguilar
+- Kaito Ishikawa
+- Max Mittelman
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In JoJo's Bizarre Adventure, who says "Yare yare daze"?
+A: Jotaro Kujo
+- Joseph Joestar
+- Jolyne Cujoh
+- Koichi Hirose
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime, "Fullmetal Alchemist", who is known as the 'Flame Alchemist'?
+A: Roy Mustang
+- Edward Elric
+- Maes Hughes
+- Lin Yao
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime "Gintama" which accessory/article of clothing is the character Shinpachi commonly referred to as?
+A: Glasses
+- Nose Ring
+- T-Shirt
+- Underwear
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following manga have the most tankouban volumes?
+A: Golgo 13
+- JoJo's Bizarre Adventure
+- Detective Conan
+- One Piece
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Silhouette", a song performed by the group 'KANA-BOON' is featured as the sixteenth opening of which anime?
+A: Naruto: Shippūden
+- One Piece
+- Naruto
+- Gurren Lagann
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Overlord Anime who was Cocytus made by?
+A: Warrior Takemikazuchi
+- Peroroncino
+- Ulbert Alain Odle
+- Bukubukuchagama
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the final villain in the manga series "Bleach"?
+A: Yhwach
+- Juha Bach
+- Yuhabah
+- Juhabach
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the first episode of Yu-Gi-Oh: Duel Monsters, what book is Seto Kaiba seen reading at Domino High School?
+A: Thus Spoke Zarathustra
+- Beyond Good and Evil
+- The Republic
+- Meditations
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was studio Trigger's first original long-form animated series for television?
+A: Kill la Kill
+- Kiznaiver
+- Inferno Cop
+- Gurren Lagann
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "To Love-Ru", who is the first to hear of Yami's past from her?
+A: Rito
+- Mikan
+- Lala
+- Haruna
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the ADV (English) Dub of the anime "Ghost Stories", which character is portrayed as a Pentacostal Christian?
+A: Momoko Koigakubo
+- Hajime Aoyama
+- Satsuki Miyanoshita
+- Mio Itai
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the main character of the anime "One-Punch Man"?
+A: Saitama
+- Genos
+- Sonic
+- King
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which animation studio animated the 2016 anime "Mob Psycho 100"?
+A: Bones
+- A-1 Pictures
+- Shaft
+- Madhouse
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Highschool DxD", Koneko Toujou is from what race?
+A: Nekomata
+- Kitsune
+- Human
+- Kappa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Puella Magi Madoka Magica", what is the first name of Madoka's younger brother?
+A: Tatsuya
+- Montoya
+- Tomohisa
+- Minato
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year does Part 7 of "JoJo's Bizarre Adventure" take place in?
+A: 1890
+- 1888
+- 1999
+- 2003
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which band name isn't a Stand in "JoJo's Bizarre Adventure"?
+A: AC/DC
+- Green Day
+- Survivor
+- Red Hot Chili Peppers
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "To Love-Ru: Darkness", which of the girls attempt making a harem for Rito Yuuki?
+A: Momo Deviluke
+- Yami (Golden Darkness)
+- Haruna Sairenji
+- Mea Kurosaki
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which manga did the "404 Girl" from 4chan originate from?
+A: Yotsuba&!
+- Azumanga Daioh
+- Lucky Star
+- Clover
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "A Certain Magical Index," what is Accelerator able to control?
+A: Vectors
+- Velocity
+- Quantums
+- Wormholes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following films was NOT directed by Hayao Miyazaki?
+A: Wolf Children
+- Princess Mononoke
+- Spirited Away
+- Kiki's Delivery Service
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Black Lagoon", what colour is Rock's tie?
+A: Teal
+- Crimson
+- Dark Brown
+- Black
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did "Bishoujo Senshi Sailor Moon" air in Japan?
+A: 1992
+- 1989
+- 1990
+- 1994
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the horror manga artist who made Uzumaki?
+A: Junji Ito
+- Kazuo Umezu
+- Shintaro Kago
+- Sui Ishida
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries does "JoJo's Bizarre Adventure: Stardust Crusaders" not take place in?
+A: Philippines
+- India
+- Pakistan
+- Egypt
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The character Momonga from the "Overlord" series orders his servants to call him by what name?
+A: Ainz Ooal Gown
+- Master
+- Yggdrasil
+- Kugane Maruyama
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "JoJo's Bizarre Adventure", which of the following Stands does NOT have a time-based ability?
+A: 20th Century Boy
+- Made in Heaven
+- Star Platinum
+- The World
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Ryūko Matoi's theme song in the anime Kill la Kill?
+A: Before My Body Is Dry
+- Don't Lose Your Way
+- Till I Die
+- Suck Your Blood
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

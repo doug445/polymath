@@ -4,7 +4,10 @@ Hard trivia for two, over the internet, or for you alone. One of you hosts, the 
 
 ![A question in Polymath](docs/question.png)
 
-There are 500 questions in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are meant for well-read adults, except for sports, which is easy on purpose. Every answer comes with a note on the why, and every question lists the source it was checked against.
+There are 3,638 questions in 32 categories, from two places:
+
+- **500 written for Polymath,** in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are challenging, except for sports, which is easy on purpose. Every answer comes with a note on the why, and every question lists the source it was checked against. A new game starts with these eight.
+- **3,138 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them. They have no explanations, and we have not checked the answers. The easy ones are left out, except in sports.
 
 ## Play
 
@@ -102,7 +105,7 @@ S: https://en.wikipedia.org/wiki/Charles_Mingus
 
 The `S:` line says where the facts come from. It is optional, and the game does not show it.
 
-Found a wrong answer in the built-in questions? They are in [`questions/`](questions). Please open an issue.
+Found a wrong answer in the built-in questions, (OTDB) ones included? They are in [`questions/`](questions). Please open an issue.
 
 ## How it works
 
@@ -130,3 +133,5 @@ The sound effects are made by the game itself. The music is by these composers, 
 ## License
 
 The program is under the MIT license. See [LICENSE](LICENSE).
+
+The questions in `questions/otdb-*.txt` are not. They come from [Open Trivia DB](https://opentdb.com), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and those files stay under that license. They were converted to Polymath's format, and easy, dated and duplicate questions were left out.

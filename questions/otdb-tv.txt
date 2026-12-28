@@ -1,0 +1,753 @@
+# category: TV (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: What is the name of the main antagonists in Battlestar Galactica?
+A: The Cylons
+- The Collective
+- The Federation
+- The Rebels
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What breed of dog is "Scooby Doo"?
+A: Great Dane
+- Pit bull
+- Boxer
+- Doberman Pinscher
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actor was not a major character in TV Show Freaks and Geeks?
+A: Jonah Hill
+- Jason Segel
+- Seth Rogen
+- James Franco
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "The Big Bang Theory", what is Howard Wolowitz's nickname in World of Warcraft?
+A: Wolowizard
+- Sheldor
+- Rajesh
+- Priya
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did Spongebob Squarepants first air?
+A: May 1, 1999
+- July 20, 2000
+- February 6, 2003
+- June 27, 1997
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What episode of "Mr. Bean" saw him trying to prevent people from seeing him naked?
+A: Mr. Bean in Room 426
+- Mr. Bean Goes to Town
+- The Trouble with Mr. Bean
+- Back to School Mr. Bean
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the TV Show "Donkey Kong Country", which episode did the song "Eddie, Let Me Go Back To My Home" play in?
+A: It's a Wonderful Life
+- Message In A Bottle Show
+- To The Moon Baboon
+- Ape-Nesia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these television shows makes everyone look under their chair?
+A: Oprah
+- Jimmy Fallon
+- Saturday Night Live
+- Larry Rubert
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the episode of SpongeBob SquarePants, "Survival of the Idiots", Spongebob called Patrick which nickname?
+A: Pinhead
+- Starfish
+- Larry
+- Dirty Dan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "The Simpsons", what is the real name of "Comic Book Guy"?
+A: Jeff Albertson
+- Comic Book Guy
+- Edward Stone
+- Jack Richardson
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The fictional movie 'Rochelle, Rochelle' features in which sitcom?
+A: Seinfeld
+- Frasier
+- Cheers
+- Friends
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actor from The Young Ones also played Lord Flashheart in one episode of Blackadder II?
+A: Rik Mayall
+- Adrian Edmondson
+- Nigel Planer
+- Christopher Ryan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following figures did NOT have a cameo on "The Drew Carey Show" (1995-2004)?
+A: Bill Cosby
+- Donald Trump
+- "Weird Al" Yankovic
+- Daffy Duck
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country does the YouTuber "SinowBeats" originate from?
+A: Scotland
+- England
+- Sweden
+- Germany
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "It's Always Sunny in Philadelphia" what was the name of Frank's wrestling persona?
+A: The Trash Man
+- Bird of War
+- Day Man
+- The Maniac
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the inspector in the series "On the Buses"?
+A: Blakey
+- Harper
+- Naily
+- Gally
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Black Mirror episode "Bandersnatch", PAC-MAN stands for:
+A: Program And Control Man
+- Postgraduate Aplications Centre Man
+- Political Action Committee Man
+- Physics & Astronomy Classification Man
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Dee from "It's Always Sunny in Philadelphia" has dated all of the following guys EXCEPT
+A: Matthew "Rickety Cricket" Mara
+- Colin the Thief
+- Ben the Soldier
+- Kevin Gallagher aka Lil' Kevin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?
+A: Tilly
+- Tom
+- Tiny
+- None of the Above
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the television company BBC officially launch the channel BBC One?
+A: 1936
+- 1948
+- 1932
+- 1955
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Star Trek", what is the Ferengi's First Rule of Acquisition?
+A: Once you have their money, you never give it back.
+- Never place friendship above profit
+- Greed is Eternal
+- Never allow family to stand in the way of opportunity
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's Dr. Doofenshmirtz first name?
+A: Heinz
+- Hans
+- Hank
+- Heidi
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which movie served as the KTMA pilot episode for the show "Mystery Science Theater 3000"?
+A: The Green Slime
+- The Robot Vs. The Aztec Mummy
+- The Crawling Eye
+- Plan 9 From Outer Space
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This composer worked on the 2003 TV series Battlestar Galatica.
+A: Bear McCreary
+- Ramin Djawadi
+- Jeremy Soule
+- Harry Gregson-Williams
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Alan Reed is known for providing the voice of which character?
+A: Fred Flintstone
+- Bugs Bunny
+- Fangface
+- G.I. Joe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these in the Star Trek series is NOT Klingon food?
+A: Hors d'oeuvre
+- Racht
+- Gagh
+- Bloodwine
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character does voice actress Tara Strong NOT voice?
+A: Bubbles (2016)
+- Twilight Sparkle
+- Timmy Turner
+- Harley Quinn
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Cesar Romero played which iconic Batman villain from the 1960's TV show?
+A: The Joker
+- The Penguin
+- The Riddler
+- Mr. Freeze
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which boxing personality was one of the presenters in the 1999 revival of It's a Knockout?
+A: Frank Bruno
+- Henry Cooper
+- Muhammad Ali
+- Joe Fraiser
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the race horse that Tony Soprano becomes attached to?
+A: Pie-O-My
+- Man o' war
+- Bada Bing
+- Honest Earnings
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The first half-hour CGI cartoon, ReBoot, aired on which year?
+A: 1994
+- 1993
+- 1998
+- 1999
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following actors portrayed the Ninth Doctor in the British television show "Doctor Who"?
+A: Christopher Eccleston
+- David Tennant
+- Matt Smith
+- Tom Baker
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "The A Team" first aired in the USA and in the UK in what year?
+A: 1983
+- 1981
+- 1985
+- 1987
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Naruto: Shippuden, which of the following elements is a "Kekkei Tōta?"
+A: Particle Style
+- Any Doujutsu
+- Shadow Style
+- Ice Style
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Autobot names in Michael Bay's movies was NOT a name for a Transformer in the original 1980's cartoon?
+A: Mudflap
+- Skids
+- Sideswipe
+- Ratchet
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Breaking Bad, the initials W.W. refer to which of the following?
+A: Walter White
+- William Wolf
+- Willy Wonka
+- Wally Walrus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which former Coronation Street actress was once a hostess on the British Game Show "Double Your Money"?
+A: Amanda Barrie
+- Sue Nicholls
+- Violet Carson
+- Jean Alexander
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many seasons did the TV show "Donkey Kong Country" last?
+A: 2
+- 1
+- 4
+- 5
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the original voice actor of Shaggy Rogers in Scooby-Doo?
+A: Casey Kasem
+- Dante Basco
+- Billy West
+- Frank Welker
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Klingon's afterlife called?
+A: Sto-vo-kor
+- Valhalla
+- Karon'gahk
+- New Jersey
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year did the British television series "The Bill" end?
+A: 2010
+- 2001
+- 2007
+- 2012
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Prior to working at Wizards of the Coast, "Mark Rosewater" was a writer for which show?
+A: Roseanne
+- Boy Meets World
+- The X-Files
+- NYPD Blue
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The theme for the popular science fiction series "Doctor Who" was composed by who?
+A: Ron Grainer
+- Murray Gold
+- Delia Derbyshire
+- Peter Howell
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these voices wasn't a choice for the House AI in "The Simpsons Treehouse of Horror" short, House of Whacks?
+A: George Clooney
+- Matthew Perry
+- Dennis Miller
+- Pierce Brosnan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the original Doctor Who series (1963), fourth doctor Tom Baker's scarf was how long?
+A: 7 Meters
+- 10 Meters
+- 2 Meters
+- 5 Meters
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show "The Office" who does Michael Scott eventually end up with?
+A: Holly Flax
+- Angela Martin
+- Jan Levinson
+- Pam Beesly
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Star Trek", what is the Klingon death ritual?
+A: Look into sky and yell loudly in mourning.
+- Kiss the jagged forehead before burial.
+- Shoot into space in a torpedo casing.
+- Split the deceased's earnings between bloodkin.
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was Firestorm's rival during the original run of UK Robot Wars?
+A: Panic Attack
+- Razer
+- Chaos 2
+- Hypno Disc
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Star Trek, what is the name of Spock's father?
+A: Sarek
+- Tuvok
+- T'Pal
+- Surak
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the date of original airing of the pilot episode of My Little Pony: Friendship is Magic?
+A: October 10th, 2010
+- November 6th, 2010
+- April 14th, 1984
+- May 18th, 2015
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which PBS station was the first station to air "Monty Python's Flying Circus" (1969-1974) in the United States?
+A: KERA (Dallas-Fort Worth)
+- KLCS (Los Angeles)
+- WETA (Washington D.C.)
+- WNET (New York City)
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who plays the character of Dennis Reynolds on It's Always Sunny in Philadelphia?
+A: Glenn Howerton
+- Rob McElhenney
+- Charlie Day
+- Danny DeVito
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played the sun baby in the original run of Teletubbies?
+A: Jessica Smith
+- Pui Fan Lee
+- Sue Monroe
+- Lisa Brockwell
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On the NBC show Community what was Star Burns' real name?
+A: Alex
+- Todd
+- Neal
+- Grimus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 2008, British celebrity chef Gordon Ramsay believes he almost died after suffering what accident in Iceland while filming?
+A: Slipping off a cliff, and nearly drowning in icy water
+- Crash landing when arriving at Keflavík airport
+- A minor car accident in a snowstorm
+- Being served under-cooked chicken at his hotel
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Nickelodeon's original name?
+A: Pinwheel
+- MTVKids
+- KidsTV
+- Splat!
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 1985 Toyota Corolla "AE86" was the hero car for what anime?
+A: Initial D
+- Wangan Midnight
+- Ghost MF
+- Ex Driver
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the pirate that sings the intro to "Spongebob Squarepants"?
+A: Painty
+- Patchy
+- Lloyd
+- Larry
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Game of Thrones what is the name of Jon Snow's sword?
+A: Longclaw
+- Oathkeeper
+- Widow's Wail
+- Needle
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the TV series "Person of Interest", who plays the character "Harold Finch"?
+A: Michael Emerson
+- Jim Caviezel
+- Taraji P. Henson
+- Kevin Chapman
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the UK "Who Wants to be a Millionaire?" cheating scandal known as?
+A: Major Fraud
+- Ingram Cheater
+- Coughing Major
+- Millionaire Crime
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Pat Cashman, the announcer for Super Smash Brothers: Brawl, also featured prominently in what famous TV show?
+A: Bill Nye the Science Guy
+- The Muppet Show
+- Scooby-Doo
+- Seinfeld
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In season one of the US Kitchen Nightmares, Gordan Ramsay tried to save 10 different restaurants. How many ended up closing afterwards?
+A: 9
+- 6
+- 3
+- 0
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Baron Silas Greenback is the arch nemesis of which cartoon hero?
+A: Danger Mouse
+- Bananaman
+- SuperTed
+- Captain Star
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did "The Big Bang Theory" debut on CBS?
+A: 2007
+- 2008
+- 2006
+- 2009
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Breaking Bad," which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?
+A: Jesse Pinkman
+- Saul Goodman
+- Gus Fring
+- Hank Schrader
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Star Trek", what is the Klingon delicacy of "gagh" made from?
+A: Serpent worms
+- Earthworms
+- Spaghetti noodles
+- Klingworms
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Meg's full name in "Family Guy"?
+A: Megatron Griffin
+- Who-Cares Griffin
+- Neil Griffin
+- Megan Griffin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Doctor Who universe, how many times can a time lord normally regenerate?
+A: 12
+- 11
+- 13
+- 15
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who co-founded the YouTube Let's Play channel "Game Grumps" alongside Newgrounds animator Egoraptor?
+A: JonTron
+- Pewdiepie
+- Tobuscus
+- Markiplier
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was not an actor/actress on the American television show "Saturday Night Live" in Season 42?
+A: Tina Fey
+- Mikey Day
+- Kate McKinnon
+- Sasheer Zamata
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Netflix show, Stranger Things, what song would Will sing to himself as he was missing?
+A: Should I Stay or Should I Go?
+- Love Will Tear Us Apart
+- This Charming Man
+- Africa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What actor portrays Hogan "Wash" Washburne in the TV Show Firefly?
+A: Alan Tudyk
+- Adam Baldwin
+- Nathan Fillion
+- Sean Maher
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Nickelodeon game shows aired first?
+A: Double Dare
+- Nick Arcade
+- Finders Keepers
+- Nickelodeon Guts
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the callsign of Commander William Adama in Battlestar Galactica (2004)?
+A: Husker
+- Starbuck
+- Apollo
+- Crashdown
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the title of The Allman Brothers Band instrumental used as the theme to the BBC motoring show, 'Top Gear'?
+A: Jessica
+- Angela
+- Erica
+- Sandra
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the mad scientist who owns Planet Express in Futurama?
+A: Hubert J. Farnsworth
+- Philip J. Fry
+- Rick Sanchez
+- Ogden Wernstrom
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the star of the TV series "24"?
+A: Kiefer Sutherland
+- Kevin Bacon
+- Hugh Laurie
+- Rob Lowe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does Bart sell his soul for in The Simpsons episode 'Bart Sells His Soul'?
+A: $5
+- A Copy of Bonestorm 2
+- $100
+- A Giant Gobstopper
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which WWF wrestler had the nickname "The Ayatollah of Rock 'N' Rolla"?
+A: Chris Jericho
+- Marty Jannetty
+- Scott Hall
+- Shawn Michaels
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of following is rude and dishonorable by Klingon standards?
+A: Taking his D'k tahg
+- Insulting and laughing at him at the dinner table
+- Reaching over and taking his meal
+- Punching him and taking his ship station position
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Star Trek", who was the founder of the Klingon Empire and its philosophy?
+A: Kahless the Unforgettable
+- Lady Lukara of the Great Hall
+- Molor the Unforgiving
+- Dahar Master Kor
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which track by "Massive Attack" is used for the theme of "House"?
+A: Teardrop
+- Protection
+- Angel
+- Black Milk
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Spongebob Squarepants," what is Mr. Krabs' full name?
+A: Eugene H. Krabs
+- Eugene G. Krabs
+- Eugene J. Krabs
+- Eugene D. Krabs
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Star Trek", what sauce is commonly used by Klingons on bregit lung?
+A: Grapok sauce
+- Gazorpazorp pudding
+- Sweet chili sauce
+- Grapork sauce
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who sang the theme song for the TV show 'Rawhide'?
+A: Frankie Laine
+- Guy Mitchell
+- Tennessee Ernie Ford
+- Slim Whitman
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the comedy series "Trailer Park Boys", which of the following characters takes care of stray cats?
+A: Bubbles
+- Ricky
+- Julian
+- Randy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the setting of the show "Parks and Recreation"?
+A: Pawnee, Indiana
+- Eagleton, Indiana
+- Pasadena, California
+- London, England
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?
+A: David Tennant
+- William Hartnell
+- Peter Capaldi
+- Peter Davison
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the inflatable duck sacrified to the crowd at the end of Episode 34 of the 18th season of Big Brother?
+A: Pablo
+- Esteban
+- Carlos
+- Duckster
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which race enjoys a glass of warm baghol in "Star Trek"?
+A: Klingon
+- Vulcan
+- Human
+- Botha
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: At which university do "The Big Bang Theory" characters Mr. Wolowitz and Drs. Cooper, Hofstadter and Koothrappali work?
+A: Caltech
+- UCLA
+- MIT
+- UC Berkeley
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was Netflix founded?
+A: 1997
+- 1999
+- 2004
+- 2001
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: From what show is the character "James Doakes"?
+A: Dexter
+- Marvel's Daredevil
+- Boardwalk Empire
+- The Walking Dead
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of Ross' pet monkey on "Friends"?
+A: Marcel
+- Jojo
+- George
+- Champ
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Battlestar Galactica (2004), what is the name of the President of the Twelve Colonies?
+A: Laura Roslin
+- William Adama
+- Tricia Helfer
+- Harry Stills
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How long was Ken Jennings' win streak on Jeopardy?
+A: 74
+- 88
+- 49
+- 62
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the television show "Lazy Town", who is the actor of Robbie Rotten?
+A: Stefán Stefánsson
+- Adam Sandler
+- Magnús Scheving
+- Stephen Carl
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who composed the theme song for The Simpsons?
+A: Danny Elfman
+- John Williams
+- Hans Zimmer
+- Ennio Morricone
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the winner of "Big Brother" Season 10?
+A: Dan Gheesling
+- Bryce Kranyik
+- Ryan Sutfin
+- Chris Mundorf
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Donkey Kong Country", why does Donkey Kong want to know the secret of the crystal coconut?
+A: He's the big kahuna.
+- To find out where all the bananas are.
+- Because Diddy Kong forced him.
+- He wants to punish brutes.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first Big Brother US winner to win with a perfect game?
+A: Dan Gheesling
+- Ian Terry
+- Jordan Lloyd
+- Rachael Reilly
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the winner of the 2016 WWE Royal Rumble?
+A: Triple H
+- Roman Reigns
+- AJ Styles
+- Dean Ambrose
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which British writer wrote for both Doctor Who and Sherlock?
+A: Steven Moffatt
+- Phil Ford
+- Russell T Davies
+- Toby Whithouse
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the surname of the character Daryl in AMC's show The Walking Dead?
+A: Dixon
+- Grimes
+- Dickinson
+- Dicketson
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the "Flash" and "Arrow" spinoff featuring a team of characters that have appeared on both shows?
+A: Legends of Tomorrow
+- Heroes of Tomorrow
+- The Justice Society of America
+- The Justice Society
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show 'Doctor Who', what is the name of the time-capsule model stolen by 'the Doctor'?
+A: TT Type 40, Mark 3 (TARDIS)
+- TT Type 1, Mark 3 (TARDIS)
+- TT Type 40, Mark 5 (TARDIS)
+- TT Type 1, Mark 5 (TARDIS)
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

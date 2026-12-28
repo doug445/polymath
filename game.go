@@ -417,7 +417,9 @@ const setSize = 10
 func (g *game) nextOrder(topic, category string) order {
 	o := order{Topic: topic, Count: setSize}
 	for _, t := range g.lib.topics {
-		o.Categories = append(o.Categories, t.Name)
+		if !strings.HasSuffix(t.Name, "(OTDB)") { // those stay as they came, unless the player names one
+			o.Categories = append(o.Categories, t.Name)
+		}
 	}
 	if _, t := g.lib.find(category); t != nil {
 		o.Category = t.Name

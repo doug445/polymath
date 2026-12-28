@@ -1,0 +1,550 @@
+# category: Books (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: According to The Hitchhiker's Guide to the Galaxy book, the answer to life, the universe and everything else is...
+A: 42
+- Loving everyone around you
+- Chocolate
+- Death
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the book "The Martian", how long was Mark Watney trapped on Mars (in Sols)?
+A: 549 Days
+- 765 Days
+- 401 Days
+- 324 Days
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these books was NOT written by the Czech author Karel Čapek?
+A: Journey to the Center of the Earth
+- The War with the Newts
+- R.U.R. (Rossum's Universal Robots)
+- Dashenka, or the Life of a Puppy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What position does Harry Potter play in Quidditch?
+A: Seeker
+- Beater
+- Chaser
+- Keeper
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Little Women", which of the March sisters married Laurie?
+A: Amy
+- Beth
+- Jo
+- Meg
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was the author of "Username Evie"?
+A: Joe Sugg
+- Zoe Sugg
+- Joe Weller
+- Alfie Deyes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Mary Shelley is the author of what classic horror story?
+A: Frankenstein
+- Dracula
+- Strange Case of Dr Jekyll and Mr Hyde
+- The Legend of Sleepy Hollow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which classic horror character killed Elizabeth Lavenza?
+A: Frankenstein's Monster
+- Count Dracula
+- Werewolf
+- The Creature from the Black Lagoon
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The novel "Of Mice And Men" was written by what author?
+A: John Steinbeck
+- George Orwell
+- Mark Twain
+- Harper Lee
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the Mysterious Island, in Jules Verne's "The Mysterious Island"?
+A: Lincoln Island
+- Vulcania Island
+- Prometheus Island
+- Neptune Island
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In The Lies of Locke Lamora, what title is Locke known by in the criminal world?
+A: The Thorn of Camorr
+- The Rose of the Marrows
+- The Thorn of Emberlain
+- The Thorn of the Marrows
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the 1967 horror novel "Rosemary's Baby"?
+A: Ira Levin
+- Stephen King
+- Robert Bloch
+- Mary Shelley
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Hermione Granger's middle name?
+A: Jean
+- Jane
+- Emma
+- Jo
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "The Lord of the Rings," who is the owner of Asfaloth, the horse which brings Frodo to Rivendell?
+A: Glorfindel
+- Arwen
+- Aragorn
+- Haldir
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the make and model of the tour vehicles in "Jurassic Park" (1990)?
+A: 1989 Toyota Land Cruiser
+- 1989 Jeep Wrangler YJ Sahar
+- 1989 Ford Explorer XLT
+- Mercedes M-Class
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the children's book series, where is Paddington Bear originally from?
+A: Peru
+- India
+- Iceland
+- Canada
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: By what nickname is Jack Dawkins known in the Charles Dickens novel, 'Oliver Twist'?
+A: The Artful Dodger
+- Fagin
+- Bull’s-eye
+- Mr. Fang
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What book series published by Jim Butcher follows a wizard in modern day Chicago?
+A: The Dresden Files
+- A Hat in Time
+- The Cinder Spires
+- My Life as a Teenage Wizard
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: George Orwell's novel "Animal Farm" was inspired by which historical event?
+A: The rise of communism and Stalin's policies.
+- The rise of Imperial Japan and Pacific control.
+- The rise of fascism and Hitler's influences.
+- Franklin D. Roosevelt's New Deal and its effects on The Great Depression.
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the last message of the Dolphins in "The Hitchhiker's Guide to the Galaxy"?
+A: "So long, and thanks for all the fish."
+- "The answer is 42."
+- "Land of the brave."
+- "Goodbye cruel world!"
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which fictional English county was the setting for Thomas Hardy's novels?
+A: Wessex
+- Barsetshire
+- Fulchester
+- Ambridge
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Rudyard Kipling's "The Jungle Book", what type of snake was Kaa?
+A: Python
+- Cobra
+- Anaconda
+- Viper
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Eragon's dragon in "Eragon"?
+A: Saphira
+- Glaedr
+- Thorn
+- Arya
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the children's story "The Little Match Girl"?
+A: Hans Christian Andersen
+- Charles Dickens
+- Lewis Carroll
+- Oscar Wilde
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which classic novel by Mark Twain did a beggar and Prince of Wales switch clothes, and learn about social class inequality?
+A: The Prince and the Pauper
+- Hamlet
+- Wealthy Boy and the Schmuck
+- A Modern Twain Story
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Russian author wrote the epic novel War and Peace?
+A: Leo Tolstoy
+- Fyodor Dostoyevsky
+- Alexander Pushkin
+- Vladimir Nabokov
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which classic novel is there a character named Homer Simpson?
+A: The Day of the Locust
+- Catch-22
+- Of Mice and Men
+- A Separate Peace
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which author and poet famously wrote the line, "The female of the species is more deadly than the male"?
+A: Rudyard Kipling
+- Edgar Allan Poe
+- William Shakespeare
+- William Wordsworth
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the fourth book of the Old Testament?
+A: Numbers
+- Genesis
+- Exodus
+- Leviticus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Of the following, which Stephen King novel was published earliest?
+A: "Cujo"
+- "Misery"
+- "Christine"
+- "IT"
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many books are in the Chronicles of Narnia series?
+A: 7
+- 6
+- 8
+- 5
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Magic: The Gathering universe, the Fallen Empires expansion takes place on which continent?
+A: Sarpadia
+- Otaria
+- Terisiare
+- Shiv
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Lord of the Rings, who is the father of the dwarf Gimli?
+A: Gloin
+- Thorin Oakenshield
+- Bombur
+- Dwalin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the "A Song of Ice And Fire" fantasy novel series?
+A: George R. R. Martin
+- George Lucas
+- George Orwell
+- George Eliot
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a work authored by Fyodor Dostoevsky?
+A: Anna Karenina
+- Notes from the Underground
+- Crime and Punishment
+- The Brothers Karamazov
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the author of book series 'Percy Jackson'?
+A: Rick Riordan
+- J.K. Rowling
+- Sandra Bullock
+- Roald Dahl
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Harry Potter" novels, what must a Hogwarts student do to enter the Ravenclaw Common Room?
+A: Answer a riddle
+- Rhythmically tap barrels with a wand
+- Speak a password
+- Knock in sequence
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the gang that Ponyboy is a part of in the book, The Outsiders?
+A: The Greasers
+- The Outsiders
+- The Mafia
+- The Socs
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following authors was not born in England?
+A: Arthur Conan Doyle
+- Graham Greene
+- H G Wells
+- Arthur C Clarke
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Harry Potter" series, what is Headmaster Dumbledore's full name?
+A: Albus Percival Wulfric Brian Dumbledore
+- Albus Valum Jetta Mobius Dumbledore
+- Albus James Lunae Otto Dumbledore
+- Albus Valencium Horatio Kul Dumbledore
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "The Hobbit", who kills Smaug?
+A: Bard
+- Bilbo Baggins
+- Gandalf the Grey
+- Frodo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to Bram Stoker's novel, in which British coastal town did Dracula come ashore?
+A: Whitby
+- Scarborough
+- Brighton
+- Portsmouth
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The book "Fahrenheit 451" was written by whom?
+A: Ray Bradbury
+- R. L. Stine
+- Wolfgang Amadeus Mozart
+- Stephen King
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The title of Adolf Hitler's autobiography "Mein Kampf" is what when translated to English?
+A: My Struggle
+- My Hatred
+- My Sadness
+- My Desire
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: J.K. Rowling completed "Harry Potter and the Deathly Hallows" in which hotel in Edinburgh, Scotland?
+A: The Balmoral
+- The Dunstane Hotel
+- Hotel Novotel
+- Sheraton Grand Hotel & Spa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the novel "Lord of the Rings", how many rings of power were given to the race of man?
+A: 9
+- 5
+- 11
+- 13
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a work done by Shakespeare?
+A: Trial of Temperance
+- Measure For Measure
+- Titus Andronicus
+- Cymbeline
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where does the book "The Silence of the Lambs" get its title from?
+A: The main character's trauma in childhood
+- The relation it has with killing the innocents
+- The villain's favourite meal
+- The voice of innocent people being shut by the powerful
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Ron Weasley's middle name?
+A: Bilius
+- Arthur
+- John
+- Dominic
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Terry Pratchett's Discworld novel 'Wyrd Sisters', which of these are not one of the three main witches?
+A: Winny Hathersham
+- Granny Weatherwax
+- Nanny Ogg
+- Magrat Garlick
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the novel "Moby-Dick"?
+A: Herman Melville
+- William Golding
+- William Shakespeare
+- J. R. R. Tolkien
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these book series is by James Patterson?
+A: Maximum Ride
+- Harry Potter
+- The Legend of Xanth
+- The Bartemaeus Trilogy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the town in which Lily and James Potter are buried?
+A: Godric's Hollow
+- Hogsmeade
+- Ottery St. Catchpole
+- Little Hangleton
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Michael Crichton's novel "Jurassic Park", John Hammond meets his demise at the claws of which dinosaur?
+A: Procompsognathus
+- Dilophosaurus
+- Tyrannosaurus Rex
+- Velociraptor
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where does Stephen King's "IT" take place?
+A: Derry, Maine
+- Rockford, Illinois
+- Innsmouth, Massachusetts
+- Kingsland, Texas
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the protagonist of the book: "The Catcher in the Rye" by J.D. Salinger
+A: Holden Caulfield
+- Holden David
+- Jerome Caulfield
+- Jerome David
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In The Lies Of Locke Lamora, what does "Lamora" mean in Throne Therin?
+A: Shadow
+- Thievery
+- Justice
+- Chaos
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: By what name was the author Eric Blair better known?
+A: George Orwell
+- Aldous Huxley
+- Ernest Hemingway
+- Ray Bradbury
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Beatrix Potter books, what type of animal is Tommy Brock?
+A: Badger
+- Fox
+- Frog
+- Rabbit
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which American author was also a budding travel writer and wrote of his adventures with his dog Charley?
+A: John Steinbeck
+- F. Scott Fitzgerald
+- Ernest Hemingway
+- William Faulkner
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Margaret Atwood's "The Handmaid's Tale", what is Offred's real name is implied to be?
+A: June
+- August
+- April
+- May
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the author of the series "Malazan Book of the Fallen"?
+A: Steven Erikson
+- Ian Cameron Esslemont
+- George R. R. Martin
+- J. R. R. Tolkien
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the year 1818, novelist Mary Shelly is credited with writing a fiction novel and creating this infamous character.
+A: Frankenstein's monster
+- Dracula
+- The Thing
+- The Invisible Man
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the pen name of novelist, Mary Ann Evans?
+A: George Eliot
+- George Orwell
+- George Bernard Shaw
+- George Saunders
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Magic: The Gathering universe, which plane does the Homelands expansion take place in?
+A: Ulgrotha
+- Bant
+- Llanowar
+- Tazeem
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which novel by John Grisham was conceived on a road trip to Florida while thinking about stolen books with his wife?
+A: Camino Island
+- Rogue Lawyer
+- Gray Mountain
+- The Litigators
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these does Charlie NOT read in The Perks of Being a Wallflower?
+A: The Grapes of Wrath
+- Hamlet
+- The Great Gatsby
+- Peter Pan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Harry Potter universe, who does Draco Malfoy end up marrying?
+A: Astoria Greengrass
+- Pansy Parkinson
+- Millicent Bulstrode
+- Hermione Granger
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the book series "Odd Thomas", Danny Jessup has what genetic disease?
+A: Osteogenesis Imperfecta
+- Spinocerebellar ataxia
+- Adrenoleukodystrophy
+- Cystic Fibrosis
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Alice in Wonderland, what is the name of Alice's kitten?
+A: Dinah
+- Oscar
+- Heath
+- Smokey
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which author co-wrote "The Communist Manifesto" alongside Karl Marx?
+A: Friedrich Engels
+- Robert Owen
+- Alexander Kerensky
+- Paul Lafargue
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Harry Potter universe, what is Cornelius Fudge's middle name?
+A: Oswald
+- James
+- Harold
+- Christopher
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Abel Magwitch is a character from which Charles Dickens novel?
+A: Great Expectations
+- The Pickwick Papers
+- Nicholas Nickleby
+- Oliver Twist
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Romance of the Three Kingdoms, who was not a member of the Peach Garden Oath?
+A: Zhao Yun
+- Liu Bei
+- Guan Yu
+- Zhang Fei
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which poet wrote "The Ballad of Reading Gaol" whilst imprisoned for being gay?
+A: Oscar Wilde
+- Lord Byron
+- William Blake
+- Wilfred Owen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The novel "Jane Eyre" was written by what author?
+A: Charlotte Brontë
+- Emily Brontë
+- Jane Austen
+- Louisa May Alcott
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Magic: The Gathering universe, the Antiquities, Ice Age, and Alliances expansions take place on which continent?
+A: Terisiare
+- Aerona
+- Shiv
+- Jamuraa
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The book "The Little Prince" was written by...
+A: Antoine de Saint-Exupéry
+- Miguel de Cervantes Saavedra
+- Jane Austen
+- F. Scott Fitzgerald
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,0 +1,263 @@
+# category: Maths (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: What is the area of a circle with a diameter of 20 inches if π= 3.1415?
+A: 314.15 Inches
+- 380.1215 Inches
+- 3141.5 Inches
+- 1256.6 Inches
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the plane curve proposed by Descartes to challenge Fermat's extremum-finding techniques called?
+A: Folium of Descartes
+- Elliptic Paraboloid of Descartes
+- Cartesian Coordinates
+- Descarte's Helicoid
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the first Mersenne prime exponent over 1000?
+A: 1279
+- 2203
+- 1009
+- 1069
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Greek letter is used to signify summation?
+A: Sigma
+- Delta
+- Alpha
+- Omega
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the fourth digit of π?
+A: 1
+- 2
+- 3
+- 4
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following mathematicians made major contributions to game theory?
+A: John Von Neumann
+- Carl Friedrich Gauss
+- Leonhard Euler
+- Stefan Banach
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the derivative of sin(x)
+A: cos(x)
+- csc(x)
+- -cos(x)
+- -sin(x)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these probability distributions is NOT discrete?
+A: Normal
+- Binomial
+- Poisson
+- Hyper-geometric
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of function is x²+2x+1?
+A: Quadratic
+- Rational
+- Linear
+- Exponential
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the smallest number that can be expressed as the sum of two positive cubes in two different ways?
+A: 1729
+- 91
+- 561
+- 4104
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the hexadecimal system, what number comes after 9?
+A: The Letter A
+- 10
+- The Number 0
+- 16
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the complex plane, multiplying a given function by i rotates it anti-clockwise by how many degrees?
+A: 90
+- 180
+- 270
+- 0
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the derivative of Acceleration with respect to time?
+A: Jerk
+- Shift
+- Bump
+- Slide
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Roman numeral for 500?
+A: D
+- L
+- C
+- X
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the approximate value of mathematical constant e?
+A: 2.72
+- 3.14
+- 1.62
+- 1.41
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The notion of a "set that contains all sets which do not contain themselves" is a paradoxical idea attributed to which English philosopher?
+A: Bertrand Russel
+- Francis Bacon
+- John Locke
+- Alfred North Whitehead
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following famous mathematicians died in a duel at the age of 20?
+A: Galois
+- Abel
+- Euler
+- Gauss
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many zeros are there in a googol?
+A: 100
+- 10
+- 1,000
+- 1,000,000
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following dice is not a platonic solid?
+A: 10-sided die
+- 12-sided die
+- 20-sided die
+- 8-sided die
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which mathematician refused the Fields Medal?
+A: Grigori Perelman
+- Andrew Wiles
+- Terence Tao
+- Edward Witten
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the first 6 digits of the number "Pi"?
+A: 3.14159
+- 3.14169
+- 3.12423
+- 3.25812
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Integration is the reverse of what mathematical operation?
+A: Derivation
+- Division
+- Standard Deviation
+- Multiplication
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many books are in Euclid's Elements of Geometry?
+A: 13
+- 8
+- 10
+- 17
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: To the nearest whole number, how many radians are in a whole circle?
+A: 6
+- 3
+- 4
+- 5
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these numbers is closest to the total number of possible states for an army standard Enigma Machine?
+A: 1.58 x 10^20
+- 1.58 x 10^22
+- 1.58 x 10^18
+- 1.58 x 10^24
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the alphanumeric representation of the imaginary number?
+A: i
+- e
+- n
+- x
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many Millibars (mbar) to 1 Inch of Mercury (inHg)
+A: 33.9
+- 30.0
+- 27.4
+- 10.6
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: At what temperature does temp in °C equal temp in °F?
+A: -40
+- +40
+- 0
+- +100
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What numbers are in the 5th row of Pascal's Triangle?
+A: 1 4 6 4 1
+- 1 3 3 1
+- 1 5 10 10 5 1
+- 1 6 15 20 15 6 1
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A mathematical constant, known as "The Golden Ratio", is most commonly represented by which greek letter?
+A: Φ (phi)
+- π (pi)
+- Ψ (psi)
+- Τ (tau)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The decimal number 31 in hexadecimal would be what?
+A: 1F
+- 3D
+- 2E
+- 1B
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these did mathematician Leonhard Euler NOT develop?
+A: An improvement to the Fast Fourier Transform
+- A method of solving first-order differential equations
+- An identity linking the numbers e, pi and i
+- A formula linking vertices, edges and faces on a graph
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What shape does sin(x) or cos(x) make on a graph?
+A: Waves
+- A Parabola
+- A Straight Line
+- Zig-Zags
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which greek mathematician ran through the streets of Syracuse naked while shouting "Eureka" after discovering the principle of displacement?
+A: Archimedes
+- Euclid
+- Homer
+- Eratosthenes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many zeptometres are inside one femtometre?
+A: 1,000,000
+- 10
+- 1,000,000,000
+- 1000
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The French mathematician Évariste Galois is primarily known for his work in which?
+A: Galois Theory
+- Galois' Continued Fractions
+- Galois' Method for PDE's
+- Abelian Integration
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In a normal distribution, 95% of the data lies within how many standard deviations of the mean?
+A: 2
+- 1
+- 3
+- 4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

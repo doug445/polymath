@@ -1,0 +1,1432 @@
+# category: General (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Which of the following is NOT one of Aesop's fables?
+A: The Fox and the Hound
+- The Fox and the Grapes
+- The Tortoise and the Hare
+- The Frog and the Ox
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the tallest twin buildings in the world, with a height of 1,483 ft (451.9 m)?
+A: Petronas Twin Towers, Malaysia
+- Emirates Towers, United Arab Emirates
+- Huaguoyuan Towers, China
+- Palm Towers, Qatar
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?
+A: Hewlett-Packard
+- Toshiba
+- Asus
+- Dell
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the Latin phrase "Veni, vidi, vici" translate into English?
+A: I came, I saw, I conquered
+- See no evil, hear no evil, speak no evil
+- Life, liberty, and happiness
+- Past, present, and future
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Swedish word "Grunka" means what in English?
+A: Thing
+- People
+- Place
+- Pineapple
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these words means "idle spectator"?
+A: Gongoozler
+- Gossypiboma
+- Jentacular
+- Meupareunia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the MMO RPG "Realm of the Mad God", what dungeon is widely considered to be the most difficult?
+A: The Shatter's
+- Snake Pit
+- The Tomb of the Acient's
+- The Puppet Master's Theater
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Virtual reality company Oculus VR lost which of it's co-founders in a freak car accident in 2013?
+A: Andrew Scott Reisse
+- Nate Mitchell
+- Jack McCauley
+- Palmer Luckey
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was McDonald's founded?
+A: 1955
+- 1964
+- 1951
+- 1947
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What nation produces roughly 40% of the world’s vanilla?
+A: Madagascar
+- Indonesia
+- China
+- Mexico
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following carbonated soft drinks were introduced first?
+A: Dr. Pepper
+- Coca-Cola
+- Sprite
+- Mountain Dew
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Swedish word for "window"?
+A: Fönster
+- Hål
+- Skärm
+- Ruta
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the unit of currency in Laos?
+A: Kip
+- Ruble
+- Konra
+- Dollar
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The words "bungalow" and "shampoo" originate from the languages of which country?
+A: India
+- Papua New Guinea
+- Ethiopia
+- China
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the currency of Poland?
+A: Złoty
+- Ruble
+- Euro
+- Krone
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which country was the 1992 Summer Olympics Games held?
+A: Spain
+- Russia
+- Korea
+- USA
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?
+A: Empire State Building, United States
+- Bank of China Tower, Hong Kong
+- Federation Tower, Russia
+- Gevora Hotal, United Arab Emirates
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many calories are in a 355 ml can of Pepsi Cola?
+A: 150
+- 200
+- 100
+- 155
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to Fair Works Australia, how long do you have to work to get Long Service Leave?
+A: 7 years
+- 2 years
+- 8 years
+- 6 months
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the defining characteristic of someone who is described as hirsute?
+A: Hairy
+- Rude
+- Funny
+- Tall
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which mountain has the highest peak in North America?
+A: Denali, USA
+- Mount Saint Elias, US/Canada border
+- Mount Logan, Canada
+- Pico de Orizaba, Mexico
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Bob and Mike Bryan were well known brothers in which sport?
+A: Tennis
+- Basketball
+- Football
+- Baseball
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Resident Evil 3", how many inventory slots does Jill have at the start of the game?
+A: 8
+- 6
+- 10
+- 12
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following buildings is example of a structure primarily built in the Art Deco architectural style?
+A: Niagara Mohawk Building
+- Taipei 101
+- One Detroit Center
+- Westendstrasse 1
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Astraphobia is the irrational fear of what?
+A: Thunder
+- Rain
+- Wind
+- Snow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is a co-founder of music streaming service Spotify?
+A: Daniel Ek
+- Sean Parker
+- Felix Miller
+- Michael Breidenbruecker
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Nephelococcygia" is the practice of doing what?
+A: Finding shapes in clouds
+- Sleeping with your eyes open
+- Breaking glass with your voice
+- Swimming in freezing water
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of dog is 'Handsome Dan', the mascot of Yale University?
+A: Bulldog
+- Yorkshire Terrier
+- Boxer
+- Pug
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Death Valley's Badwater Basin is North America's point of lowest elevation at how many feet below sea level?
+A: 282 feet
+- 79 feet
+- 1,640 feet
+- 12,092 feet
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the star sign of someone born on Valentines day?
+A: Aquarius
+- Pisces
+- Capricorn
+- Scorpio
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where does water from Poland Spring water bottles come from?
+A: Maine, United States
+- Hesse, Germany
+- Masovia, Poland
+- Bavaria, Poland
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which essential condiment is also known as Japanese horseradish?
+A: Wasabi
+- Mentsuyu
+- Karashi
+- Ponzu
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Out of these four buildings, which one is the tallest, with a height of 1,776 ft (541.3 m)?
+A: One World Trade Center, United States
+- Taipei 101, Taiwan
+- Willis Tower, United States
+- Jin Mao Tower, China
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What name represents the letter "M" in the NATO phonetic alphabet?
+A: Mike
+- Matthew
+- Mark
+- Max
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Quadrangularis Reversum is best described as which of the following?
+A: A percussion instrument
+- A building in Oxford University
+- A chess move
+- A geometric theorem
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Battle Cats", what is Moneko / MISS Moneko's critical percentage rate?
+A: 15%
+- 20%
+- 10%
+- 25%
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the currency used in Ethiopia?
+A: Birr
+- Dirham
+- U.S. Dollar
+- Rand
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the three starter Pokemon available in Pokemon Black and White?
+A: Snivy, Tepig, Oshawott
+- Snivy, Fennekin, Froakie
+- Chespin, Tepig, Froakie
+- Chespin, Fennekin, Oshawott
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In linguistics, which of the following is not one of the Gricean Maxims under the Cooperative Principal?
+A: Length
+- Quality
+- Relation
+- Manner
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Macintosh has named six of its operating systems after big cats. What big cat did Macintosh name their 2007 release after?
+A: Leopard
+- Tiger
+- Panther
+- Puma
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the 2014-2015 Australian Bureau of Statistics, what percentage of Australians were born overseas?
+A: 28%
+- 13%
+- 20%
+- 7%
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What English word means to "think deeply"?
+A: Contemplate
+- Confiscate
+- Constipate
+- Condensate
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On average, Americans consume 100 pounds of what per second?
+A: Chocolate
+- Potatoes
+- Donuts
+- Cocaine
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where in La Coruña (Spain) is the headquarters of "Inditex", the biggest fashion group in the world?
+A: Arteijo
+- Sanjenjo
+- Mugía
+- Órdenes
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who founded the Khan Academy?
+A: Sal Khan
+- Ben Khan
+- Kitt Khan
+- Adel Khan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The early part of which decade, did the Goth Subculture begin?
+A: 1980s
+- 1990s
+- 2000s
+- 1970s
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the average life span of a garden ant?
+A: 15 years
+- 24 hours
+- 1 week
+- 3 years
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who invented Pastafarianism?
+A: Bobby Henderson
+- Eric Tignor
+- Bill Nye
+- Zach Soldi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official language in Barcelona beside Spanish?
+A: Catalan
+- Galician
+- French
+- Basque
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the last letter of the Greek alphabet?
+A: Omega
+- Mu
+- Epsilon
+- Kappa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is a "dakimakura"?
+A: A body pillow
+- A Chinese meal, essentially composed of fish
+- A yoga posture
+- A word used to describe two people who truly love each other
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Nintendo founded?
+A: September 23rd, 1889
+- October 19th, 1891
+- March 4th, 1887
+- December 27th, 1894
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A statue of Charles Darwin sits in what London museum?
+A: Natural History Museum
+- Tate
+- British Museum
+- Science Museum
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these companies does NOT manufacture automobiles?
+A: Ducati
+- Nissan
+- GMC
+- Fiat
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the Declaration of Independence approved by the Second Continental Congress?
+A: July 4, 1776
+- May 4, 1776
+- June 4, 1776
+- July 2, 1776
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the most popular spoken language in the Southern Hemisphere?
+A: Portuguese
+- English
+- Spanish
+- French
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A doctor with a PhD is a doctor of what?
+A: Philosophy
+- Psychology
+- Phrenology
+- Physical Therapy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?
+A: Jumping over an office chair
+- Jumping backwards over a desk
+- Standing on his head
+- Typing on a keyboard during a handstand
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Xanthophobia is the fear of what color?
+A: Yellow
+- Blue
+- Red
+- Green
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the full title of the Prime Minister of the UK?
+A: First Lord of the Treasury
+- Duke of Cambridge
+- Her Majesty's Loyal Opposition
+- Manager of the Crown Estate
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Sciophobia is the fear of what?
+A: Shadows
+- Eating
+- Bright lights
+- Transportation
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not another name for the eggplant?
+A: Potimarron
+- Brinjal
+- Guinea Squash
+- Melongene
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Electronic music producer Kygo's popularity skyrocketed after a certain remix. Which song did he remix?
+A: Ed Sheeran - I See Fire
+- Marvin Gaye - Sexual Healing
+- Coldplay - Midnight
+- a-ha - Take On Me
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which musician has collaborated with American producer Porter Robinson and released the 2016 song "Shelter"?
+A: Madeon
+- Mat Zo
+- deadmau5
+- Zedd
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the United States' CDC, one in how many Americans die annually due to smoking?
+A: Five
+- Twenty
+- Ten
+- One hundred
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which slogan did the fast food company, McDonald's, use before their "I'm Lovin' It" slogan?
+A: We Love to See You Smile
+- Why Pay More!?
+- Have It Your Way
+- Making People Happy Through Food
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was Queen Elizabeth II born?
+A: 1926
+- 1923
+- 1929
+- 1930
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This field is sometimes known as “The Dismal Science.”
+A: Economics
+- Philosophy
+- Politics
+- Physics
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Disney's Haunted Mansion is home to a trio of Hitchhiking Ghosts. Which of these is NOT one of them?
+A: Harry
+- Gus
+- Phineas
+- Ezra
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Amsterdam Centraal station is twinned with what station?
+A: London Liverpool Street
+- Frankfurt (Main) Hauptbahnhof
+- Paris Gare du Nord
+- Brussels Midi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Apple co-founder Steve Jobs died from complications of which form of cancer?
+A: Pancreatic
+- Bone
+- Liver
+- Stomach
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before the 19th Century, the "Living Room" was originally called the...
+A: Parlor
+- Open Room
+- Sitting Room
+- Loft
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Rolex is a company that specializes in what type of product?
+A: Watches
+- Cars
+- Computers
+- Sports equipment
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the very first video uploaded to YouTube?
+A: Me at the zoo
+- tribute
+- carrie rides a truck
+- Her new puppy from great grandpa vern.
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is a dead mall?
+A: A mall with high vacancy rates or low consumer foot traffic
+- A mall with no stores
+- A mall that has been condemed
+- A mall after business hours
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The lesser-known continuation of the saying "Curiosity killed the cat..." is:
+A: "...but satisfaction brought it back."
+- "...and the silent mouse remained thereat."
+- "...which taught it not to do that."
+- "...but death by the truth is better than ignorance."
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The phrase "accident waiting to happen" is an example of what type of figure of speech?
+A: Idiom
+- Simile
+- Metaphor
+- Analogy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Only 9% of US Households owned a television in
+A: 1950
+- 1965
+- 1913
+- 1969
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Frank Lloyd Wright was the architect behind what famous building?
+A: The Guggenheim
+- Villa Savoye
+- Sydney Opera House
+- The Space Needle
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the website "Facebook" launch?
+A: 2004
+- 2005
+- 2003
+- 2006
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do the Dutch call their language?
+A: Nederlands
+- Dansk
+- Deutsch
+- Hollander
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What fast food chain has the most locations globally?
+A: Subway
+- Starbucks
+- McDonalds
+- KFC
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The architect known as Le Corbusier was an important figure in what style of architecture?
+A: Modernism
+- Neoclassical
+- Baroque
+- Gothic Revival
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The word "aprosexia" means which of the following?
+A: The inability to concentrate on anything
+- The inability to make decisions
+- A feverish desire to rip one's clothes off
+- The inability to stand up
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: After how many years would you celebrate your crystal anniversary?
+A: 15
+- 20
+- 10
+- 25
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest rapid transit system in the world by number of stations, with 472 stations in operation?
+A: New York City Subway
+- Shanghai Metro
+- London Underground
+- Berlin U-Bahn
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cities does NOT have a United States Minting location?
+A: St. Louis, MO
+- San Fransisco, CA
+- Philidelphia, PA
+- West Point, NY
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which mountain has the highest peak in South America?
+A: Aconcagua, Argentina
+- Ojos del Salado, Argentina/Chile border
+- Monte Pissis, Argentina
+- Huascarán, Peru
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these banks are NOT authorized to issue currency notes in Hong Kong?
+A: OCBC
+- HSBC
+- Standard Chartered
+- Bank of China
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Directly between the Washington Monument and the Reflecting Pool is a memorial to which war?
+A: World War II
+- Vietnam War
+- American Civil War
+- American Revolutionary War
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was "YouTube" founded?
+A: February 14, 2005
+- May 22, 2004
+- September 12, 2005
+- July 19, 2009
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most commonly used noun in the English language?
+A: Time
+- Home
+- Water
+- Man
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the longest bridge in the world?
+A: Danyang–Kunshan Grand Bridge, China
+- Lake Pontchartrain Causeway, United States
+- King Fahd Causeway Bridge I, Saudi Arabia
+- Sultan Abdul Halim Muadzam Shah Bridge, Malaysia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Coleslaw originated from which European country?
+A: The Netherlands
+- United Kingdom
+- Denmark
+- Germany
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the German word for "spoon"?
+A: Löffel
+- Gabel
+- Messer
+- Essstäbchen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the weight of a Gold Bar in Fallout: New Vegas?
+A: 35 Pounds
+- 30 Pounds
+- 40 Pounds
+- 32.50 Pounds
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does a milliner make and sell?
+A: Hats
+- Shoes
+- Belts
+- Shirts
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In ancient Greece, if your job were a "hippeus" which of these would you own?
+A: Horse
+- Weave
+- Guitar
+- Boat
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where did the pineapple plant originate?
+A: South America
+- Hawaii
+- Europe
+- Asia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which country was the Michelin tire company founded in 1889?
+A: France
+- United Kingdom
+- Italy
+- Germany
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the world's most expensive spice by weight?
+A: Saffron
+- Cinnamon
+- Cardamom
+- Vanilla
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Nicktoons were NOT originally a short on Oh Yeah! Cartoons before becoming their own series?
+A: Danny Phantom
+- ChalkZone
+- My Life as a Teenage Robot
+- The Fairly OddParents
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: De Eemhof, Port Zelande and Het Heijderbos are holiday villas owned by what company?
+A: Center Parcs
+- Yelloh Village
+- Keycamp
+- Villa Plus
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which language is NOT Indo-European?
+A: Hungarian
+- Russian
+- Greek
+- Latvian
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the third country to have a McDonald's restaurant?
+A: Costa Rica
+- Japan
+- France
+- Australia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Fields Medal, one of the most sought after awards in mathematics, is awarded every how many years?
+A: 4
+- 3
+- 5
+- 6
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which item of clothing is usually worn by a Scotsman at a wedding?
+A: Kilt
+- Skirt
+- Dress
+- Rhobes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which river flows through the Scottish city of Glasgow?
+A: Clyde
+- Tay
+- Dee
+- Tweed
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What did the Spanish autonomous community of Catalonia ban in 2010, that took effect in 2012?
+A: Bullfighting
+- Fiestas
+- Flamenco
+- Mariachi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the romanized Korean word for "heart"?
+A: Simjang
+- Aejeong
+- Jeongsin
+- Segseu
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most-visited website out of these options?
+A: Google
+- YouTube
+- Facebook
+- Wikipedia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?
+A: I. M. Pei
+- Pascale Guédot
+- Frank Gehry
+- Wang Shu
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How long did it take the motorized window washers of the original World Trade Center to clean the entire exterior of the building?
+A: 1 Month
+- 3 Weeks
+- 1 Week
+- 2 Months
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Portuguese word for "Brazil"?
+A: Brasil
+- Brazil
+- Brasilia
+- Brasíl
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the founder of "The Lego Group"?
+A: Ole Kirk Christiansen
+- Jens Niels Christiansen
+- Kirstine Christiansen
+- Gerhardt Kirk Christiansen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Named after the mallow flower, mauve is a shade of what?
+A: Purple
+- Red
+- Brown
+- Pink
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The new One World Trade Center in Manhattan, New York City was designed by which architect?
+A: David Childs
+- Bjarke Ingels
+- Michael Arad
+- Fumihiko Maki
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Chartreuse is a color between yellow and what?
+A: Green
+- Red
+- Black
+- Purple
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All Souls and Merton are constituent colleges of what university?
+A: Oxford
+- Cambridge
+- Manchester
+- Leeds
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which mountain has the highest peak in Africa?
+A: Mount Kilimanjaro, Tanzania
+- Mount Kenya, Kenya
+- Mount Stanley, DR Congo/Uganda
+- Mount Speke, Uganda
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Bank of America originally established as?
+A: Bank of Italy
+- Bank of Long Island
+- Bank of Pennsylvania
+- Bank of Charlotte
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the "G" mean in "G-Man"?
+A: Government
+- Going
+- Ghost
+- Geronimo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is real haggis made of?
+A: Sheep's Heart, Liver and Lungs
+- Sheep's Heart, Kidneys and Lungs
+- Sheep's Liver, Kidneys and Eyes
+- Whole Sheep
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The word "abulia" means which of the following?
+A: The inability to make decisions
+- The inability to stand up
+- The inability to concentrate on anything
+- A feverish desire to rip one's clothes off
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Italian word for "tomato"?
+A: Pomodoro
+- Aglio
+- Cipolla
+- Peperoncino
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What alcoholic drink is mainly made from juniper berries?
+A: Gin
+- Vodka
+- Rum
+- Tequila
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the original name of the search engine "Google"?
+A: BackRub
+- CatMassage
+- SearchPro
+- Netscape Navigator
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which mountain has the highest peak in Europe?
+A: Mount Elbrus, Russia
+- Shkhara, Georgia
+- Mount Ararat, Turkey
+- Mont Blanc, France
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which product did Nokia, the telecommunications company, originally sell?
+A: Paper
+- Phones
+- Computers
+- Processors
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Mexican Beer "Corona" is what type of beer?
+A: Pale Lager
+- India Pale Ale
+- Pilfsner
+- Baltic Porter
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Scotch whisky and Drambuie make up which cocktail?
+A: Rusty Nail
+- Screwdriver
+- Sex on the Beach
+- Manhattan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the height of Kingda Ka, the tallest roller coaster in the world from 2005 to 2024?
+A: 456 ft
+- 500 ft
+- 429 ft
+- 396 ft
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which mountain has the highest peak in Australia?
+A: Mount Kosciuszko, New South Wales
+- Mount Ossa, Tasmania
+- Mount Bartle Frere, Queensland
+- Mount Zeil, Northern Territory
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In a standard set of playing cards, which is the only king without a moustache?
+A: Hearts
+- Spades
+- Diamonds
+- Clubs
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Originally another word for poppy, coquelicot is a shade of what?
+A: Red
+- Green
+- Blue
+- Pink
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name given to Indian food cooked over charcoal in a clay oven?
+A: Tandoori
+- Biryani
+- Pani puri
+- Tiki masala
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the fictional SCP universe what “Object Class” is given to SCP’s that cannot be contained.
+A: Apollyon
+- Thaumiel
+- Keter-Thaumiel
+- Esoteric/Narrative Classes
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did Halley's Comet, which will not appear again until the year 2061, previously approach Earth?
+A: 1986
+- 2001
+- 1942
+- 1909
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name given to Japanese military dictators who ruled the country through the 12th and 19th Century?
+A: Shogun
+- Ninja
+- Samurai
+- Shinobi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is an existing family in "The Sims"?
+A: The Goth Family
+- The Family
+- The Simoleon Family
+- The Proud Family
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Roughly how many ingested apple seeds would it take to receive a fatal dose of cyanide?
+A: 200
+- 20
+- 2,000
+- 20,000
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which month is Black History Month in the US?
+A: February
+- May
+- November
+- August
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Indian languages is not part of the Indo-European language family?
+A: Tamil
+- Hindi
+- Punjabi
+- Urdu
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following chemicals are found in eggplant seeds?
+A: Nicotine
+- Mescaline
+- Cyanide
+- Psilocybin
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Located in Chile, El Teniente is the world's largest underground mine for what metal?
+A: Copper
+- Iron
+- Nickel
+- Silver
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is Apple Inc. headquartered?
+A: Cupertino, California
+- Redwood City, California
+- Redmond, Washington
+- Santa Monica, CA
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If someone said "you are olid", what would they mean?
+A: You smell extremely unpleasant.
+- You are out of shape/weak.
+- Your appearance is repulsive.
+- You are incomprehensible/an idiot.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the destination of the missing flight MH370?
+A: Beijing
+- Kuala Lumpur
+- Singapore
+- Tokyo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the romanized Japanese word for "university"?
+A: Daigaku
+- Toshokan
+- Jimusho
+- Shokudou
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: To which language family does Kazakh belong?
+A: Turkic
+- Mongolic
+- Indo-European
+- Uralic
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Whose greyscale face is on the kappa emoticon on Twitch?
+A: Josh DeSeno
+- Justin DeSeno
+- John DeSeno
+- Jimmy DeSeno
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If a person's hair is described as 'Titian', what colour is it?
+A: Red
+- Blonde
+- Brunette
+- Black
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is a Burgee?
+A: A flag
+- A rope
+- A window
+- A type of food
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following languages does NOT use gender as a part of its grammar?
+A: Turkish
+- German
+- Danish
+- Polish
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Mountain Dew's original slogan?
+A: Yahoo! Mountain Dew... It'll tickle your innards!
+- Give Me A Dew
+- Do The Dew
+- Get' that barefoot feelin' drinkin' Mountain Dew
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the BBPA, what is the most common pub name in the UK?
+A: Red Lion
+- Royal Oak
+- White Hart
+- King's Head
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Ivy League universities has its official motto in Hebrew as well as in Latin?
+A: Yale University
+- Princeton University
+- Harvard University
+- Columbia University
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country drives on the left side of the road?
+A: Japan
+- Germany
+- Russia
+- China
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The term "scientist" was coined in which year?
+A: 1833
+- 1933
+- 1942
+- 1796
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The word "astasia" means which of the following?
+A: The inability to stand up
+- The inability to make decisions
+- The inability to concentrate on anything
+- A feverish desire to rip one's clothes off
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the soft drink Pepsi originally introduced as?
+A: Brad's Drink
+- Pepsin Pop
+- Carolina Cola
+- Pepsin Syrup
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Out of these four buildings, which one is the tallest, with a height of 2,717 ft (828 m)?
+A: Burj Khalifa, United Arab Emirates
+- Shanghai Tower, China
+- Lotte World Tower, South Korea
+- Ping An Finance Centre, China
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which American manufactured submachine gun was informally known by the American soldiers that used it as "Grease Gun"?
+A: M3
+- Colt 9mm
+- Thompson
+- MAC-10
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What direction does the Statue of Liberty face?
+A: Southeast
+- Southwest
+- Northwest
+- Northeast
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Going by the International Code of Signals, which single flag is interpreted as "I require assistance (not distress)"?
+A: Victor
+- Kilo
+- Papa
+- Delta
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the highest number of Michelin stars a restaurant can receive?
+A: Three
+- Four
+- Five
+- Six
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the airspeed velocity of an unladen swallow?
+A: 24 MPH
+- 15 MPH
+- 20 MPH
+- 200 MPH
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was WhatsApp founded?
+A: 2009
+- 2007
+- 2012
+- 2010
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these anatomical terms refers to the tail end of the creature?
+A: Caudal
+- Ventral
+- Proximal
+- Coronal
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In flight systems, what does the initialism "TCAS" stand for?
+A: Traffic Collision Avoidance System
+- Traffic Communication Alert System
+- Traffic Configuration Alignment System
+- Traffic Call-sign Abbreviation System
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Earl Grey tea is black tea flavoured with what?
+A: Bergamot oil
+- Lavender
+- Vanilla
+- Honey
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Latin phrase roughly translates to "seize the day"?
+A: Carpe diem
+- Memento mori
+- Plus ultra
+- Sic semper tyrannis
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the real name of viral internet meme Grumpy Cat?
+A: Tardar Sauce
+- Lil Bub
+- Maru
+- Colonel Meow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the first Apple iPod introduced?
+A: 2001
+- 2000
+- 1999
+- 1998
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?
+A: Fruit Brute
+- Count Chocula
+- Franken Berry
+- Boo-Berry
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Hubba Bubba first introduced?
+A: 1979
+- 1984
+- 1972
+- 1980
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was Walt Disney born?
+A: 1901
+- 1902
+- 1903
+- 1900
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these Swedish companies was founded in 1943?
+A: IKEA
+- H & M
+- Lindex
+- Clas Ohlson
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which iconic Disneyland attraction was closed in 2017 to be remodeled as a "Guardians of the Galaxy" themed ride?
+A: Twilight Zone Tower of Terror
+- The Haunted Mansion
+- Pirates of the Caribbean
+- Peter Pan's Flight
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the romanized Arabic word for "moon"?
+A: Qamar
+- Najma
+- Kawkab
+- Shams
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which film star has his statue in Leicester Square?
+A: Charlie Chaplin
+- Paul Newman
+- Rowan Atkinson
+- Alfred Hitchcock
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the romanized Chinese word for "airplane"?
+A: Feiji
+- Qiche
+- Zongxian
+- Huojian
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Out of these four buildings, which one is the tallest, with a height of 1,483 ft (451.9 m)?
+A: Petronas Twin Towers, Malaysia
+- Zifeng Tower, China
+- Trump Intl. Hotel & Tower, United States
+- Al Hamra Tower, Kuwait
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the RoboSapien toy robot released?
+A: 2004
+- 2000
+- 2001
+- 2006
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Italian automobile manufacturer gained majority control of U.S. automobile manufacturer Chrysler in 2011?
+A: Fiat
+- Maserati
+- Alfa Romeo
+- Ferrari
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is the name of a Japanese system of alternative medicine, literally meaning "finger pressure"?
+A: Shiatsu
+- Ukiyo
+- Majime
+- Ikigai
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the romanized Russian word for "winter"?
+A: Zima
+- Leto
+- Vesna
+- Osen'
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Linus Pauling, one of the only winners of multiple Nobel Prizes, earned his Nobel Prizes in Chemistry and what?
+A: Peace
+- Physics
+- Economics
+- Physiology/Medicine
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the popular animatronic singing fish prop, singing such hits such as "Don't Worry, Be Happy"?
+A: Big Mouth Billy Bass
+- Big Billy Bass
+- Singing Fish
+- Sardeen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country has the most Trappist breweries?
+A: Belgium
+- Netherlands
+- France
+- USA
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many notes are there on a standard grand piano?
+A: 88
+- 98
+- 108
+- 78
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Panama Canal was officially opened by which US president?
+A: Woodrow Wilson
+- Calvin Coolidge
+- Herbert Hoover
+- Theodore Roosevelt
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which logical fallacy means to attack the character of your opponent rather than their arguments?
+A: Ad hominem
+- Post hoc ergo propter hoc
+- Tu quoque
+- Argumentum ad populum
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Morse code, which letter is indicated by 3 dots?
+A: S
+- O
+- A
+- C
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was Apple Inc. founded?
+A: 1976
+- 1978
+- 1980
+- 1974
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which church's interior in Vatican City was designed in 1503 by renaissance architects including Bramante, Michelangelo and Bernini?
+A: St. Peter's Basilica
+- Catania Cathedral
+- St. Mark’s Basilica
+- The Duomo of Florence
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The website "Shut Up & Sit Down" reviews which form of media?
+A: Board Games
+- Television Shows
+- Video Games
+- Films
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This Ghanaian entrepreneur is a pioneer of microlending.
+A: Esther Afua Ocloo
+- Farida Bedwei
+- Ama Ata Aido
+- Sionne Neely
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these American singers and songwriters won a Nobel Prize in Literature?
+A: Bob Dylan
+- Buddy Holly
+- Johnny Cash
+- Alice Cooper
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following British Monarchs never appeared on a circulated pound sterling coin?
+A: Edward VIII
+- Victoria
+- George VI
+- Charles II
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What character was once considered to be the 27th letter of the alphabet?
+A: Ampersand
+- Interrobang
+- Tilde
+- Pilcrow
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Gum arabic" is a natural gum consisting of the hardened sap of which tree species?
+A: Acacia
+- Palm
+- Ficus
+- Eucalyptus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following correctly describes Japanese word order?
+A: Subject Object Verb
+- Subject Verb Object
+- Verb Subject Object
+- Verb Object Subject
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 2013 how much money was lost by Nigerian scams?
+A: $12.7 Billion
+- $95 Million
+- $956 Million
+- $2.7 Billion
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

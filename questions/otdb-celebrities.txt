@@ -1,0 +1,256 @@
+# category: Celebrities (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: In which of these TV shows did the chef Gordon Ramsay not appear?
+A: Auction Hunters
+- Ramsay's Kitchen Nightmares
+- Hotel Hell
+- Hell's Kitchen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which school in Surrey, England did Steve Backshall attend?
+A: Collingwood College
+- Tomlinscote School
+- Kings International College
+- Lyndhurst School
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where was Kanye West born?
+A: Atlanta, Georgia
+- Chicago, Illinois
+- Los Angeles, California
+- Detroit, Michigan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How much weight did Chris Pratt lose for his role as Star-Lord in "Guardians of the Galaxy"?
+A: 60 lbs
+- 30 lbs
+- 50 lbs
+- 70 lbs
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the religion of famous singer "Freddie Mercury"?
+A: Zoroastrianism
+- Paganism
+- Ashurism
+- Judaism
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these people is NOT a part of the Internet comedy group Mega64?
+A: Jon Jafari
+- Rocco Botte
+- Derrick Acosta
+- Shawn Chatfield
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did radio icon Howard Stern start a job at radio station WNBC?
+A: 1982
+- 1985
+- 1984
+- 1995
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?
+A: Bullying
+- Criminal Record
+- Nomination for Worst Actor
+- Racism
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these celebrities was not a member of the Jackson 5?
+A: Bo Jackson
+- Tito Jackson
+- Jermaine Jackson
+- Marlon Jackson
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which American celebrity died in 1977 playing golf in La Moraleja, Madrid?
+A: Bing Crosby
+- Elvis Presley
+- Charlie Chaplin
+- Groucho Marx
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The eccentric natural philosopher Tycho Brahe kept what as a pet?
+A: Moose
+- Dog
+- Bear
+- Goat
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Donald J. Trump's Middle Name is...
+A: John
+- Jeff
+- Jerald
+- Jason
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was O.J. Simpson aquitted of his murder charges?
+A: 1995
+- 1992
+- 1996
+- 1991
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which situation was musician John Lennon assassinated?
+A: Attempting to enter the Dakota Apartments building
+- During an impromptu walk through Central Park
+- Signing an autograph outside the Record Plant studio
+- Waiting outside a music venue in Manhattan following a gig
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which television show has Dan Gheesling been on?
+A: Big Brother
+- Jeopardy
+- Survivor
+- The Bachelor
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Billy Herrington is from which US state?
+A: New York
+- Arizona
+- California
+- Georgia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the real name of "moot", founder of the imageboard 4chan?
+A: Christopher Poole
+- Mark Zuckerberg
+- Allison Harvard
+- Catie Wayne
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous New York Yankees outfielder did Marilyn Monroe marry?
+A: Joe DiMaggio
+- Tino Martinez
+- Babe Ruth
+- Mason Williams
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is "James Rolfe" better known as?
+A: The Angry Video Game Nerd
+- TotalBiscuit
+- PeanutButterGamer
+- PewDiePie
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was Donald Trump's first wife?
+A: Ivana Zelníčková
+- Melania Knauss
+- Marla Maples
+- Nancy Davis
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Gabe Newell was born in which year?
+A: 1962
+- 1970
+- 1960
+- 1972
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How tall is Tom Cruise?
+A: 5′ 7″
+- 5′ 9″
+- 5′ 4″
+- 5′ 5″
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of Marilyn Monroe's first husband?
+A: James Dougherty
+- Joe Dimaggio
+- Kirk Douglas
+- Arthur Miller
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 2014, this new top 100 rapper who featured in "Computers" and "Body Dance" was arrested in a NYPD sting for murder.
+A: Bobby Shmurda
+- DJ Snake
+- Swae Lee
+- Young Thug
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How old was Muhammad Ali when he died?
+A: 74
+- 61
+- He's still alive
+- 56
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who out of these actresses is the youngest?
+A: Kiernan Shipka
+- Ariel Winter
+- Emma Watson
+- Bonnie Wright
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Paul McCartney has always used his middle name. What is his real first name?
+A: James
+- John
+- Jack
+- Justin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which TV chef wrote an autobiography titled "Humble Pie"?
+A: Gordon Ramsay
+- Jamie Oliver
+- Ainsley Harriott
+- Antony Worrall Thompson
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Elvis Presley born?
+A: January 8, 1935
+- December 13, 1931
+- July 18, 1940
+- April 17, 1938
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Nikki Diamond portrayed which Gladiator in the 1992 TV show "Gladiators"?
+A: Scorpio
+- Jet
+- Nightshade
+- Falcon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is generally considered to be William Shakespeare's birth date?
+A: April 23rd, 1564
+- July 4th, 1409
+- September 29th, 1699
+- December 1st, 1750
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actress's real name was Frances Ethel Gumm?
+A: Judy Garland
+- Doris Day
+- Julie Andrews
+- Marilyn Monroe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did "Bob Ross" die?
+A: 1995
+- 1986
+- 1989
+- 1997
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before voicing Pearl in Steven Universe, Deedee Magno Hall was part of which American band?
+A: The Party
+- The Weather Girls
+- The Pussycat Dolls
+- The Cheetah Girls
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which radio personality calls himself "The King of All Media"?
+A: Howard Stern
+- Rush Limbaugh
+- Pete Tong
+- Ryan Seacrest
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Doug Walker's YouTube name?
+A: The Nostalgia Critic
+- The Angry Video Game Nerd
+- AngryJoeShow
+- The Cinema Snob
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

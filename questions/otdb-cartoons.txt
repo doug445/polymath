@@ -1,0 +1,424 @@
+# category: Cartoons (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: In "SpongeBob SquarePants", what is the name of Sandy Cheek's place of residence?
+A: Sandy's Treedome
+- "The Dome"
+- Sandy's Bubble
+- Auquatic Reseach Centre
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Gravity Falls", the character Bill Cipher remarks that "the universe is what?"
+A: A hologram
+- An illusion
+- A simulation
+- Corrupting
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show "Fat Albert and the Cosby Kids", what is the name of the characters' fictional gang?
+A: The Junkyard Gang
+- The Trash Troupe
+- The Scrapyard Seven
+- The Rotten Posse
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Dipper's real name from "Gravity Falls"?
+A: Mason Pines
+- Mable Pines
+- Jason Pines
+- Mark Pines
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What animated internet character is known to answer emails with his boxing gloves?
+A: Strong Bad
+- Strong Sad
+- Strong Mad
+- Strong Glad
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following films was Don Bluth both the writer, director, and producer for?
+A: All Dogs Go To Heaven
+- Titan A.E.
+- Anastasia
+- The Land Before Time
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the web-comic Homestuck, what is the name of the game the 4 kids play?
+A: Sburb
+- Homesick
+- Husslie
+- Hiveswap
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Cartoon Network show aired its first episode on November 4th, 2013?
+A: Steven Universe
+- Regular Show
+- Adventure Time
+- The Amazing World of Gumball
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "My Little Pony: Friendship is Magic", which of these ponies represents the quality of honesty?
+A: Applejack
+- Twilight Sparkle
+- Pinkie Pie
+- Rarity
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What ability does Princess Sofia the First have from her amulet that allows her to breathe underwater?
+A: Mermaid Transformation
+- Artificial Gills
+- Bubble Head
+- Bubble Shield
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played Stan's dog in the South Park episode "Big Gay Al's Big Gay Boat Ride"?
+A: George Clooney
+- Jay Leno
+- Matt Stone
+- Robert Smith
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What town was "Springfield" from "The Simpsons" originally named after?
+A: Springfield, Oregon
+- Springfield, Missouri
+- Springfield, Illinois
+- Springfield, Massachusetts
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Benny, Brain, Fancy-Fancy, Spook and Choo-Choo were known associates of what Hanna Barbera cartoon character?
+A: Top Cat
+- Yogi Bear
+- Snagglepuss
+- Scooby-Doo
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cartoon girlfriends of popular characters first appeared before their boyfriends?
+A: Olive Oyl
+- Minnie Mouse
+- Lola Bunny
+- Daisy Duck
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The character White Diamond from Steven Universe, is voiced by who?
+A: Christine Ebersole
+- Ellen McLain
+- Aly Michalka
+- Rihanna
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Adam West was the mayor of which cartoon town?
+A: Quahog
+- Springfield
+- South Park
+- Langley Falls
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Maggie Simpson's first canonical word, not including the Tracey Ullman shorts?
+A: Daddy.
+- Sequel?
+- Ja!
+- Rusty!
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voiced Finn in Adventure Time?
+A: Jeremy Shada
+- Nolan North
+- John DiMaggio
+- Tom Kenny
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Sanrio character was introduced in 1996?
+A: Pompompurin
+- My Melody
+- Badtz-Maru
+- Kerropi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which "Toy Story" character was voiced by Don Rickles?
+A: Mr. Potato Head
+- Slinky Dog
+- Hamm
+- Rex
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the Disney film "A Goofy Movie" released?
+A: 1995
+- 1999
+- 2001
+- 1997
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "The Amazing World of Gumball", who is the principal of Elmore Junior High?
+A: Principal Brown
+- Principal Small
+- Principal Brawn
+- Principal Simeon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the standard frame rate for animation?
+A: 24 FPS
+- 12 FPS
+- 30 FPS
+- 60 FPS
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Star Wars" universe, what species is Grand Admiral Thrawn?
+A: Chiss
+- Gungans
+- Pantorans
+- Twi'lek
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is not a real character in the cartoon series My Little Pony: Friendship is Magic?
+A: Rose Marene
+- Pinkie Pie
+- Maud Pie
+- Rainbow Dash
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of Jonny's pet dog in The Adventures of Jonny Quest?
+A: Bandit
+- Lucky
+- Rocky
+- Max
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The stop motion comedy show "Robot Chicken" was created by which of the following?
+A: Seth Green
+- Seth MacFarlane
+- Seth Rogen
+- Seth Rollins
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voice acted the character Hiccup in the movie "How to Train Your Dragon"?
+A: Jay Baruchel
+- Jack Brauchel
+- John Powell
+- Gerard Butler
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Ruby Rose's weapon from RWBY?
+A: Crescent Rose
+- Thorned Rosebud
+- Magnhild
+- Crooked Scythe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Bugs Bunny, Tony the Tiger, and other bipedal animal characters are known as what type of character?
+A: Anthropomorphic
+- Anthropolegic
+- Anthrologic
+- Anthrogenetic
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the TV show "Rick and Morty", Rick uses the catchphrase "Wubba Lubba Dub Dub", which means what in Birdperson?
+A: I am in great pain, please help me.
+- I pray that my life ends soon.
+- Lets get this party started!
+- I am suffering, please help me.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the number on Gerald's shirt in "Hey Arnold!"?
+A: 33
+- 88
+- 38
+- 83
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Sid's dog in "Toy Story"?
+A: Scud
+- Buster
+- Whiskers
+- Mr. Jones
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Alligator that The Simpsons "killed" in the episode "Kill The Alligator and Run"?
+A: Captain Jack
+- Captain Jake
+- Captain Hector
+- Captain Flynn
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the "dumb blonde" character in Nickelodeon's "The Loud House"?
+A: Leni
+- Luan
+- Luna
+- Lincoln
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 1968 Cartoon Show "Wacky Races" what was the name of cavemen duo who rode in The Boulder Mobile?
+A: The Slag Brothers
+- The Slate Brothers
+- The Rock Brothers
+- The Stone Brothers
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before becoming the Autobot leader, Optimus Prime was known by what name on Cybertron?
+A: Orion Pax
+- Long Haul
+- P-138
+- Teletran-1
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these cartoon characters is NOT voiced by Rob Paulsen?
+A: Max Tennyson (Ben 10)
+- Carl Wheezer (Jimmy Neutron)
+- Yakko Warner (Animaniacs)
+- The Mask (The Mask, TV Series)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Scooby-Doo's real name?
+A: Scoobert
+- Scooter
+- Scrappy
+- Shooby
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Gravity Falls", what does Quentin Trembley do when he is driven out from the White House?
+A: Eat a salamander and jump out the window.
+- Leave in peace.
+- Jump out the window.
+- Release 1,000 captive salamanders into the white house.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the release date of the first episode of "The Powerpuff Girls"?
+A: November 18, 1998
+- June 25, 1999
+- July 28, 2000
+- April 14, 2001
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Gravity Falls", how much does Waddles weigh when Mable wins him in "The Time Traveler's Pig"?
+A: 15 pounds
+- 20 pounds
+- 10 pounds
+- 30 pounds
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Scooby Doo's full name?
+A: Scoobert Doo
+- Scooter Doo
+- Scooby Dooby Doo
+- Scoobity Doo
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the anime adaptation of "March Comes In Like A Lion" air?
+A: 2016
+- 2017
+- 2018
+- 2015
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which singer provided the voice of Metroid's Mother Brain in the animated series "Captain N: The Game Master"?
+A: Levi Stubbs
+- Freddie Mercury
+- Janet Jackson
+- Joan Jett
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "The Simpsons", where did Homer and Marge first meet?
+A: At Summer Camp
+- At High School
+- At Church
+- At 742 Evergreen Terrace
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the last episode of "Futurama" air before returning in 2023?
+A: September 4, 2013
+- December 25, 2010
+- March 28, 1999
+- November 4, 2021
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Townsend Coleman provided the voice for which turtle in the original 1987 series of "Teenage Mutant Ninja Turtles"?
+A: Michelangelo
+- Leonardo
+- Donatello
+- Raphael
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Rick and Morty", from which dimension do Rick and Morty originate from?
+A: C-137
+- J1977
+- C-136
+- C500-a
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the animated series RWBY, what is the name of the weapon used by Weiss Schnee?
+A: Myrtenaster
+- Gambol Shroud
+- Crescent Rose
+- Ember Celica
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many episodes were in season five of Samurai Jack?
+A: 10
+- 12
+- 11
+- 13
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 1969 Cartoon show "Dastardly and Muttley in Their Flying Machines", which were NOT one of the lyrics in the opening theme?
+A: Stab him
+- Nab him
+- Jab him
+- Tab him
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created "RWBY"?
+A: Monty Oum
+- Miles Luna
+- Kerry Shawcross
+- Shane Newville
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Hanna-Barbera cartoon character travelled with a canine companion named Beegle Beagle?
+A: Grape Ape
+- Boss Gator
+- Wally Gator
+- Yogi Bear
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which episode from The Amazing World Of Gumball won the Childrens Choice Award at the British Animation Awards in 2016?
+A: The Shell
+- The Limit
+- The Kids
+- The Gripes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Dreamworks animated movie "Madagascar," who voices Maurice the lemur?
+A: Cedric the Entertainer
+- Jack Black
+- Sacha Baron Cohen
+- Chris Rock
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which cartoon family lives in 31 Spooner Street, Quahog, Rhode Island USA?
+A: The Griffins
+- The Simpsons
+- The Jetsons
+- The Hills
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city did Anger berate for ruining pizza in "Inside Out"?
+A: San Francisco
+- Minnesota
+- Washington
+- California
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the cartoon character, Andy Capp, known as in Germany?
+A: Willi Wakker
+- Dick Tingeler
+- Helmut Schmacker
+- Rod Tapper
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Nickelodeon is owned by what parent company?
+A: Viacom
+- CBS
+- FOX
+- ABC
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,0 +1,1593 @@
+# category: Geography (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Which country is completely landlocked by South Africa?
+A: Lesotho
+- Swaziland
+- Botswana
+- Zimbabwe
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is NOT the only country to start with that letter of the alphabet?
+A: Zambia
+- Qatar
+- Yemen
+- Oman
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What European country is not a part of the EU?
+A: Norway
+- Lithuania
+- Ireland
+- Czechia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Suriname?
+A: Paramaribo
+- Antananarivo
+- Tegucigalpa
+- Sucre
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest freshwater lake by volume?
+A: Lake Baikal
+- Lake Superior
+- Lake Huron
+- Lake Michigan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Hunua Ranges is located in...
+A: New Zealand
+- Nepal
+- China
+- Mexico
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is the smallest by population?
+A: Norway
+- Slovakia
+- Finland
+- Hong Kong
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official German name of the Swiss Federal Railways?
+A: Schweizerische Bundesbahnen
+- Schweizerische Nationalbahnen
+- Bundesbahnen der Schweiz
+- Schweizerische Staatsbahnen
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the longest river in Europe?
+A: Volga
+- Danube
+- Rhine
+- Thames
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Mauritius?
+A: Port Louis
+- Port Moresby
+- Port Vila
+- Port-au-Prince
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the world's longest river?
+A: Nile
+- Missouri
+- Amazon
+- Yangtze
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the world's smallest country by population?
+A: Vatican City
+- Nauru
+- Marshall Islands
+- Lichtenstein
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Mediterranian islands is under the sovereign rule of France?
+A: Corsica
+- Majorca
+- Sardinia
+- Malta
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the first National Park designated in the United States?
+A: Yellowstone
+- Sequoia
+- Yosemite
+- Rocky Mountain
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a province in China?
+A: Yangtze
+- Fujian
+- Sichuan
+- Guangdong
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which German city is located on the River Isar?
+A: Munich
+- Berlin
+- Hamburg
+- Dortmund
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many sovereign states are members of the United Nations?
+A: 195
+- 201
+- 153
+- 178
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Canada's largest island?
+A: Baffin Island
+- Prince Edward Island
+- Vancouver Island
+- Newfoundland
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city is the capital of Switzerland?
+A: Bern
+- Zürich
+- Frankfurt
+- Wien
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is a castle?
+A: Elizabeth Castle
+- Frank Castle
+- Richard Castle
+- Olivia Castle
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official language of Bhutan?
+A: Dzongkha
+- Ladakhi
+- Karen
+- Groma
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Gibraltar, located just south of the Iberian peninsula, is a territory of which West Europe country?
+A: United Kingdom
+- Spain
+- Portugal
+- France
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Washington, D.C. what does the "C" stand for?
+A: Columbia
+- Caledonia
+- Corinthia
+- City
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch is located on which Welsh island?
+A: Anglesey
+- Barry
+- Bardsey
+- Caldey
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Ecuador?
+A: Quito
+- Bogota
+- Santiago
+- Santa Fé
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Australia?
+A: Canberra
+- Sydney
+- Melbourne
+- Brisbane
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which English county is Stonehenge?
+A: Wiltshire
+- Somerset
+- Cumbria
+- Herefordshire
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The land of Gotland is located in which European country?
+A: Sweden
+- Denmark
+- Norway
+- Germany
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Frankenmuth, a US city nicknamed "Little Bavaria", is located in what state?
+A: Michigan
+- Pennsylvania
+- Kentucky
+- Virginia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All of the following are towns/villages in the Pacific Island nation of Kiribati EXCEPT:
+A: Urutora
+- Rungata
+- London
+- Washington
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What tiny principality lies between Spain and France?
+A: Andorra
+- Liechtenstein
+- Monaco
+- San Marino
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Gambia is a nation found on which continent?
+A: Africa
+- Asia
+- South America
+- Europe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What national museum will you find in Cooperstown, New York?
+A: National Baseball Hall of Fame
+- Metropolitan Museum of Art
+- National Toy Hall of Fame
+- Museum of Modern Art
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following language families is the most controversial amongst modern linguists?
+A: Altaic
+- Sino-Tibetan
+- Dravidian
+- Indo-European
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Ouagadougou is the capital of which African country?
+A: Burkina Faso
+- Central African Republic
+- Senegal
+- Zambia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is NOT located in Africa?
+A: Suriname
+- Burkina Faso
+- Mozambique
+- Algeria
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the region conjoining Pakistan, India, and China with unknown leadership called?
+A: Kashmir
+- Andorra
+- Gibraltar
+- Quin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The World Health Organization headquarters is located in which European country?
+A: Switzerland
+- United Kingdom
+- France
+- Belgium
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the four corner states of the US?
+A: Utah, Colorado, Arizona, New Mexico
+- Oregon, Idaho, Nevada, Utah
+- Kansas, Oklahoma, Arkansas, Louisiana
+- South Dakota, Minnesota, Nebraska, Iowa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The White Cliffs of Dover is located in which country?
+A: United Kingdom
+- United States
+- Netherlands
+- Sweden
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Bridgetown is the capital of which island country in the Carribean?
+A: Barbados
+- Cuba
+- Jamaica‎
+- Dominica
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest Muslim country in the world?
+A: Indonesia
+- Pakistan
+- Saudi Arabia
+- Iran
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of the US state Nevada?
+A: Carson City
+- Las Vegas
+- Henderson
+- Reno
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Estonia?
+A: Tallinn
+- Helsinki
+- Tartu
+- Riga
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries are inside the United Kingdom?
+A: Four
+- Two
+- Three
+- One
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest lake in the African continent?
+A: Lake Victoria
+- Lake Tanganyika
+- Lake Malawi
+- Lake Turkana
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 2016 Global Peace Index poll, out of 163 countries, what was the United States of America ranked?
+A: 103
+- 10
+- 59
+- 79
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What event led to Liechenstein adding a crown to its flag?
+A: The 1936 Olympics
+- Coronation of Prince Johann I Joseph in 1805
+- Charles VI's decree in 1719
+- Signing of the 1862 Constitution of Liechtenstein
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following landlocked countries is entirely contained within another country?
+A: Lesotho
+- Burkina Faso
+- Mongolia
+- Luxembourg
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many stations does the Central Line have on the London Underground?
+A: 49
+- 51
+- 43
+- 47
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many timezones does Russia have?
+A: 11
+- 6
+- 24
+- 16
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of the U.S. state Texas?
+A: Austin
+- Dallas
+- Santa Fe
+- Houston
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which continent is the country of Angola located?
+A: Africa
+- South America
+- Europe
+- Asia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the only nation that borders both Uruguay and Venezuela?
+A: Brazil
+- Mexico
+- Chile
+- Panama
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A lion brandishing a sword is depicted on the national flag of which country?
+A: Sri Lanka
+- Albania
+- Zambia
+- Moldova
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the busiest port in Europe?
+A: Port of Rotterdam
+- Port of Antwerp
+- Port of Hamburg
+- Port of Amsterdam
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cities has a 4° East longitude.
+A: Amsterdam
+- Rio de Janero
+- Toronto
+- Hong Kong
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The US state of New York has about as many inhabitants as?
+A: Romania
+- Poland
+- Germany
+- Hungary
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the former country that was succeeded by countries such as Serbia, Croatia and Slovenia?
+A: Yugoslavia
+- Czechoslovakia
+- Abkhazia
+- South Ossetia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How tall is One World Trade Center in New York City?
+A: 1,776 ft
+- 1,888 ft
+- 1,225 ft
+- 1,960 ft
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following cities is the capital of Latvia?
+A: Riga
+- Minsk
+- Tallinn
+- Vilnius
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these country's capitals starts with the letter B?
+A: Lebanon
+- Jordan
+- Kuwait
+- Qatar
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a real tectonic plate?
+A: Atlantic Plate
+- North American Plate
+- Eurasian Plate
+- Nazca Plate
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Greenland?
+A: Nuuk
+- Sisimiut
+- Narsaq
+- Maniitsoq
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What city is the Terracotta Army located in?
+A: Xi'an
+- Beijing
+- Shanghai
+- Hong Kong
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The prefix Sino- (As in Sino-American) is used to refer to what nationality?
+A: Chinese
+- Japanese
+- Russian
+- Indian
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is located the FURTHEST away from the South China Sea?
+A: Bangladesh
+- Malaysia
+- Vietnam
+- Philippines
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Canadian national anthem?
+A: O Canada
+- O Red Maple
+- Leaf-Spangled Banner
+- March of the Puck Drop
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The following Spanish provinces are located in the northern area of Spain except:
+A: Murcia
+- Asturias
+- Navarre
+- León
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country has the abbreviation "CH"?
+A: Switzerland
+- China
+- Canada
+- No Country
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which state of the United States is the smallest?
+A: Rhode Island
+- Maine
+- Vermont
+- Massachusetts
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries are larger than Australia?
+A: 5
+- 4
+- 3
+- 6
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What African country has Portuguese as its official language?
+A: Mozambique
+- Botswana
+- Gabon
+- Togo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city is the capital of Michigan?
+A: Lansing
+- Kalamazoo
+- Ann Arbor
+- Detroit
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many states are in Australia?
+A: 6
+- 7
+- 8
+- 5
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of the State of Washington, United States?
+A: Olympia
+- Washington D.C.
+- Seattle
+- Yukon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many independent countries are there within the continent of South America?
+A: 12
+- 8
+- 9
+- 10
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is an official currency of the Cook Islands?
+A: New Zealand Dollar
+- United States Dollar
+- British Pound
+- Australian Dollar
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the largest freshwater lake in the world?
+A: Lake Superior
+- Caspian Sea
+- Lake Michigan
+- Lake Huron
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the area commonly known as the Bermuda Triangle?
+A: North Atlantic Ocean, between Florida and Puerto Rico
+- North Pacific Ocean, between Japan and the USA
+- In the Caribbean Sea
+- South Pacific Ocean, far off Chile
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the Volga River?
+A: Russia
+- Bulgaria
+- India
+- Sweden
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Bikini Atoll is in which country?
+A: Marshall Islands
+- Fiji
+- Christmas Islands
+- Bahamas
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the fast food chain "Panda Express" headquartered?
+A: Rosemead, California
+- Sacramento, California
+- Fresno, California
+- San Diego, California
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Bir Tawil, an uninhabited track of land claimed by no country, is located along the border of which two countries?
+A: Egypt and Sudan
+- Israel and Jordan
+- Chad and Libya
+- Iraq and Saudi Arabia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Belarus?
+A: Minsk
+- Warsaw
+- Kiev
+- Vilnius
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the area of Vatican City?
+A: 0.44km^2
+- 0.10km^2
+- 0.86km^2
+- 12.00km^2
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country claims ownership of the disputed state Kosovo?
+A: Serbia
+- Croatia
+- Albania
+- Macedonia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What island in the Canary Islands was the scene of one of the worst air disasters in history with the collision of two jumbo jets?
+A: Tenerife
+- Fuerteventura
+- Gran Canaria
+- Maui
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Japanese district Akihabara is also known by what nickname?
+A: Electric Town
+- Moon Walk River
+- Otaku Central
+- Big Eyes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official national language of Pakistan?
+A: Urdu
+- Indian
+- Punjabi
+- Pashto
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest non-continental island in the world?
+A: Greenland
+- New Guinea
+- Borneo
+- Madagascar
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the second-largest city in Lithuania?
+A: Kaunas
+- Panevėžys
+- Vilnius
+- Klaipėda
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Lithuania?
+A: Vilnius
+- Tallinn
+- Helsinki
+- Riga
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is Fort Marlborough located?
+A: Bengkulu
+- Singapore
+- London
+- Dover
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the only US state located entirely within the Appalachia region?
+A: West Virginia
+- Pennsylvania
+- Alabama
+- Kentucky
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these archipelagos are NOT a part of the United Kingdom?
+A: The Channel Islands
+- Orkney Islands
+- Isles of Scilly
+- Shetland Islands
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the largest of these 4 islands?
+A: Borneo
+- Great Britain
+- Cuba
+- Madagascar
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country is the Taedong River in?
+A: North Korea
+- South Korea
+- Japan
+- China
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries does NOT recognize Armenia as an independent country?
+A: Pakistan
+- Iran
+- Turkey
+- Azerbaijan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country was NOT formerly part of Yugoslavia?
+A: Albania
+- Croatia
+- Serbia
+- Macedonia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cities is NOT in England?
+A: Edinburgh
+- Oxford
+- Manchester
+- Southampton
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of one of the Neo-Aramaic languages spoken by the Jewish population from Northwestern Iraq?
+A: Lishana Deni
+- Hulaulá
+- Lishan Didan
+- Chaldean Neo-Aramaic
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a city in India?
+A: Islamabad
+- Hyderabad
+- Ahmedabad
+- Ghaziabad
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these African countries displays a gun on their flag?
+A: Mozambique
+- Uganda
+- Ethiopia
+- Nigeria
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Canadian province has Charlottetown as its capital?
+A: Prince Edward Island
+- Saskachewan
+- Northwest Terrirories
+- Ontario
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Santorini is an island belonging to what European Country?
+A: Greece
+- Italy
+- Spain
+- Turkey
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: With which country does France share its largest land border
+A: Brazil
+- Germany
+- Spain
+- Canada
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these island countries is located in the Caribbean?
+A: Barbados
+- Fiji
+- Maldives
+- Seychelles
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries banned the use of personal genetic ancestry tests?
+A: Germany
+- Austria
+- Canada
+- Sweden
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The mountainous Khyber Pass connects which of the two following countries?
+A: Afghanistan and Pakistan
+- India and Nepal
+- Pakistan and India
+- Tajikistan and Kyrgyzstan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the largest city in Morocco?
+A: Casablanca
+- Rabat
+- Fes
+- Sale
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which islands below have been claimed by both Japan and Russia?
+A: Kuril Islands
+- Paracel Islands
+- Chagos Islands
+- Spratly Islands
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What continent is the country Lesotho in?
+A: Africa
+- Asia
+- South America
+- Europe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the "Sonoran Desert" located?
+A: North America
+- South America
+- Asia
+- Africa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which two modern-day countries used to be known as the region of Rhodesia between the 1890s and 1980?
+A: Zambia & Zimbabwe
+- Togo & Benin
+- Lesotho & Swaziland
+- Rwanda & Burundi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what part of Wales will you find the village Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch?
+A: Anglesey
+- Pembrokeshire
+- Wrexham
+- Bridgend
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Laos?
+A: Vientiane
+- Tarawa
+- Vaduz
+- Tegucigalpa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the formerly rich fishing grounds off the island of Newfoundland, Canada?
+A: Grand Banks
+- Great Barrier Reef
+- Mariana Trench
+- Hudson Bay
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the ancient city of Petra located?
+A: Jordan
+- Egypt
+- Israel
+- Italy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a city in Saudi Arabia?
+A: Dubai
+- Riyadh
+- Mecca
+- Medina
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is Hadrian's Wall located?
+A: Carlisle, England
+- Rome, Italy
+- Alexandria, Egypt
+- Dublin, Ireland
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of rocky region that spans most of eastern Canada?
+A: Canadian Shield
+- Rocky Mountains
+- Appalachian Mountains
+- Himalayas
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Broome is a town in which state of Australia?
+A: Western Australia
+- Northern Territory
+- South Australia
+- Tasmania
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most common climbing route for the second highest mountain in the world, K2?
+A: Abruzzi Spur
+- Magic Line
+- Cesen Route
+- Polish Line
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is not a United Nations member state?
+A: Niue
+- Tuvalu
+- South Sudan
+- Montenegro
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Andaman and Nicobar Islands in South East Asia are controlled by which country?
+A: India
+- Vietnam
+- Thailand
+- Indonesia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries border Kyrgyzstan?
+A: 4
+- 3
+- 1
+- 6
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many provinces are in the Netherlands?
+A: 12
+- 14
+- 10
+- 13
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the most populous city in the Americas in 2015?
+A: São Paulo
+- New York
+- Mexico City
+- Los Angeles
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the African nation of Zimbabwe formerly known as?
+A: Rhodesia
+- Zambia
+- Mozambique
+- Bulawayo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries share a land border with Russia? (Not including disputed territories)
+A: 14
+- 12
+- 10
+- 8
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many islands does Kuwait have?
+A: 9
+- 3
+- 6
+- 2
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the city of Haarlem located?
+A: The Netherlands
+- Germany
+- United States
+- Switzerland
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these American cities has fewer than 1,000,000 people?
+A: San Francisco, California
+- Phoenix, Arizona
+- San Antonio, Texas
+- Philadelphia, Pennsylvania
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is special about Lake Titicaca?
+A: Highest navigable lake
+- Longest lake in the world
+- Deepest lake in the world
+- Remains frozen all year round
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Brazil?
+A: Brasilia
+- Rio de Janeiro
+- Sao Paolo
+- Curitiba
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Montreal is in which Canadian province?
+A: Quebec
+- Ontario
+- Nova Scotia
+- Alberta
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Kuala Lumpur is the capital of which country?
+A: Malaysia
+- Indonesia
+- Singapore
+- Thailand
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Lake Titicaca is located between which two nations?
+A: Peru and Bolivia
+- Kenya and Uganda
+- Mexico and the United States
+- India and Bangladesh
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the land connecting North America and South America?
+A: Isthmus of Panama
+- Isthmus of Suez
+- Urals
+- Australasia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these countries borders with Poland?
+A: Lithuania
+- France
+- Norway
+- Netherlands
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Principality of Sealand is an unrecognized micronation off the coast of what country?
+A: The United Kingdom
+- Japan
+- Austrailia
+- Argentina
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which country is located the municipality of Arteijo?
+A: Spain
+- Morocco
+- France
+- Belgium
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On a London Underground map, what colour is the Circle Line?
+A: Yellow
+- Red
+- Blue
+- Green
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is not a country in Africa?
+A: Guyana
+- Senegal
+- Liberia
+- Somalia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many time zones are in Russia?
+A: 11
+- 8
+- 5
+- 2
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the administrative centre and largest settlement on the Norwegian archipelago of Svalbard?
+A: Longyearbyen
+- Sveagruva
+- Ny-Ålesund
+- Barentsburg
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the fifth largest country by area?
+A: Brazil
+- United States
+- Australia
+- India
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which stretch of water connects the Atlantic Ocean to the Mediterranean Sea?
+A: Strait of Gibraltar
+- Gibraltar Way
+- Spanish Straits
+- Channelle de Tangiers
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What mountain range lines the border between Spain and France?
+A: Pyrenees
+- Alps
+- Carpathians
+- Urals
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the only remaining Grand Duchy in the world ?
+A: Luxembourg
+- Montenegro
+- Liechtenstein
+- Andorra
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the right way to spell the capital of Hungary?
+A: Budapest
+- Boodapest
+- Bhudapest
+- Budapast
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the tallest mountain in Canada?
+A: Mount Logan
+- Mont Tremblant
+- Whistler Mountain
+- Blue Mountain
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Inuit languages was the FIRST to use a unique writing system not based on the Latin alphabet?
+A: Inuktitut
+- Inuinnaqtun
+- Greenlandic
+- Inupiat
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is not written in its native language?
+A: Slovaško
+- Suomi
+- Schweiz
+- Elláda
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Slovakia?
+A: Bratislava
+- Sofia
+- Ljubljana
+- Sarajevo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is the longest river in Europe?
+A: Volga
+- Danube
+- Ural
+- Dnieper
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which European city has the highest mileage of canals in the world?
+A: Birmingham
+- Venice
+- Amsterdam
+- Berlin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Pyrenees mountains are located on the border of which two countries?
+A: France and Spain
+- Italy and Switzerland
+- Norway and Sweden
+- Russia and Ukraine
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which country is Tallinn located?
+A: Estonia
+- Finland
+- Sweden
+- Poland
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The land mass of modern day Turkey is called what?
+A: Anatolia
+- Ismuth of Ottoma
+- Ottoma
+- Ismuth of Anatolia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Senegal?
+A: Dakar
+- Nouakchott
+- Conakry
+- Monrovia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest city and commercial capital of Sri Lanka?
+A: Colombo
+- Moratuwa
+- Negombo
+- Kandy
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Texas city is nicknamed "The Yellow Rose of Texas"?
+A: Amarillo
+- Corpus Christi
+- Frisco
+- Houston
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital city of the U.S. state of Texas?
+A: Austin
+- Dallas
+- Houston
+- San Antonio
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country inside the United Kingdom does NOT appear on its flag, the Union Jack?
+A: Wales
+- Scotland
+- Ireland
+- Isle of Wight
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What North American tourist attraction is served by the "Maid of the Mist" tour company?
+A: Niagara Falls
+- Whistler, British Columbia
+- Disney World
+- Yosemite National Park
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries does Spain have a land border with?
+A: 5
+- 2
+- 3
+- 4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT an island that is part of the Philippines?
+A: Java
+- Luzon
+- Mindanao
+- Palawan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the county seat of King County, Washington?
+A: Seattle
+- Bellevue
+- Enumclaw
+- Skykomish
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country has three capital cities?
+A: South Africa
+- Somalia
+- China
+- United Kingdom
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Seychelles?
+A: Victoria
+- Luanda
+- N'Djamena
+- Tripoli
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All of the following countries have official claims to territory in Antartica EXCEPT:
+A: United States
+- Australia
+- Chile
+- Norway
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries is within the Eurozone but outside of the Schengen Area?
+A: Cyprus
+- Malta
+- Greece
+- Portugal
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Chile?
+A: Santiago
+- Valparaíso
+- Copiapó
+- Antofagasta
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The historical city Timbuktu is located in which West African country?
+A: Mali
+- Senegal
+- Niger
+- Burkina Faso
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the only country in the world with a flag that doesn't have four right angles?
+A: Nepal
+- Panama
+- Angola
+- Egypt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country ranks first in the number of historically active volcanoes?
+A: Indonesia
+- Japan
+- USA
+- India
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the smallest country in South America by area?
+A: Suriname
+- Brazil
+- Uruguay
+- Chile
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is Timbuktu located?
+A: Mali, Africa
+- Azerbaijan, Asia
+- Bangladesh, Asia
+- Mauritania, Africa
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a capital city?
+A: Sydney
+- Cairo
+- Moscow
+- Beijing
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The emblem on the flag of the Republic of Tajikistan features a sunrise over mountains below what symbol?
+A: Crown
+- Bird
+- Sickle
+- Tree
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the capital of Turkey?
+A: Ankara
+- Istanbul
+- Izmir
+- Bursa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country is not a part of Scandinavia?
+A: Finland
+- Norway
+- Sweden
+- Denmark
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is NOT a part of the Asian continent?
+A: Suriname
+- Georgia
+- Russia
+- Singapore
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The towns of Brugelette, Arlon and Ath are located in which country?
+A: Belgium
+- Andorra
+- France
+- Luxembourg
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Oceanian nation is known in Māori as Aotearoa?
+A: New Zealand
+- Australia
+- Solomon Islands
+- New Caledonia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the original name of Ho Chi Minh City?
+A: Saigon
+- Hanoi
+- Dar Es Salaam
+- Angkor Wat
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When does Finland celebrate their independence day?
+A: December 6th
+- January 2nd
+- November 12th
+- February 8th
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Svalbard Archipelago is a dependency of which country?
+A: Norway
+- Denmark
+- Iceland
+- Russia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What city has the busiest airport in the world?
+A: Atlanta, Georgia USA
+- London, England
+- Chicago,Illinois ISA
+- Tokyo,Japan
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most populous Muslim-majority nation in 2010?
+A: Indonesia
+- Saudi Arabia
+- Iran
+- Sudan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 2012 the German-speaking microstate "Liechtenstein" in Central Europe had a population of how many inhabitants?
+A: 36,600
+- 2,400
+- 90,000
+- 323,400
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where are the Nazca Lines located?
+A: Peru
+- Brazil
+- Colombia
+- Ecuador
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Vietnam?
+A: Hanoi
+- Da Nang
+- Hai Phong
+- Ho Chi Minh City
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What city is known as the Rose Capital of the World?
+A: Tyler, Texas
+- San Diego, California
+- Miami, Florida
+- Anaheim, California
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital city of Bermuda?
+A: Hamilton
+- Santo Dominigo
+- San Juan
+- Havana
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries is an island?
+A: Cyprus
+- Azerbaijan
+- El Salvador
+- Djibouti
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries share a land border with Luxembourg?
+A: 3
+- 4
+- 2
+- 5
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the northernmost human settlement with year round inhabitants?
+A: Alert, Canada
+- Nagurskoye, Russia
+- McMurdo Station, Antarctica
+- Honningsvåg, Norway
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Peru?
+A: Lima
+- Santiago
+- Montevideo
+- Buenos Aires
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital city of New Zealand?
+A: Wellington
+- Auckland
+- Christchurch
+- Melbourne
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Burkina Faso?
+A: Ouagadougou
+- Yaoundé
+- Yamoussoukro
+- Abidjan
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?
+A: Europe and Africa
+- Europe, Africa and Asia
+- Europe
+- Europe and Asia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which river was dammed to create Gatun Lake and the Panama Canal?
+A: Chagres River
+- Tuira River
+- Chucunaque River
+- Chepo River
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which city is the Big Nickel located in Canada?
+A: Sudbury, Ontario
+- Calgary, Alberta
+- Halifax, Nova Scotia
+- Victoria, British Columbia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many counties in the Republic of Ireland.
+A: 26
+- 32
+- 28
+- 30
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Cyprus?
+A: Nicosia
+- Paphos
+- Limassol
+- Larnaca
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Finnish word for "Finland"?
+A: Suomi
+- Eesti
+- Magyarország
+- Sverige
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Japanese islands is the largest by area?
+A: Shikoku
+- Iki
+- Odaiba
+- Okinawa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Suez Canal is located in which African country?
+A: Egypt
+- Libya
+- Ghana
+- Nigeria
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital city of Slovenia?
+A: Ljubljana
+- Maribor
+- Velenje
+- Trbovlje
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Wisconsin, USA?
+A: Madison
+- Milwaukee
+- Wisconsin Dells
+- Green Bay
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the smallest country in the world?
+A: Vatican City
+- Lesotho
+- Monaco City
+- Titania
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many rivers are in Saudi Arabia?
+A: 0
+- 1
+- 2
+- 3
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a megadiverse country - one that harbors a high number of the earth's endemic species?
+A: Thailand
+- Peru
+- Mexico
+- South Africa
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year is on the flag of the US state Wisconsin?
+A: 1848
+- 1634
+- 1783
+- 1901
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Maluku islands (informally known as the Spice Islands) belong to which country?
+A: Indonesia
+- Chile
+- New Zealand
+- Fiji
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the highest mountain in the world?
+A: Mt. Everest
+- Mount Godwin Austen
+- Kangchenjunga
+- Annapurna
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Colchester Overpass, otherwise known as "Bunny Man Bridge", is located where?
+A: Fairfax County, Virginia
+- Medford, Oregon
+- Braxton County, Virgina
+- Lemon Grove, California
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Eritrea, which became the 182nd member of the UN in 1993, is in the continent of?
+A: Africa
+- Europe
+- Asia
+- South America
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the state capital of South Dakota?
+A: Pierre
+- Sioux Falls
+- Rapid City
+- Watertown
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which English county will you find the University of East Anglia?
+A: Norfolk
+- Suffolk
+- Essex
+- Cambridgeshire
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Into which basin does the Jordan River flow into?
+A: Dead Sea
+- Aral Sea
+- Caspian Sea
+- Salton Sea
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which English county is the city of Portsmouth?
+A: Hampshire
+- Oxfordshire
+- Buckinghamshire
+- Surrey
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries is "doubly landlocked" (surrounded entirely by one or more landlocked countries)?
+A: Uzbekistan
+- Switzerland
+- Bolivia
+- Ethiopia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of British Columbia, Canada?
+A: Victoria
+- Vancouver
+- Hope
+- Kelowna
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

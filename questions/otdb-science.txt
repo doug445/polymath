@@ -1,0 +1,1243 @@
+# category: Science (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: What is the standard SI unit for luminous intensity?
+A: Candela
+- Lumen
+- Faraday
+- Coulomb
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is the male pollen-producing reproductive part of a flower?
+A: Stamen
+- Sepal
+- Pistil
+- Petal
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the unit of electrical inductance?
+A: Henry
+- Weber
+- Coulomb
+- Mho
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Tetsuya Fujita was a scientist that developed the scale for which natural disaster?
+A: Tornadoes
+- Hurricanes
+- Earthquakes
+- Volcanoes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is a major muscle of the back?
+A: Trapezius
+- Trapezium
+- Trapezoid
+- Triquetrum
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these stars is the largest?
+A: UY Scuti
+- VY Canis Majoris
+- Betelgeuse
+- RW Cephei
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the molecular formula of the active component of chili peppers(Capsaicin)?
+A: C18H27NO3
+- C21H23NO3
+- C6H4Cl2
+- C13H25NO4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is a semiconductor amplifying device?
+A: transistor
+- tube
+- diode
+- P-N junction
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following elements is typically used in the doping of the semiconductor silicon?
+A: Boron
+- Oxygen
+- Carbon
+- Iron
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the scientific name of the Cambrian-Period sea creature Anomalocaris mean?
+A: Abnormal Shrimp
+- Deformed Fish
+- Strange Crab
+- Anomalous Clam
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which major extinction event was caused by an asteroid collision and eliminated the majority of non-avian dinosaurs?
+A: Cretaceous-Paleogene
+- Triassic–Jurassic
+- Permian–Triassic
+- Ordovician–Silurian
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Approximately what percentage of Earth's atmosphere is Oxygen?
+A: 21%
+- 54%
+- 78%
+- 7%
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What part of the brain takes its name from the Greek for seahorse?
+A: Hippocampus
+- Cerebellum
+- Thalamus
+- Amygdala
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many officially recognized dwarf planets in the solar system are named after Polynesian deities?
+A: 2
+- 0
+- 1
+- 5
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which moon is the only satellite in our solar system to possess a dense atmosphere?
+A: Titan
+- Europa
+- Miranda
+- Callisto
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the chemical name of H2O?
+A: Dihydrogen Monoxide
+- Ammonium chloride
+- Anhydrous Sodium Carbonate
+- Manganese dioxide
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Chemistry, how many isomers does Butanol (C4H9OH) have?
+A: 4
+- 3
+- 5
+- 6
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which chemical element was originally known as Alabamine?
+A: Astatine
+- Selenium
+- Antimony
+- Molybdenum
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these scientists conducted the Gold Foil Experiment which concluded that atoms are mostly made of empty space?
+A: Ernest Rutherford
+- Joseph John Thomson
+- Archimedes
+- Niels Henrik David Bohr
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 'Islets of Langerhans' is found in which human organ?
+A: Pancreas
+- Kidney
+- Liver
+- Brain
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many types of quarks are there in the standard model of physics?
+A: 6
+- 2
+- 3
+- 4
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Hypernatremia?
+A: Increase in blood sodium
+- Decrease in blood potassium
+- Increase in blood glucose
+- Decrease in blood iron
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which element has the atomic number of 7?
+A: Nitrogen
+- Oxygen
+- Hydrogen
+- Neon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The medical condition osteoporosis affects which part of the body?
+A: Bones
+- Skin
+- Brain
+- Heart
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the cognitive bias wherein a person with low ability in a particular skill mistake themselves as being superior?
+A: Dunning-Kruger effect
+- Meyers-Briggs effect
+- Müller-Lyer effect
+- Freud-Hall effect
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: To the nearest minute, how long does it take for light to travel from the Sun to the Earth?
+A: 8 Minutes
+- 6 Minutes
+- 2 Minutes
+- 12 Minutes
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which portion of the Marijuana plant produces the psychoactive substance known as THC?
+A: Female Flower
+- Leaves
+- Male Flower
+- Root Ball
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following spacecraft never touched the moon?
+A: Mariner 4
+- Apollo 11
+- Luna 2
+- SMART-1
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In aeronautics, flaps and slats are used to control what on an aircraft?
+A: Lift
+- Thrust
+- Drag
+- Weight
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who made the discovery of X-rays?
+A: Wilhelm Conrad Röntgen
+- Thomas Alva Edison
+- James Watt
+- Albert Einstein
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How long is a light-year?
+A: 9.461 Trillion Kilometres
+- 1 AU
+- 105.40 Earth-years
+- 501.2 Million Miles
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these two plates are best know for forming earthquakes and tsunami's?
+A: Convergent Plate Boundaries/Oceanic Crust
+- Divergent Plate Boundaries/Convergent/Oceanic Crust
+- Transform Plate Boundaries/Divergent Plate Boundaries
+- Oceanic & Continental Crust/Transform Plate Boundaries
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name of the knee cap?
+A: Patella
+- Femur
+- Foramen Magnum
+- Scapula
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Axiom of Preventive Medicine states that people with ___ risk for a disease should be screened and we should treat ___ of those people.
+A: low, all
+- low, some
+- high, all
+- high, some
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a real element?
+A: Vitrainium
+- Praseodymium
+- Hassium
+- Lutetium
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is isobutylphenylpropanoic acid more commonly known as?
+A: Ibuprofen
+- Morphine
+- Ketamine
+- Aspirin
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What stage of development do the majority of eukaryotic cells remain in for most of their life?
+A: Interphase
+- Prophase
+- Stasis
+- Telophase
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On the periodic table of elements, what is the symbol for Tin?
+A: Sn
+- Ti
+- Ni
+- Na
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the chemical symbol for lead?
+A: Pb
+- Ld
+- Le
+- Pm
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What mineral has the lowest number on the Mohs scale?
+A: Talc
+- Quartz
+- Diamond
+- Gypsum
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the chemical formula for ammonia?
+A: NH3
+- CO2
+- NO3
+- CH4
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these elements on the Periodic Table is a Noble Gas?
+A: Neon
+- Potassium
+- Iodine
+- Colbalt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Deionized water is water with which of the following removed?
+A: Iron
+- Oxygen
+- Hydrogen
+- Uncharged atoms
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In physics, conservation of energy and conservation of momentum are both consequences of which of the following?
+A: Noether's Theorem
+- Bell's Theorem
+- Wick's Theorem
+- Carnot's Theorem
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The moons, Miranda, Ariel, Umbriel, Titania and Oberon orbit which planet?
+A: Uranus
+- Jupiter
+- Venus
+- Neptune
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Approximately how long is a year on Uranus?
+A: 84 Earth years
+- 47 Earth years
+- 62 Earth years
+- 109 Earth years
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is considered the rarest form of color blindness?
+A: Blue
+- Red
+- Green
+- Purple
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Muscle fiber is constructed of bundles small long organelles called what?
+A: Myofibrils
+- Epimysium
+- Myofiaments
+- Myocardium
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which scientific unit is named after an Italian nobleman?
+A: Volt
+- Pascal
+- Ohm
+- Hertz
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Burning which of these metals will produce a bright white flame?
+A: Magnesium
+- Copper
+- Lithium
+- Lead
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which psychological term refers to the stress of holding contrasting beliefs?
+A: Cognitive Dissonance
+- Flip-Flop Syndrome
+- Split-Brain
+- Blind Sight
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many hearts does an octopus have?
+A: Three
+- One
+- Two
+- Four
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which constellation contains the center of the Milky Way?
+A: Sagittarius
+- Scorpius
+- Ophiuchus
+- Capricornus
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these animals belongs in class Chondrichthyes?
+A: Great white shark
+- Octopus
+- Killer whale
+- Catfish
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is considered classical conditioning?
+A: Pavlov's dog experiments
+- Skinner box experiment
+- Schrödinger's cat experiment
+- Harlow’s monkey experiments
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is not a type of neuron?
+A: Perceptual Neuron
+- Sensory Neuron
+- Motor Neuron
+- Interneuron
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which desert is the only desert in the world where the "Saguaro" cactus grows indigenously?
+A: The Sonoran Desert
+- The Gobi Desert
+- The Yuma Desert
+- The Arabian Desert
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific term for 'taste'?
+A: Gustatory Perception
+- Olfaction
+- Somatosensation
+- Auditory Perception
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How much radiation does a banana emit?
+A: 0.1 Microsievert
+- 0.3 Microsievert
+- 0.5 Microsievert
+- 0.7 Microsievert
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which part of the body does glaucoma affect?
+A: Eyes
+- Throat
+- Stomach
+- Blood
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which horizon in a soil profile consists of bedrock?
+A: R
+- O
+- B
+- D
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the term "isolation" refer to in microbiology?
+A: The separation of a strain from a natural, mixed population of living microbes
+- A lack of nutrition in microenviroments
+- The nitrogen level in soil
+- Testing effects of certain microorganisms in an isolated enviroments, such as caves
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which NASA Space Shuttle broke apart during atmospheric re-entry on February 1, 2003?
+A: Columbia
+- Challenger
+- Discovery
+- Endeavour
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the unit of electrical capacitance?
+A: Farad
+- Gauss
+- Henry
+- Watt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All of the following human genetic haplogroup names are shared between Y-chromosome and mitochondrial DNA haplogroups EXCEPT:
+A: Haplogroup U
+- Haplogroup L
+- Haplogroup T
+- Haplogroup J
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: At what depth should you make a decompression stop, or safety stop, on a typical scuba dive?
+A: 15 Feet / 5 Meters
+- 25 Feet / 7.5 Meters
+- 50 Feet / 15 Meters
+- 75 Feet / 23 Meters
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name of the red fox?
+A: Vulpes Vulpes
+- Vulpes Redus
+- Red Fox
+- Vulpes Vulpie
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many objects are equivalent to one mole?
+A: 6.022 x 10^23
+- 6.002 x 10^22
+- 6.022 x 10^22
+- 6.002 x 10^23
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the molecular formula of Glucose?
+A: C6H12O6
+- C2H4O2
+- K+
+- CH4
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which continent do sweet potatoes originally come from?
+A: South America
+- Asia
+- Africa
+- Europe
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the colour of unoxidized blood?
+A: Red
+- Blue
+- Purple
+- Green
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where in the human body is the Pineal Gland located?
+A: Brain
+- Groin
+- Chest
+- Throat
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If you planted the seeds of Quercus robur what would grow?
+A: Trees
+- Flowers
+- Vegtables
+- Grains
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a word used to describe an earthquake?
+A: Drop-slide
+- Foreshock
+- Strike-slip
+- Temblor
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the atomic number of Uranium
+A: 92
+- 235
+- 17
+- 167
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a passive electrical component?
+A: Transistor
+- Resistor
+- Capacitor
+- Inductor
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When the Falcon Heavy was launched on it's test flight, what was the only part of the operation that failed?
+A: Center Core Landing
+- Side Booster Landing
+- Deployment of Starman
+- Ignition and Liftoff
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Supermassive Black Hole in the centre of the Milky Way?
+A: Sagittarius A*
+- Messier 87
+- Alpha Centauri
+- Andromeda
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A positron is an antiparticle of a what?
+A: Electron
+- Neutron
+- Proton
+- Photon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Coulrophobia is the irrational fear of what?
+A: Clowns
+- Cemeteries
+- Needles
+- Tunnels
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What term is best associated with Sigmund Freud?
+A: Psychoanalysis
+- Cognitive-Behavioral Therapy
+- Theory of Gravity
+- Dialectical Behavior Therapy
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these choices is not one of the phases of mitosis?
+A: Diplophase
+- Metaphase
+- Anaphase
+- Telophase
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following liquids is least viscous? Assume temperature is 25°C.
+A: Acetone
+- Water
+- Mercury
+- Benzene
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Gannymede is the largest moon of which planet?
+A: Jupiter
+- Uranus
+- Neptune
+- Mars
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What polymer is used to make CDs, safety goggles and riot shields?
+A: Polycarbonate
+- Rubber
+- Nylon
+- Bakelite
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the lowest layer of the Earth's atmosphere named?
+A: Troposphere
+- Stratosphere
+- Mesosphere
+- Thermosphere
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the category of the 2005 hurricane, Hurricane Katrina, in the Saffir-Simpson hurricane wind scale?
+A: Category 5
+- Category 1
+- Category 4
+- Category 2
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "Tibia" is found in which part of the body?
+A: Leg
+- Arm
+- Hand
+- Head
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who developed the first successful polio vaccine in the 1950s?
+A: Jonas Salk
+- John F. Enders
+- Thomas Weller
+- Frederick Robbins
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following are cells of the adaptive immune system?
+A: Cytotoxic T cells
+- Dendritic cells
+- Natural killer cells
+- White blood cells
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What genetic disease is caused by having an extra Y chromosome (XYY)?
+A: Jacob's Syndrome
+- Klinefelter's Syndrome
+- Turner's Syndrome
+- Down Syndrome
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following plastic is commonly used for window frames, gutters and drain pipes?
+A: Polyvinylchloride (PVC)
+- Polyethylene (PE)
+- Polypropylene (PP)
+- Polystyrene (PS)
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the study of the cells and tissues of plants and animals?
+A: Histology
+- Microbiology
+- Anatomy
+- Biochemistry
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Deuterium is an isotope of which element?
+A: Hydrogen
+- Nitrogen
+- Helium
+- Neon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "The Big Bang Theory" was first theorized by a priest of what religious ideology?
+A: Catholic
+- Christian
+- Jewish
+- Islamic
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Autosomal-dominant Compelling Helio-Ophthalmic Outburst syndrome is the need to do what when seeing the Sun?
+A: Sneeze
+- Cough
+- Yawn
+- Hiccup
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Scoville scale, what is the hottest chemical?
+A: Resiniferatoxin
+- Capsaicin
+- Dihydrocapsaicin
+- Tinyatoxin
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Western Lowland Gorilla is scientifically know as?
+A: Gorilla Gorilla Gorilla
+- Gorilla Gorilla Diehli
+- Gorilla Beringei Graueri
+- Gorilla Beringei Beringei
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The humerus, paired radius, and ulna come together to form what joint?
+A: Elbow
+- Knee
+- Sholder
+- Ankle
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many degrees Fahrenheit is 100 degrees Celsius?
+A: 212
+- 326
+- 100
+- 451
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Landsat Satellite failed to reach orbit?
+A: Landsat 6
+- Landsat 5
+- Landsat 4
+- Landsat 3
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do you study if you are studying entomology?
+A: Insects
+- Humans
+- the Brain
+- Fish
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What nucleotide pairs with guanine?
+A: Cytosine
+- Thymine
+- Adenine
+- Uracil
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On the Beaufort Scale of wind force, what wind name is given to number 8?
+A: Gale
+- Storm
+- Hurricane
+- Breeze
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What medication was once commonly used as rat poison?
+A: Coumadin
+- Aspirin
+- Eliquis
+- Tylenol
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country first successfully farm-hatched and raised bluefin tuna in 1979?
+A: Japan
+- France
+- USA
+- Philippines
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Along with Oxygen, which element is primarily responsible for the sky appearing blue?
+A: Nitrogen
+- Helium
+- Carbon
+- Hydrogen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which planet did the "Viking 1" spacecraft send surface images of, starting in 1976?
+A: Mars
+- Saturn
+- Jupiter
+- Venus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is radiation measured in?
+A: Gray
+- Watt
+- Decibel
+- Kelvin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the smallest blood vessels in the human body?
+A: Capillaries
+- Arterioles
+- Veinules
+- Lymphatics
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first living creature in space?
+A: Fruit Flies
+- Monkey
+- Dog
+- Mouse
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: At what temperature does water boil?
+A: 212°F
+- 200°F
+- 181°F
+- 178°F
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these is scientific term for "Brain Freeze"?
+A: Sphenopalatine Ganglioneuralgia
+- Hyacinthoides Italica
+- Amaranthus Retroflexus
+- Amblyomma Americanum
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following men does not have a chemical element named after him?
+A: Sir Isaac Newton
+- Albert Einstein
+- Niels Bohr
+- Enrico Fermi
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: An organic compound is considered an alcohol if it has what functional group?
+A: Hydroxyl
+- Carbonyl
+- Alkyl
+- Aldehyde
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What cell organelle is known as "the powerhouse of the cell?"
+A: Mitochondria
+- Nucleus
+- Golgi apparatus
+- Endoplasmic reticulum
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the mathematical formula of Ohm's law?
+A: V = I*R
+- I = V*R
+- R = V*I
+- V = I / R
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is the term for "surgical complications resulting from surgical sponges left inside the patient's body?
+A: Gossypiboma
+- Gongoozler
+- Jentacular
+- Meupareunia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many baby/milk teeth does a human child have in total?
+A: 20
+- 10
+- 15
+- 25
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which color cannot be produced in Roses, even through genetic alteration?
+A: Blue
+- Black
+- Orange
+- Brown
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the same in Celsius and Fahrenheit?
+A: -40
+- 32
+- -39
+- -42
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where did the Great Storm of 1987 make landfall at, first?
+A: Cornwall
+- Surrey
+- Wales
+- The Midlands
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The medial meniscus forms which part of what joint in the human body?
+A: Knee
+- Elbow
+- Ankle
+- Shoulder
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many teeth does the average adult mouth have (except for wisdom teeth)?
+A: 32
+- 36
+- 20
+- 28
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the atomic number of the element Strontium?
+A: 38
+- 73
+- 47
+- 11
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is a stop codon in DNA?
+A: TAA
+- ACT
+- ACA
+- GTA
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is "Stenoma"?
+A: A genus of moths
+- A combat stimulant from WW2
+- A type of seasoning
+- A port city in the carribean
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: After which Danish city is the 72th element on the periodic table named?
+A: Copenhagen
+- Odense
+- Herning
+- Skagen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the scientific name for the extinct hominin known as "Lucy"?
+A: Australopithecus Afarensis
+- Australopithecus Africanus
+- Australopithecus Architeuthis
+- Australopithecus Antaris
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The core of the Sun can reach which temperature?
+A: 27° Million F (15° Million C)
+- 938,000° F (521093.3° C)
+- 8° Billion F (°4.4 Billion C)
+- Absolute Zero (Both F and C)
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How old is the universe?
+A: 13.8 Billion Years
+- 4.5 Billion Years
+- 7.9 Billion Years
+- 16.2 Billion Years
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which mission did the Space Shuttle Columbia break up upon re-entry?
+A: STS-107
+- STS-51-L
+- STS-61-C
+- STS-109
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Swiss psychologist is synonymous with the concepts of introvert and extrovert personalities?
+A: Carl Jung
+- Jean Piaget
+- Alice Miller
+- Hermann Rorschach
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the yellow diamond on the NFPA 704 fire diamond represent?
+A: Reactivity
+- Health
+- Flammability
+- Radioactivity
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Psychology, which need appears highest in the "Maslow's hierarchy of needs" pyramid?
+A: Esteem
+- Love
+- Safety
+- Physiological
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What causes the sound of a heartbeat?
+A: Closure of the heart valves
+- Contraction of the heart chambers
+- Blood exiting the heart
+- Relaxation of the heart chambers
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the first mammal successfully cloned?
+A: 1996
+- 2009
+- 1999
+- 1985
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What common name is given to the medial condition, tibial stress syndrome (MTSS)?
+A: Shin Splints
+- Tennis Elbow
+- Carpal Tunnel
+- Housemaid's Knee
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these chemical compounds is NOT found in gastric acid?
+A: Sulfuric acid
+- Hydrochloric acid
+- Potassium chloride
+- Sodium chloride
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the half-life of Uranium-235?
+A: 703,800,000 years
+- 4,300,400,000 years
+- 1,260,900,000 years
+- Uranium-235 is a stable isotope
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is a type of stretch/deep tendon reflex?
+A: Ankle jerk reflex
+- Gag reflex
+- Pupillary light reflex
+- Scratch reflex
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Down Syndrome is usually caused by an extra copy of which chromosome?
+A: 21
+- 23
+- 15
+- 24
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What physics principle relates the net electric flux out of a closed surface to the charge enclosed by that surface?
+A: Gauss's Law
+- Faraday's Law
+- Ampere's Law
+- Biot-Savart Law
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a bone found in the human arm?
+A: Tibia
+- Humerus
+- Ulna
+- Radius
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: An organism described as "heliotropic" has a tendancy to move towards which of these things?
+A: Light
+- Water
+- Trees
+- Pollen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Botanically speaking, which of these fruits is NOT a berry?
+A: Strawberry
+- Blueberry
+- Banana
+- Concord Grape
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The human right lung has how many lobes?
+A: 3
+- 4
+- 2
+- 1
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are human nails made of?
+A: Keratin
+- Bone
+- Chitin
+- Calcium
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Sun consists of mostly which two elements?
+A: Hydrogen & Helium
+- Hydrogen & Nitrogen
+- Carbon & Nitrogen
+- Carbon & Helium
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What element on the periodic table has 92 electrons?
+A: Uranium
+- Sulfur
+- Hydrogen
+- Iron
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the medical term for low blood sugar?
+A: Hypoglycemia
+- Hypothyroidism
+- Hypothermia
+- Hypoxia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first organic compound to be synthesized from inorganic compounds?
+A: Urea
+- Propane
+- Ethanol
+- Formaldehyde
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What causes Lyme disease?
+A: A bacteria
+- A virus
+- A parasitic worm
+- An amoeba
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Linnean name of the domestic apple tree?
+A: Malus pumila
+- Malus americana
+- Pomus domestica
+- Appelus delectica
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name for the auditory illusion of a note that seems to be rising infinitely?
+A: Shepard Tone
+- Glissandro Illusion
+- Fransen Effect
+- McGurck Effect
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What part of the body produces insulin?
+A: Pancreas
+- Kidney
+- Liver
+- Stomach
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most potent toxin known?
+A: Botulinum toxin
+- Ricin
+- Cyanide
+- Asbestos
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the molecular formula of Ozone?
+A: O3
+- C6H2O6
+- N2O
+- SO4
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a part of the structure of a typical neuron?
+A: Islets of Langerhans
+- Node of Ranvier
+- Schwann cell
+- Myelin sheath
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many legs is it biologically impossible for a centipede to have?
+A: 100
+- 26
+- 50
+- 74
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is an alternative name for multiple personality disorder?
+A: Dissociative identity disorder
+- Body integrity identity disorder
+- Identity crisis
+- Schizophrenia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Au on the Periodic Table refers to which element?
+A: Gold
+- Silver
+- Oxygen
+- Nickel
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The word "science" stems from the word "scire" meaning what?
+A: To know
+- To measure
+- To live
+- To count
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where did the dog breed "Chihuahua" originate?
+A: Mexico
+- France
+- Spain
+- Russia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In quantum physics, which of these theorised sub-atomic particles has yet to be observed?
+A: Graviton
+- Z boson
+- Tau neutrino
+- Gluon
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In human biology, a circadium rhythm relates to a period of roughly how many hours?
+A: 24
+- 8
+- 16
+- 32
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does CPR, the emergency procedure to assist someone who has suffered cardiac arrest, stand for?
+A: Cardiopulmonary resuscitation
+- Chronic pain relief
+- Cancer pain release
+- Contraceptive prevalence rate
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Myopia is the scientific term for which condition?
+A: Shortsightedness
+- Farsightedness
+- Double Vision
+- Clouded Vision
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All the following metal elements are liquids at or near room temperature EXCEPT:
+A: Beryllium
+- Gallium
+- Caesium
+- Mercury
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: About how old is Earth?
+A: 4.5 Billion Years
+- 3.5 Billion Years
+- 2.5 Billion Years
+- 5.5 Billion Years
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the Gluteus Maximus muscle located?
+A: Butt
+- Arm
+- Head
+- Torso
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which planet in the Solar System is the closest to the Sun?
+A: Mercury
+- Earth
+- Mars
+- Venus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Folic acid is the synthetic form of which vitamin?
+A: Vitamin B
+- Vitamin A
+- Vitamin C
+- Vitamin D
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is used to show that Earth spins on an axis?
+A: Foucault Pendulum
+- Polaris
+- Sundial
+- Tectonic Plates
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many protons are in an oxygen atom?
+A: Eight
+- Four
+- Two
+- Six
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A comet's gaseous envelope (which creates the tail) is called what?
+A: The coma
+- The wake
+- The backwash
+- The ablative
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which chemical element has the lowest boiling point?
+A: Helium
+- Hydrogen
+- Neon
+- Nitrogen
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

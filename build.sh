@@ -32,5 +32,12 @@ go list -deps -f '{{with .Module}}{{if not .Main}}{{.Path}} {{.Version}} {{.Dir}
 		[ "$found" ] || { echo "no license file for $path" >&2; exit 1; }
 		echo
 	done >dist/THIRD-PARTY-LICENSES.txt
+cat >>dist/THIRD-PARTY-LICENSES.txt <<'EOT'
+==== Questions in the (OTDB) categories ====
+
+From Open Trivia DB, https://opentdb.com, by its contributors.
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Changed: converted to Polymath's format; easy, dated and duplicate questions left out.
+EOT
 (cd dist && sha256sum -- * >SHA256SUMS)
 ls -l dist

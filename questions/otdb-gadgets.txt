@@ -1,0 +1,144 @@
+# category: Gadgets (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Which of the following is the standard THX subwoofer crossover frequency?
+A: 80 Hz
+- 70 Hz
+- 90 Hz
+- 100 Hz
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company designed the "Betamax" video cassette format?
+A: Sony
+- Panasonic
+- LG
+- Fujitsu
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who patented a steam engine that produced continuous rotary motion?
+A: James Watt
+- Nikola Tesla
+- Albert Einstein
+- Alessandro Volta
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the Oculus Rift revealed to the public through a Kickstarter campaign?
+A: 2012
+- 2010
+- 2011
+- 2013
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who built the first laser?
+A: Theodore Harold Maiman
+- Nikola Tesla
+- Jack Kilby
+- Edith Clarke
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the base station trackers used for the HTC Vive called?
+A: Lighthouse
+- Motion
+- Constellation
+- Trackers
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Out of all of the NASA Space Shuttles, which 2 have been destroyed in disasters?
+A: Challenger and Columbia
+- Enterprise and Atlantis
+- Discovery and Endeavour
+- None of the Above
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which round does a WW2 M1 Garand fire?
+A: .30-06
+- .308
+- 7.62
+- 7.62x51mm
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This former Air Force and NASA engineer is the inventor of the Super Soaker water gun.
+A: Lonnie Johnson
+- Bruce D'Andrade
+- Frances Northcutt
+- Ashitey Trebi-Ollennu
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is used to measure blood pressure?
+A: Sphygmomanometer
+- Barometer
+- Ruler
+- Haemoerythrometer
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first Infinity Coaster in the world and where is it located?
+A: The Smiler, Alton Towers, UK
+- Madagascar Mad Pursuit, Motiongate Dubai, UAE
+- Gold Rush, Slagharen, Netherlands
+- Monster, Adventureland Altoona, USA
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company manufactured the iconic TR-808 drum machine?
+A: Roland
+- Technics
+- Korg
+- Casio
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Mobile hardware and software company "Blackberry Limited" was founded in which country?
+A: Canada
+- Norway
+- United States of America
+- United Kingdom
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the compact disc player first released?
+A: 1982
+- 1983
+- 1981
+- 1980
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following cellular device companies is NOT headquartered in Asia?
+A: Nokia
+- LG Electronics
+- Samsung
+- HTC
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the "Mitsubishi Wakamaru"?
+A: A robot
+- A pickup truck
+- An motorcycle
+- A motorboat
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most significant side venture the popular firearms company, Remington, has pursued?
+A: Typewriters
+- Blenders
+- Ceiling Fans
+- Door Knobs
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How does a centrifuge separate heavy and light particles?
+A: Spinning
+- Vibrating
+- Sifting
+- Ionizing
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company developed the Hololens?
+A: Microsoft
+- HTC
+- Oculus
+- Tobii
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Apple's Voice Assistant, Siri, debuted on which iPhone?
+A: iPhone 4S
+- iPhone 6S
+- iPhone 3GS
+- iPhone 5S
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

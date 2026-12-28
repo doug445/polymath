@@ -1,0 +1,284 @@
+# category: Mythology (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: Who is the Egyptian god of reproduction and lettuce?
+A: Min
+- Menu
+- Mut
+- Meret
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Norse Mythology, Baldr was killed by Loki with a magical spear made from what plant?
+A: Mistletoe
+- Wolf's Bane
+- Buckthorn
+- Hemlock
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Hel was the daughter of which Norse Mythological figure?
+A: Loki
+- Thor
+- Odin
+- Balder
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This Greek mythological figure is the god/goddess of battle strategy (among other things).
+A: Athena
+- Ares
+- Artemis
+- Apollo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to Japanese folklore, what is the favorite food of the Kappa.
+A: Cucumbers
+- Kabocha
+- Nasu
+- Soba
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not one of the Greek Fates?
+A: Narcissus
+- Clotho
+- Atropos
+- Lachesis
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Norse God has a horse named Sleipnir?
+A: Odin
+- Thor
+- Frigg
+- Balder
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a god in Norse Mythology.
+A: Jens
+- Loki
+- Tyr
+- Snotra
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the Egyptian Myth of Osiris, who murdered Osiris?
+A: Set
+- Horus
+- Ra
+- Anhur
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Greek god of blacksmiths?
+A: Hephaestus
+- Dyntos
+- Vulcan
+- Artagatus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Roman gods doesn't have a counterpart in Greek mythology?
+A: Janus
+- Vulcan
+- Juno
+- Mars
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Roman god of fire?
+A: Vulcan
+- Apollo
+- Jupiter
+- Mercury
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A minotaur is half human half what?
+A: Bull
+- Cow
+- Horse
+- Eagle
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Neptune's greek name was...
+A: Poseidon
+- Ares
+- Zeus
+- Apollo
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the punishment for Sysiphus's craftiness?
+A: Cursed to roll a boulder up a hill for eternity.
+- Tied to a boulder for eternity, being pecked by birds.
+- Standing in a lake filled with water he could not drink.
+- To fell a tree that regenerated after every axe swing.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Greek mythology, Persephone must return to the underworld because she had eaten what kind of seeds?
+A: Pomegranate
+- Sunflower
+- Orange
+- Fig
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to Algonquian folklore, how does one transform into a Wendigo?
+A: Participating in cannibalism.
+- Excessive mutilation of animal corpses.
+- Performing a ritual involving murder.
+- Drinking the blood of many slain animals.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Talos, the mythical giant bronze man, was the protector of which island?
+A: Crete
+- Sardinia
+- Sicily
+- Cyprus
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who did Hippomenes defeat in a footrace?
+A: Atalanta
+- Peleus
+- Theseus
+- Jason
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the god of war in Polynesian mythology?
+A: 'Oro
+- Hina
+- Kohara
+- Māui
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What animal did Queen Pasipahe sleep with before she gave birth to the Minotaur in Greek Mythology?
+A: Bull
+- Pig
+- Ox
+- Horse
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What immense structure is referred to in Norse Mythology as the Yggdrasil.
+A: Tree
+- Mountain
+- Temple
+- Castle
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the father of Icarus, who flew too close to the sun?
+A: Daedalus
+- Minos
+- Perseus
+- Zeus
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the wildman that Gilgamesh befriends and goes on adventures with?
+A: Enkidu
+- Ishtar
+- Inanna
+- Agga
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Hera is god of...
+A: Marriage
+- Agriculture
+- Sea
+- War
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Greek Mythology, who was the daughter of King Minos?
+A: Ariadne
+- Athena
+- Ariel
+- Alana
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the God Loki's son?
+A: Fenrir
+- Odin
+- Hel
+- Sigyn
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Mesopotamian mythological figures was NOT a deity?
+A: Enkidu
+- Enki
+- Enlil
+- Enkimdu
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Norse Mythology, what is the name of the symbol commonly referred to as the "Tree of Life"?
+A: Yggdrasil
+- Ymir
+- Tree of the Earth
+- Odin's Roots
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which greek god/goddess tossed a golden apple with the words "for the fairest" into the middle of the feast of the gods?
+A: Eris
+- Hades
+- Ares
+- Artemis
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is a minor god that is protector and creator of various arts, such as cheese making and bee keeping.
+A: Aristaeus
+- Autonoe
+- Carme
+- Cephisso
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the first human being in Norse mythology?
+A: Ask
+- Asmund
+- Ake
+- Asger
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Nidhogg is a mythical creature from what mythology?
+A: Norse
+- Egyptian
+- Greek
+- Hindu
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Norse god Odin has two pet crows named "Huginn" and "Muninn". What do their names mean?
+A: Thought & Memory
+- Power & Peace
+- War & Learning
+- Sleeping & Waking
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Hippogriff, not to be confused with the Griffon, is a magical creature with the front half of an eagle, and the back half of what?
+A: A Horse
+- A Dragon
+- A Tiger
+- A Lion
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Greek god of peaceful deaths?
+A: Thanatos
+- Tartarus
+- Hades
+- Moros
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Maori hold that which island nation was founded by Kupe, who discovered it under a long white cloud?
+A: New Zealand
+- Vanuatu
+- Fiji
+- Hawaii
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In African mythology, Anansi is a trickster and storyteller who takes the shape of which animal?
+A: Spider
+- Wild dog
+- Monkey
+- Crocodile
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Norse mythology, what is the name of the serpent which eats the roots of the ash tree Yggdrasil?
+A: Nidhogg
+- Bragi
+- Odin
+- Ymir
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Greek Mythology, who killed Achilles?
+A: Paris
+- Hector
+- Helen
+- Pericles
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

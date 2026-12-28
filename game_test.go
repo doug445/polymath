@@ -43,7 +43,7 @@ func TestBuiltinQuestions(t *testing.T) {
 	seen := map[string]bool{}
 	longest, total := 0, 0
 	for _, tp := range l.topics {
-		if len(tp.Qs) < 24 {
+		if least := map[bool]int{false: 24, true: 20}[strings.HasSuffix(tp.Name, "(OTDB)")]; len(tp.Qs) < least {
 			t.Errorf("%s has only %d questions", tp.Name, len(tp.Qs))
 		}
 		for _, q := range tp.Qs {
@@ -58,15 +58,20 @@ func TestBuiltinQuestions(t *testing.T) {
 		}
 	}
 	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
-	if total < 500 {
-		t.Errorf("%d questions, but the README promises 500", total)
+	if total != 3638 || len(l.topics) != 32 {
+		t.Errorf("%d questions in %d categories, but the README says 3,638 in 32", total, len(l.topics))
 	}
 	files, _ := fs.Glob(builtin, "questions/*.txt")
 	for _, f := range files {
 		b, _ := builtin.ReadFile(f)
+		// Those from Open Trivia DB came without sources. Their license asks for credit.
+		want := "\nS: https://"
+		if strings.HasPrefix(f, "questions/otdb-") {
+			want = "From Open Trivia DB (opentdb.com), CC BY-SA 4.0."
+		}
 		for _, block := range strings.Split(string(b), "\n\n")[1:] {
-			if !strings.Contains(block, "\nS: https://") {
-				t.Errorf("%s: no source for %s", f, strings.SplitN(strings.TrimSpace(block), "\n", 2)[0])
+			if !strings.Contains(block, want) {
+				t.Errorf("%s: no source or credit for %s", f, strings.SplitN(strings.TrimSpace(block), "\n", 2)[0])
 			}
 		}
 	}
@@ -228,6 +233,7 @@ func TestBoardAndWriting(t *testing.T) {
 	last := func() view { g.mu.Lock(); defer g.mu.Unlock(); return states[0] }
 	release := make(chan struct{})
 	var asked []order
+	jazz := len(g.lib.topics) // where the new category will be
 	g.write = func(o order) (string, []question, error) {
 		asked = append(asked, o)
 		<-release
@@ -257,11 +263,11 @@ func TestBoardAndWriting(t *testing.T) {
 		}
 		time.Sleep(5 * time.Millisecond)
 	}
-	if v := last(); v.NewsBad || len(v.Library) != 9 || v.Library[8] != (topicView{"Jazz", 6, -1}) || len(asked) != 2 ||
+	if v := last(); v.NewsBad || len(v.Library) != jazz+1 || v.Library[jazz] != (topicView{"Jazz", 6, -1}) || len(asked) != 2 || len(asked[0].Categories) != 8 ||
 		asked[0].Topic != "jazz" || asked[0].Category != "" || asked[0].Count != 10 || asked[1].Category != "Jazz" || len(asked[1].Have) != 3 {
 		t.Fatalf("library %+v, news %q, order %+v", v.Library, v.News, asked)
 	}
-	g.act(0, ps[0], action{T: "board", Cat: 8})
+	g.act(0, ps[0], action{T: "board", Cat: jazz})
 	g.act(0, ps[0], action{T: "start"})
 	if g.phase != phasePick || states[1].Categories[7] != "Jazz" {
 		t.Fatalf("phase %s with %v", g.phase, states[1].Categories)
@@ -270,7 +276,7 @@ func TestBoardAndWriting(t *testing.T) {
 
 func TestFailureKeepsFinishedSets(t *testing.T) {
 	g, ps, states := seated(t)
-	calls := 0
+	calls, jazz := 0, len(g.lib.topics)
 	g.write = func(o order) (string, []question, error) {
 		if calls++; calls == 2 {
 			return "", nil, errors.New("the line went dead")
@@ -286,7 +292,7 @@ func TestFailureKeepsFinishedSets(t *testing.T) {
 		time.Sleep(5 * time.Millisecond)
 	}
 	v := last()
-	if calls != 2 || !v.NewsBad || len(v.Library) != 9 || v.Library[8].Count != 1 ||
+	if calls != 2 || !v.NewsBad || len(v.Library) != jazz+1 || v.Library[jazz].Count != 1 ||
 		v.News != "Added 1 of 30 questions to Jazz, and then it stopped: the line went dead" {
 		t.Fatalf("%d calls, library %+v, news %q", calls, v.Library, v.News)
 	}

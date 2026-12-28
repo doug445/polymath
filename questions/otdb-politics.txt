@@ -1,0 +1,305 @@
+# category: Politics (OTDB)
+# Questions from Open Trivia DB, https://opentdb.com, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+
+Q: The Watergate Scandal occured in what year?
+A: 1972
+- 1973
+- 1974
+- 1971
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Niccolò Machiavelli's work that argued effective leaders needed to crush their opponents at all costs?
+A: The Prince
+- The Rape of Lucrece
+- Will to Power
+- Love's Labours Lost
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country saw a world record 315 million voters turn out for elections on May 20, 1991?
+A: India
+- United States of America
+- Soviet Union
+- Poland
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which United Nations principal organ has been suspended since 1994?
+A: Trusteeship Council
+- Secretariat
+- General Assembly
+- Economic and Social Council
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which major bank's collapse was notable as one of the causes of the Financal Crisis of 2008?
+A: Lehman Brothers
+- HSBC
+- Barclays
+- Lloyds
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which US state was the first to allow women to vote in 1869?
+A: Wyoming
+- California
+- Delaware
+- Virginia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city is the seat of government of the Netherlands?
+A: The Hague
+- Amsterdam
+- Utrecht
+- Rotterdam
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which former US president used "Let's Make America Great Again" as his campaign slogan before Donald Trump's campaign?
+A: Ronald Reagan
+- Jimmy Carter
+- Gerald Ford
+- Richard Nixon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Between 1973 to 1990, what country was ruled by dictator Augusto Pinochet?
+A: Chile
+- Ethiopia
+- Indonesia
+- Nicaragua
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Yes, America Can!" was this United States politician's de facto campaign slogan in 2004.
+A: George W. Bush
+- John Kerry
+- Barack Obama
+- Al Gore
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the British Prime Minister at the outbreak of the Second World War?
+A: Neville Chamberlain
+- Clement Attlee
+- Winston Churchill
+- Stanley Baldwin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the only president to not be in office in Washington D.C?
+A: George Washington
+- Abraham Lincoln
+- Richard Nixon
+- Thomas Jefferson
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before 2011, "True Capitalist Radio" was known by a different name. What was that name?
+A: True Conservative Radio
+- True Republican Radio
+- Texan Capitalist Radio
+- United Capitalists
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which U.S. president is said to have had the longest beard?
+A: Rutherford B. Hayes
+- Zachary Taylor
+- John Quincy Adams
+- James A. Garfield
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did Gerald Ford Become President?
+A: 1974
+- 1977
+- 1973
+- 1969
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Argentinian presidents was elected in 2015?
+A: Mauricio Macri
+- Cristina Fernandez de Kirchner
+- Nestor Kirchner
+- Juan Domingo Peron
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Starting from 2000, China banned manufacturing and sales of all video game consoles. On which year was this ban lifted?
+A: 2015
+- 2012
+- 2008
+- 2017
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following United States senators is known for performing a 24-hour long filibuster?
+A: Strom Thurmond
+- Roy Blunt
+- John Barrasso
+- Chuck Schumer
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who succeeded Joseph Stalin as General Secretary of the Communist Party of the Soviet Union?
+A: Nikita Khrushchev
+- Leonid Brezhnev
+- Mikhail Gorbachev
+- Boris Yeltsin
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these was an official candidate in the 2017 British General Election?
+A: Lord Buckethead
+- James Francis
+- Robert Wimbledon
+- Sir Crumpetsby
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In June 2017, Saudi Arabia and Egypt broke off ties with which country over its supposed support for terrorism?
+A: Qatar
+- Bahrain
+- United States of America
+- Russia
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the effort to deploy the Common Core State Standards (CCSS) in the US begin?
+A: 2009
+- 2012
+- 2006
+- 1997
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the longest-serving senator in US history, serving from 1959 to 2010?
+A: Robert Byrd
+- Daniel Inouye
+- Strom Thurmond
+- Joe Biden
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Native American tribe/nation requires at least one half blood quantum (equivalent to one parent) to be eligible for membership?
+A: Yomba Shoshone Tribe
+- Standing Rock Sioux Tribe
+- Kiowa Tribe of Oklahoma
+- Pawnee Nation of Oklahoma
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In United States history, how many vice presidents did Franklin D. Roosevelt have during his time in office as president?
+A: 3
+- 1
+- 2
+- 0
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the first names of the first father and son pair that were both Prime Ministers of Canada?
+A: Justin and Pierre
+- John and Louis
+- Brian and Justin
+- Brian and Pierre
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the personal nickname of the 40th Governor of the US State Louisiana, Huey Long?
+A: The Kingfish
+- The Champ
+- The Hoot Owl
+- The Oracle
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following United States Presidents served the shortest term in office?
+A: William Henry Harrison
+- Zachary Taylor
+- James A. Garfield
+- Warren G. Harding
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the 40th President of the USA?
+A: Ronald Reagan
+- Jimmy Carter
+- Bill Clinton
+- Richard Nixon
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is former United States President Bill Clinton's full name?
+A: William Jefferson Clinton
+- William Roosevelt Clinton
+- William Truman Clinton
+- William Lincoln Clinton
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was elected leader of the UK Labour Party in September 2015?
+A: Jeremy Corbyn
+- Ed Miliband
+- David Cameron
+- Theresa May
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before 2016, in which other year did Donald Trump run for President?
+A: 2000
+- 2012
+- 1988
+- 2008
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is one of the co-princes of Andorra?
+A: The president of France
+- The monarch of the UK
+- The Pope
+- No-one (the position is vacant)
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is centralism?
+A: Concentration of power and authority in a central organization.
+- Conforming to one single common political agenda.
+- Remaining politically neutral.
+- The grey area in the spectrum of political left and right.
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which nation joined NATO as its 29th member in 2017?
+A: Montenegro
+- Estonia
+- Andorra
+- Iceland
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT one of Donald Trump's children?
+A: Julius
+- Donald Jr.
+- Ivanka
+- Eric
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 2014 movie "The Raid 2: Berandal" was mainly filmed in which Asian country?
+A: Indonesia
+- Thailand
+- Brunei
+- Malaysia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the primary purpose of the Fourth Amendment to the US Constitution?
+A: Preventing unreasonable searches and seizures
+- Preventing cruel and unusual punishments
+- Protecting against imprisonment without due process of law
+- Protecting the right to keep and bear arms
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the only US president to serve two non-consecutive terms in office?
+A: Grover Cleveland
+- James K. Polk
+- Franklin D. Roosevelt
+- Thomas Jefferson
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Due to the Nagoya Resolution, China agreed to allow Taiwan to compete separately in international sporting events under what name?
+A: Chinese Taipei
+- Chinese Taiwan
+- Republic of Taiwan
+- Republic of Taipei
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who became Prime Minister of the United Kingdom in July 2016?
+A: Theresa May
+- Boris Johnson
+- David Cameron
+- Tony Blair
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which letter do you need to have on a European driver license in order to ride any motorbikes?
+A: A
+- X
+- D
+- B
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which president erased the national debt of the United States?
+A: Andrew Jackson
+- Ronald Reagan
+- John F. Kennedy
+- Franklin Roosevelt
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
