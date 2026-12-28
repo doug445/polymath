@@ -42,11 +42,12 @@ Download the new release and replace the old program. Nothing needs setting up a
 
 **To play alone,** choose **Play alone** on the start screen, or start with `polymath solo`. This needs no internet. While you host and wait for your friend, there is also a **Play alone** button in the lobby. If they arrive in the middle of your game, you are told, and they come in when you leave it.
 
-  To update: download the new polymath-linux-arm64 and run this. Your stats and friends are kept.
+  To update linux: download the new polymath-linux-arm64 or polymath-linux-x86 and run this. Your stats and friends are kept.
 
-  `install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath`
+  `install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath # ARM64` 
+  `install -m 755 ~/Downloads/polymath-linux-x86 ~/.local/bin/polymath # x86`
 
-
+  To update windows: download the new polymath.exe and save to your games folder or desktop. Your stats and friends are kept.
 
 ## Rules
 
