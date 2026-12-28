@@ -409,35 +409,59 @@ func validSecs(n int) bool   { return n == 0 || n == 20 || n == 30 || n == 45 }
 
 func validCount(n int) bool { return n == 10 || n == 20 || n == 30 }
 
-// expand asks Claude for questions in the background; play can go on meanwhile.
-func (g *game) expand(topic string, count int) {
-	o := order{Topic: topic, Count: count}
+// setSize is how many questions Claude writes in one go. Each set is saved
+// before the next begins, so a failure loses one set at most.
+const setSize = 10
+
+// nextOrder asks for one set. It expects the lock.
+func (g *game) nextOrder(topic, category string) order {
+	o := order{Topic: topic, Count: setSize}
 	for _, t := range g.lib.topics {
 		o.Categories = append(o.Categories, t.Name)
 	}
-	if _, t := g.lib.find(topic); t != nil {
+	if _, t := g.lib.find(category); t != nil {
 		o.Category = t.Name
 		for _, q := range t.Qs {
 			o.Have = append(o.Have, q.Text)
 		}
 	}
+	return o
+}
+
+// expand asks Claude for questions in the background; play can go on meanwhile.
+func (g *game) expand(topic string, count int) {
 	g.writing, g.newsBad = true, false
 	g.news = fmt.Sprintf("Claude is writing %d questions on %s and checking the facts. This takes a few minutes, and you can play meanwhile.", count, topic)
+	o := g.nextOrder(topic, topic)
 	go func() {
-		name, qs, err := g.write(o)
-		g.mu.Lock()
-		defer g.mu.Unlock()
-		g.writing = false
-		if err != nil {
-			g.news, g.newsBad = err.Error(), true
-		} else {
-			t, n, err := g.lib.add(name, qs)
-			g.news = fmt.Sprintf("Added %d questions to %s, which now has %d.", n, t.Name, len(t.Qs))
+		added := 0
+		for left := count - setSize; ; left -= setSize {
+			name, qs, err := g.write(o)
+			g.mu.Lock()
 			if err != nil {
-				g.news, g.newsBad = g.news+" They could not be saved, so they last only until you quit: "+err.Error(), true
+				g.news, g.newsBad = err.Error(), true
+				if added > 0 {
+					g.news = fmt.Sprintf("Added %d of %d questions to %s, and then it stopped: %s", added, count, o.Category, err)
+				}
+			} else {
+				t, n, err := g.lib.add(name, qs)
+				added += n
+				g.news = fmt.Sprintf("Added %d questions to %s, which now has %d.", added, t.Name, len(t.Qs))
+				if err != nil {
+					g.news, g.newsBad = g.news+" They could not be saved, so they last only until you quit: "+err.Error(), true
+				} else if left > 0 {
+					g.news += fmt.Sprintf(" Claude is writing %d more.", left)
+					o = g.nextOrder(topic, t.Name)
+				}
+			}
+			g.writing = !g.newsBad && left > 0
+			more := g.writing
+			g.broadcast()
+			g.mu.Unlock()
+			if !more {
+				return
 			}
 		}
-		g.broadcast()
 	}()
 }
 

@@ -5,6 +5,7 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io/fs"
 	"net/http"
@@ -226,13 +227,13 @@ func TestBoardAndWriting(t *testing.T) {
 	g, ps, states := seated(t)
 	last := func() view { g.mu.Lock(); defer g.mu.Unlock(); return states[0] }
 	release := make(chan struct{})
-	var asked order
+	var asked []order
 	g.write = func(o order) (string, []question, error) {
-		asked = o
+		asked = append(asked, o)
 		<-release
 		var qs []question
 		for _, s := range []string{"x", "y", "z"} {
-			qs = append(qs, question{s, [4]string{"1", "2", "3", "4"}, "n"})
+			qs = append(qs, question{fmt.Sprint(s, len(asked)), [4]string{"1", "2", "3", "4"}, "n"})
 		}
 		return "Jazz", qs, nil
 	}
@@ -256,13 +257,38 @@ func TestBoardAndWriting(t *testing.T) {
 		}
 		time.Sleep(5 * time.Millisecond)
 	}
-	if v := last(); v.NewsBad || len(v.Library) != 9 || v.Library[8] != (topicView{"Jazz", 3, -1}) || asked.Topic != "jazz" || asked.Category != "" {
+	if v := last(); v.NewsBad || len(v.Library) != 9 || v.Library[8] != (topicView{"Jazz", 6, -1}) || len(asked) != 2 ||
+		asked[0].Topic != "jazz" || asked[0].Category != "" || asked[0].Count != 10 || asked[1].Category != "Jazz" || len(asked[1].Have) != 3 {
 		t.Fatalf("library %+v, news %q, order %+v", v.Library, v.News, asked)
 	}
 	g.act(0, ps[0], action{T: "board", Cat: 8})
 	g.act(0, ps[0], action{T: "start"})
 	if g.phase != phasePick || states[1].Categories[7] != "Jazz" {
 		t.Fatalf("phase %s with %v", g.phase, states[1].Categories)
+	}
+}
+
+func TestFailureKeepsFinishedSets(t *testing.T) {
+	g, ps, states := seated(t)
+	calls := 0
+	g.write = func(o order) (string, []question, error) {
+		if calls++; calls == 2 {
+			return "", nil, errors.New("the line went dead")
+		}
+		return "Jazz", []question{{"x", [4]string{"1", "2", "3", "4"}, "n"}}, nil
+	}
+	g.act(0, ps[0], action{T: "write", Topic: "jazz", Count: 30})
+	last := func() view { g.mu.Lock(); defer g.mu.Unlock(); return states[0] }
+	for i := 0; last().Writing; i++ {
+		if i > 100 {
+			t.Fatal("the writing never ended")
+		}
+		time.Sleep(5 * time.Millisecond)
+	}
+	v := last()
+	if calls != 2 || !v.NewsBad || len(v.Library) != 9 || v.Library[8].Count != 1 ||
+		v.News != "Added 1 of 30 questions to Jazz, and then it stopped: the line went dead" {
+		t.Fatalf("%d calls, library %+v, news %q", calls, v.Library, v.News)
 	}
 }
 

@@ -52,6 +52,10 @@ The host can search the categories in the lobby and choose which eight are in pl
 
 Type a topic in the search field and click **Write a new category**, or type the name of an existing category to add to it. Claude writes the questions, checks facts with web search, and the game saves them for good. This takes a few minutes, and you can play meanwhile.
 
+Claude writes in sets of 10, and each set is saved as soon as it is done. If the connection is lost, that set is tried once more. If it fails again, you keep the sets before it. You are normally billed for a set that was cut off, too.
+
+If a VPN is running on a Linux host, these requests go around its tunnel, because a tunnel that reconnects cuts them off. Claude then sees your normal internet address. If the VPN blocks that, they go through the tunnel; to allow it, exclude `api.anthropic.com` in the VPN's settings. Nothing else in the game goes around the VPN.
+
 It needs a one-time sign-in on the host's computer, and usage is billed to your Claude Console account:
 
 ```sh

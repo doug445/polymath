@@ -5,6 +5,8 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
+	"net"
 	"net/http"
 	"strings"
 	"time"
@@ -90,7 +92,7 @@ func (o order) prompt() string {
 func askClaude(ctx context.Context, o order, opts ...option.RequestOption) (string, []question, error) {
 	ctx, cancel := context.WithTimeout(ctx, 20*time.Minute)
 	defer cancel()
-	client := anthropic.NewClient(opts...)
+	client := anthropic.NewClient(append([]option.RequestOption{option.WithHTTPClient(directClient())}, opts...)...)
 	params := anthropic.BetaMessageNewParams{
 		Model:     claudeModel,
 		MaxTokens: 64000,
@@ -110,6 +112,15 @@ func askClaude(ctx context.Context, o order, opts ...option.RequestOption) (stri
 	// A long run of searches comes back paused; sending it back continues it.
 	for range 6 {
 		msg, err := stream(ctx, client, params)
+		if lostConnection(err) && ctx.Err() == nil {
+			// The part that arrived is of no use, so ask again, but only once:
+			// both attempts are billed.
+			select {
+			case <-time.After(retryPause):
+			case <-ctx.Done():
+			}
+			msg, err = stream(ctx, client, params)
+		}
 		if err != nil {
 			return "", nil, explain(err)
 		}
@@ -128,6 +139,14 @@ func askClaude(ctx context.Context, o order, opts ...option.RequestOption) (stri
 		}
 	}
 	return "", nil, errors.New("Claude did not finish. Try again, or ask for fewer questions.")
+}
+
+// retryPause gives a network or tunnel time to come back.
+var retryPause = 30 * time.Second
+
+func lostConnection(err error) bool {
+	var n net.Error
+	return errors.As(err, &n) || errors.Is(err, io.ErrUnexpectedEOF)
 }
 
 func stream(ctx context.Context, client anthropic.Client, params anthropic.BetaMessageNewParams) (*anthropic.BetaMessage, error) {

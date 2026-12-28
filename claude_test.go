@@ -9,6 +9,7 @@ import (
 	"net/http/httptest"
 	"strings"
 	"testing"
+	"time"
 
 	"github.com/anthropics/anthropic-sdk-go/v2/option"
 )
@@ -27,6 +28,11 @@ func fakeClaude(t *testing.T, replies ...[2]string) (opts []option.RequestOption
 			return
 		}
 		w.Header().Set("Content-Type", "text/event-stream")
+		if re[0] == "cut" {
+			fmt.Fprint(w, "event: message_start\n")
+			w.(http.Flusher).Flush()
+			panic(http.ErrAbortHandler)
+		}
 		text, _ := json.Marshal(re[1])
 		for _, e := range []string{
 			`{"type":"message_start","message":{"id":"msg_1","type":"message","role":"assistant","model":"claude-opus-5-6","content":[],"stop_reason":null,"usage":{"input_tokens":1,"output_tokens":1}}}`,
@@ -99,6 +105,20 @@ func TestAskClaudeFailures(t *testing.T) {
 		if _, _, err := askClaude(context.Background(), order{Topic: "x", Count: 10}, opts...); err == nil || !strings.Contains(err.Error(), want) {
 			t.Errorf("%s: got %v, want %q", stop, err, want)
 		}
+	}
+}
+
+func TestLostConnection(t *testing.T) {
+	defer func(d time.Duration) { retryPause = d }(retryPause)
+	retryPause = 0
+	cut, whole := [2]string{"cut"}, [2]string{"end_turn", answer}
+	opts, bodies := fakeClaude(t, cut, whole)
+	if _, qs, err := askClaude(context.Background(), order{Topic: "x", Count: 10}, opts...); err != nil || len(qs) != 1 || len(*bodies) != 2 {
+		t.Errorf("one cut: %v after %d requests", err, len(*bodies))
+	}
+	opts, bodies = fakeClaude(t, cut, cut, whole)
+	if _, _, err := askClaude(context.Background(), order{Topic: "x", Count: 10}, opts...); err == nil || !strings.Contains(err.Error(), "could not reach") || len(*bodies) != 2 {
+		t.Errorf("two cuts: %v after %d requests", err, len(*bodies))
 	}
 }
 
