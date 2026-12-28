@@ -1,6 +1,6 @@
 # Polymath
 
-Hard trivia for two, over the internet, or for you alone. One of you hosts, the other joins with a link. It runs on Linux and Windows 11, and the guest can also just use a browser.
+Hard trivia for two, over the internet, or for you alone. One of you hosts, the other joins with a link. It runs on Windows 11, macOS and Linux, and the guest can also just use a browser.
 
 ![A question in Polymath](docs/question.png)
 
@@ -9,12 +9,55 @@ There are 3,638 questions in 32 categories, from two places:
 - **500 written for Polymath,** in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are challenging, except for sports, which is easy on purpose. Every answer comes with a note on the why, and every question lists the source it was checked against. A new game starts with these eight.
 - **3,138 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them. They have no explanations, and we have not checked the answers. The easy ones are left out, except in sports.
 
+## Install
+
+Everything is on the [latest release](https://github.com/doug445/polymath/releases/latest) page.
+
+### Windows 11
+
+Download **`polymath-windows.exe`** and double-click it. That one file is the whole program: there is no installer and nothing else to install. It shows the game with Edge, which is part of Windows. Keep the file wherever you like, such as your games folder or the desktop.
+
+It is not signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
+
+### macOS
+
+For macOS 13 or newer, on Apple silicon and Intel.
+
+1. Download **`polymath-macos.dmg`**, open it, and drag Polymath onto **Applications**.
+2. Open Polymath. It is not signed with an Apple developer account, so the first time, macOS refuses. Click **Done**, not Move to Trash.
+3. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to Polymath, then **Open**. After this, it opens normally.
+
+The music needs macOS 15.4 or newer. Everything else works without.
+
+### Linux
+
+This installs Polymath, or updates it:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/doug445/polymath/main/install.sh | sh
+```
+
+[The script](install.sh) finds out whether your computer is x86 or ARM (64-bit), downloads the right program, checks it, puts it in `~/.local/bin`, and adds it to your applications menu. It does not need root. If `polymath` would not work as a command yet, it adds that folder to your `PATH`.
+
+The game looks best with Chromium, Chrome, Brave or Edge, where it gets a window of its own. Without them, it opens in your default browser.
+
+To do it by hand, download `polymath-linux-x64` (x86) or `polymath-linux-arm64` (ARM), and run one of these:
+
+```sh
+install -Dm 755 ~/Downloads/polymath-linux-x64 ~/.local/bin/polymath     # x86
+install -Dm 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath   # ARM
+```
+
+To uninstall, delete `~/.local/bin/polymath`, `~/.local/share/applications/polymath.desktop` and `~/.local/share/icons/hicolor/scalable/apps/polymath.svg`.
+
 ## Play
 
-Get the program from the [latest release](https://github.com/doug445/polymath/releases/latest):
+Start Polymath from the menu, or on Linux type `polymath`. Then choose one of these:
 
-- **Windows 11:** `polymath-windows.exe`. It is not signed, so Windows may show "Windows protected your PC". Click **More info**, then **Run anyway**.
-- **Linux:** `polymath-linux-x64`, or `polymath-linux-arm64` for ARM. Make it executable with `chmod +x`.
+- **Play alone:** no internet needed. `polymath solo` goes straight there.
+- **Host a game:** gives you a permanent link to send to a friend.
+- **New player:** paste a link that a friend sent you.
+- **Established player:** join a friend again, without a new link.
 
 **To join,** open the link your friend sent you, or start the program, choose **New player**, and paste the link. Next time, choose **Established player** and click their name. You need nothing else: no account, no open port, no firewall change.
 
@@ -22,33 +65,25 @@ Get the program from the [latest release](https://github.com/doug445/polymath/re
 
 **The link is permanent.** It is the same for every game you host, so your friend needs it only once. They can bookmark it, or click **Join** with your name on it in the app, which remembers you. If you are not hosting yet, both wait for you. In the lobby, **Established player** gives you this link. **New link** gives you one for the current game only, in case the permanent one does not work.
 
-To play: start it from the menu or type polymath, then choose one of these:
-  - Play alone: no internet needed. polymath solo goes straight there.
-  - Host a game: gives you a permanent link to send to a friend. The first time, it downloads Cloudflare's tunnel helper,
-    cloudflared.
-  - New player: paste a link that a friend sent you.
+**To play alone,** choose **Play alone** on the start screen. While you host and wait for your friend, there is also a **Play alone** button in the lobby. If they arrive in the middle of your game, you are told, and they come in when you leave it.
 
-  To quit: close the terminal window or press Ctrl+C in it. Closing only the game window leaves the program running.
-
-A console window stays open next to the game. That is the program itself; closing it quits.
+**To quit** on Windows and Linux, close the console window that stays open next to the game, or press Ctrl+C in it. That is the program itself. While you host, closing only the game window leaves it running. On a Mac, there is just the game window: close it, or press Cmd+Q.
 
 On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` for the rest.
 
-
-
 ## Updating
 
-Download the new release and replace the old program. Nothing needs setting up again. Your key, saved friends, stats, settings and question packs are not in the program or its folder, but in `~/.config/polymath/` (Windows: `%AppData%\polymath\`), and every version uses that folder. To move to another computer, copy it there.
+- **Windows:** download the new `polymath-windows.exe` and replace the old one.
+- **macOS:** download the new `.dmg`, drag Polymath onto **Applications**, and choose **Replace**. macOS asks for **Open Anyway** again.
+- **Linux:** run the install command again.
 
-**To play alone,** choose **Play alone** on the start screen, or start with `polymath solo`. This needs no internet. While you host and wait for your friend, there is also a **Play alone** button in the lobby. If they arrive in the middle of your game, you are told, and they come in when you leave it.
+Your stats and friends are kept, and nothing needs setting up again. Your key, saved friends, stats, settings and question packs are not in the program, but in a folder of their own that every version uses. To move to another computer, copy it there:
 
-  To update linux: download the new polymath-linux-arm64 or polymath-linux-x86 and run this. Your stats and friends are kept.
-
-  `install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath # ARM64` 
-  
-  `install -m 755 ~/Downloads/polymath-linux-x86 ~/.local/bin/polymath # x86`
-
-  To update windows: download the new polymath-windows.exe and save to your games folder or desktop. Your stats and friends are kept.
+| | Polymath's folder |
+|---|---|
+| Windows | `%AppData%\polymath\` |
+| macOS | `~/Library/Application Support/polymath/` |
+| Linux | `~/.config/polymath/` |
 
 ## Rules
 
@@ -91,7 +126,7 @@ To turn this off, clear **Swap added questions with friends** on the start scree
 
 ### Written by you
 
-Put a text file in `~/.config/polymath/questions/` (Windows: `%AppData%\polymath\questions\`) and start the game again. A new name makes a new category, and an existing name adds to that one. A category needs three questions to be playable. The right answer goes first; the game shuffles them.
+Put a text file in the `questions` folder inside [Polymath's folder](#updating) and start the game again. A new name makes a new category, and an existing name adds to that one. A category needs three questions to be playable. The right answer goes first; the game shuffles them.
 
 ```
 # category: Jazz
@@ -111,15 +146,16 @@ Found a wrong answer in the built-in questions, (OTDB) ones included? They are i
 
 ## How it works
 
-It is one Go program with the interface built in. The host's copy runs the game and is the only one that knows the answers; the guest's window gets them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. There is room for one guest.
+It is one Go program with the interface built in. On a Mac, [a small app](mac/main.swift) around it provides the window. The host's copy runs the game and is the only one that knows the answers; the guest's window gets them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. There is room for one guest.
 
-The link carries a random code, which stays the same between games. Whoever has it can join you, so treat the link like a key. To stop old links from working, quit Polymath and delete `me.json` from `~/.config/polymath/` (Windows: `%AppData%\polymath\`). This also forgets your name and the friends you joined.
+The link carries a random code, which stays the same between games. Whoever has it can join you, so treat the link like a key. To stop old links from working, quit Polymath and delete `me.json` from [Polymath's folder](#updating). This also forgets your name and the friends you joined.
 
 The tunnel's address is new each time. So that friends can find it, the host's copy leaves it at [ntfy.sh](https://ntfy.sh), a free public message service, and the guest's copy looks there. So does [the page](docs/join.js) that the permanent link opens, which GitHub serves; the code comes after the `#`, so it is not sent to GitHub. The address is encrypted with a key made from the code. The service sees that two computers use the same random mailbox, but not the address, the code, or your names. With `-lan`, nothing is sent there.
 
 ```sh
 go test ./...   # tests
-./build.sh      # all downloads, into dist/
+./build.sh      # the Windows and Linux downloads, into dist/
+mac/build.sh    # the .dmg, only on a Mac
 ```
 
 ## Music
