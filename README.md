@@ -44,7 +44,7 @@ Download the new release and replace the old program. Nothing needs setting up a
 
   To update: download the new polymath-linux-arm64 and run this. Your stats and friends are kept.
 
-  install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath
+  `install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath`
 
 
 
