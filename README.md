@@ -19,15 +19,31 @@ Get the program from the [latest release](https://github.com/doug445/polymath/re
 
 **The link is permanent.** It is the same for every game you host, so your friend needs it only once. They can bookmark it, or click **Join** with your name on it in the app, which remembers you. If you are not hosting yet, both wait for you. In the lobby, **Established player** gives you this link. **New link** gives you one for the current game only, in case the permanent one does not work.
 
+To play: start it from the menu or type polymath, then choose one of these:
+  - Play alone: no internet needed. polymath solo goes straight there.
+  - Host a game: gives you a permanent link to send to a friend. The first time, it downloads Cloudflare's tunnel helper,
+    cloudflared.
+  - New player: paste a link that a friend sent you.
+
+  To quit: close the terminal window or press Ctrl+C in it. Closing only the game window leaves the program running.
+
 A console window stays open next to the game. That is the program itself; closing it quits.
 
 On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` for the rest.
+
+
 
 ## Updating
 
 Download the new release and replace the old program. Nothing needs setting up again. Your key, saved friends, stats, settings and question packs are not in the program or its folder, but in `~/.config/polymath/` (Windows: `%AppData%\polymath\`), and every version uses that folder. To move to another computer, copy it there.
 
 **To play alone,** choose **Play alone** on the start screen, or start with `polymath solo`. This needs no internet. While you host and wait for your friend, there is also a **Play alone** button in the lobby. If they arrive in the middle of your game, you are told, and they come in when you leave it.
+
+  To update: download the new polymath-linux-arm64 and run this. Your stats and friends are kept.
+
+  install -m 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath
+
+
 
 ## Rules
 
