@@ -92,7 +92,7 @@ func (o order) prompt() string {
 func askClaude(ctx context.Context, o order, opts ...option.RequestOption) (string, []question, error) {
 	ctx, cancel := context.WithTimeout(ctx, 20*time.Minute)
 	defer cancel()
-	client := anthropic.NewClient(append([]option.RequestOption{option.WithHTTPClient(directClient())}, opts...)...)
+	client := anthropic.NewClient(opts...)
 	params := anthropic.BetaMessageNewParams{
 		Model:     claudeModel,
 		MaxTokens: 64000,
