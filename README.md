@@ -1,4 +1,4 @@
-# Polymath
+<h1 align="center"><a href="https://doug445.github.io/polymath/"><img src="docs/logo.png" width="640" alt="Polymath"></a></h1>
 
 Trivia for up to eight, over the internet, or for you alone, hard or easier. One of you hosts, the others join with a link. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
 

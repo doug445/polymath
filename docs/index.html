@@ -3,14 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://ntfy.sh https://*.trycloudflare.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://ntfy.sh https://*.trycloudflare.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex">
-<title>Join a Polymath game</title>
-<link rel="stylesheet" href="join.css">
+<title>Polymath: a trivia game for up to eight friends</title>
+<meta name="description" content="A free trivia game for Windows, macOS and Linux. Play with up to eight over the internet, or alone. 40,794 questions, hard or easier. Friends join in a browser with one link, without an account.">
+<link rel="canonical" href="https://doug445.github.io/polymath/">
+<meta name="theme-color" content="#0a0a12">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Polymath">
+<meta property="og:title" content="Polymath: a trivia game for up to eight friends">
+<meta property="og:description" content="Play over the internet or alone, hard or easier. Free, for Windows, macOS and Linux. Friends can join in a browser.">
+<meta property="og:url" content="https://doug445.github.io/polymath/">
+<meta property="og:image" content="https://doug445.github.io/polymath/logo.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="The Polymath logo, a ring of eight colored wedges, above the name">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="join.css?2">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
+
+<!-- Players' links have a code after the #. For them, join.js shows this part
+     instead of the website. So the website cannot have #links of its own. -->
+<main id="game">
   <h1>Polymath</h1>
   <p id="about">Trivia for up to eight. This link works for every game with this friend, so bookmark this page.</p>
   <form id="join">
@@ -20,6 +38,63 @@
   </form>
   <p id="status" role="status" hidden></p>
 </main>
-<script src="join.js"></script>
+<script src="join.js?2"></script>
+
+<div id="site">
+<header>
+  <h1><img src="wordmark.png" width="702" height="539" alt="Polymath"></h1>
+  <p class="lede">A trivia game for up to eight friends over the internet, or for you alone. Hard or easier, free, and without an account.</p>
+  <nav aria-label="Downloads">
+    <a class="btn" href="https://github.com/doug445/polymath/releases/latest/download/polymath-windows.exe">Download for Windows</a>
+    <a class="btn" href="https://github.com/doug445/polymath/releases/latest/download/polymath-macos.dmg">Download for macOS</a>
+    <a class="btn" href="https://github.com/doug445/polymath#linux">Install on Linux</a>
+  </nav>
+  <p class="note">Did a friend send you a link? Just open it. You do not need to install anything.</p>
+</header>
+
+<main>
+<figure>
+  <a href="question.png"><img src="question.png" width="1280" height="860" alt="A question in Polymath with four answers to choose from. The host's score, wedges and stats are on the left, the other players in short on the right."></a>
+  <figcaption>Everybody answers the same question. The first right answer in a category fills its wedge.</figcaption>
+</figure>
+
+<h2>How it works</h2>
+<ol>
+  <li><strong>One of you hosts.</strong> Start Polymath and choose <b>Host a game</b>. No open port, no firewall change.</li>
+  <li><strong>Send your friends the link.</strong> They join in a browser on any computer or phone, or in the app.</li>
+  <li><strong>Start when you like.</strong> Latecomers can still join in the middle of the game.</li>
+</ol>
+
+<h2>What you get</h2>
+<ul>
+  <li><strong>40,794 questions in 52 categories.</strong> The host chooses hard trivia or easier trivia.</li>
+  <li><strong>A link for life.</strong> The host's link stays the same for every game, and each player can have one of their own that keeps their name and stats on any computer.</li>
+  <li><strong>Stats for all time:</strong> wins and losses, accuracy, streaks, and strong and weak areas.</li>
+  <li><strong>No waiting for people who leave.</strong> The game goes on without them, and they can come back and keep their score.</li>
+  <li><strong>Your own questions.</strong> Write them in a text file, or have Claude write a category on any topic. That uses your own Claude Console account, which bills you for it.</li>
+  <li><strong>Arcade sounds and chiptune music,</strong> which you can turn off.</li>
+</ul>
+
+<figure>
+  <a href="lobby.png"><img src="lobby.png" width="1280" height="860" loading="lazy" alt="The host's lobby: the players who have joined, the link to send, the choice between hard and easier trivia, and the categories."></a>
+  <figcaption>The lobby, where the host chooses the kind of game and the eight categories.</figcaption>
+</figure>
+
+<h2>Install</h2>
+<h3>Windows 11</h3>
+<p>Download <a href="https://github.com/doug445/polymath/releases/latest/download/polymath-windows.exe">polymath-windows.exe</a> and double-click it. It is not signed, so Windows may warn you: click <b>More info</b>, then <b>Run anyway</b>.</p>
+<h3>macOS 13 or newer</h3>
+<p>Open <a href="https://github.com/doug445/polymath/releases/latest/download/polymath-macos.dmg">polymath-macos.dmg</a> and drag Polymath onto <b>Applications</b>. It is not signed with an Apple developer account, so the first time, click <b>Open Anyway</b> in <b>System Settings &gt; Privacy &amp; Security</b>.</p>
+<h3>Linux</h3>
+<p>For 64-bit x86 and ARM. The same command updates it later:</p>
+<pre tabindex="0"><code>curl -fsSL https://raw.githubusercontent.com/doug445/polymath/main/install.sh | sh</code></pre>
+<p>The <a href="https://github.com/doug445/polymath#readme">manual</a> has the rules, the keys, and how to update and to add questions.</p>
+</main>
+
+<footer>
+  <p><a href="https://github.com/doug445/polymath">Source</a> <a href="https://github.com/doug445/polymath/releases/latest">Latest release</a> <a href="https://github.com/doug445/polymath/issues">Report a problem</a> <a href="https://github.com/doug445/polymath/blob/main/LICENSE">MIT license</a></p>
+  <p>Many of the questions come from <a href="https://opentdb.com">Open Trivia DB</a> and <a href="https://github.com/uberspot/OpenTriviaQA">OpenTriviaQA</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+</footer>
+</div>
 </body>
 </html>

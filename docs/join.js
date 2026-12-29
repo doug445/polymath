@@ -1,4 +1,4 @@
-// The permanent link opens this page. It finds the host's game of the moment
+// The permanent link opens this page, which is also the website. This finds the host's game of the moment
 // the same way the program does; see friends.go. The code comes after the #,
 // so browsers do not send it to the site that serves this page.
 "use strict";
@@ -78,7 +78,11 @@ $("join").addEventListener("submit", (e) => {
   if (name) join(name);
   else $("name").focus();
 });
-if (!/^[A-Z2-7]{26}$/.test(code)) {
+const visitor = location.hash.length < 2; // here for the website, not for a game
+if (!visitor) document.documentElement.className = "game";
+if (visitor) {
+  // nobody to join
+} else if (!/^[A-Z2-7]{26}$/.test(code)) {
   $("join").hidden = true;
   $("about").textContent = "This link is incomplete. Ask your friend to copy it again.";
 } else if (self) {
