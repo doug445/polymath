@@ -63,6 +63,13 @@ func TestMailbox(t *testing.T) {
 	if got, err := lookup(ctx, relay, code); got != "https://new-one.trycloudflare.com" || err != nil {
 		t.Fatal("got", got, err)
 	}
+	const deeper = "https://some-words.z1.trycloudflare.com" // Cloudflare gives out these, too
+	if err := announce(ctx, relay, code, deeper); err != nil {
+		t.Fatal(err)
+	}
+	if got, err := lookup(ctx, relay, code); got != deeper || err != nil {
+		t.Fatal("got", got, err)
+	}
 	if got, _ := lookup(ctx, relay, code+"X"); got != "" {
 		t.Fatal("another code found", got)
 	}
@@ -203,6 +210,9 @@ func TestPermanentLink(t *testing.T) {
 	}
 	if !strings.Contains(string(js), `const relay = "`+relay+`"`) {
 		t.Error("docs/join.js looks elsewhere")
+	}
+	if !strings.Contains(string(js), "/"+strings.ReplaceAll(strings.ReplaceAll(tunnelBase.String(), "?:", ""), "/", `\/`)+"/") {
+		t.Error("docs/join.js accepts other addresses")
 	}
 }
 

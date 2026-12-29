@@ -169,7 +169,7 @@ func readLink(s string) (code, name string, ok bool) {
 	return m[1], cleanName(name, ""), err == nil
 }
 
-var tunnelBase = regexp.MustCompile(`^https://[a-z0-9-]+\.trycloudflare\.com$`)
+var tunnelBase = regexp.MustCompile(`^https://(?:[a-z0-9-]+\.){1,3}trycloudflare\.com$`)
 
 func derive(code, use string) []byte {
 	b, err := hkdf.Key(sha256.New, []byte(code), nil, "polymath "+use, 32)

@@ -25,7 +25,7 @@ async function lookup(box, key) {
       const sealed = Uint8Array.from(atob(m.message), (c) => c.charCodeAt(0));
       const open = new TextDecoder().decode(await crypto.subtle.decrypt(
         { name: "AES-GCM", iv: sealed.slice(0, 12) }, key, sealed.slice(12)));
-      if (/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(open)) base = open;
+      if (/^https:\/\/([a-z0-9-]+\.){1,3}trycloudflare\.com$/.test(open)) base = open;
     } catch { /* not from the host */ }
   }
   return base;

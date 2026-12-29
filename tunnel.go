@@ -23,7 +23,9 @@ import (
 	"time"
 )
 
-var tunnelURL = regexp.MustCompile(`https://[a-z0-9-]+\.trycloudflare\.com`)
+// tunnelURL finds the address in what the helper prints. Most have one name in
+// front, but some have more, such as some-words.z1.trycloudflare.com.
+var tunnelURL = regexp.MustCompile(`https://(?:[a-z0-9-]+\.){1,3}trycloudflare\.com\b`)
 
 // findCloudflared returns Cloudflare's tunnel helper if this computer has it:
 // installed by the player, or fetched by us before.
@@ -174,9 +176,12 @@ func stopped(last string) error {
 func waitForName(ctx context.Context, host string) {
 	ctx, cancel := context.WithTimeout(ctx, 40*time.Second)
 	defer cancel()
+	// The parts of trycloudflare.com have different servers.
+	_, zone, _ := strings.Cut(host, ".")
+	names, _ := net.DefaultResolver.LookupNS(ctx, zone+".")
 	var servers []string
-	for _, ns := range []string{"kevin.ns.cloudflare.com", "marjory.ns.cloudflare.com"} {
-		a, _ := net.DefaultResolver.LookupHost(ctx, ns)
+	for _, ns := range names {
+		a, _ := net.DefaultResolver.LookupHost(ctx, ns.Host)
 		servers = append(servers, a...)
 	}
 	if len(servers) == 0 {

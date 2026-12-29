@@ -646,6 +646,19 @@ func TestUnpack(t *testing.T) {
 	}
 }
 
+func TestTunnelAddress(t *testing.T) {
+	for line, want := range map[string]string{
+		"INF |  https://post-farm-faced-conclude.trycloudflare.com        |":         "https://post-farm-faced-conclude.trycloudflare.com",
+		"INF |  https://higher-cents-attachment-fwd.z1.trycloudflare.com  |":         "https://higher-cents-attachment-fwd.z1.trycloudflare.com",
+		"INF Requesting new quick Tunnel on trycloudflare.com...":                    "",
+		"INF Thank you for trying Cloudflare Tunnel. See https://www.cloudflare.com": "",
+	} {
+		if got := tunnelURL.FindString(line); got != want {
+			t.Errorf("%q from %q", got, line)
+		}
+	}
+}
+
 func TestTunnelProblems(t *testing.T) {
 	if err := stopped("quick tunnel provisioning failed with status 429"); !strings.Contains(err.Error(), "Wait a while") {
 		t.Error(err)
