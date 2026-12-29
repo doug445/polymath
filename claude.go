@@ -29,7 +29,7 @@ type order struct {
 	Have       []string // questions the category already has
 }
 
-const writerRules = `You write multiple-choice questions for Polymath, a trivia game played by two well-read adults.
+const writerRules = `You write multiple-choice questions for Polymath, a trivia game for friends.
 
 What makes a good question here:
 - It is challenging. An educated person should have to think, and should be able to reason towards the answer. Avoid both what everybody knows and pure minutiae such as exact dates. The exception is sport: questions about sport are easy.

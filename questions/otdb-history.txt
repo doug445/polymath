@@ -1,7 +1,9 @@
 # category: History (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Who was a military strategist in the Eastern Zhou period?
 A: Sun Tzu
@@ -1906,3 +1908,558 @@ A: France
 - Italy
 - Austria
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Where did first known lesbian rights organization in the United States, Daughters of Bilitis, start?
+A: San Francisco
+- New York
+- Chicago
+- Los Angeles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous world leader is famed for the saying, "Let them eat cake", yet is rumored that he/she never said it at all?
+A: Marie Antoinette
+- Czar Nicholas II
+- Elizabeth I
+- Henry VIII
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "Trail of Tears" was a result of which United States President's Indian Removal Policy?
+A: Andrew Jackson
+- Harry S. Truman
+- Martin Van Buren
+- John Quincy Adams
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year was Nelson Mandela released from prison
+A: 1990
+- 1994
+- 1992
+- 1980
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first ruler of Haiti after the country had gained its independence?
+A: Jean-Jacques Dessalines
+- Toussaint Louverture
+- Henri Christophe
+- Alexandre Petion
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which country was the Statue of Liberty built and exported to the United States of America?
+A: France
+- Germany
+- Spain
+- England
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first president of the United States?
+A: George Washington
+- James Madison
+- Thomas Jefferson
+- James K. Polk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first president of Kenya?
+A: Jomo Kenyatta
+- Daniel Moi
+- Tom Mboya
+- Oginga Odinga
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which German field marshal was known as the `Desert Fox`?
+A: Erwin Rommel
+- Ernst Busch
+- Wolfram Freiherr von Richthofen
+- Wilhelm List
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following ancient peoples was NOT classified as Hellenic (Greek)?
+A: Illyrians
+- Dorians
+- Achaeans
+- Ionians
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A collection of Sanskrit hymns and verses known as the Vedas are sacred texts in what religion?
+A: Hinduism
+- Judaism
+- Islam
+- Buddhism
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What war did George Orwell famously volunteer for and nearly died in?
+A: Spanish Civil War
+- World War I
+- World War II
+- Russian Civil War
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these landmarks is not included in the original 'Seven Wonders of the Ancient World'?
+A: Great Wall of China
+- Great Pyramid of Giza
+- Colossus of Rhodes
+- Hanging Gardens of Babylon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When is the Ides of March?
+A: March 15
+- March 14
+- March 31
+- March 1
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Prime Minister of Japan when Japan declared war on the US?
+A: Hideki Tojo
+- Michinomiya Hirohito
+- Isoroku Yamamoto
+- Fumimaro Konoe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many manned moon landings have there been?
+A: 6
+- 1
+- 3
+- 7
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Manfred von Richthofen's nickname?
+A: The Red Baron
+- The High Flying Ace
+- The Blue Serpent
+- The Germany Gunner
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was Brazil was a former colony under?
+A: Portugal
+- Spain
+- The Netherlands
+- France
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The idea of Socialism was articulated and advanced by whom?
+A: Karl Marx
+- Vladimir Lenin
+- Joseph Stalin
+- Vladimir Putin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the official German currency until 2002?
+A: Mark
+- Frank
+- Pound sterling
+- Reichtoken
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During WWII, in 1945, the United States dropped atomic bombs on the two Japanese cities of Hiroshima and what other city?
+A: Nagasaki
+- Kawasaki
+- Tokyo
+- Kagoshima
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these countries remained neutral during World War II?
+A: Switzerland
+- United Kingdom
+- France
+- Italy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How old was Adolf Hitler when he died?
+A: 56
+- 43
+- 65
+- 47
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the nuclear power plant in Chernobyl melt down?
+A: 1986
+- 1991
+- 1975
+- 1998
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How was Socrates executed?
+A: Poison
+- Decapitation
+- Firing squad
+- Crucifixion
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who rode on horseback to warn the Minutemen that the British were coming during the U.S. Revolutionary War?
+A: Paul Revere
+- Thomas Paine
+- Henry Longfellow
+- Nathan Hale
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: King Henry VIII was the second monarch of which European royal house?
+A: Tudor
+- York
+- Stuart
+- Lancaster
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was William Frederick Cody better known as?
+A: Buffalo Bill
+- Billy the Kid
+- Wild Bill Hickok
+- Pawnee Bill
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was among those killed in the 2010 Smolensk, Russia plane crash tragedy?
+A: The Polish President
+- Pope John Paul II
+- Bang-Ding Ow
+- Albert Putin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Google founded?
+A: September 4, 1998
+- October 9, 1997
+- December 12, 1989
+- Feburary 7th, 2000
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 1453, which important city fell?
+A: Constantinople
+- Rome
+- Hamburg
+- Athens
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The original Roman alphabet lacked the following letters EXCEPT:
+A: X
+- W
+- U
+- J
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How long did World War II last?
+A: 6 years
+- 4 years
+- 5 years
+- 7 years
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these was not a beach landing site in the Invasion of Normandy?
+A: Silver
+- Gold
+- Juno
+- Sword
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the United States of America celebrate during the 4th of July?
+A: The signing of the Declaration of Independence
+- The anniversary of the Battle of Gettysburg
+- The crossing of the Delaware River
+- The ratification of the Constitution
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country was Josef Stalin born in?
+A: Georgia
+- Russia
+- Germany
+- Poland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Pol Pot was the former dictator of which country?
+A: Cambodia
+- Laos
+- North Korea
+- Vietnam
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the Confederate general in the American Civil War?
+A: Robert E. Lee
+- George A. Custer
+- Ulysses S. Grant
+- George B. McClellan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which modern country is known as "The Graveyard of Empires"?
+A: Afghanistan
+- China
+- Iraq
+- Russia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did World War II end?
+A: 1945
+- 1943
+- 1947
+- 1950
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: These two countries held a commonwealth from the 16th to 18th century.
+A: Poland and Lithuania
+- Hutu and Rwanda
+- North Korea and South Korea
+- Bangladesh and Bhutan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who succeded Josef Stalin as the leader of the Soviet Union?
+A: Nikita Krushchev
+- Lavrentiy Beria
+- Vyacheslav Molotov
+- Georgy Malenkov
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following African countries was most successful in resisting colonization?
+A: Ethiopia
+- Côte d’Ivoire
+- Congo
+- Namibia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the Titanic sink?
+A: 1912
+- 1930
+- 1917
+- 1941
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many Sister Ships were related to the TItanic?
+A: 2
+- 4
+- 3
+- 1
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries was not an axis power during World War II?
+A: Soviet Union
+- Italy
+- Germany
+- Japan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name commonly given to the ancient trade routes that connected the East and West of Eurasia?
+A: Silk Road
+- Spice Road
+- Clay Road
+- Salt Road
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which game was the Game of the Year in 2018?
+A: God of War
+- Detroit: Become Human
+- Red Dead Redemption 2
+- A Way Out
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: To what political party did Abraham Lincoln belong when elected POTUS?
+A: Republican
+- Democrat
+- Independent
+- Whig
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What battle was the longest in World War I, lasting approximately 303 days?
+A: Battle of Verdun
+- Battle of Passchendaele
+- Battle of Amiens
+- Battle of Stalingrad
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the Byzantine Empire collapse?
+A: 1453
+- 1299
+- 1353
+- 1498
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The collapse of the Soviet Union took place in which year?
+A: 1991
+- 1992
+- 1891
+- 1990
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the Wall Street Crash take place?
+A: 1929
+- 1932
+- 1930
+- 1925
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 1939, Britain and France declared war on Germany after it invaded which country?
+A: Poland
+- Czechoslovakia
+- Austria
+- Hungary
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which war did the atomic bombings of Hiroshima and Nagasaki occur?
+A: World War II
+- World War I
+- Russo-Japanese War
+- First Sino-Japanese War
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which South American country fought Great Britain over the Falkland Islands in 1982?
+A: Argentina
+- Brazil
+- Chile
+- Venezuela
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these countries was NOT in the Central Powers during WWI?
+A: Spain
+- Austria-Hungary
+- Turkey
+- Germany
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous military commander marched an army, which included war elephants, over the Alps during the Second Punic War?
+A: Hannibal
+- Garmanicus
+- Alexander the Great
+- Tiberius
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these tanks was designed and operated by the United Kingdom?
+A: Tog II
+- M4 Sherman
+- Tiger H1
+- T-34
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the Battle of the Somme begin?
+A: July 1st, 1916
+- August 1st, 1916
+- July 2nd, 1916
+- June 30th, 1916
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did the Great Northern War, between Russia and Sweden, end?
+A: 1721
+- 1726
+- 1727
+- 1724
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did World War I begin?
+A: 1914
+- 1905
+- 1919
+- 1925
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year did the Invasion of Kuwait by Iraq occur?
+A: 1990
+- 1992
+- 1988
+- 1986
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first American in space?
+A: Alan Shephard
+- Neil Armstrong
+- John Glenn
+- Jim Lovell
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country joined the EU in 2013?
+A: Croatia
+- Bulgaria
+- Slovenia
+- Turkey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who led the Communist Revolution of Russia?
+A: Vladimir Lenin
+- Joseph Stalin
+- Vladimir Putin
+- Mikhail Gorbachev
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first sport to have been played on the moon?
+A: Golf
+- Football
+- Tennis
+- Soccer
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first prime minister of Canada?
+A: John Macdonald
+- John Abbott
+- Alexander Mackenzie
+- Robert Borden
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On what street did the 1666 Great Fire of London start?
+A: Pudding Lane
+- Baker Street
+- Houses of Parliament
+- St Paul's Cathedral
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 1720, England was in massive debt and became involved in the South Sea Bubble. Who was the main mastermind behind it?
+A: John Blunt
+- Daniel Defoe
+- Robert Harley
+- John Churchill
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the M1911 pistol designed?
+A: 1911
+- 1907
+- 1899
+- 1917
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is widely considered to be the oldest civilization known to mankind?
+A: Sumeria
+- Babylon
+- Assyria
+- Phoenicia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the historical name of Sri Lanka?
+A: Ceylon
+- Myanmar
+- Colombo
+- Badulla
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Ottoman Empire was dissolved after their loss in which war?
+A: World War I
+- Crimean War
+- Serbian Revolution
+- Second Balkan War
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Abolitionist John Brown raided the arsenal in which Virginia Town?
+A: Harper's Ferry
+- Richmond
+- Harrisonburg
+- Martinsburg
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to legend, the ancient Greeks constructed a huge wooden model of which animal to gain entrance to Troy?
+A: Horse
+- Goat
+- Elephant
+- Wolf
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who discovered Penicillin?
+A: Alexander Flemming
+- Marie Curie
+- Alfred Nobel
+- Louis Pasteur
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The RMS Titanic sunk during her maiden voyage from Southampton, England to which American city?
+A: New York City
+- Boston
+- Philadelphia
+- Washington
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which modern day country is the region that was known as Phrygia in ancient times?
+A: Turkey
+- Syria
+- Greece
+- Egypt
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,5 +1,7 @@
 # category: Literature
 
+# level: hard
+
 Q: Which novel opens with the line 'Happy families are all alike; every unhappy family is unhappy in its own way'?
 A: Anna Karenina
 - War and Peace

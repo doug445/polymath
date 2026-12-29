@@ -1,7 +1,9 @@
 # category: Computers (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: The internet domain .fm is the country-code top-level domain for which Pacific Ocean island nation?
 A: Micronesia
@@ -709,3 +711,341 @@ A: Complementary metal–oxide–semiconductor
 - Computer-made operating system
 - Computer-made oscillating static
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: The Electron computer was released in Britain during 1983 for the home computing market, by which company?
+A: Acorn Computers
+- Sinclair Research
+- Amstrad PLC
+- Commodore Business Machines
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In web design, what does CSS stand for?
+A: Cascading Style Sheet
+- Counter Strike: Source
+- Corrective Style Sheet
+- Computer Style Sheet
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Color model CMYK stands for?
+A: Cyan, Magenta, Yellow, and Black
+- Cream, Maroon, Yellow, and Black
+- Cyan, Magenta, Yellow, and Khaki
+- Cream, Maroon, Yellow, and Khaki
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The series of the Intel HD graphics generation succeeding that of the 5000 and 6000 series (Broadwell) is called:
+A: HD Graphics 500
+- HD Graphics 700
+- HD Graphics 600
+- HD Graphics 7000
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many bits are commonly in a single byte?
+A: Eight bits
+- Six bits
+- Twelve bits
+- Fifteen bits
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which SQL keyword is used to fetch data from a database?
+A: SELECT
+- INDEX
+- VALUES
+- EXEC
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the domain name for the country Tuvalu?
+A: .tv
+- .tu
+- .tt
+- .tl
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The numbering system with a radix of 16 is more commonly referred to as
+A: Hexidecimal
+- Binary
+- Duodecimal
+- Octal
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In any programming language, what is the most common way to iterate through an array?
+A: 'For' loops
+- 'If' Statements
+- 'Do-while' loops
+- 'While' loops
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The programming language 'Swift' was created to replace what other programming language?
+A: Objective-C
+- C#
+- Ruby
+- C++
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the Prt Sc button do?
+A: Captures what's on the screen and copies it to your clipboard
+- Nothing
+- Saves a .png file of what's on the screen in your screenshots folder in photos
+- Closes all windows
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the "MP" stand for in MP3?
+A: Moving Picture
+- Music Player
+- Multi Pass
+- Micro Point
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the term USB stand for?
+A: Universal Serial Bus
+- Universal Simtex Blot
+- Unified Signal Bus
+- Unityped Semtex Backer
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which programming language shares its name with an island in Indonesia?
+A: Java
+- Python
+- C
+- Jakarta
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does SSD stand for?
+A: Solid State Drive
+- Solution Source Disk
+- Solid State Disk
+- Source Solution Drive
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: HTML is what type of language?
+A: Markup Language
+- Macro Language
+- Programming Language
+- Scripting Language
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What language does Node.js use?
+A: JavaScript
+- Java
+- Java Source
+- Joomla Source Code
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the International System of Units, how many bytes are in a kilobyte of RAM?
+A: 1000
+- 512
+- 1024
+- 500
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In computing, what does LAN stand for?
+A: Local Area Network
+- Long Antenna Node
+- Light Access Node
+- Land Address Navigation
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the computer software acronym JVM stand for?
+A: Java Virtual Machine
+- Java Vendor Machine
+- Java Visual Machine
+- Just Virtual Machine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This mobile OS held the largest market share in 2012.
+A: iOS
+- Android
+- BlackBerry
+- Symbian
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does GHz stand for?
+A: Gigahertz
+- Gigahotz
+- Gigahetz
+- Gigahatz
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How long is an IPv6 address?
+A: 128 bits
+- 32 bits
+- 64 bits
+- 128 bytes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What amount of bits commonly equals one byte?
+A: 8
+- 1
+- 2
+- 64
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Layer 7 of the OSI model?
+A: Application
+- Session
+- Network
+- Present
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Hexadecimal", what color would be displayed from the color code? "#00FF00"?
+A: Green
+- Red
+- Blue
+- Yellow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which computer language would you associate Django framework with?
+A: Python
+- C#
+- C++
+- Java
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In networking, what does OSPF stand for?
+A: Open Shortest Path First
+- Order State Part First
+- Order Sense Ping Find
+- Open Signal Path Finder
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On Twitter, what was the original character limit for a Tweet?
+A: 140
+- 120
+- 160
+- 100
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most preferred image format used for logos in the Wikimedia database?
+A: .svg
+- .png
+- .jpeg
+- .gif
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What kind of memory is used on memory cache?
+A: SRAM
+- DRAM
+- ROM
+- Flash
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If you were to code software in this language you'd only be able to type 0's and 1's.
+A: Binary
+- JavaScript
+- C++
+- Python
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the programming language Java, which of these keywords would you put on a variable to make sure it doesn't get modified?
+A: Final
+- Static
+- Private
+- Public
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company was established on April 1st, 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne?
+A: Apple
+- Microsoft
+- Atari
+- Commodore
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?
+A: Ctrl + C
+- Ctrl + X
+- Alt + C
+- Alt + X
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many values can a single byte represent?
+A: 256
+- 8
+- 1
+- 1024
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many kilobytes in one gigabyte (in decimal)?
+A: 1000000
+- 1024
+- 1000
+- 1048576
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The C programming language was created by this American computer scientist.
+A: Dennis Ritchie
+- Tim Berners Lee
+- al-Khwārizmī
+- Willis Ware
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In computing, what does MIDI stand for?
+A: Musical Instrument Digital Interface
+- Musical Interface of Digital Instruments
+- Modular Interface of Digital Instruments
+- Musical Instrument Data Interface
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On a standard American QWERTY keyboard, what symbol will you enter if you hold the shift key and press 1?
+A: Exclamation Mark
+- Dollar Sign
+- Percent Sign
+- Asterisk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When Gmail first launched, how much storage did it provide for your email?
+A: 1GB
+- 512MB
+- 5GB
+- Unlimited
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does CPU stand for?
+A: Central Processing Unit
+- Central Process Unit
+- Computer Personal Unit
+- Central Processor Unit
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the code name for the mobile operating system Android 7.0?
+A: Nougat
+- Ice Cream Sandwich
+- Jelly Bean
+- Marshmallow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In computing, how many bits are in a nibble?
+A: 4
+- 16
+- 32
+- 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which computer hardware device provides an interface for all other connected devices to communicate?
+A: Motherboard
+- Central Processing Unit
+- Hard Disk Drive
+- Random Access Memory
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What programming language was GitHub written in?
+A: Ruby
+- JavaScript
+- Python
+- Lua
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does LTS stand for in the software market?
+A: Long Term Support
+- Long Taco Service
+- Ludicrous Transfer Speed
+- Ludicrous Turbo Speed
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Windows OS was delevoped by which company?
+A: Microsoft
+- Apple
+- Nokia
+- IBM
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

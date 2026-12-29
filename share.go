@@ -25,6 +25,7 @@ type pack struct {
 }
 
 type swap struct {
+	From  string   `json:"from"` // the guest's name
 	Have  []string `json:"have"` // keys of all added questions ever seen here
 	Packs []pack   `json:"packs"`
 }
@@ -99,9 +100,12 @@ func (g *game) swap(in swap) (swap, error) {
 	if !g.sharing {
 		return swap{}, errNotSharing
 	}
-	from := "your friend"
-	if g.seats[1] != nil {
-		from = g.seats[1].name
+	from := cleanName(in.From, "")
+	if from == "" { // an older app
+		from = "a friend"
+		if g.present() == 2 && g.seats[1] != nil {
+			from = g.seats[1].name
+		}
 	}
 	got, err := g.lib.take(in.Packs)
 	if got != "" && !g.writing {
@@ -116,7 +120,10 @@ func (g *game) swap(in swap) (swap, error) {
 		gave = append(gave, fmt.Sprintf("%s (%d)", p.Topic, len(p.Questions)))
 	}
 	if gave != nil {
-		g.gave = strings.Join(gave, ", ")
+		if g.gave == nil {
+			g.gave = map[string]string{}
+		}
+		g.gave[strings.ToLower(from)] = strings.Join(gave, ", ")
 	}
 	if got != "" || gave != nil {
 		g.broadcast()
@@ -125,7 +132,7 @@ func (g *game) swap(in swap) (swap, error) {
 }
 
 func (t *table) swapHandler(w http.ResponseWriter, r *http.Request) {
-	if !same(r.URL.Query().Get("code"), t.code) {
+	if !t.accepts(r.URL.Query().Get("code")) {
 		http.Error(w, "wrong code", http.StatusForbidden)
 		return
 	}
@@ -144,12 +151,12 @@ func (t *table) swapHandler(w http.ResponseWriter, r *http.Request) {
 
 // swapOnce is the guest's side. It reports whether anything changed hands, in
 // which case there may be more. theirs is what the host knew the last time.
-func swapOnce(ctx context.Context, link string, theirs []string, use func(func(*library)) bool) (now []string, more bool, err error) {
+func swapOnce(ctx context.Context, link, name string, theirs []string, use func(func(*library)) bool) (now []string, more bool, err error) {
 	u, err := url.Parse(link)
 	if err != nil {
 		return nil, false, err
 	}
-	var out swap
+	out := swap{From: name}
 	if !use(func(l *library) {
 		out.Have = l.have()
 		if theirs != nil {
@@ -217,7 +224,7 @@ func (a *app) swapWith(link string) {
 		sleep(ctx, 3*time.Second) // until our player has taken their seat
 		var theirs []string
 		for failed := 0; ctx.Err() == nil && failed < 10; {
-			now, more, err := swapOnce(ctx, link, theirs, use)
+			now, more, err := swapOnce(ctx, link, a.me.name(), theirs, use)
 			theirs = now
 			if err == errOldHost {
 				return

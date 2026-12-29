@@ -1,5 +1,7 @@
 # category: Science
 
+# level: hard
+
 Q: Which particle's discovery at CERN was announced on 4 July 2012?
 A: The Higgs boson
 - The top quark

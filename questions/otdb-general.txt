@@ -1,7 +1,9 @@
 # category: General (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Which of the following is NOT one of Aesop's fables?
 A: The Fox and the Hound
@@ -1430,3 +1432,1216 @@ A: $12.7 Billion
 - $956 Million
 - $2.7 Billion
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Waluigi's first appearance was in what game?
+A: Mario Tennis 64 (N64)
+- Wario Land: Super Mario Land 3
+- Mario Party (N64)
+- Super Smash Bros. Ultimate
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the French word for "fish"?
+A: poisson
+- fiche
+- escargot
+- mer
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is depicted on the US hundred dollar bill?
+A: Benjamin Franklin
+- George Washington
+- Abraham Lincoln
+- Thomas Jefferson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the poker hand containing three of a kind and a pair?
+A: Full House
+- Flush
+- Straight
+- High card
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first ever London Underground line to be built?
+A: Metropolitan Line
+- Circle Line
+- Bakerloo Line
+- Victoria Line
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Cuba's official, most widely spoken language?
+A: Spanish
+- Portuguese
+- French
+- Italian
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following blood component forms a plug at the site of injuries?
+A: Platelets
+- Red blood cells
+- White blood cells
+- Blood plasma
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Why is the night sky dark?
+A: The universe is finite in age and size
+- Dust clouds absorb light
+- Redshift doesn't let us see distant stars
+- Quantum mechanics
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What machine element is located in the center of fidget spinners?
+A: Bearings
+- Axles
+- Gears
+- Belts
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is the IATA code for Manchester Airport?
+A: MAN
+- EGLL
+- LHR
+- EGCC
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What company developed the vocaloid Hatsune Miku?
+A: Crypton Future Media
+- Sega
+- Sony
+- Yamaha Corporation
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which cardinal direction does the Sun rise from?
+A: East
+- West
+- North
+- South
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following presidents is not on Mount Rushmore?
+A: John F. Kennedy
+- Theodore Roosevelt
+- Abraham Lincoln
+- Thomas Jefferson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Area 51 is located in which US state?
+A: Nevada
+- Arizona
+- New Mexico
+- Utah
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does VR stand for?
+A: Virtual Reality
+- Very Real
+- Visual Recognition
+- Voice Recognition
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What kind of aircraft was developed by Igor Sikorsky in the United States in 1942?
+A: Helicopter
+- Stealth Blimp
+- Jet
+- Space Capsule
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country does sushi & karaoke come from?
+A: Japan
+- China
+- South Korea
+- Vietnam
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If you are traveling at a speed of 80 mph, how long will it take you to drive 80 miles?
+A: 60 minutes
+- 90 minutes
+- 30 minutes
+- 50 minutes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In past times, what would a gentleman keep in his fob pocket?
+A: Watch
+- Money
+- Keys
+- Notebook
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these holidays is NOT usually celebrated in the month of December?
+A: Thanksgiving
+- Christmas
+- Kwanzaa
+- Hanukkah
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Quran is the holy book of which Abrahamic religion?
+A: Islam
+- Christianity
+- Judaism
+- Rastafarianism
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where is the train station "Llanfair­pwllgwyngyll­gogery­chwyrn­drobwll­llan­tysilio­gogo­goch"?
+A: Wales
+- Moldova
+- Czech Republic
+- Denmark
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the website reddit founded ?
+A: 2005
+- 2008
+- 2004
+- 2006
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do the letters of the fast food chain KFC stand for?
+A: Kentucky Fried Chicken
+- Kentucky Fresh Cheese
+- Kibbled Freaky Cow
+- Kiwi Food Cut
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the second largest native language spoken in Spain by numbers of speakers?
+A: Catalan
+- Portuguese
+- Spanish
+- French
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Poland in Polish?
+A: Polska
+- Pupcia
+- Polszka
+- Póland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What zodiac sign is represented by a pair of scales?
+A: Libra
+- Aries
+- Capricorn
+- Sagittarius
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many colors are there in a rainbow?
+A: 7
+- 8
+- 9
+- 10
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "A3", "B1", and "Legal" are typical names of sizes for what object?
+A: Paper
+- Airplanes
+- Law books
+- Phone screens
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which fast food chain can you order a Jamocha Shake?
+A: Arby's
+- McDonald's
+- Burger King
+- Wendy's
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country has had prime ministers named Eden, Major, Peel, Law, Brown and Heath?
+A: United Kingdom
+- Australia
+- New Zealand
+- Canada
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the French word for "hat"?
+A: Chapeau
+- Bonnet
+- Écharpe
+- Casque
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What element has the chemical symbol Kr?
+A: Krypton
+- Kerosine
+- Kineticium
+- Curium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In DC comics where does the Green Arrow (Oliver Queen) live?
+A: Star City
+- Central City
+- Gotham City
+- Metropolis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official language of Brazil?
+A: Portuguese
+- Brazilian
+- Spanish
+- English
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the closest planet to our solar system's sun?
+A: Mercury
+- Mars
+- Jupiter
+- Earth
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the 'S' stand for in the abbreviation SIM, as in SIM card?
+A: Subscriber
+- Single
+- Secure
+- Solid
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many fingers does a single human hand have?
+A: Four
+- Five
+- Ten
+- Eight
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The New York Times slogan is, “All the News That’s Fit to…”
+A: Print
+- Digest
+- Look
+- Read
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What airline was the owner of the plane that crashed off the coast of Nova Scotia in 1998?
+A: Swiss Air
+- Air France
+- British Airways
+- TWA
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Shrek", what comedic actor voices Donkey?
+A: Eddie Murphy
+- Chris Rock
+- Richard Pryor
+- Bernie Mac
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the English language, what is the name of the "&" character?
+A: Ampersand
+- Eightslash
+- And Sign
+- Obelus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Tasmania?
+A: An Australian State
+- A flavor of Ben and Jerry's ice-cream
+- A Psychological Disorder
+- The Name of a Warner Brothers Cartoon Character
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the 1st President of Mexico?
+A: Guadalupe Victoria
+- Benito Juárez
+- Miguel Hidalgo Y Costilla
+- Vicente Guerrero
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the origin of the quote "What doesn't kill you makes you stronger"?
+A: Friedrich Nietzsche
+- G. Gordon Liddy
+- Kelly Clarkson
+- Christopher Hitchens
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these words refers to something made, distributed, or sold illegally?
+A: Bootleg
+- Bootblack
+- Bootlace
+- Bootstrap
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many cards are there in a standard deck of playing cards?
+A: 52
+- 32
+- 40
+- 64
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the extra pedal on a manual or standard transmission car?
+A: Clutch
+- Shifter
+- Booster
+- Parking Brake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which chemical element, number 11 in the Periodic table, has the symbol Na?
+A: Sodium
+- Carbon
+- Lead
+- Nitrogen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these fast-food chains is NOT mainly known to sell pizza?
+A: Wendy's
+- Domino's
+- Little Caesars
+- Papa John's
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do sailors call the right side of a boat?
+A: Starboard
+- Port
+- Stern
+- Bow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What step in cellular respiration forms ATP?
+A: Oxidative Phosphorylation
+- Glycolysis
+- Pyruvate Oxidation
+- Calvin Cycle
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What nuts are used in the production of marzipan?
+A: Almonds
+- Peanuts
+- Walnuts
+- Pistachios
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the shape of the toy invented by Hungarian professor Ernő Rubik?
+A: Cube
+- Sphere
+- Cylinder
+- Pyramid
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On a dartboard, what number is directly opposite No. 1?
+A: 19
+- 20
+- 12
+- 15
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If you are caught "Goldbricking", what are you doing wrong?
+A: Slacking
+- Smoking
+- Stealing
+- Cheating
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which American president appears on a one dollar bill?
+A: George Washington
+- Thomas Jefferson
+- Abraham Lincoln
+- Benjamin Franklin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the nickname of the US state of California?
+A: Golden State
+- Sunshine State
+- Bay State
+- Treasure State
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What style of beer will typically have a higher than average hop content?
+A: India Pale Ale
+- Stout
+- Extra Special Bitter
+- Scotch Ale
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many furlongs are there in a mile?
+A: Eight
+- Two
+- Four
+- Six
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following landmarks is not located in New York City?
+A: Lincoln Memorial
+- Empire State Building
+- Times Square
+- Central Park
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the three astronauts of the Apollo 11 spaceflight did NOT walk on the moon?
+A: Michael Collins
+- Buzz Aldrin
+- Neil Armstrong
+- None of them
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What alcoholic drink is made from molasses?
+A: Rum
+- Gin
+- Vodka
+- Whisky
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How tall is the Burj Khalifa?
+A: 2,722 ft
+- 2,717 ft
+- 2,546 ft
+- 3,024 ft
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When someone is cowardly, they are said to have what color belly?
+A: Yellow
+- Green
+- Red
+- Blue
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the F stand for in the FBI?
+A: Federal
+- Foreign
+- Formal
+- First
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The buried remains of which English explorer of Australia were found in London in January 2019?
+A: Matthew Flinders
+- William Bourke
+- Abel Tasman
+- Dirk Hartog
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the company in Lethal Company?
+A: The Company
+- Planet Scrap Co.
+- Lethal Robotics
+- Gordian Shipping Co.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the perimeter of a circle more commonly known as?
+A: Circumference
+- Diameter
+- Radius
+- Arc
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the video-game franchise Kingdom Hearts, the main protagonist, carries a weapon with what shape?
+A: Key
+- Sword
+- Pen
+- Cellphone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Five dollars is worth how many nickels?
+A: 100
+- 50
+- 25
+- 69
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which candy is NOT made by Mars?
+A: Almond Joy
+- M&M's
+- Twix
+- Snickers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Hyundai Motor Company was founded in which country?
+A: South Korea
+- Russia
+- Japan
+- China
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the Book of Genesis in the Old Testament, how many days did it take God to create the world?
+A: Six
+- Seven
+- One
+- Twelve
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the alcoholic beverage made from potatoes or grains that originates from Poland and Russia?
+A: Vodka
+- Absinthe
+- Rum
+- Sake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many letters are in the English alphabet?
+A: 26
+- 30
+- 17
+- 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The word "dozen" usually refers to a group of how many objects?
+A: 12
+- 6
+- 20
+- 10
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the nursery rhyme, what fruit did Little Jack Horner pull out of his Christmas pie?
+A: Plum
+- Apple
+- Peach
+- Pear
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the full meaning of RAM?
+A: Random Access Memory
+- Random Assist Memory
+- Rand Assist Mandate
+- Ram
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country has the Union Jack in its flag?
+A: New Zealand
+- South Africa
+- Canada
+- Hong Kong
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Foie gras is a French delicacy typically made from what part of a duck or goose?
+A: Liver
+- Heart
+- Stomach
+- Intestines
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Terry Gilliam was an animator that worked with which British comedy group?
+A: Monty Python
+- The Goodies‎
+- The League of Gentlemen‎
+- The Penny Dreadfuls
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the famous Papa John's last name?
+A: Schnatter
+- Chowder
+- Williams
+- ANDERSON
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What technology is named after a tenth-century ruler of Denmark and Norway?
+A: Bluetooth
+- Wi-Fi
+- GPS
+- Internet
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many letters are there in the English alphabet?
+A: 26
+- 28
+- 23
+- 24
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year did Ghana gain independence?
+A: 1957
+- 1947
+- 1960
+- 1958
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Canadian $1 coin is colloquially known as a what?
+A: Loonie
+- Boolie
+- Foolie
+- Moodie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Half-Life, what is the name of the alien that attaches to heads?
+A: Headcrab
+- Bullsquid
+- Vortigaunt
+- Facehugger
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country, not including Japan, has the most people of Japanese descent?
+A: Brazil
+- China
+- South Korea
+- United States of America
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Jewish New Year?
+A: Rosh Hashanah
+- Elul
+- New Year
+- Succoss
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which sign of the zodiac comes between Virgo and Scorpio?
+A: Libra
+- Gemini
+- Taurus
+- Capricorn
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which sign of the zodiac is represented by the Crab?
+A: Cancer
+- Libra
+- Virgo
+- Sagittarius
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country developed the AK-47 assault rifle?
+A: Soviet Union
+- Iran
+- Israel
+- Poland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Katamari Damacy", you control a character known as:
+A: The Prince
+- Fujio
+- Ichigo
+- Foomin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the WWF professional wrestling tag team made up of the wrestlers Ax and Smash?
+A: Demolition
+- The Dream Team
+- The Bushwhackers
+- The British Bulldogs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the profession of Elon Musk's mom, Maye Musk?
+A: Model
+- Professor
+- Biologist
+- Musician
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these colours is NOT featured in the logo for Google?
+A: Pink
+- Yellow
+- Blue
+- Green
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the Playstation 3 released?
+A: November 11, 2006
+- January 8, 2007
+- December 25, 2007
+- July 16, 2006
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most frequently used letter in the english alphabet?
+A: E
+- A
+- I
+- O
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest organ of the human body?
+A: Skin
+- Heart
+- large Intestine
+- Liver
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How would one say goodbye in Spanish?
+A: Adiós
+- Hola
+- Au Revoir
+- Salir
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are Panama hats made out of?
+A: Straw
+- Silk
+- Hemp
+- Flax
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following nations was NOT a belligerent in World War I?
+A: Denmark
+- Portugal
+- Greece
+- Romania
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What geometric shape is generally used for stop signs?
+A: Octagon
+- Hexagon
+- Circle
+- Triangle
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the nickname given to the Hughes H-4 Hercules, a heavy transport flying boat which achieved flight in 1947?
+A: Spruce Goose
+- Noah's Ark
+- Fat Man
+- Trojan Horse
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do sailors call the front of a boat?
+A: Bow
+- Stern
+- Port
+- Starboard
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which type of cutlery is most suited for eating soup?
+A: Spoon
+- Fork
+- Knife
+- Chopsticks
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do sailors call the back of a boat?
+A: Stern
+- Bow
+- Starboard
+- Port
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year did Canada stop producing the penny?
+A: 2012
+- 2013
+- 2011
+- 2010
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What planet is not named after a Greek or Roman god?
+A: Earth
+- Jupiter
+- Mars
+- Mercury
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Earth is located in which galaxy?
+A: The Milky Way Galaxy
+- The Mars Galaxy
+- The Galaxy Note
+- The Black Hole
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The tale of Robin Hood originates from which country?
+A: England
+- France
+- Portugal
+- Scotland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which American-owned brewery led the country in sales by volume in 2015?
+A: D. G. Yuengling and Son, Inc
+- Anheuser Busch
+- Boston Beer Company
+- Miller Coors
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Virgin Trains, Virgin Atlantic and Virgin Racing, are all companies owned by which famous entrepreneur?
+A: Richard Branson
+- Alan Sugar
+- Donald Trump
+- Bill Gates
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company did Valve cooperate with in the creation of the Vive?
+A: HTC
+- Oculus
+- Google
+- Razer
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of Sqiudward's bad painting in the Spongebob episode "Artist Unknown?"
+A: Bold and Brash
+- Squidward en Repose
+- Rippy Bits
+- Tilted Perspectives
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which restaurant's mascot is a clown?
+A: McDonald's
+- Whataburger
+- Burger King
+- Sonic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The likeness of which president is featured on the rare $2 bill of USA currency?
+A: Thomas Jefferson
+- Martin Van Buren
+- Ulysses Grant
+- John Quincy Adams
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the capital of Spain?
+A: Madrid
+- Paris
+- Barcelona
+- Lisboa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT considered to be a colour that makes up the rainbow?
+A: Pink
+- Blue
+- Violet
+- Orange
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the youngest person to receive a Nobel Prize?
+A: Malala Yousafzai
+- Lawrence Bragg
+- Werner Heisenberg
+- Yasser Arafat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What word represents the letter 'T' in the NATO phonetic alphabet?
+A: Tango
+- Target
+- Taxi
+- Turkey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the shortest month of the year?
+A: February
+- December
+- April
+- September
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Zodiac symbol for Gemini?
+A: Twins
+- Fish
+- Scales
+- Maiden
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which canal connects the Mediterranean Sea with the Red Sea?
+A: Suez Canal
+- Panama Canal
+- Sinai Canal
+- Qaraqum Canal
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to Sherlock Holmes, "If you eliminate the impossible, whatever remains, however improbable, must be the..."
+A: Truth
+- Answer
+- Cause
+- Source
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Of the following months, which has the most amount of days?
+A: December
+- April
+- September
+- November
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the author of Jurassic Park?
+A: Michael Crichton
+- Peter Benchley
+- Chuck Paluhniuk
+- Irvine Welsh
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do the letters in the GMT time zone stand for?
+A: Greenwich Mean Time
+- Global Meridian Time
+- General Median Time
+- Glasgow Man Time
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of NASA’s most famous space telescope?
+A: Hubble Space Telescope
+- Big Eye
+- Death Star
+- Millenium Falcon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What fruit is a traditional ingredient of a Black Forest Gateau?
+A: Cherries
+- Apricots
+- Raisins
+- Apples
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The drug cartel run by Pablo Escobar originated in which South American city?
+A: Medellín
+- Bogotá
+- Quito
+- Cali
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these is not a typical European sword design?
+A: Scimitar
+- Falchion
+- Ulfberht
+- Flamberge
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do sailors call the left side of a boat?
+A: Port
+- Starboard
+- Bow
+- Stern
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does a funambulist walk on?
+A: A Tight Rope
+- Broken Glass
+- Balls
+- The Moon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Gouda cheese is from which European country?
+A: The Netherlands
+- Belgium
+- Germany
+- France
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest living species of penguin?
+A: Emperor
+- King
+- Gentoo
+- Adele
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is "dabbing"?
+A: A dance
+- A medical procedure
+- A sport
+- A language
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played General Aladeen in The Dictator?
+A: Sacha Baron Cohen
+- Johnny Depp
+- James Franco
+- Leonardo Dicaprio
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many syllables make up a haiku?
+A: 17
+- 15
+- 10
+- 21
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Red Vines is a brand of what type of candy?
+A: Licorice
+- Lollipop
+- Chocolate
+- Bubblegum
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is H2O?
+A: Water
+- Oxygen
+- Hydrogen
+- None
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What organ of the body produces bile?
+A: Liver
+- Gallbladder
+- Pancreas
+- Stomach
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When someone is inexperienced they are said to be what color?
+A: Green
+- Red
+- Blue
+- Yellow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Marvel games was released on the Playstation 2?
+A: Spider-Man 2
+- Silver Surfer
+- Howard the Duck
+- Wolverine: Adamantium Rage
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not an Ivy League University?
+A: Stanford
+- University of Pennsylvania
+- Harvard
+- Princeton
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of the following rhythm games was made by Harmonix?
+A: Rock Band
+- Meat Beat Mania
+- Guitar Hero Live
+- Dance Dance Revolution
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the currency of India and Pakistan as well as a few other Asian countries?
+A: Rupee
+- Riyal
+- Peso
+- Dinar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the first book of the Old Testament?
+A: Genesis
+- Exodus
+- Leviticus
+- Numbers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not the host of a program on NPR?
+A: Ben Shapiro
+- Terry Gross
+- Ira Glass
+- Peter Sagal
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which language is most widely spoken in Switzerland?
+A: German
+- French
+- Italian
+- Swiss
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is on display in the Madame Tussaud's museum in London?
+A: Wax sculptures
+- Designer clothing
+- Unreleased film reels
+- Vintage cars
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Antibiotics are generally taken to combat what?
+A: Bacterial infections
+- Viruses
+- Migraines
+- Muscular pains
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the main Character from the Series: Dead Space?
+A: Isaac Clarke
+- Ellen Ripley
+- Commander Shepard
+- Captain Kirk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The American company "Campbell's" is most well known for making what food product?
+A: Canned soups
+- Chocolate
+- Soft drinks
+- Sausages
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is considered the "Father of Modern Philosophy"?
+A: René Descartes
+- Plato
+- Albert Einstein
+- Antoine Lavoiser
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the antagonist group in Danganronpa Another Episode: Ultra Despair Girls?
+A: Warriors of Hope
+- The Monokubs
+- Warriors of Despair
+- The Ultimate Despair
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A criminal who has “cooked the books” has engaged in what kind of illegal behavior?
+A: Accounting Fraud
+- Money Laundering
+- Extortion
+- Blackmail
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who invented the first ever chocolate bar, in 1847?
+A: Joseph Fry
+- Andrew Johnson
+- John Cadbury
+- John Tyler
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Spanish word for "donkey"?
+A: Burro
+- Caballo
+- Toro
+- Perro
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In blood typing, the (+) and (-) marker after an A, B, AB, or O is called Rh factor. Which of the following is the source of its discovery?
+A: Rhesus Monkeys
+- Rheumatism Patients
+- Red-Haired People
+- Rhizomes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Trypophobia is the fear of
+A: groups of holes
+- swimming in deep water
+- public speaking
+- eating too much
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When one is "envious", they are said to be what color?
+A: Green
+- Red
+- Blue
+- Yellow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of animal was Harambe, who was shot after a child fell into it's enclosure at the Cincinnati Zoo?
+A: Gorilla
+- Tiger
+- Panda
+- Crocodile
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In a standard Gregorian calendar, how many months begin with the letter 'J'?
+A: Three
+- Four
+- Five
+- Two
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Flag of the European Union has how many stars on it?
+A: 12
+- 10
+- 14
+- 16
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Cynophobia the fear of?
+A: Dogs
+- Birds
+- Flying
+- Germs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In aerodynamics, which force pushes an object upwards?
+A: Lift
+- Drag
+- Weight
+- Thrust
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What company owns Outlook?
+A: Microsoft
+- Google
+- Apple
+- Yahoo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Pong released?
+A: November 29, 1972
+- March 29, 2017
+- November 29, 1970
+- December 14, 1974
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The file hosting service, "Google Drive" was launched on what day?
+A: April 24, 2012
+- January 12, 2014
+- November 14, 2008
+- January 20, 2010
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following card games revolves around numbers and basic math?
+A: Uno
+- Go Fish
+- Twister
+- Munchkin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which best selling toy of 1983 caused hysteria, resulting in riots breaking out in stores?
+A: Cabbage Patch Kids
+- Transformers
+- Care Bears
+- Rubik’s Cube
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

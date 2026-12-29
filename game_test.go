@@ -45,11 +45,14 @@ func TestBuiltinQuestions(t *testing.T) {
 		t.Fatalf("only %d categories", len(l.topics))
 	}
 	seen := map[string]bool{}
-	longest, total := 0, 0
+	longest, total, hard, easy := 0, 0, 0, 0
 	for _, tp := range l.topics {
-		if least := map[bool]int{false: 24, true: 20}[strings.HasSuffix(tp.Name, "(OTDB)")]; len(tp.Qs) < least {
-			t.Errorf("%s has only %d questions", tp.Name, len(tp.Qs))
+		// Enough for the longest game, or none at all.
+		h, e := tp.count(false), tp.count(true)
+		if h > 0 && h < 20 || e > 0 && e < 8 {
+			t.Errorf("%s has only %d hard and %d easy questions", tp.Name, h, e)
 		}
+		hard, easy = hard+h, easy+e
 		for _, q := range tp.Qs {
 			if seen[q.Text] {
 				t.Errorf("asked twice: %s", q.Text)
@@ -62,19 +65,26 @@ func TestBuiltinQuestions(t *testing.T) {
 		}
 	}
 	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
-	if total != 3638 || len(l.topics) != 32 {
-		t.Errorf("%d questions in %d categories, but the README says 3,638 in 32", total, len(l.topics))
+	if total != 40794 || len(l.topics) != 52 || hard != 3638 || easy != 37211 {
+		t.Errorf("%d questions in %d categories, %d hard and %d easy, but the README says 40,794 in 52, 3,638 and 37,211", total, len(l.topics), hard, easy)
+	}
+	for _, name := range easyBoard {
+		if _, tp := l.find(name); tp == nil {
+			t.Error("no category", name)
+		}
 	}
 	files, _ := fs.Glob(builtin, "questions/*.txt")
 	for _, f := range files {
 		b, _ := builtin.ReadFile(f)
-		// Those from Open Trivia DB came without sources. Their license asks for credit.
+		// Those from elsewhere came without sources. Their license asks for credit.
 		want := "\nS: https://"
 		if strings.HasPrefix(f, "questions/otdb-") {
 			want = "From Open Trivia DB (opentdb.com), CC BY-SA 4.0."
+		} else if strings.HasPrefix(f, "questions/otqa-") {
+			want = "From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0."
 		}
 		for _, block := range strings.Split(string(b), "\n\n")[1:] {
-			if !strings.Contains(block, want) {
+			if !strings.HasPrefix(block, "# level: ") && !strings.Contains(block, want) {
 				t.Errorf("%s: no source or credit for %s", f, strings.SplitN(strings.TrimSpace(block), "\n", 2)[0])
 			}
 		}
@@ -98,6 +108,8 @@ func TestPackErrors(t *testing.T) {
 		c + "A: b\n- c\n- d\n- e\nN: n",            // no question
 		c + "Q: a\nA: b\n- c\n- d\n- e\n- f\nN: n", // one too many
 		c + "Q: a\nX: b",
+		c + "# level: silly\n\nQ: a\nA: b\n- c\n- d\n- e\nN: n",
+		c + "Q: a\n# level: easy\nA: b\n- c\n- d\n- e\nN: n", // in the middle of a question
 	} {
 		if _, _, err := parsePack(src); err == nil {
 			t.Errorf("accepted %q", src)
@@ -134,15 +146,15 @@ func TestOwnPacks(t *testing.T) {
 func TestNoRepeats(t *testing.T) {
 	dir := t.TempDir()
 	got := map[string]bool{}
-	n := len(open(t, "").topics[0].Qs)
+	n := open(t, "").topics[0].count(false)
 	for i := range n {
-		q := open(t, dir).draw(0) // reopened each time: the memory is on disk
+		q := open(t, dir).draw(0, false) // reopened each time: the memory is on disk
 		if got[q.Text] {
 			t.Fatalf("repeat after %d of %d", i, n)
 		}
 		got[q.Text] = true
 	}
-	open(t, dir).draw(0) // used up: starts over instead of failing
+	open(t, dir).draw(0, false) // used up: starts over instead of failing
 }
 
 // seated returns a game with two players; states[i] is what seat i last saw.
@@ -152,7 +164,7 @@ func seated(t *testing.T) (*game, [2]*player, *[2]view) {
 	var states [2]view
 	var ps [2]*player
 	for i := range ps {
-		_, ps[i] = g.join(i == 0, []string{"h", "g"}[i], []string{"Ann", "Bob"}[i], func(m any) { states[i] = m.(view) }, func() {})
+		_, ps[i] = g.join(i == 0, []string{"h", "g"}[i], []string{"Ann", "Bob"}[i], false, func(m any) { states[i] = m.(view) }, func() {})
 	}
 	return g, ps, &states
 }
@@ -243,7 +255,7 @@ func TestBoardAndWriting(t *testing.T) {
 		<-release
 		var qs []question
 		for _, s := range []string{"x", "y", "z"} {
-			qs = append(qs, question{fmt.Sprint(s, len(asked)), [4]string{"1", "2", "3", "4"}, "n"})
+			qs = append(qs, question{Text: fmt.Sprint(s, len(asked)), Options: [4]string{"1", "2", "3", "4"}, Note: "n"})
 		}
 		return "Jazz", qs, nil
 	}
@@ -267,7 +279,7 @@ func TestBoardAndWriting(t *testing.T) {
 		}
 		time.Sleep(5 * time.Millisecond)
 	}
-	if v := last(); v.NewsBad || len(v.Library) != jazz+1 || v.Library[jazz] != (topicView{"Jazz", 6, -1}) || len(asked) != 2 || len(asked[0].Categories) != 8 ||
+	if v := last(); v.NewsBad || v.Library[len(v.Library)-1] != (topicView{jazz, "Jazz", 6, -1}) || len(asked) != 2 || len(asked[0].Categories) != 8 ||
 		asked[0].Topic != "jazz" || asked[0].Category != "" || asked[0].Count != 10 || asked[1].Category != "Jazz" || len(asked[1].Have) != 3 {
 		t.Fatalf("library %+v, news %q, order %+v", v.Library, v.News, asked)
 	}
@@ -285,7 +297,7 @@ func TestFailureKeepsFinishedSets(t *testing.T) {
 		if calls++; calls == 2 {
 			return "", nil, errors.New("the line went dead")
 		}
-		return "Jazz", []question{{"x", [4]string{"1", "2", "3", "4"}, "n"}}, nil
+		return "Jazz", []question{{Text: "x", Options: [4]string{"1", "2", "3", "4"}, Note: "n"}}, nil
 	}
 	g.act(0, ps[0], action{T: "write", Topic: "jazz", Count: 30})
 	last := func() view { g.mu.Lock(); defer g.mu.Unlock(); return states[0] }
@@ -296,7 +308,7 @@ func TestFailureKeepsFinishedSets(t *testing.T) {
 		time.Sleep(5 * time.Millisecond)
 	}
 	v := last()
-	if calls != 2 || !v.NewsBad || len(v.Library) != jazz+1 || v.Library[jazz].Count != 1 ||
+	if calls != 2 || !v.NewsBad || v.Library[len(v.Library)-1].ID != jazz || v.Library[len(v.Library)-1].Count != 1 ||
 		v.News != "Added 1 of 30 questions to Jazz, and then it stopped: the line went dead" {
 		t.Fatalf("%d calls, library %+v, news %q", calls, v.Library, v.News)
 	}
@@ -334,7 +346,7 @@ func TestClockAndDisconnect(t *testing.T) {
 	phase := func() string { g.mu.Lock(); defer g.mu.Unlock(); return g.phase }
 	g.act(0, ps[0], action{T: "start"})
 	g.leave(1, ps[1])
-	_, ps[1] = g.join(false, "g", "Bob", func(any) {}, func() {})
+	_, ps[1] = g.join(false, "g", "Bob", false, func(any) {}, func() {})
 	if phase() != phasePick || g.view(0).RemainMs != -1 {
 		t.Fatal("the first pick should have no time limit")
 	}
@@ -350,20 +362,17 @@ func TestClockAndDisconnect(t *testing.T) {
 	if phase() != phaseReveal || ps[1].marks[0] != -1 {
 		t.Fatal("no answer should count as a miss")
 	}
-	g.revealTime = 20 * time.Millisecond
-	time.Sleep(80 * time.Millisecond)
-	if phase() != phaseReveal {
-		t.Fatal("the game went on without the guest")
-	}
-	_, p := g.join(false, "g", "Bob", func(any) {}, func() {})
+	_, p := g.join(false, "g", "Bob", false, func(any) {}, func() {})
 	if len(p.marks) != 1 {
 		t.Fatal("the guest lost their game by reconnecting")
 	}
 	g.leave(1, ps[1]) // the old connection ends late
-	time.Sleep(80 * time.Millisecond)
-	if phase() == phaseReveal {
-		t.Fatal("the game did not resume")
+	g.mu.Lock()
+	if g.seats[1] != p || p.send == nil {
+		t.Fatal("the old connection took the new one with it")
 	}
+	g.timeout() // nobody pressed Next
+	g.mu.Unlock()
 	if v := g.view(0); v.Phase != phasePick || v.Round != 2 || v.RemainMs != -1 {
 		t.Fatal("later picks should have no time limit either")
 	}
@@ -389,7 +398,7 @@ func TestNoTimeLimit(t *testing.T) {
 		noClock(phaseQuestion) // waits for the other player
 		send := ps[1].send
 		g.leave(1, ps[1])
-		_, ps[1] = g.join(false, "g", "Bob", send, func() {})
+		_, ps[1] = g.join(false, "g", "Bob", false, send, func() {})
 		g.act(1, ps[1], action{T: "answer", Choice: (right + 1) % 4, Round: r})
 		noClock(phaseReveal)
 		want := basePoints
@@ -417,8 +426,8 @@ func TestStatsPersistMidGame(t *testing.T) {
 	play := func(r *records) (record, record) {
 		g := newGame(open(t, ""), r)
 		var last view
-		_, a := g.join(true, "a", "Ann", func(m any) { last = m.(view) }, func() {})
-		_, b := g.join(false, "b", "Bob", func(any) {}, func() {})
+		_, a := g.join(true, "a", "Ann", false, func(m any) { last = m.(view) }, func() {})
+		_, b := g.join(false, "b", "Bob", false, func(any) {}, func() {})
 		g.act(1, b, action{T: "audio", NoMusic: true})
 		g.act(0, a, action{T: "start"})
 		for round := 1; round <= 2; round++ {
@@ -522,12 +531,15 @@ func TestSocket(t *testing.T) {
 	if json.Unmarshal(b, &v) != nil || v.You != 1 || v.Invite != "" || v.Players[1].Name != "same 2" {
 		t.Fatalf("the guest saw %s", b)
 	}
-	third, err := dial(tb.code, "", "other", "Eve")
-	if err != nil {
-		t.Fatal(err)
-	}
-	if _, _, err = third.Read(ctx); websocket.CloseStatus(err) != 4002 {
-		t.Fatalf("a third player got %v", err)
+	for i := 2; i <= maxPlayers; i++ {
+		c, err := dial(tb.code, "", fmt.Sprint(i), fmt.Sprint("Eve ", i))
+		if err != nil {
+			t.Fatal(err)
+		}
+		defer c.CloseNow()
+		if _, _, err = c.Read(ctx); (websocket.CloseStatus(err) == 4002) != (i == maxPlayers) {
+			t.Fatalf("player %d got %v", i+1, err)
+		}
 	}
 }
 
@@ -647,12 +659,8 @@ func TestSolo(t *testing.T) {
 	r := loadRecords("")
 	g := newGame(open(t, ""), r)
 	var v view
-	_, p := g.join(true, "a", "Ann", func(m any) { v = m.(view) }, func() {})
+	_, p := g.join(true, "a", "Ann", false, func(m any) { v = m.(view) }, func() {})
 	do := func(a action) { g.act(0, p, a) }
-	do(action{T: "start"})
-	if g.phase != phaseLobby {
-		t.Fatal("a game for two started with one")
-	}
 	do(action{T: "config", Rounds: 8, Secs: 30})
 	play := func(right int) {
 		t.Helper()
@@ -689,14 +697,14 @@ func TestSolo(t *testing.T) {
 
 	// A friend who comes in the middle has to wait, and then gets in.
 	do(action{T: "rematch"})
-	if seat, _ := g.join(false, "b", "Bob", func(any) {}, func() {}); seat != hostBusy || v.Knock != "Bob" || v.Players[1] != nil {
+	if seat, _ := g.join(false, "b", "Bob", false, func(any) {}, func() {}); seat != hostBusy || v.Knock != "Bob" || v.Players[1] != nil {
 		t.Fatal(seat, v.Knock)
 	}
 	do(action{T: "lobby"})
 	if v.Phase != phaseLobby || v.Solo || v.Knock != "" {
 		t.Fatal("could not leave:", v.Phase)
 	}
-	if seat, _ := g.join(false, "b", "Bob", func(any) {}, func() {}); seat != 1 {
+	if seat, _ := g.join(false, "b", "Bob", false, func(any) {}, func() {}); seat != 1 {
 		t.Fatal(seat)
 	}
 	do(action{T: "solo"})

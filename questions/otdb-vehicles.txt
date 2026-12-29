@@ -1,7 +1,9 @@
 # category: Vehicles (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: What was the first vehicle that came with air conditioning as a factory standard?
 A: Packard
@@ -317,3 +319,173 @@ A: Volvo
 - Ford
 - Renault
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: The LS7 engine is how many cubic inches?
+A: 427
+- 346
+- 364
+- 376
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The LS3 engine is how many cubic inches?
+A: 376
+- 346
+- 364
+- 427
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Italian automaker Lamborghini uses what animal as its logo?
+A: Bull
+- Bat
+- Horse
+- Snake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many wheels does a unicycle have?
+A: 1
+- 4
+- 3
+- 6
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Italian city is home of the car manufacturer 'Fiat'?
+A: Turin
+- Maranello
+- Modena
+- Rome
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the fastest road legal car in the world?
+A: Koenigsegg Agera RS
+- Hennessy Venom GT
+- Bugatti Veyron Super Sport
+- Pagani Huayra BC
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following vehicles from Ford is named after a WW2 Fighter Plane?
+A: Mustang
+- Explorer
+- Ranger
+- Galaxy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these automotive brands originated in Sweden?
+A: Volvo
+- Mercedes
+- Acura
+- Lincoln
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which car tire manufacturer is famous for its "Eagle" brand of tires, and is the official tire supplier of NASCAR?
+A: Goodyear
+- Pirelli
+- Bridgestone
+- Michelin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The LS1 engine is how many cubic inches?
+A: 346
+- 350
+- 355
+- 360
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where are the cars of the brand "Ferrari" manufactured?
+A: Italy
+- Romania
+- Germany
+- Russia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Nissan's most popular electric car?
+A: Leaf
+- Tree
+- Deer
+- Roots
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country was the Trabant 601 manufactured in?
+A: East Germany
+- Soviet Union
+- Hungary
+- France
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are the cylinder-like parts that pump up and down within the engine?
+A: Pistons
+- Leaf Springs
+- Radiators
+- ABS
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which car tire manufacturer is famous for its "P Zero" line?
+A: Pirelli
+- Goodyear
+- Bridgestone
+- Michelin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these companies does NOT manufacture motorcycles?
+A: Toyota
+- Honda
+- Kawasaki
+- Yamaha
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following collision avoidance systems helps airplanes avoid colliding with each other?
+A: TCAS
+- GPWS
+- OCAS
+- TAWS
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following car manufacturers had a war named after it?
+A: Toyota
+- Honda
+- Ford
+- Volkswagen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: During World War 2, with tank was the most fear by the allies?
+A: PanzerKampfwagen V Panther
+- Marder III
+- Mks Matilda II
+- PanzerKampfwagen VI Tiger
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The LS2 engine is how many cubic inches?
+A: 364
+- 346
+- 376
+- 402
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Jaguar Cars was previously owned by which car manfacturer?
+A: Ford
+- Chrysler
+- General Motors
+- Fiat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What animal is pictured on the logo of the automobile manufacturer Porsche?
+A: Horse
+- Bull
+- Lion
+- Cheetah
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Automobiles produced by Tesla Motors operate on which form of energy?
+A: Electricity
+- Gasoline
+- Diesel
+- Nuclear
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What UK Train does NOT go over 125MPH?
+A: Sprinter
+- Class 43
+- Javelin
+- Pendolino
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,7 +1,9 @@
 # category: Anime (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Akatsuki's subclass in "Log Horizon" is what?
 A: Tracker
@@ -884,3 +886,362 @@ A: Before My Body Is Dry
 - Till I Die
 - Suck Your Blood
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Who is the main character with yellow hair in the anime Naruto?
+A: Naruto
+- Ten Ten
+- Sasuke
+- Kakashi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Future Diary", what is the name of Yuno Gasai's Phone Diary?
+A: Yukiteru Diary
+- Murder Diary
+- Escape Diary
+- Justice Diary
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What anime studio was in charge of the hit anime "Made in Abyss"?
+A: Kinema Citrus
+- Trigger
+- Studio 3hz
+- 8bit
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following originated as a manga?
+A: Akira
+- Cowboy Bebop
+- High School DxD
+- Gurren Lagann
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the last name of Edward and Alphonse in the Fullmetal Alchemist series.
+A: Elric
+- Ellis
+- Eliek
+- Elwood
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime Black Butler, who is betrothed to be married to Ciel Phantomhive?
+A: Elizabeth Midford
+- Rachel Phantomhive
+- Alexis Leon Midford
+- Angelina Dalles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the theme song of "Neon Genesis Evangelion"?
+A: A Cruel Angel's Thesis
+- Stardust Crusaders
+- Requiem for a Dream
+- God Knows
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What caused the titular mascot of Yo-Kai Watch, Jibanyan, to become a yokai?
+A: Being run over by a truck
+- Ate one too many chocobars
+- Through a magical ritual
+- When he put on the harmaki
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "A Certain Scientific Railgun", how many "sisters" did Accelerator have to kill to achieve the rumored level 6?
+A: 20,000
+- 128
+- 10,000
+- 5,000
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the true moon princess in Sailor Moon?
+A: Sailor Moon
+- Sailor Venus
+- Sailor Mars
+- Sailor Jupiter
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the English Dub Name of "Smile Precure"?
+A: Glitter Force
+- Sparkle Girls
+- Fairy Tale Patrol
+- Power Princesses
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime Seven Deadly Sins what is the name of one of the sins?
+A: Diane
+- Sakura
+- Ayano
+- Sheska
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of JoJo's Bizarre Adventure Part 5?
+A: Vento Aureo
+- Vento Oreo
+- Vanto Aureo
+- Vento Eureo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The two main characters of "No Game No Life", Sora and Shiro, together go by what name?
+A: Blank
+- Immanity
+- Disboard
+- Warbeasts
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Fairy Tail", what is the nickname of Natsu Dragneel?
+A: The Salamander
+- The Dragon Slayer
+- The Dragon
+- The Demon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the stuffed lion in Bleach?
+A: Kon
+- Jo
+- Urdiu
+- Chad
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Ash Ketchum's second Pokemon?
+A: Caterpie
+- Charmander
+- Pikachu
+- Pidgey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the corgi in Cowboy Bebop?
+A: Einstein
+- Edward
+- Rocket
+- Joel
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the age of Ash Ketchum in Pokemon when he starts his journey?
+A: 10
+- 11
+- 12
+- 9
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "The Melancholy of Haruhi Suzumiya" series, the SOS Brigade club leader is unknowingly treated as a(n) __ by her peers.
+A: God
+- Alien
+- Time Traveler
+- Esper
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What color is Ryūko Matoi's half of the Scissor Blade in the anime Kill la KIll?
+A: Red
+- Green
+- Blue
+- Purple
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Inuyasha", what are the heros are looking to collect?
+A: Jewel Shards
+- Dragon Balls
+- Rave Stones
+- Sacred Stones
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Gatomon's name in the original Japanese version of Digimon Adventure?
+A: Tailmon
+- Pawmon
+- Catmon
+- Nekomon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 2012 animated film "Wolf Children", what are the names of the wolf children?
+A: Ame & Yuki
+- Hana & Yuki
+- Ame & Hana
+- Chuck & Anna
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "One Piece," what color is Tony Tony Chopper's nose?
+A: Blue
+- Black
+- Grey
+- Red
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime "My Hero Academia", which character is shown with the ability to manipulate gravity?
+A: Uraraka
+- Bakugo
+- Deku
+- Asui
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was a voice actor for the English dubbing of HOWL'S MOVING CASTLE (2004)?
+A: Christian Bale
+- Matt Damon
+- Joseph Gordon-Levitt
+- Willem Dafoe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The characters of "Log Horizon" are trapped in what game?
+A: Elder Tale
+- Sword Art Online
+- Tower Unite
+- Yggdrasil
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the armored titan in "Attack On Titan"?
+A: Reiner Braun
+- Armin Arlelt
+- Mikasa Ackermann
+- Eren Jaeger
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Funny Valentine's stand in Jojo's Bizarre Adventure Part 7, Steel Ball Run?
+A: Dirty Deeds Done Dirt Cheap
+- Filthy Acts Done For A Reasonable Price
+- Civil War
+- God Bless The USA
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the anime Noragami who is one of the main protagonists?
+A: Yukine
+- Karuha
+- Mineha
+- Mayu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?
+A: Domino's
+- Papa John's
+- Pizza Hut
+- Sabarro's
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On what medium was "Clannad" first created?
+A: Visual novel
+- Anime
+- Manga
+- Light novel
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What name is the main character Chihiro given in the 2001 movie "Spirited Away"?
+A: Sen (Thousand)
+- Hyaku (Hundred)
+- Ichiman (Ten thousand)
+- Juu (Ten)
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 9th Pokemon movie, who is the Prince of the Sea?
+A: Manaphy
+- Ash
+- May
+- Phantom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Kirito and Asuna are main characters from which anime?
+A: Sword Art Online
+- One Piece
+- Death Note
+- Fairy Tail
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Digimon, what is the Japanese name for the final evolutionary stage?
+A: Ultimate
+- Mega
+- Adult
+- Champion
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the author of the manga series "Astro Boy"?
+A: Osamu Tezuka
+- Mitsuteri Yokoyama
+- Takao Saito
+- Yoshihiro Tatsumi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main heroine of the anime, Full Metal Panic!
+A: Kaname Chidori
+- Teletha Testarossa
+- Melissa Mao
+- Kyoko Tokiwa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many "JoJos" that are protagonists are there in the series "Jojo's Bizarre Adventure"?
+A: 8+
+- 6+
+- 4+
+- 5+
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did "Attack on Titan" first air?
+A: 2013
+- 2014
+- 2012
+- 2015
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was given the title "Full Metal" in the anime series "Full Metal Alchemist"?
+A: Edward Elric
+- Alphonse Elric
+- Van Hohenheim
+- Izumi Curtis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Satella in "Re:Zero" is the witch of what?
+A: Envy
+- Pride
+- Sloth
+- Wrath
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "To Love-Ru", Ren and Run are from what planet?
+A: Memorze
+- Deviluke
+- Mistletoe
+- Okiwana
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The name of Junko Enoshima's imposter at the beginning of Danganronpa: Trigger Happy Havoc is?
+A: Mukuro Ikusaba
+- Ryota Mitarai
+- Ultimate Imposter
+- Komaru Naegi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Ms. Kobayashi's Dragon Maid, who is Kobayashi's maid?
+A: Tohru
+- Lucoa
+- Kanna
+- Elma
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Pokémon and it's evolutions were banned from appearing in a main role after the Episode 38 Incident?
+A: The Porygon Line
+- The Pikachu Line
+- The Elekid Line
+- The Magby Line
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which part from the JoJo's Bizarre Adventure manga is about a horse race across America?
+A: Part 7: Steel Ball Run
+- Part 6: Stone Ocean
+- Part 3: Stardust Crusaders
+- Part 5: Golden Wind
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which anime heavily features music from the genre "Eurobeat"?
+A: Initial D
+- Wangan Midnight
+- Kino no Tabi
+- Cowboy Bebop
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the colossal titan in "Attack On Titan"?
+A: Bertolt Hoover
+- Reiner
+- Eren
+- Sasha
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What animation studio produced "Gurren Lagann"?
+A: Gainax
+- Kyoto Animation
+- Pierrot
+- A-1 Pictures
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

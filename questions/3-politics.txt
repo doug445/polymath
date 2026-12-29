@@ -1,5 +1,7 @@
 # category: Politics
 
+# level: hard
+
 Q: What did India's Supreme Court decide in the Kesavananda Bharati case of 1973?
 A: Parliament may not destroy the constitution's basic structure
 - The president must sign every single bill that Parliament passes

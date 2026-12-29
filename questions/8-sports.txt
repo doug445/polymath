@@ -1,5 +1,7 @@
 # category: Sports
 
+# level: hard
+
 Q: How many players from one team are on the field in a soccer match at the start?
 A: 11
 - 9

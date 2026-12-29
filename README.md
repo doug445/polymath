@@ -1,13 +1,21 @@
 # Polymath
 
-Hard trivia for two, over the internet, or for you alone. One of you hosts, the other joins with a link. It runs on Windows 11, macOS and Linux, and the guest can also just use a browser.
+Trivia for up to eight, over the internet, or for you alone, hard or easier. One of you hosts, the others join with a link. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
 
 ![A question in Polymath](docs/question.png)
 
-There are 3,638 questions in 32 categories, from two places:
+There are 40,794 questions in 52 categories. The host chooses between two kinds of game:
+
+- **Hard trivia:** 3,638 questions, namely Polymath's own and the harder ones from Open Trivia DB.
+- **Easier trivia:** 37,211 questions, namely the easy ones from Open Trivia DB, and OpenTriviaQA.
+
+They come from three places:
 
 - **500 written for Polymath,** in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are challenging, except for sports, which is easy on purpose. Every answer comes with a note on the why, and every question lists the source it was checked against. A new game starts with these eight.
-- **3,138 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them. They have no explanations, and we have not checked the answers. The easy ones are left out, except in sports.
+- **4,482 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them, and rated how hard they are. They have no explanations, and we have not checked the answers.
+- **35,812 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so some are harder than you would expect. We have not checked the answers, and many of the texts lack their apostrophes.
+
+Questions that you add yourself, or have Claude write, are in both kinds of game.
 
 ## Install
 
@@ -55,17 +63,23 @@ To uninstall, delete `~/.local/bin/polymath`, `~/.local/share/applications/polym
 Start Polymath from the menu, or on Linux type `polymath`. Then choose one of these:
 
 - **Play alone:** no internet needed. `polymath solo` goes straight there.
-- **Host a game:** gives you a permanent link to send to a friend.
+- **Host a game:** gives you a permanent link to send to your friends.
 - **New player:** paste a link that a friend sent you.
 - **Established player:** join a friend again, without a new link.
 
 **To join,** open the link your friend sent you, or start the program, choose **New player**, and paste the link. Next time, choose **Established player** and click their name. You need nothing else: no account, no open port, no firewall change.
 
-**To host,** start it, choose **Host a game**, and send your friend your permanent link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play.
+**To host,** start it, choose **Host a game**, and send your friends your permanent link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play.
 
-**The link is permanent.** It is the same for every game you host, so your friend needs it only once. They can bookmark it, or click **Join** with your name on it in the app, which remembers you. If you are not hosting yet, both wait for you. In the lobby, **Established player** gives you this link. **New link** gives you one for the current game only, in case the permanent one does not work.
+Up to eight can play. You can start whenever you like, even if somebody is late: they can still join in the middle of the game.
 
-**To play alone,** choose **Play alone** on the start screen. While you host and wait for your friend, there is also a **Play alone** button in the lobby. If they arrive in the middle of your game, you are told, and they come in when you leave it.
+**The link is permanent.** It is the same for every game you host, so your friends need it only once. They can bookmark it, or click **Join** with your name on it in the app, which remembers you. If you are not hosting yet, both wait for you. In the lobby, **New link** gives you one for the current game only, in case the permanent one does not work.
+
+**Every player can have a link of their own, for life.** It is your permanent link with their name at the end, such as `…/polymath/#YOURCODE/Ann`. It opens your game as Ann, with Ann's stats, on any computer and in any browser, and it can be pasted into the app too. If the game is still open on another computer, Ann's seat moves over, even in the middle of a round. To make one, type the name above the link in the lobby. Guests can also copy it themselves: they see their own link in the lobby, and the button **Copy my link** during a game.
+
+**If you host from another computer,** choose **Host a game** there, open **I have hosted on another computer**, and paste your own permanent link. From then on, your friends' links find you on both. Stats and added questions stay on the computer that you host from, unless you [copy the folder](#updating).
+
+**To play alone,** choose **Play alone** on the start screen. While you host and wait for your friends, there is also a **Play alone** button in the lobby. If somebody arrives in the middle of your game, you are told, and they come in when you leave it.
 
 **To quit** on Windows and Linux, close the console window that stays open next to the game, or press Ctrl+C in it. That is the program itself. While you host, closing only the game window leaves it running. On a Mac, there is just the game window: close it, or press Cmd+Q.
 
@@ -87,18 +101,26 @@ Your stats and friends are kept, and nothing needs setting up again. Your key, s
 
 ## Rules
 
-- You take turns choosing a category, and both answer the same question. Each category comes up equally often.
-- Take as long as you like to pick. The host sets the time for each question: 20, 30 or 45 seconds, or no limit.
-- A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick. Without a time limit, speed earns nothing.
+- You take turns choosing a category, and everybody answers the same question. Each category comes up equally often.
+- There is no clock for picking. The host sets the time for each question: 20, 30 or 45 seconds, or no limit.
+- A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick and somebody else is playing. Without a time limit, speed earns nothing.
 - Your first right answer in a category fills its wedge. All eight wedges add 200.
 - Alone, you pick every category, so there are no points for your own pick. Your best score alone is kept apart from your best against a friend, and does not touch your wins and losses. Your other all-time stats count both.
+- The highest score wins, and everybody below it loses. That counts for those who were there for at least half of the questions. A game that is ended early counts for nobody.
 - A tip takes away two wrong answers. It costs 30 points, whether or not you then get it right.
 
 Keys: `A` to `D` answer, `T` buys a tip, `Enter` goes on, `M` turns the sound effects off or on, `N` the music.
 
 The game shows accuracy, average time, streaks, tips, your record and win/loss ratio, best score, and strong and weak areas, for this game and for all time. Every answer counts from the moment it is given, even if you never finish the game. The history is kept by name on the host's computer, so use the same name each time, and let the same person host if you want one history. It also remembers whether you want sound and music.
 
-If someone loses the connection, the game waits for them and goes on where it was.
+With more than two players, the others are shown in short: score, right answers, and wedges.
+
+**If somebody leaves,** the game does not wait for long:
+
+- If they lose the connection or close the window, the game goes on without them after 20 seconds.
+- If they are connected but give no sign of life while the others wait, they are skipped after about a minute and a half. They get a warning first, and any key or mouse movement will do. The host can skip them at once with the **Skip** button.
+- They can come back at any time and keep their score. What they missed does not count against them.
+- The host can click **End the game** at any time to see the final stats. So can the last guest left. If the host leaves, the game is over, because it runs on the host's computer, but the guests still get the final stats.
 
 ## More questions
 
@@ -120,7 +142,7 @@ Only the host can do this. The guest cannot spend your credit. Read through new 
 
 ### Shared between friends
 
-When you play with the app on both sides, the two apps swap added questions: each gets what the other has and saves it for good. This starts a few seconds after the guest joins and goes on while you play, so a category that Claude writes in the lobby reaches your friend too. If you delete a pack, it does not come back from your friend.
+When you play with the app, it swaps added questions with the host's app: each gets what the other has and saves it for good. This starts a few seconds after a guest joins and goes on while you play, so a category that Claude writes in the lobby reaches your friends too. If you delete a pack, it does not come back from them.
 
 To turn this off, clear **Swap added questions with friends** on the start screen, or the same box under the categories in the lobby. A guest who plays in a browser gets no questions, because there is nowhere to save them.
 
@@ -140,17 +162,19 @@ N: He also played piano, on the album 'Mingus Plays Piano'.
 S: https://en.wikipedia.org/wiki/Charles_Mingus
 ```
 
+Your questions are in both the hard and the easier game. To have some in only one of them, put `# level: hard` or `# level: easy` on a line of its own above them.
+
 The `S:` line says where the facts come from. It is optional, and the game does not show it.
 
-Found a wrong answer in the built-in questions, (OTDB) ones included? They are in [`questions/`](questions). Please open an issue.
+Found a wrong answer in the built-in questions, (OTDB) and (OTQA) ones included? They are in [`questions/`](questions). Please open an issue.
 
 ## How it works
 
-It is one Go program with the interface built in. On a Mac, [a small app](mac/main.swift) around it provides the window. The host's copy runs the game and is the only one that knows the answers; the guest's window gets them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. There is room for one guest.
+It is one Go program with the interface built in. On a Mac, [a small app](mac/main.swift) around it provides the window. The host's copy runs the game and is the only one that knows the answers; the guests' windows get them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. There is room for seven guests.
 
-The link carries a random code, which stays the same between games. Whoever has it can join you, so treat the link like a key. To stop old links from working, quit Polymath and delete `me.json` from [Polymath's folder](#updating). This also forgets your name and the friends you joined.
+The link carries a random code, which stays the same between games. Whoever has it can join you, under any name, so treat the link like a key. A name at the end only says who is coming. To stop old links from working, quit Polymath and delete `me.json` from [Polymath's folder](#updating). This also forgets your name and the friends you joined.
 
-The tunnel's address is new each time. So that friends can find it, the host's copy leaves it at [ntfy.sh](https://ntfy.sh), a free public message service, and the guest's copy looks there. So does [the page](docs/join.js) that the permanent link opens, which GitHub serves; the code comes after the `#`, so it is not sent to GitHub. The address is encrypted with a key made from the code. The service sees that two computers use the same random mailbox, but not the address, the code, or your names. With `-lan`, nothing is sent there.
+The tunnel's address is new each time. So that friends can find it, the host's copy leaves it at [ntfy.sh](https://ntfy.sh), a free public message service, and the guest's copy looks there. So does [the page](docs/join.js) that the permanent link opens, which GitHub serves; the code comes after the `#`, so it is not sent to GitHub. The address is encrypted with a key made from the code. The service sees that several computers use the same random mailbox, but not the address, the code, or your names. With `-lan`, nothing is sent there.
 
 ```sh
 go test ./...   # tests
@@ -172,4 +196,7 @@ The sound effects are made by the game itself. The music is by these composers, 
 
 The program is under the MIT license. See [LICENSE](LICENSE).
 
-The questions in `questions/otdb-*.txt` are not. They come from [Open Trivia DB](https://opentdb.com), by its contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and those files stay under that license. They were converted to Polymath's format, and easy, dated and duplicate questions were left out.
+The questions in `questions/otdb-*.txt` and `questions/otqa-*.txt` are not. They are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and those files stay under that license:
+
+- **`otdb-*.txt`** come from [Open Trivia DB](https://opentdb.com), by its contributors. They were converted to Polymath's format, and dated and duplicate questions were left out.
+- **`otqa-*.txt`** come from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA), by its contributors. They were converted to Polymath's format, and some apostrophes were restored. Questions that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from were left out.

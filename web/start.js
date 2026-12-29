@@ -11,7 +11,7 @@ function show(what) {
   $("friends").hidden = what !== "saved" || !known;
   $("nobody").hidden = what !== "saved" || known > 0;
   $("join").hidden = what !== "new" && $("nobody").hidden;
-  $("host").hidden = what !== "host";
+  $("host").hidden = $("moved").hidden = what !== "host";
   $("solo").hidden = what !== "solo";
 }
 
@@ -32,12 +32,19 @@ async function go(what, more = {}, wait = "") {
     const r = await fetch(`/${token}/${what}`, { method: "POST", body: new URLSearchParams({ name, ...more }), signal: mine.signal });
     const m = await r.json();
     if (m.error) throw new Error(m.error);
-    location.href = m.url + "#name=" + encodeURIComponent(name);
+    // A player's own link says who they are, even if they still sit at the table from another computer.
+    location.href = m.url + "#" + new URLSearchParams({ name, ...(more.link && linkName(more.link) ? { own: 1 } : {}) });
   } catch (e) {
     if (mine.signal.aborted) return;
     $("waiting").hidden = true;
     $("error").textContent = e instanceof TypeError || e instanceof SyntaxError ? gone : e.message;
   }
+}
+
+// linkName is the player's name at the end of their own link, or "".
+function linkName(link) {
+  const m = /\/polymath\/#[A-Z2-7]{26}\/([^/#]+)$/.exec(link.trim());
+  try { return m ? decodeURIComponent(m[1]) : ""; } catch { return ""; }
 }
 
 function friendRow(f) {
@@ -81,6 +88,22 @@ $("solo").addEventListener("click", () => go("solo"));
 $("join").addEventListener("submit", (e) => {
   e.preventDefault();
   go("join", { link: $("link").value }, "Looking for the game. If your friend is not hosting yet, this waits.");
+});
+for (const id of ["link", "minelink"]) $(id).addEventListener("input", (e) => {
+  const name = linkName(e.target.value);
+  if (name) $("name").value = name;
+});
+$("mine").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  $("error").textContent = $("mined").textContent = "";
+  try {
+    const r = await fetch(`/${token}/mine`, { method: "POST", body: new URLSearchParams({ name: $("name").value, link: $("minelink").value }) });
+    const m = await r.json();
+    if (m.error) $("error").textContent = m.error;
+    else $("mined").textContent = "Done. Your friends' links now find you here as well.";
+  } catch {
+    $("error").textContent = gone;
+  }
 });
 $("stop").addEventListener("click", () => { asking.abort(); $("waiting").hidden = true; });
 show("new");

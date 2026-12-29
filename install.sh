@@ -57,7 +57,7 @@ main() {
 [Desktop Entry]
 Type=Application
 Name=Polymath
-Comment=Hard trivia for two, or for you alone
+Comment=Trivia for up to eight, or for you alone
 Exec="$bin/polymath"
 Icon=polymath
 Terminal=true

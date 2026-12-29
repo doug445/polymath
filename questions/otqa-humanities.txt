@@ -1,0 +1,5942 @@
+# category: Humanities (OTQA)
+# Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+
+# level: easy
+
+Q: Which vegetables are considered taboo food in Buddhist tradition?
+A: Garlic and onion
+- All legumes
+- Eggplants and tomatoes
+- Cabbage and lettuce
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these sentences is correct?
+A: Whence did he come?
+- From hence to eternity, I will search.
+- From whence did he come?
+- If you build it, thence he will come.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is correct?
+A: The capitol building is located in the capital.
+- The capitol building is located in the capitol.
+- The capital building is located in the capital.
+- The capital building is located in the capitol.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the following sentence, which word is incorrect? The schools unprincipled principal understands the principle of the argument.
+A: None of the words is incorrect; the sentence is correct as is.
+- principal
+- unprincipled
+- principle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a synonym of the word reticent?
+A: These are all synonyms of the word reticent.
+- Restrained
+- Silent
+- Reluctant
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is incorrect?
+A: These are all correct usages of the word comprised.
+- The class comprised 30 people.
+- Thirty people comprised the class.
+- The class was comprised of 30 people.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is incorrect?
+A: All of these sentences are correct.
+- He woke up at six.
+- He awoke at six.
+- He awakened at six.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these sentences means I love you in Spanish?
+A: Te amo.
+- Kocham cie.
+- Mi amas vin.
+- Ti amo.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Rakastan sinua is one of the ways to say I love you in which European language?
+A: Finnish
+- Bulgarian
+- French
+- German
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which expression would you use to say I love you in Danish?
+A: Jeg elsker dig.
+- Volim te.
+- I love thee.
+- Je taime.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what European language does Je taime mean I love you?
+A: French
+- Swedish
+- Italian
+- German
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following sentences means I love you in German?
+A: Ich liebe Dich.
+- Te amo.
+- Volim te.
+- Je taime.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Volim te means I love you in three of these European languages. Which is the odd one?
+A: Italian
+- Croatian
+- Bosnian
+- Serbian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Swahili expression for I love you?
+A: Nakupenda
+- Te quiero
+- Ti amo
+- Je taime
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which Turkic language does Seni seviyorum mean I love you?
+A: Turkish
+- Navajo
+- Hebrew
+- Icelandic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name this artificially-constructed international language, in which Mi amas vin means I love you.
+A: Esperanto
+- Thai
+- Navajo
+- Spanish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these sentences means I love you in Dutch?
+A: Ik hou van jou.
+- Ti amo.
+- Ne mohotatse.
+- Ich liebe Dich.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The implement, used to extinguish the flame of a candle, is called this.
+A: Candlesnuffer
+- Candleberry
+- Candleholder
+- Candlestick
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When something contains or yields an acid, it is this.
+A: Acidiferous
+- Acidophilous
+- Acidimetric
+- Acidifiable
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The monitoring, recording, and measuring of a living organisms basic physiological functions is known as this.
+A: Biotelemetry
+- Biomedicine
+- Bipartisanism
+- Biosystematy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Enterokinase is this.
+A: Enzyme
+- Disease
+- Medical condition
+- Hormone
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Copious perspiration is known as this.
+A: Diaphoresis
+- Deuterogamy
+- Detumescence
+- Diabolisation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Gerontology is the branch of medical science that deals with diseases and problems specific to these people.
+A: Elderly
+- Adults
+- Blind people
+- Children
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of these terms means preserving the mutual relations of parts, especially as to size and form; maintaining relative proportion.
+A: Homolographic
+- Homologisation
+- Homomorphic
+- Homomorphism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Hyperplasia is the abnormal increase in the number of these.
+A: Cells
+- Species
+- Habitat
+- Teeth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The authority to teach religious doctrine is referred to as this.
+A: Magisterium
+- Mastigophoran
+- Magistrature
+- Magistrateship
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The great circle on the celestial sphere, midway between the celestial poles is called this.
+A: Equinoctial
+- Equilibration
+- Equinity
+- Equilibria
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If I am famous for my steadiness of mind under stress, then I am famous for this.
+A: Equanimity
+- Equid
+- Equalization
+- Equalitarianism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If a statement is ambiguous, it is said to be this.
+A: Equivocal
+- Equestrian
+- Equipoised
+- Equilateral
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of the four pairs of words below contains two synonyms.
+A: Equal - Equivalent
+- Equipollent - Equipped
+- Equipotential - Equilateral
+- Equipage - Equipoise
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of these words has mid-17th century Latin origins and is a synonym of the word, wavy.
+A: Undulate
+- Unhair
+- Unialgal
+- Unduly
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these definitions does not describe a present day meaning of the word sesquipedalian?
+A: Having a lot of feet
+- Characterized by the use of long words
+- Having many syllables
+- Large in length
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words is used to describe something with a yellow color or tending toward a yellow color?
+A: Xanthic
+- Xeric
+- Xenolith
+- Xanadu
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: We all know purple and its numerous variations, but can you name the odd one in this synonymic order dedicated to the shade of purple?
+A: Indigo
+- Lavender
+- Amethyst
+- Wine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The amarok, which is typical for the mythology of the Eskimos, is what kind of an animal?
+A: wolf
+- whale
+- walrus
+- bear
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The banshee, a female spirit in Irish mythology, is known for doing what?
+A: Wailing
+- Laughing
+- Stealing
+- Playing tricks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The hippocampus, a mythical monster with the head of a horse and body of a fish, pulled the chariot of which god?
+A: Poseidon
+- Zeus
+- Mars
+- Neptune
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Anubis was the jackal-headed judge of the dead from what mythology?
+A: Egyptian
+- Aztec
+- Mesopotamian
+- Norse
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Kraken from seafaring lore was a monster often described as what?
+A: Giant squid
+- Humpback whale
+- Giant jellyfish
+- Great White shark
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A brownie is a legendary elf popular in the folklore of which two countries?
+A: England Scotland
+- Germany Austria
+- Ireland Wales
+- Denmark Holland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A cuero is a mythical giant octopus of which continent?
+A: South America
+- Africa
+- North America
+- Europe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A dwarf is a little humanoid creature with a large head and a long beard, typical for what mythology?
+A: Scandinavian
+- Cornish
+- Scottish
+- Celtic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A ghul is an evil spirit encountered by travelers in what area of the world?
+A: Arabian Dessert
+- Scottish Highlands
+- Northern Africa
+- Australian Outback
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The wodewose is a club-wielding ogre with green hair who suffers from what malady?
+A: He was mute
+- He was blind
+- He was lame
+- He was deaf
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Priests often wore a mask of this god during mummification ceremonies.
+A: Anubis
+- Bastet
+- Hapy
+- Aten
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: God Bes was depicted as this.
+A: Dwarf with lion and human features
+- Giant with dog and human features
+- Dwarf with dog and human features
+- Giant with lion and human features
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Osiris had an equivalent in Greek mythology. Who was this counterpart of his?
+A: Hades
+- Herakles
+- Zeus
+- Hermes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The name of god Amen means this.
+A: The Hidden One
+- The Wise One
+- The Stupid One
+- The Mighty One
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At first, there was only this god. He was the dark waters of chaos.
+A: Nun
+- Atum
+- Iris
+- Bes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word tycoon means a wealthy businessperson. What language does it come from?
+A: Chinese
+- Greek
+- Latin
+- Russian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The original meaning of the word grotesque was very different from the one we know. What was it?
+A: Fantastic
+- Foolish
+- Big
+- Illiterate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Amazon estuary is truly magnificent. The word estuary comes from this language.
+A: Latin
+- Chinese
+- Spanish
+- Portuguese
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word devil is derived from the Greek word diabolos. What does diabolos mean?
+A: Accuser
+- Silly
+- Offender
+- Insane
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: After a divorce, the court might order one of the sides to pay an alimony. What are the origins of the word alimony?
+A: Latin
+- Turkish
+- Greek
+- Japanese
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Greek word kome means hair of the head. Which one of these words derives from it?
+A: Comet
+- Court
+- Coma
+- Comb
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The name of the flower dandelion comes from this language.
+A: French
+- Portuguese
+- Anglo-Saxon
+- Swedish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A good sense of humor is highly valued everywhere. The original meaning of the word humor in Latin (more accurately umor) is this.
+A: Body fluid
+- State of mind
+- Good word usage
+- Good joke
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The longest word in the English language is pneumonoultramicroscopicsilicovolcanoconiosis. It consists of 45 letters and stands for this.
+A: Disease
+- Part of an organ
+- Surgical operation
+- Medical device
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of the following words is a synonym of the word cognoscente.
+A: Connoisseur
+- Supervisor
+- Distributor
+- Philosopher
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word razzmatazz means this.
+A: Ambiguous language
+- Gizmo
+- Knick-knack
+- Amulet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A nap in the early afternoon is called by this word taken from Spanish.
+A: Siesta
+- Enchilada
+- Taco
+- Arroyo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Crwth is a fascinating word. It has no vowels. This is what it means.
+A: Musical instrument
+- Tool
+- Rulers title
+- Pot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The she-goat Amalthea, which nursed baby Zeus, is represented by what constellation?
+A: Capra
+- Hydra
+- Capricorn
+- Virgo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This constellation was named after a Greek goddess. She was beautiful, but conceited. In order to punish her for that, Poseidon sent her figure to the skies upside down.
+A: Cassiopeia
+- Perseus
+- Aquila
+- Andromeda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is a star group in Taurus. It was called after the seven daughters of the Titan Atlas and the Nymph Plieone - Alcyone, Maia, Electra, Merope, Taygeta, Celaeno, and Sterope.
+A: Pleiades
+- Gemini
+- Aries
+- Crux
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the verb to dub mean?
+A: To give a name
+- To make a major mistake
+- To study hard as in an all- nighter
+- To hit very hard on the head or neck
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If you command a horse to gee, what do you expect him to do?
+A: Turn right
+- Stop completely
+- Go back a few paces
+- Turn left
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If you put a hex on someone, what have you done?
+A: Put him or her under a spell
+- Curse that person to hell
+- Drown him or her as a witch.
+- Wish him or her good luck
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following terms means to search for fun?
+A: Gad
+- Dap
+- Vex
+- Gob
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does to vex mean?
+A: To annoy
+- To hurry
+- To spin very fast
+- To curse
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does to sup refer to?
+A: Eat an evening meal
+- Eat soup very nosily
+- Dine in elegance
+- Eat like an animal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the verb hew mean?
+A: To cut
+- To fasten with glue or paste
+- To mend
+- To hollow out a log
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following terms means to recede?
+A: Ebb
+- Lob
+- Orb
+- Gee
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does to hie mean?
+A: To hurry
+- To fear
+- To stop
+- To type by touch
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the verb to jam?
+A: To interfer with a radio signal
+- To spread with a jelly-like substance
+- To soak flax prior to spinning
+- To unclog a bunch of logs in a stream
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following fictional or legendary hybrids is not half-human?
+A: Baku
+- Merman
+- Asterius
+- Half-orc
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is a legendary creature with a lion body and eagle head and wings?
+A: Griffin
+- Basilisk
+- Mandrake
+- Arachne
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the monstrous creature from Greek Mythology, that is the offspring of Typhon and Echidna?
+A: Chimera
+- Pegasus
+- Mermaid
+- Chiron
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of creature was the African mythological hybrid Jengu?
+A: A water spirit
+- An elf
+- A lizard
+- A monstrous insect
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This hybrid is an Egyptian sacred baboon with the head of a dog.
+A: Cynocephalus
+- Sphinx
+- Felinity
+- Reprobus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the legendary half-man and half-goat (or half-horse) creature often associated with male sexuality in Greek mythology?
+A: Satyr
+- Praxiteles
+- Anubis
+- Pan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The sphinxes, the popular legendary creatures of the Ancient Egyptians, could be depicted with three different heads. Which head that was not typical for the sphinx?
+A: Snake head
+- Ram head
+- Bird head
+- Human head
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The legendary creature Peryton, that was said to come from the lost continent Atlantis, is a hybrid of what two animals?
+A: Stag and bird
+- Stag and snake
+- Horse and lizard
+- Bird and insect
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is an evil mythological hybrid of a woman and a bird?
+A: Harpy
+- Ogress
+- Trowe
+- Titan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The world sirena refers to this mythical or folklore hybrid of a woman and an animal?
+A: Mermaid
+- Grendel
+- Vampire
+- Manticore
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which musical does Curly sing Surrey With the Fringe on Top to entice his girlfriend to accompany him to a party?
+A: Oklahoma
+- Will Rogers Follies
+- The Pajama Game
+- Sound of Music
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The hit song If I Were a Rich Man, which reflected the dreams of a poor milkman, came from which musical of the 60s?
+A: Fiddler on the Roof
+- 42nd Street
+- Chicago
+- Cats
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: All That Jazz is the opening number of which 1975 Bob Fosse musical?
+A: Chicago
+- 42nd Street
+- Fiddler on the Roof
+- Cats
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The moving song I Am What I Am is sung at the end of Act I of which Jerry Herman hit show?
+A: La Cage aux Folles
+- Hello Dolly
+- Damn Yankees
+- My Fair Lady
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which musical of the 50s featured the song Some Enchanted Evening?
+A: South Pacific
+- Mame
+- Hello Dolly
+- George M.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Whatever Lola Wants is performed by the sultry Lola trying to tempt a faithful husband in which Bob Fosse show?
+A: Damn Yankees
+- Fosse
+- The Pajama Game
+- Chicago
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which show does Eliza sing The Rain in Spain?
+A: My Fair Lady
+- My One and Only
+- Kismet
+- Kiss me Kate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the adverb altogether?
+A: Entirely
+- Near by
+- Unclothed
+- In the same place
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the collocation all together mean?
+A: In the same place
+- Completely
+- The same as altogether
+- All told
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word principal mean?
+A: Main
+- Origin
+- Characteristic
+- Law
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These creatures ruled the world until they were overthrown by the Twelve Olympians, led by Zeus.
+A: Titans
+- Cyclopes
+- Animals
+- Humans
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was Rembrandts last name?
+A: Van Rijn
+- Rembrandt is his last name
+- Van Dyke
+- Bosch
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the first name of Van Goghs brother?
+A: Theo
+- Pierre
+- Edward
+- Hans
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: For which opera did Gershwin become posthumously famous?
+A: Porgy and Bess
+- Rhapsody in Blue
+- An American in Paris
+- The Days Gone By
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The music for Swan Lake, one of the most critically-acclaimed ballets, was written by this composer.
+A: Pyotr Ilyich Tchaikovsky
+- Aram Khachaturian
+- Stern
+- Nikolai Rimsky-Korsakov
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Violin virtuoso Itzach Perlman is a cousin of this entertainer.
+A: Howie Mandel
+- Neil Sedaka
+- Bob Dylan
+- Isaac Stern
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what country was composer and pianist, Frederic Chopin born?
+A: Poland
+- France
+- Switzerland
+- Belgium
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is a type of plaster used to paint on?
+A: Gesso
+- Obsidium
+- Obstantium
+- Gelato
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which painter and founder of cubism would not divorce his first wife, Olga Khoklova, so she would not get half his wealth?
+A: Picasso
+- Klee
+- Cezanne
+- Remington
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This photographer, who taught at MIT for 10 years, developed the Zone System.
+A: Minor White
+- Alfred Stieglitz
+- Paul Curtis
+- Barbara Morgan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following group of animals is not referred to as a herd?
+A: Rhinoceroses
+- Boars
+- Chinchillas
+- Walruses
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which prefix means under?
+A: Sub-
+- Supra-
+- Un-
+- Super-
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which suffix means fear?
+A: -phobia
+- -itis
+- -philia
+- -mony
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which prefix means within?
+A: intra-
+- inter-
+- pseudo-
+- hemi-
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When prefix means high?
+A: Alti-
+- Apo-
+- Peri-
+- Pleo-
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: All but one of the following suffixes changes the word from an adjective or a verb into a noun. Which is the odd one?
+A: -ous
+- -ion
+- -ity
+- -ness
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which suffix means foot?
+A: -pus
+- -morph
+- -flex
+- -fer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which suffix means one who?
+A: -er
+- -able
+- -ship
+- -ous
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which prefix means across a distance?
+A: TELE-
+- PALEO-
+- PHILO-
+- PROTO-
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following prefixes does not mean not?
+A: Pan
+- A-
+- In-
+- Non-
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which prefix means together?
+A: CO-
+- PROTO-
+- SOLI-
+- HETERO-
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Freya was the goddess of this.
+A: Love and beauty
+- Poetry
+- The flowers
+- Old age and madness
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Odins favorite pets were these creatures.
+A: Ravens
+- Bats
+- Hawks
+- Snakes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did god Tyr sacrifice in order to bind the evil Fenris wolf?
+A: His hand
+- His eye
+- His head
+- His leg
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following gods was famous for his talent to quickly transform his appearance?
+A: Loki
+- Fenrir
+- Asgard
+- Hel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Norse mythology associates the aurora with this beautiful goddess.
+A: Freya
+- Frigg
+- Elli
+- Eir
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was the first man, according to Norse mythology.
+A: Ask
+- Annar
+- Arvak
+- Aud
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what movie does a character say, Yo, Adrian.?
+A: Rocky
+- The Godfather
+- New York, New York
+- On the Waterfront
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Yo-Yo Ma is considered by most to be the best musician in the world to play this instrument. Yo-Yo Mas nickname for his instrument is Petunia. What type of instrument is Petunia?
+A: Cello
+- Classical Guitar
+- Flute
+- Violin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If a person is downright, then he is this.
+A: Candid
+- Cordial
+- Gentle
+- Compassionate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A playwright is someone who writes for the theatre. One of the following famous Greeks was not a playwright.
+A: Tyrtaeus
+- Aeschylus
+- Sophocles
+- Aristophanes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of these is not a spright.
+A: A dwarf.
+- A specter or ghost.
+- An elflike person.
+- A soul.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If he denied the charges outright, then his denial cannot be described as this.
+A: Kind
+- Open
+- Complete
+- Immediate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the UK one of these parties is not considered right-winged.
+A: Scottish National Party
+- United Kingdom Independence Party
+- Conservative Party
+- Democratic Unionist Party
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these languages is not an official national language in a South American country?
+A: German
+- English
+- Dutch
+- Guarani
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language has the most native speakers in the world?
+A: Mandarin
+- English
+- Spanish
+- Arabic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What movie features an actor speaking one of the Khoisan languages of southwestern Africa, which have a range of click sounds (sounds which are not found outside this region)?
+A: The Gods Must Be Crazy
+- A Dry White Season
+- Cry Freedom
+- Hotel Rwanda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What European language is not related to any other language in the world?
+A: Basque
+- English
+- Greek
+- Hungarian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language has contributed the following words to English: bungalow, jungle, thug, khaki, cot, loot, sentry, shampoo, and bangle?
+A: Hindi
+- Portuguese
+- Chinese
+- Malay
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The nation of Singapore has four official languages. However, all education is conducted in this language, by law.
+A: English
+- Tamil
+- Malay
+- Chinese
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which goddess was Apollos sister?
+A: Artemis
+- Athena
+- Hestia
+- Hera
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Zeus was married to this goddess.
+A: Hera
+- Athena
+- Hestia
+- Demeter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the daughter of the goddess, Demeter?
+A: Persephone
+- Aphrodite
+- Hestia
+- Luna
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the 3 headed dog that guards the Underworld?
+A: Cerberus
+- Romulus
+- Grendel
+- Remus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Dionysus is the Greek god of wine. Who is the Roman god of wine?
+A: Bacchus
+- Mars
+- Cacius
+- Aurora
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Hephaestus is the Greek God of fire and the patron of blacksmiths. Who is the Roman god of fire and craftsmanship?
+A: Vulcan
+- Vitrus
+- Spock
+- Theia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Greek goddess of flowers is Chloris. Who is the Roman goddess of flowers, the personification of spring?
+A: Flora
+- Diana
+- Fauna
+- Gaia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Poseidon, the Greek god of the sea, was very popular and powerful among Greek sailors. His Roman equivalent was inferior in power and popularity. Who was the Roman god of the sea?
+A: Neptune
+- Orion
+- Mars
+- Saturn
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words means sooty or murky; having a dark or dusky color?
+A: Fuliginous
+- Inkhorn
+- Somnolent
+- Alfresco
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word means a group of unofficial often secret and scheming advisers?
+A: Camarilla
+- Pratfall
+- Estival
+- Xeriscape
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word means to be not reputable or decent?
+A: Louche
+- Jocose
+- Prehensile
+- Demulcent
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word means melancholy, gloomy, or having a peevish temperament?
+A: Atrabilious
+- Wimple
+- Golconda
+- Askew
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word means a defamatory falsehood published for political effect?
+A: Roorback
+- Anabasis
+- Roister
+- Cineast
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: It is estimated that this country has more English speakers than the United States.
+A: China
+- India
+- Japan
+- UK
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Mazateco language is the native language of the Mazatec peoples of Oaxaca, Mexico. Besides by words, messages in this language can be conveyed by what other means?
+A: By whistling
+- By clicking ones tongue
+- By tramping
+- By singing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The creator of the most widely used constructed international language, Esperanto, philologist L. L. Zamenhof, had what other profession?
+A: Ophthalmologist
+- Psychologist
+- Librarian
+- Cook
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following languages does not use a definite article?
+A: Russian
+- German
+- French
+- Modern Greek
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which country should you be careful with any objects labelled gift (when the word is used as a noun)?
+A: Germany
+- Finland
+- Sweden
+- Norway
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words begins with one and the same sound in a great percentage of the languages in the world?
+A: Mother
+- Bread
+- Smile
+- Love
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is the only South American country that uses English as its official language?
+A: Guyana
+- Brazil
+- Ecuador
+- Suriname
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is the common official language of Austria, Liechtenstein, and Switzerland?
+A: German
+- English
+- Swedish
+- French
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the country with the greatest number of official languages?
+A: India
+- South Africa
+- USA
+- China
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Broadway show features the character of Billy Bigelow as the male lead?
+A: Carousel
+- South Pacific
+- A Chorus Line
+- Oklahoma
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Rogers and Hammerstein musical features the comic character Ado Annie?
+A: Oklahoma
+- Carousel
+- MAME
+- Barnum
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The character of Professor Harold Hill was created by composer Meredith Willson for which musical about Mid-West small town life in the turn of the 20th century?
+A: The Music Man
+- Kiss Me Kate
+- Guys and Dolls
+- Life on the Mississippi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Carrie Pepperidge is the comic relief in which Rogers and Hammerstein show?
+A: Carousel
+- Hello Dolly
+- Mame
+- Oklahoma
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Shoeless Joe Hardy sold his soul to the devil in which 50s musical revised in the 1990s?
+A: Damn Yankees
+- The Redhead
+- Candide
+- Annie Get Your Gun
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Charlemange of the Holy Roman Empire was a character in which Fosse musical?
+A: Pippin
+- Spamalot
+- Camelot
+- A Little Night Music
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Marian the Librarian is the main love interest in which show?
+A: The Music Man
+- Chicago
+- Me and My Girl
+- The Will Rogers Follies
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sportin Life is the likable villain in which Gershwin show?
+A: Porgy and Bess
+- West Side Story
+- Big River
+- Showboat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The beautiful Belle changes everyones fate in which Broadway musical?
+A: Beauty and the Beast
+- The Wiz
+- The Boy From Oz
+- The Lion King
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Nicely-Nicely Johnson is a second banana character in which Frank Lessor musical?
+A: Guys and Dolls
+- La Cage aux Folles
+- Me and My Girl
+- My One and Only
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Often called the Father of American Anthropology, he established the first PhD program in anthropology in America.
+A: Franz Boas
+- Richard L. Jantz
+- Corey s. Sparks
+- Jonathan Marks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This fossil, first discovered in 1924, proved that the human race really had a natural history.
+A: Taung Child
+- Pitdown Man
+- Java Man
+- Neanderthal Man
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The name of of which extinct species means working man in Greek?
+A: Homo ergaster
+- Homo antecessor
+- Homo habilis
+- Homo cerpanensis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This diminutive species was nicknamed hobbits after J.R.R Tolkiens fictional race of similar size.
+A: Homo floresiensis
+- Homo erectus palaejavanicus
+- Homo erectus soloensis
+- Homo heidelbergensis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The discovery site of which species was listed by UNESCO as a World Heritage Site in 1987?
+A: Peking Man
+- Rudolf Man
+- Handy Man
+- Georgia Man
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the anthropology term Pithecanthropus in Greek?
+A: ape man
+- caveman
+- upright man
+- wise man
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This anatomist is famous for his discovery of the first specimen of early hominid remains ever found outside Europe.
+A: Eugene Dubois
+- Henry McHenry
+- David Pilbeam
+- Svante Paablo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the remains of a prehistoric man, whose discovery in 1996 raised sensitive political issues, related to the Native Americans rights.
+A: Kennewick Man
+- Boxgrave Man
+- Lindow Man
+- Red Lady of Paviland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This double-letter word is used to describe many items and is even the last name of some very famous people and fictional characters.
+A: Little
+- Small
+- Narrow
+- Lesser
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is an activity you usually do on snow but sometimes it is done on water.
+A: Skiing
+- Running
+- Skating
+- Shooting
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This double-letter word refers to a yummy baked dish that can be delivered to your house hot and ready to eat.
+A: Pizza
+- Rolls
+- Spaghetti
+- Moonpies
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These furry bundles of joy sometimes cause severe allergies in people.
+A: kittens
+- rattle snakes
+- wobbles
+- goons
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following words best fits this sentence: The next ____ will be out soon for everyone to read.?
+A: issue
+- newspaper
+- bubble
+- pizzas
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sometimes people who hike very long distances hide supplies in boxes along their route. What are these boxes called?
+A: bounce boxes
+- suppliboxes
+- route boxes
+- roadplies
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 2007 this expression was introduced to describe an economy that is in a real frenzy.
+A: cappuccino economy
+- latteconomy
+- caffeine economy
+- Potus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Someone who did not like the hardware made by Apple might use this expression.
+A: MacIntrash
+- Sourapple
+- Roottenmacs
+- Jobs Sobs
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Because of the high cost of medical care, some older adults are abandoned by their caretakers. What is this called?
+A: granny dumping
+- gerontal deprivation
+- patriloss
+- parentaloss
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sometimes people can get so many e-mails that they cannot deal with them. They might just delete them all and start again. What is this action called?
+A: e-mail bankruptcy
+- e-looting
+- Instamesagloss
+- virtual bankruptcy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This new form of exercise which combines step aerobics with soul music.
+A: Funkinetics
+- Stephopping
+- Exergaming
+- Aerohop
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words describes movies that contain extreme and unnecessary violence.
+A: gorno
+- xoviolence
+- tremovile
+- xtremolence
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In computer messaging punctuation marks are sometimes used to show human emotion. What do we call a series of such marks?
+A: emoticons
+- textations
+- virtutions
+- emailotions
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The mentoring system is all the rage. Which word refers to a person being mentored?
+A: mentee
+- monitor
+- mentator
+- mentationary
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This word refers to a newly wed man who was a bachelor for many years.
+A: a Benedict
+- a Neothorpe
+- a Neosexual
+- a Bachephile
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word refers to a very long-winded person?
+A: A.S.S. Graduate
+- mzee
+- lopomo
+- twonk
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Navajo god of rains, whose name means water sprinkler, often played waggish tricks on mankind, but he never harmed anyone.
+A: Tonenili
+- Skywoman
+- Dineh
+- Spider Woman
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When evoked to cure an illness, this spirit could take the form of either a woman or a man, depending on the gender of the patient.
+A: Asgaya Gigagei
+- Aningan
+- Atira
+- Breathmaker
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These items, taken from birds, were usually accepted as marks of honor or sources of ideas. They were also symbols of the Creative Force.
+A: Feathers
+- Claws
+- Wings
+- Beaks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This animal was considered an important spirit among most of the Northern tribes. It was responsible for sorrow and death, and was an omen of impending evil.
+A: Coyote
+- Bear
+- Eagle
+- Raven
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Iroquois, this woman fell from a hole in the sky and brought light to the world.
+A: Skywoman
+- Sunwoman
+- Moonwoman
+- Cloudwoman
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Iroquois these demon gods flew during storms and ate people as humans were very delicious to them.
+A: Big heads
+- Bodyless
+- Storm heads
+- Flying heads
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This bird is considered to be the master of the sky. It is the carrier of prayers, venerated for its courage and wisdom.
+A: Eagle
+- Vulture
+- Owl
+- Condor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Pawnees this star was evil, since it had driven the Sun out of the sky.
+A: Evening star
+- Sirius
+- Morning star
+- Venus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these Renaissance artists was at first apprenticed to a goldsmith?
+A: Alessandro Botticelli
+- Raphael Sanzio
+- Leonardo da Vinci
+- Michelangelo Caravaggio
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Birth of Venus, The Annunciation, Medusa, and Flora are four artworks that all have this in common.
+A: They are exposed in the same gallery
+- They depict one and the same subject
+- They have one and the same author
+- They have nothing in common
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Medici family member commissioned the great Florentine architect Brunelleschi to reconstruct the Church of San Lorenzo in 1419?
+A: Cosimo the Elder
+- Cosimo I the Great
+- Giovanni di Bicci de Medici
+- Salvestro de Medici
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This one of Donatellos bronze statues was notable as the first unsupported standing work in bronze cast, since classical times.
+A: David
+- The Feast of Herod
+- Mary Magdalen
+- St. Mark
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Caravaggio was a Baroque painter, and this was the main subject in most of his artwork.
+A: Young men
+- Animals
+- Landscapes
+- Nude women
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Only one of these sculptures is not a work of Antonio Canova, famous for his ability to delicately render nude flesh in his statues.
+A: The Virgin
+- The Three Graces
+- Daedalus and Icarus
+- Cupid and Psyche
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Typical of the baroque architecture, this was the paradigm of the basilica, mainly in Italy and France.
+A: Crossed dome and nave
+- Clerestory windows
+- Apse of one end
+- Interior colonnades
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words means to be transitory or perishable?
+A: Caducity
+- Panoptic
+- Antithetical
+- Cavil
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words is defined as indifferent or nonchalant?
+A: Pococurante
+- Binary
+- Askew
+- Lissome
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word defines a person who lives in seclusion for religious reasons?
+A: Anchorite
+- Garderobe
+- Wimple
+- Canard
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What noun refers to a bald-headed man or a man that is looked at with humor or mock pity?
+A: Pilgarlic
+- Libertine
+- Infix
+- Distrait
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word means either cheerful and optimistic or having good digestion?
+A: Eupeptic
+- Demulcent
+- Resplendent
+- Estival
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is a privet?
+A: a type of shrub
+- an electronic circuit
+- a prudish person
+- a type of animal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words means loose hemp or jute fiber, occasionally treated with pitch or tar?
+A: oakum
+- oak leaf cluster
+- ocarina
+- oarlock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Can you define the word nimbus?
+A: a halo or bright light
+- a state of being numb
+- an alcove or recess in a wall
+- a radioactive element
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Milch is an adjective that can be put before which of the following words?
+A: cow
+- oxen
+- bull
+- hen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word refers to an emperor of Japan?
+A: Mikado
+- Reredos
+- Mufti
+- Milt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words denotes a type of shade tree?
+A: Linden
+- Ligroin
+- Lignite
+- Likuta
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is a killdeer?
+A: a bird
+- a Turkish viceroy
+- a type of deer
+- an English economist
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where would you find a jalousie?
+A: in a home or building
+- in a vehicle
+- on your head
+- on your hat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What color is the Iridium?
+A: yellow
+- red
+- blue
+- green
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where would find a half track?
+A: in the military
+- in your car
+- in a gym
+- in a plane
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What character does Beyonce Knowles portray in the 2006 movie Dreamgirls?
+A: Deena Jones
+- Michelle Morris
+- Lorell Robinson
+- Madeline Robinson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Jamie Foxxs role in the movie Dreamgirls?
+A: Curtis Taylor, Jr.
+- C. C. White
+- James Thunder Early
+- Marty Madison
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which city does the movie Dreamgirls begin?
+A: Detroit
+- New York City
+- Los Angeles
+- Chicago
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the movie Dreamgirls, this actress portrays Lorrell Robinson, the only original member of the group who was never the lead singer.
+A: Anika Noni Rose
+- Sheryl Lee Ralph
+- Amanda Morris
+- Sharon Leal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who does Eddie Murphy portray in the film Dreamgirls?
+A: James Thunder Early
+- Marty Madison
+- Wayne
+- Curtis Taylor, Jr.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who portrays Effie Melody White in the 2006 movie Dreamgirls?
+A: Jennifer Hudson
+- Jennifer Warens
+- Jennifer Holliday
+- Jennifer Halliday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the movie Dreamgirls, who is the only singer to have a child?
+A: Effie
+- Madeline
+- Deena
+- Michelle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the movie Dreamgirls, this actor plays Marty Madison, an old time manager, who is pushed out of business by Curtis.
+A: Danny Glover
+- John Lithgow
+- Adam Brooks
+- James Krasinski
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who directed the movie Dreamgirls?
+A: Bill Condon
+- Michael Bennett
+- James Krasinski
+- Tom Eyen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jamie Foxx, who stars in the movie Dreamgirls, sang the theme song for what 1999 movie?
+A: Any Given Sunday
+- Anywhere But Here
+- Anything Fo You
+- Anythings Possible
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This star from Boston Public is the only actress from the original Broadway cast of Dreamgirls who appeared (and sang) in the 2006 movie adaptation.
+A: Loretta Devine
+- Diane Adams
+- Sharon Leal
+- Beyonce Knowles
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who originated the role of Deena Jones in the Broadway play Dreamgirls?
+A: Sheryl Lee Ralph
+- Michelle Adams
+- Beyonve Knowles
+- Jennifer Halliday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who originated the role of Effie on the Broadway production Dreamgirls?
+A: Jennifer Holliday
+- Jennifer Warens
+- Jennifer Halliday
+- Jennifer Hudson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How was the movie Dreamgirls rated?
+A: PG-13
+- X
+- G
+- PG
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The original Broadway play Dreamgirls was designed to feature which actress/singer?
+A: Nell Carter
+- Sheryl Lee Ralph
+- Diana Ross
+- Pearl Bailey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word means extravagance in cooking and/or serving?
+A: abliguration
+- ascerose
+- accolent
+- alimenation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word means leave hurriedly or secretly?
+A: absquatulate
+- alleperpate
+- accolent
+- absperpate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does abactor mean?
+A: a cattle thief
+- a doctor who heels back and / or spinal pain
+- a person who edits a book
+- a person who retracts a decree
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word axilla mean?
+A: an armpit
+- a medieval weapon with two sharp faces
+- a tiny worm found in Southern Europe
+- the part of a flower protecting the reproductive organs
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word means fear of solitude?
+A: autophobia
+- automysophobia
+- avalophobia
+- auxiolophobia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word means pertaining to grandparents?
+A: aval
+- avital
+- avanital
+- autovitalic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does anatine mean?
+A: duck-like
+- naval or marine
+- unusually large and/or fat
+- reptile like
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the definition of the word acoushla?
+A: a term of endearment
+- a term of military respect
+- a type of two-person fishing boat used in Scotland and Northern Ireland
+- a type of gnome mentioned in Irish literature
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word means a person learning the alphabet?
+A: abecedarian
+- avuncularian
+- abcederrian
+- abcadarian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does acronyal mean?
+A: occurring at sunset
+- not at a regular time
+- late
+- not on an annual basis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Select the correct spelling.
+A: bellwether
+- bellweather
+- belweather
+- belwether
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Goddess Demeter taught the human beings what according to Greek mythology?
+A: Farming
+- None of these
+- Swimming
+- Hunting
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Poseidon god of in Greek mythology?
+A: Nature and the seas
+- None of these
+- Movement
+- Poisons
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not a type of pottery?
+A: Glazeware
+- Porcelain
+- Stoneware
+- Earthenware
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not a movement in art history?
+A: Subrealism
+- Bauhaus
+- Dada
+- Rococo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When creating a woodcut or linoleum print, you would generally carve out (or remove) which of these?
+A: Negative space
+- Subject
+- Foreground
+- Interior
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these qualities represents the major difference between watercolor and acrylic paints?
+A: Level of opacity
+- Solubility
+- Cost
+- Rate of drying
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not an ingredient in typical camera film?
+A: Sucrose
+- Gelatin
+- Polyester
+- Cellulose Acetate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A drawing in which one continuous line is used to trace the outlines of the subject matter, using more or less pressure to suggest shadow, is called what?
+A: Contour
+- Gesture
+- Line
+- Trace
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Tango is a complicated dance with even more complicated origins. Angel Villoldo was the first to ever record a Tango. This is the home of Tango (and Angel Villoldo ).
+A: Argentina
+- Spain
+- England
+- France
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of the most popular Latin American dances is cha-cha-cha. It became popular in the United States in the 1950s and its music was derived from the music of this dance.
+A: Mambo
+- Foxtrot
+- Merengue
+- Polka
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Latin phrase means to a sickening or tiresome degree.
+A: ad nauseam
+- sic malaria
+- in tota nauseam
+- sin vibre
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In debating, this term refers to an argument that attacks a persons character, as opposed to the subject of debate.
+A: ad hominem
+- ad hoc
+- in argumentatus
+- ad homunculus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is a label inside a book that bears the owners name.
+A: ex libris
+- ad literatus
+- in libro
+- ex literatus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In England, names of places ending in chester, like Manchester and Winchester come from a Latin word meaning what?
+A: camp
+- meadow
+- stream
+- house
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A corrupted version of the Arabic word wadi, meaning watercourse, gives us this Spanish toponym.
+A: Guadalajara
+- Salamanca
+- Madrid
+- Andalucia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do the toponyms Rio Grande, Mississippi and Ta Ho mean in their native tongues?
+A: Big River
+- Long River
+- Great River
+- Surrounded by water
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What place in New York was named Vlissigen by the Dutch?
+A: Flushing
+- Yonkers
+- Brooklyn
+- Harlem
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Sahara mean in Arabic?
+A: wasteland
+- oasis
+- fertile
+- sand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: For which monarch was the state of Virginia named?
+A: Queen Elizabeth I of England
+- King Louis IV of France
+- King Virgil of Denmark
+- Mary Queen of Scots
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words means an ornamental clasp or pin?
+A: brooch
+- brocade
+- ballast
+- bivouac
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pick the B word that does NOT mean to nag or intimidate.
+A: befuddle
+- bluster
+- badger
+- browbeat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words means to soil or defile?
+A: besmirch
+- bewitch
+- broach
+- beseech
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following words does NOT mean a blessing?
+A: blight
+- benediction
+- benevolence
+- boon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word blithe mean?
+A: joyous and lighthearted
+- full of errors
+- limber, spry, agile
+- hard to understand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Choose the B word that means rough or noisy.
+A: boisterous
+- bawdy
+- boorish
+- bland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these word means a large group?
+A: bevy
+- bugaboo
+- bastion
+- blandishment
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these B words means shortness of duration?
+A: brevity
+- blasphemy
+- bureaucracy
+- buffoonery
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words means cheerful and optimistic?
+A: buoyant
+- bacchanalian
+- bereft
+- bucolic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words means highly ornate?
+A: baroque
+- bombastic
+- blase
+- burnishing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Greek mythology, this god is responsible for lust, love and sex.
+A: Eros
+- Cupid
+- Mars
+- Kama
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of creature is the leprechaun in Irish mythology?
+A: Fairy
+- Gnome
+- Dwarf
+- Demon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which popular NBA team has a logo, featuring a leprechaun?
+A: Boston Celtics
+- Washington Wizards
+- L.A. Lakers
+- Orlando Magic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the traditional craft practiced by leprechauns according to Irish mythology?
+A: making shoes
+- making shamrocks
+- making hats
+- making gold coins
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the old days, in order to keep leprechauns content, Irish people used to leave out a dish of what?
+A: Milk
+- Beer
+- Whiskey
+- Cookies
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A quorum has to do with a group of which of these?
+A: people
+- flowers
+- words
+- animals
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words is associated with clothing?
+A: raiment
+- raison detre
+- recherche
+- rugger
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pick out the word that means a type of person.
+A: sybarite
+- sylvan
+- stentorian
+- sternum
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Tellurium is a metallic element of this color combination.
+A: silvery/white
+- black/white
+- red/white
+- gold/white
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word umbilicus refers to what part of the human body?
+A: the navel
+- the legs
+- the eye brows
+- the head
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words means having an insatiable appetite?
+A: voracious
+- vole
+- viviparous
+- vizier
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these animals can be a wrasse?
+A: fish
+- goat
+- antelope
+- pig
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pick out the name of the king of Persia from either 519-465 B.C. or 486-465 B.C.?
+A: Xerxes
+- Xenon
+- Xebec
+- X-axis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word yurt is similar in meaning to which of these words?
+A: tent
+- a medieval creature
+- ship
+- statue
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words means to guess?
+A: conjecture
+- castigate
+- contrive
+- coerce
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pick the word that does NOT mean conversation.
+A: concordance
+- colloquy
+- chitchat
+- conference
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words can be defined as an expert critical judge of art?
+A: connoisseur
+- coquette
+- clairvoyant
+- charlatan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words means pleased or satisfied with oneself?
+A: complacent
+- capacious
+- congenial
+- candid
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words means panic?
+A: consternation
+- cynicism
+- cataclysm
+- cacophony
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pick the word that means annoyance at ones own failures or errors.
+A: chagrin
+- cupidity
+- collusion
+- composure
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these words means to recover after a sickness?
+A: convalesce
+- cauterize
+- coddle
+- conciliate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Find the word that does NOT mean to hold back.
+A: conduce
+- check
+- constrain
+- control
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: For which culture does a Sinophile have an obsessive love?
+A: China
+- France
+- Japan
+- England
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Philhellenism is an obsessive love of which culture?
+A: Greek
+- Chinese
+- Japanese
+- German
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is cyberphilia?
+A: An obsessive love of the Internet
+- An obsessive love of flowers
+- An obsessive love of cybersex
+- An obsessive love of electronics
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is an obsessive love of clowns.
+A: Coulrophilia
+- Cacophilia
+- Bathyhilia
+- Bufonophilia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Of course there is a word for an obsessive love of peanut butter sticking to the roof of your mouth. Which one is it?
+A: Arachibutyrophilia
+- Bibilophilia
+- Arithmophilia
+- Canophilia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is an obsessive love of walking.
+A: Ambulophilia
+- Tocophilia
+- Pedalophilia
+- Sesquipedalophilia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: For what does a lygophile have an obsessive love?
+A: Darkness
+- Wine
+- Old people
+- Kindness
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is an obsessive love of cats.
+A: Ailurophilia
+- Phallainophilia
+- Catagelophilia
+- Apiophilia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Trichophilia is an obsessive love of what ?
+A: Hair
+- The dark
+- Pain
+- Insects
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do we call an obsessive love of being ridiculed?
+A: Catagelophilia
+- Enochlophilia
+- Agathophilia
+- Drosophilia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the term for obsessive love of wild animals?
+A: Agriozoophilia
+- Pogophilia
+- Zoaphilia
+- Atelophilia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is cenophilia ?
+A: An obsessive love of empty spaces
+- An obsessive love of being dirty
+- An obsessive love of animal fur skins
+- An obsessive love of school
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these phrases can mean fashionable?
+A: a la mode
+- a propos
+- a la carte
+- a gogo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Literally (not figuratively), what does the word adieu mean?
+A: to God
+- farewell
+- what
+- hello
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is an aperitif?
+A: a before meal drink
+- a terrific person
+- an opening
+- a guess
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does blase mean?
+A: unimpressed
+- blazer
+- tired
+- bleak
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word coquette mean?
+A: a flirtatious girl
+- a fancy hair style
+- a salmon patty
+- a type of poodle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which phrase refers to love of life?
+A: joie de vivre
+- joie de livre
+- joie dadore
+- joie de cafe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the literal translation of vis-a-vis?
+A: face to face
+- I see you
+- up front
+- in regards to
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which phrase can mean feat of strength?
+A: tour de force
+- soup du jour
+- tete a tete
+- tour de suite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Suppose you wanted to study law and become a lawyer. The word for lawyer in Spanish is _______________.
+A: abogado
+- peluquero
+- conductor
+- cocinero
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Spanish, what would you be called if you were a fireman?
+A: bombero
+- ebanista
+- banquero
+- botanico
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What if you wanted to be the mayor of your town? What would that profession be called in Spanish?
+A: alcalde
+- clerigo
+- tabernero
+- carnicero
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How about if you become a baker? In Spanish, you would be called a what?
+A: panadero
+- carpintero
+- marinero
+- cerrajero
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: You're 5 years old. Your mommy asks you what you want to be when you grow up. You say I wanna be a cowboy. How would you say cowboy in Spanish?
+A: vaquero
+- contador
+- escultor
+- taquillero
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: My dad is an avid fisherman. If he were a Spanish fisherman, what would his profession be called?
+A: pescador
+- florista
+- cartero
+- artesano
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Okay, so you want to be a judge in Madrid. What word would you be called?
+A: juez
+- plomero
+- cambiadiscos
+- borracho
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: My brother lives in Mexico City. He wants to be a trainer. What would his job be called in Spanish?
+A: entrenador
+- enfermero
+- droguero
+- fraile
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the English word for the Spanish word fiesta ?
+A: party
+- three
+- nap
+- fire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do you translate the Spanish word pescado into English?
+A: fish
+- mosquito
+- pessimism
+- fire alarm
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the English word for the Spanish paloma?
+A: pigeon
+- friend
+- sheep
+- wind
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The English word for the Spanish word corazón is what?
+A: heart
+- corridor
+- complaint
+- candle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Give me the English word for the Spanish word hermano.
+A: brother
+- herring
+- hermit
+- golf course
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How does one say the word naranja from Spanish into English?
+A: orange
+- black
+- green
+- purple
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Give me the English variant for the Spanish first name Guillermo.
+A: William
+- George
+- Joshua
+- James
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the translation of the Spanish word miércoles in English?
+A: Wednesday
+- Saturday
+- Friday
+- Monday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do you translate cuchara from Spanish to English?
+A: spoon
+- knife
+- fork
+- plate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is a Tombola?
+A: A type of lottery
+- A bone of the inner ear
+- A male cricketer
+- A musical instrument
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is another word for tome?
+A: work
+- sound
+- pass
+- trumpet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Tom played Dr Who in the cult BBC television series?
+A: Tom Baker
+- Tom Stoppard
+- Tom Archer
+- Tom Collins
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which musician(s) created the rock opera Tommy?
+A: The Who
+- The Rolling Stones
+- Elton John
+- The Beatles
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Greek mythology, a minotaur was made up of what two creatures?
+A: man and bull
+- man and horse
+- man and woman
+- man and lion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This 3-headed beast guarded the gates to Hades.
+A: Cerberus
+- Hydra
+- Sphinx
+- Zylon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do we call a person who initiates an attack?
+A: aggressor
+- tailor
+- scarfor
+- administrator
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is how we refer to a person who writes any type of literary products.
+A: author
+- creator
+- director
+- educator
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the term for a person responsible for devising a new machine or a new process of doing something?
+A: inventor
+- administrator
+- author
+- mentor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do we call a person who takes on a new identity in order to deceive?
+A: impostor
+- aggressor
+- perceptor
+- deceptor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Someone who entertains by pretending to be someone else, usually either in a play or through film products.
+A: actor
+- spectator
+- director
+- creator
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do we call someone that does detective work?
+A: investigator
+- instigator
+- supervisor
+- impostor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these terms are used for a person who is responsible for or oversees the work done by others?
+A: all of these
+- administrator
+- supervisor
+- director
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This center is associated with intuition and sensory perception.
+A: Center of brow
+- Heart
+- Mid-back
+- Base of spine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Location of the spiritual center.
+A: Throat
+- Crown
+- Back
+- Spine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What color would you use to heal the etheric (root) center?
+A: Red
+- Blue
+- Green
+- Yellow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What color would we nedd to heal the soul?
+A: Violet
+- Yellow
+- Green
+- Orange
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The hara, located approximately three inches below the navel, also know as this chakra.
+A: Orange
+- Green
+- Indigo
+- Pink
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The heart center located at the center of the chest is this color and controls the circulatory system, heart, lungs and entire chest area.
+A: Emerald Green
+- Blue
+- Brown
+- Yellow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The brow center is associated with a persons extra-sensory perception and inner vision. It is represented by this color.
+A: Indigo
+- Green
+- Amber
+- Pink
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This color is used to heal the solar-plexus, also known as the power center.
+A: Yellow
+- Red
+- Pink
+- Violet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Chakras are centers for this intangible quality.
+A: Energy
+- Emotion
+- Soul
+- Spirit
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which German word means knowledge in English?
+A: Kenntniss
+- Kuchen
+- Trinken
+- Antwort
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How is the German word Arztin translated into English?
+A: Doctor
+- Kitchen
+- Art show
+- Bathroom
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the English equivalent of the German phrase Woher kommen Sie?
+A: Where do you come from?
+- Where is that?
+- What is that?
+- What did she say?
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: German and English have a lot in common, because they both belong to the group of Germanic languages. How is the question Wie alt sind Sie? translated into English?
+A: How old are you?
+- Where do you live?
+- How do you get there?
+- How do you do?
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the word for table in French?
+A: table
+- escritoire
+- chaise
+- armoire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do you say cat in French?
+A: chat
+- oiseau
+- chien
+- cheval
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If I wanted to say the word pencil in French, what would I say?
+A: crayon
+- craie
+- gomme
+- stylo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Count to five in French: un, deux, trois, quatre, ____. What is the missing number?
+A: cinq
+- huit
+- dix
+- cinquante
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the French word for snow?
+A: neige
+- pluie
+- soleil
+- vent
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is the French word for peace?
+A: paix
+- confiance
+- bonheur
+- amour
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the word for egg in French?
+A: oeuf
+- quiche
+- jambon
+- crêpe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How does one say cup in French?
+A: tasse
+- fourchette
+- assiette
+- cuillère
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: You’re in France and you want to tell someone that he has a nice tie. What is the word for “tie?”
+A: cravate
+- chaussette
+- chaussure
+- chapeau
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the French word for sea?
+A: mer
+- château
+- montagne
+- maison
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Watch out! The road is under _____________.
+A: Construction
+- Water
+- Pressure
+- Age
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin phrase Quidquid latine dictum sit, altum videtur mean?
+A: Anything said in Latin sounds profound
+- Latin is the mother of all languages
+- Every wise man should speak Latin
+- You cannot see the truth, until you learn Latin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Ad astra per aspera mean in English?
+A: To the stars through hardships
+- Humankind aspires to reach the stars
+- One cannot reach a star
+- Rich people never smile
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Julius Caesar once said veni, vidi, vici. What did he mean?
+A: I came, I saw, I conquered
+- To win is to see yourself winning
+- A good enemy is a dead enemy
+- A friend in need is a friend indeed
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is vir in Latin?
+A: A man
+- A virus
+- A human
+- An enemy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Vae Victis mean?
+A: Woe to the conquered
+- Glory to the winners
+- If you win, you loose
+- Beware of the conqueror
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If your business partner says pacta sunt servanda, what does he/she mean?
+A: Agreements must be honoured.
+- Your business is finished.
+- You are my slave now.
+- How can I serve you?
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: To whom can you say Cura te ipsum!?
+A: To a doctor, when you do not agree with his/her diagnosis
+- To a policeman who arrests you
+- To your partner, expressing your love
+- To a beggar, when you don't have any money
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When they refer to future events in writing, some people use DV which stands for Deo volente. What does it mean?
+A: By Gods will
+- While life is, hope is
+- God is (my) protector
+- God wills it
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When is it proper to say Nunc est bibendum?
+A: At a party
+- When you want to smoke
+- In court
+- At a catholic mass
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Roma locuta, causa finita est mean?
+A: Rome has spoken, the discussion is finished.
+- Rome wasn't built in a day.
+- When in Rome, do as the Romans do.
+- All ways lead to Rome.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of sapiens?
+A: wise, reasonable
+- a mammal
+- walking on two legs
+- human
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How can Nemo sine vitio est be translated into English?
+A: No one is without fault
+- To sin is human
+- No-one is a judge in his own case
+- Fish don't have voice
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing part of the proverb Hatred is as blind as ...?
+A: Love
+- A mole
+- None of these
+- Darkness
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Finish the proverb: Blood is thicker than ...
+A: Water
+- Sweat
+- Tears
+- Wine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word in the popular proverb A stitch in time saves ...?
+A: Nine
+- Everybody
+- A dime
+- Thousands
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete the popular proverb: Tall oaks grow from ...
+A: Little acorns
+- Small saplings
+- Nutritious soil
+- Strong earth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing part of the proverb, The ... wounds more than a lance?
+A: Tongue
+- Evil eye
+- Hand
+- Word
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the end of the proverb Two wrongs don't make ...?
+A: A right
+- It easier
+- The world a better place
+- A fight
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing part of the saying Make a silk purse out of a ...?
+A: Sows ear
+- Cows ear
+- Silk dress
+- Woolen sock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word of the proverb: A loaded ... makes no noise?
+A: Wagon
+- Train
+- Gun
+- Horse
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word from the popular saying A burnt child dreads the ...?
+A: Fire
+- Stove
+- Air conditioner
+- Match
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete the following proverb: Learn to walk before you ...
+A: Run
+- Crawl
+- Speak
+- Leap
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word refers to the ancient Greek songs, performed by a chorus in honor of the Greek god, Dionysus?
+A: dithyramb
+- thriambos
+- thyrsus
+- tirsu
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Within the Olympian tradition, Dionysos was said to be the son of Zeus and which mortal woman?
+A: Semele
+- Medea
+- Metis
+- Leda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In both Greek and Roman mythology Dionysus is known by what other name?
+A: Bacchus
+- Ares
+- Cadmus
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word refers to the ecstatic female worshippers of god Dionysos?
+A: maenads
+- satyrs
+- herms
+- sileni
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word refers to the eating of raw flesh, a common practice in Dionysian worship?
+A: omophagia
+- ekstasis
+- sparagmos
+- enthousiasmos
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These mythological half-man and half-goat creatures, which roamed the woods and mountains, were companions of Dionysus.
+A: satyrs
+- centaurs
+- bacchaents
+- silenis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Worshippers of god Dionysus often wore what type of attire over their shoulders?
+A: fawn skin
+- goat-skin
+- lions head
+- sheep-skin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these goddesses is NOT similar to Aphrodite in some way?
+A: Saraswati
+- Turan
+- Inanna
+- Ishtar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these animals was NOT sacred for Aphrodite?
+A: Peacock
+- Dolphin
+- Swan
+- Sparrow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these names is not one of goddess Aphrodites surnames?
+A: Telaia
+- Dionaea
+- Anandymene
+- Acraea
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Greek mythology, who was Adonia?
+A: The name of a festival to celebrate Adonis and Aphrodite
+- Adonis and Aphrodites daughter
+- Aphrodites servant
+- Adonis and Aphrodites son
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Born in Barrow, Suffolk she studied to become one of the most important portrait painters in the 17th century.
+A: Mary Beale
+- Antoinette Bouzonnet-Stella
+- Lucrina Fetti
+- Artemesia Gentileschi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In her twenties, this Dutch painter became the only female member of the Haarlem painters guild and quickly adopted students of her own.
+A: Judith Leyster
+- Anne Killigrew
+- Giovanna Garzoni
+- Maria Sibylla Merian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Swiss Neoclassicist painter was chosen to paint the portrait of Monsignor Nevroni, bishop of Como, before she turned 12. Later, she became a distinguished portrait painter.
+A: Angelica Kauffmann
+- Elizabeth Blackwell
+- Ann Bateman
+- Hester Bateman
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Born in London, she became the most important woman in the silver trade. She and her husband made their reputation with silver in the popular French rococo style.
+A: Louisa Courtauld
+- Amelia Farnborough
+- Mary Ann Croswell
+- Marie Nicole Dumont
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: She was the predecessor of Madame Tussaud. She modelled wax figures of famous people.
+A: Patience Wright
+- Luisa Roldan
+- Frances Scott
+- Caroline Watson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Although she was very young in 1876, she had great success painting the portrait of Sarah Bernhardt.
+A: Louise Abbema
+- Charlotte Bonaparte
+- Maria Bashkirtseff
+- Anna Bilinska
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The themes of this artist are feminist and political, depicting literary-historical figure groups and decorative female heads.
+A: Marie Spartali Stillman
+- Suzanne Valadon
+- Annie Swynnerton
+- Lilly Martin Spencer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of the mythological statue in which Pygmalion fell in love and eventually the statue became a woman?
+A: Galatea
+- Lachesis
+- Echo
+- Leda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of the Lithuanian god that can be compared to the Creek god of underworld, Hades?
+A: Pikulas
+- Saule
+- Menulis
+- Zemepatis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Greek myths, this was the first robot which was made by Hephaestus to protect Crete.
+A: Talos
+- Rhadamanthys
+- Sarpedon
+- Minos
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Finnish myths the Sampo was a magic artifact made by the blacksmith IImarinen for the sorceress Louhi of Pohjola. What kind of object was this artifact?
+A: a mill
+- a medallion
+- a sword
+- a ring
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is the goddess of eternal youth, the guardian of the golden apples of youth in the Scandinavian mythology.
+A: Idun
+- Volla
+- Freya
+- Bragi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to a Polish legend, which city in Poland was named after a hero who defeated a fearful dragon?
+A: Cracow
+- Warsaw
+- Pornan
+- Torun
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What state in the U.S. is commonly believed to have Spanish as an official language?
+A: New Mexico
+- Oregon
+- Nevada
+- Hawaii
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what country in Africa is Spanish the official language?
+A: Equatorial Guinea
+- Libya
+- Angola
+- Nigeria
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language is regarded as the biggest contributor to the Spanish language after English and Latin?
+A: Arabic
+- Persian
+- Turkish
+- Hungarian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This language, spoken by the Sephardic Jews, is a combination of Hebrew and Spanish.
+A: Ladino
+- Galician
+- Basque
+- Catalan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the institution responsible for regulating the Spanish language?
+A: Royal Spanish Academy
+- Department of Spanish
+- Castillian association
+- Ministry of Spanish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did the Royal Spanish Academy rule in 1994?
+A: The consonants CH and LL would not be considered separate letters.
+- English words would not be accepted into the Spanish language.
+- Spanish should be the official language of Spain.
+- The term Castilian would not be used.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the movie Rent which 4 of the 8 main characters have AIDS?
+A: Roger, Mimi, Collins, Angel
+- Roger, Maureen, Mark, Collins
+- Angel, Roger, Bennie, Maureen
+- Joanne, Mark, Bennie, Maureen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What drug is Rent character Mimi addicted to?
+A: Heroin
+- Marijuana
+- Meth
+- Cocaine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the song that Maureen and Joanne sing to each other at their commitment ceremony in the film Rent?
+A: Take Me or Leave Me
+- Like It or Not
+- Walk Away
+- Lesbian Love
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the movie Rent, what is Marks relation to Maureen?
+A: They used to date.
+- They are cousins.
+- They are siblings.
+- They used to be married.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What actor gained 55 pounds and learned how to box to bring the real-life story of boxer Jake La Motta to the screen?
+A: Robert De Niro
+- James Dean
+- Paul Newman
+- Marlon Brando
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is grammaticalization?
+A: The conversion of a substantive word into an auxiliary word
+- The conversion of a pidgin language into a creole language
+- The gradual addition of grammar rules to a language
+- The process of learning the grammar of a language
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Ebonics (also known as African American Vernacular and Black English)?
+A: A dialect of English
+- Neither a language nor a dialect
+- A separate language in its own right
+- An artificial construct to satisfy some politicians ambitions
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of the following languages is not in the same language family as the others?
+A: Finnish
+- Russian
+- English
+- Farsi (the language spoken in Iran)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following languages is a highly inflected language?
+A: Russian
+- Mandarin
+- Japanese
+- English
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word gargantuan is an eponym derived from a character, depicted by this 16th century French author.
+A: François Rabelais
+- Alexander Dumas, père
+- Honoré de Balzac
+- Victor Hugo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The term Quizling, which means a traitor, is derived from the name of Vidkun Quisling, who assisted Nazi Germany while serving as Minister-President of this country.
+A: Norway
+- Poland
+- Finland
+- Austria
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The name of the famous womanizer Giacomo Casanova has become synonymous with the art of seduction. Who wrote the book Histoire de ma vie which covers part of Casanovas life?
+A: Giacomo Casanova
+- Alexandre Dumas
+- Gustave Flaubert
+- Tirso de Molina
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these musical instruments was named after a person?
+A: saxophone
+- All of these
+- piano
+- clarinet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Ancient Greek lyric poet was born on the island of Lesbos from which the term lesbian is derived?
+A: Sappho
+- Herodas
+- Euripides
+- Homer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word shylock, which refers to a ruthless moneylender, is derived from the name of a character appearing in what Shakespearean play?
+A: The Merchant of Venice
+- The Two Gentlemen of Verona
+- Measure for Measure
+- King Lear
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these weapons, named after people, is colloquially known as The Gun That Won the West?
+A: Winchester rifle
+- Shrapnel shell
+- Kalashnikov
+- Gatling gun
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Yogic postures are know as this.
+A: Asanas
+- Mantra
+- Tantra
+- Mudra
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Yoga originates from this country.
+A: India
+- Russia
+- Egypt
+- China
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The breathing exercises, pranayama help with this.
+A: All of the above
+- Calming you down
+- Refreshing you
+- Revitalizing your body
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Yoga literally means this.
+A: Union
+- Lifting
+- Exercise
+- Creation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Bhakti Yoga is the path of this.
+A: Devotion or Divine Love
+- Action
+- Physical Control
+- Wisdom
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: That which enters the body is called Prana and that which leaves it is called Apana. What does Prana mean?
+A: Life force
+- Light
+- Air
+- Body
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is a principle of Yoga
+A: All of the above
+- Positive Thinking and Meditation
+- Proper Diet, Proper Relaxation
+- Proper Exercise
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Blue jean baby, LA lady, seamstress for the band is the beginning line in this Elton John song. Who is the Ballerina, you must have seen dancing in the sand?
+A: Tiny Dancer
+- Suszanne
+- Billie Jean
+- Dancing Queen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the dwelling place of the Norse gods?
+A: Asgard
+- Olympia
+- Atlantis
+- Valhalla
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Norse mythology, what kind of animals are Odins two companions that kept him informed of various events?
+A: ravens
+- eagles
+- wolves
+- bears
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Bifrost in North mythology?
+A: the rainbow bridge that leads to Asgard
+- the serpent that kills Thor at Ragnarok
+- Odins great hall for fallen warriors
+- the wolf that kills Odin at Ragnarok
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin word spiro mean?
+A: Breathe
+- Ghost, soul
+- Set on fire
+- Alcohol
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the translation of the Latin saying Finis vitae sed non amoris?
+A: The end of life is not the end of love.
+- There is no life without love.
+- There is life even after there is no more love.
+- There is no love at the end of life.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin word bellum mean?
+A: War
+- Chime
+- Stomach
+- Beauty
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the proverb Aquila non captat muscas?
+A: The eagle doesn't capture flies.
+- The wolf doesn't capture mouses.
+- The eagle gathers no moss.
+- Mouses are hard to catch even for a strong man.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word lupus mean?
+A: Wolf
+- Monster
+- Eagle
+- Bear
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin word felicitas mean?
+A: Happiness
+- Oral
+- Emotion
+- Cat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the translation of the saying Cui peccare licet peccat minus?
+A: One who is allowed to sin, sins less.
+- If you don't watch out you wont go far.
+- When one tries to harm others, he harms himself.
+- The less one knows, the better off they are.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin word copia mean?
+A: Abundance
+- Copper
+- Spear
+- Replicate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin word nemo mean?
+A: Nobody
+- Him
+- Man
+- Name
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin phrase Dum spiro spero mean?
+A: While I breathe, I hope.
+- This is the spirit of hope.
+- Hope comes when you take a breath.
+- I hope my soul will live on.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to legends why did Artemis transform the hunter Actaeon into a stag?
+A: Because he spied her when she bathed and saw her naked.
+- Because he stole her bow.
+- Because he killed Artemis stag.
+- Because he refused to build her a temple.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Temple of Artemis is one of Worlds Seven Wonders. Where is it located?
+A: Ephesus
+- Turkey
+- Sparta
+- Athens
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of goddess Artemis title Elaphebolus?
+A: Deer shooting
+- The virgin
+- Queen of the beasts
+- The hunter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these names was given to Artemis by her worshipers in Athens?
+A: Agrotera
+- Apanchomene
+- Aetole
+- Aeginaea
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did the archaic term strumpet refer to?
+A: A prostitute
+- An alcoholic beverage
+- A breed of dog now extinct
+- A musical instrument
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word sylvan mean as an adjective?
+A: Of or pertaining to the woods
+- Civil in manner and speech
+- Sleek or glossy in appearance
+- That which has a silver color
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the term wench refer to?
+A: A young peasant girl
+- A medieval tool used for drilling holes in wood
+- A wrench used in medieval times
+- A slab or piece of wood used in constructing a house
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did the archaic term prithee mean?
+A: An interjection used to express a polite request
+- A phallic symbol
+- A toilet
+- To predict something
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words is an adverb meaning away?
+A: avaunt
+- hark
+- fie
+- avast
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did the name Albion refer to?
+A: Great Britain
+- the planet Venus
+- Greenland
+- purgatory
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did the term phlogiston originally refer to?
+A: None of these
+- A herb used to alleviate fevers by the ancient Greeks
+- An instrument of torture and interrogation used by the ancient Greeks
+- A type of wheel used on Roman chariots
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did the archaic adjective anile mean?
+A: Of or like a senile old woman
+- Of or like a fox
+- None of these
+- Originating or from the Nile river
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the archaic word betwixt?
+A: Between
+- Rejected
+- Dumbfounded or bewildered
+- Bewitched
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word in the popular saying: All is fair in love and ...?
+A: War
+- Politics
+- Care
+- Hatred
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Finish the popular proverb: A good example is the best ....
+A: Sermon
+- Advice
+- Teacher
+- Favor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word in the popular proverb Dogs of the same street ... alike?
+A: Bark
+- Smell
+- Bite
+- Eat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing first word in the popular saying ... is the father of wisdom?
+A: Experience
+- Pain
+- Time
+- Patience
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing part from the popular saying, ... are not made by sitting in the shade?
+A: Gardens
+- Big castles
+- Great things
+- Biggest victories
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Finish the popular proverb: Necessity is the mother of ....
+A: Invention
+- Hunger
+- Hard work
+- Robbery
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the popular saying, One good turn deserves another?
+A: Always return a favor.
+- If you've started something good its very hard to stop.
+- If you've been lucky, try your luck once again.
+- If you enjoy something, don't stop doing it.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How does the popular saying end: Pride comes before ...?
+A: A fall
+- You can feel it
+- Troubles
+- Wisdom
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the popular proverb, Stolen fruit is the sweetest?
+A: One craves things that are forbidden.
+- The best things in life are free.
+- Anything is good as long as its free.
+- One appreciates things they haven't paid for.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing part from the popular saying, ... often gives a small thing a big shadow?
+A: Worry
+- Artificial light
+- Retelling a story
+- The sun
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What popular proverb does this refer to: A disposition towards inquiry deprived the feline of its vital state?
+A: Curiosity killed the cat
+- Dead men tell no tales
+- All cats are grey in the dark
+- A cat has nine lives
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What popular saying could this be: There is illumination at the termination of the subterranean excavation?
+A: There's a light at the end of the tunnel
+- Failure teaches success
+- It is always darkest before the dawn
+- He who plays with fire gets burnt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What popular proverb is hidden behind these words: The stylus is more potent than the claymore?
+A: The pen is mightier than the sword.
+- Many hands make light work.
+- Men make houses, women make homes.
+- Knowledge in youth is wisdom in age.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What proverb could this refer to: Elementary sartorial techniques initially applied obviate the need for repetitive similar actions to the square of three?
+A: A stitch in time saves nine
+- Look before you leap
+- Least said soonest mended
+- Marry in haste, repent at leisure
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these popular proverbs means the opposite of Silence is golden?
+A: The squeaky wheel gets the grease
+- Loose lips sink ships
+- Walls have ears
+- Saying is one thing, doing is another
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these proverbs the reverse of Wise men think alike?
+A: Fools seldom differ
+- An idle brain is the devils workshop
+- Birds of a feather flock together
+- There is a black sheep in every flock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What saying is the opposite of Good things come in small packages?
+A: The bigger the better
+- An empty purse frightens away friends
+- Half a loaf is better than none
+- All that glitters is not gold
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word in the popular proverb, If you chase two ____ you will not catch either one?
+A: Rabbits
+- Deers
+- Tigers
+- Colds
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How does the popular proverb end: When the cats away, the mice ___ ?
+A: Play
+- Disobey
+- Run astray
+- Get drunk
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing from the popular saying, One mans trash is another mans ...?
+A: Treasure
+- Joy
+- Gulash
+- Monster Bash
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which were the two authors of the 1955 Broadway play Inherit the Wind?
+A: Jerome Lawrence and Robert E. Lee
+- Jerome Robbins and Robert E. Lee
+- Jerome Lawrence and Oliver Grant
+- Jerome Robbins and Oliver Grant
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote the screenplay for the 1960 Hollywood film Inherit the Wind?
+A: Nathan E. Douglas and Harold Jacob Smith
+- Nedrick Young and Billy Rose
+- Jerome Robbins and Harry Selrig
+- Harold Baines and John R. Diefenbach
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where does the title of the play Inherit the Wind come from?
+A: The Bible, the Book of Proverbs
+- The Bible, the Book of Psalms
+- The Bible, the Book of Job
+- Shakespeares The Tempest
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The story in the 1955 Broadway play Inherit the Wind is a fictionalized version of what famous event in US history?
+A: The 1925 Scopes trial
+- The 1945 Billy Mitchell trial
+- The 1915 Sacco and Vanzetti trial
+- The 1935 Roe vs Wade trial
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who played Henry Drummond in the 1960 movie Inherit the Wind?
+A: Spencer Tracy
+- Harry Morgan
+- E.G. Marshall
+- Gene Kelly
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who plays Mathew Harrison Brady in the 1960 movie Inherit the Wind?
+A: Frederick March
+- Gene Kelly
+- Harry Morgan
+- Dick York
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who plays E.K. Hornbeck in the 1960 movie Inherit the Wind?
+A: Gene Kelly
+- Noah Beery, Jr.
+- Frederick March
+- Harry Morgan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which actor portrays the defendant Benjamin T. Cates in the 1960 movie Inherit the Wind?
+A: Dick York
+- Noah Beery, Jr.
+- Gene Kelly
+- Harry Morgan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who produced and directed the movie Inherit the Wind?
+A: Stanley Kramer
+- Cosmo Kramer
+- Billy Budd
+- Billy Rose
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who did the color cinematography for the 1960 movie Inherit the Wind?
+A: No one
+- Warren Hoffman
+- Jimmy Boyd Smith
+- John Tomlinson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who starred as the defense lawyer in the premiere of the 1955 Broadway play Inherit the Wind?
+A: Paul Muni
+- John Gleason
+- Frderick March
+- Henry Fonda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the premiere of the 1955 Broadway play Inherit the Wind, who played the role of the prosecutor?
+A: Ed Begley
+- Henry Fonda
+- Jack Warden
+- John Cameron Swayze
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The play Inherit the Wind was written almost five years before its opening. Why did it take so long to get the play produced?
+A: Fear of the McCarthy HUAC hearings
+- The Great Depression hurt Broadway producers.
+- The public did not want a play about abortions.
+- The public did not want a play about Sacco and Vanzetti.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which actor won a 1988 Emmy for his portrayal of the defense lawyer in one of the TV versions of the 1955 play Inherit the Wind?
+A: Jason Robards, Jr.
+- Kirk Douglas
+- George C. Scott
+- Jack Lemmon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word goblin is probably derived from a Latin word which means what?
+A: Rogue
+- Ugly
+- Devil
+- Evil
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: It is believed that the goblin legend began in what European country?
+A: France
+- Ireland
+- Germany
+- England
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these statements about goblins is NOT true according to legend?
+A: Goblins love horse meat.
+- Goblins love to play pranks.
+- Goblins are almost an entirely male race.
+- Goblins steal women and children.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Green Goblin is the arch enemy of which Marvel Superhero?
+A: Spider-man
+- Captain America
+- Iron-man
+- The Hulk
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was Sigmund Freuds major at the University of Vienna?
+A: Medicine
+- Law
+- Geography
+- Zoology
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What phobia did Sigmund Freud develop in his forties?
+A: Fear of death
+- Fear of spiders
+- Fear of nightmares
+- Fear of heights
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the reason for the fallout between Sigmund Freud and Carl Jung, who was initially a supporter of Freud?
+A: Freud found some of Jungs ideas unscientific.
+- All of these
+- They fought over a woman.
+- Jung poked fun at Freuds ideas about dreams.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sigmund Freud, who was a heavy cigar smoker, developed this disease.
+A: Oral cancer
+- Lung cancer
+- Stroke
+- Heart attack
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sigmund Freud used this drug and prescribed it to his patients as an analgesic and antidepressant.
+A: Cocaine
+- All of these
+- Marijuana
+- Heroine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these historical figures was a patient of Sigmund Freud?
+A: All of these
+- Emma Eckstein
+- Gustav Mahler
+- Princess Marie Bonaparte
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the two contradictory desires that drive every human being according to Sigmund Freud?
+A: Life and death
+- Love and hatred
+- Good and evil
+- Hunger and thirst
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What part of the human psyche contains the child-like drives and desires according to Sigmund Freud?
+A: Id
+- Ego
+- Super-ego
+- All of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these therapies did Sigmund Freud start using to resolve psychological problems?
+A: Talk therapy
+- Drawing therapy
+- Music therapy
+- Sleep therapy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How did Sigmund Freud choose to die, with the assistance of his doctor and friend Max Schur?
+A: By a lethal dose of morphine
+- By poisoning
+- By suffocation
+- By a gunshot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What name was used to refer to Leonardos famous painting before it was known as Mona Lisa?
+A: A Certain Florentine Lady
+- A Lady from Florence
+- Madam Florentine
+- Madam Lisa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the Mona Lisa painting called when it was in the collection at the palace at Fontainebleau?
+A: A courtesan in a gauze veil
+- Madam Lisa Gioconda
+- Wife of a wealthy Florentine
+- The Mona Lisa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not among the theories about who is portrayed in the Mona Lisa painting?
+A: The mistress of Leonardos close friend
+- The portrait is an idealization of all womanhood.
+- The portrait is an invention of Leonardos imagination
+- A young man in drag
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these artists is known to have become fascinated with the Mona Lisa painting?
+A: Raphael
+- Michelangelo
+- Berrettini
+- Luciani
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who gave the Mona Lisa painting its name?
+A: Giorgio Vasari
+- Lisa Giocondo
+- King Francois I
+- Leonardo Da Vinci
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which King hated the Mona Lisa painting so much, that he had it removed from his palace?
+A: King Louis XV
+- King Louis XIV
+- Napoleon
+- King Francois I
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the German word Bibliothek mean when translated into English?
+A: Library
+- Bookworm
+- Its not a real word.
+- Bible
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Spanish Word lechuga mean in English?
+A: lettuce
+- None of these
+- monster
+- milk
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Hebrew word זהב (za-hav) translate to in English?
+A: gold
+- food
+- None of these
+- money
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Danish word fødselsdag mean in English? (foudgshlsdag)
+A: Your Birthday
+- February
+- Your house
+- Mothers Day
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Czech phrase Dobrý den mean in English?
+A: Good Day/Hello
+- Good Night
+- How Are You?
+- Valentines Day
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the English equivalent of the Russian phrase Добро пожаловать (Dobro požalovat)?
+A: Welcome
+- Goodbye
+- Thank you
+- Sorry
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Greek word Βοήθεια (Voíthia) mean in English?
+A: Help
+- Goodbye
+- What?
+- Fire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Latin phrase Ave Maria mean in English?
+A: Hail Mary
+- By the grace of god
+- Mary Avenue
+- Mary Loves you
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Farsi phrase شب بخير (shab bekheyr) mean in English?
+A: Good night
+- Good Luck
+- Good Morning
+- Goodbye
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Hebrew phrase להתראות (le-hei-tra-ot) mean in English?
+A: Goodbye
+- Come Hither
+- Walk far
+- That are just random letters.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which ancient author wrote Ten Books of Architecture, a work that contained the principles followed by Renaissance architects?
+A: Vitruvius
+- Satyros
+- Aristotle
+- Pythias
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote Divina Proportione which explored the use of the golden ratio in the Renaissance architecture?
+A: Luca Pacioli
+- Le Combusier
+- Leonardo Da Vinci
+- Palladio
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first architect since antiquity to use the classical orders Doric, Ionic and Corinthian in an appropriate manner?
+A: Brunelleschi
+- Donato Bramante
+- Leon Battista Alberti
+- Gian Lorenzo Bernini
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Renaissance architect, famous as chief architect of the Venetian Republic, wrote the treatise Four Books on Architecture.
+A: Andrea Palladio
+- Michelozzo Michelozzi
+- Leonardo Da Vinci
+- Giovanni Baptista Quadrio
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1945 this man was given the Pulitzer Prize in News Photography for his famous photo of the raising the American flag on the Japanese island Iwo Jima.
+A: Joe Rosenthal
+- Frank Noel
+- Frank Filan
+- Milton Brooks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One can be amazed at the great detail and lack of distortion in the photographs of Civil War photographer Matthew Brady. What is the major reason for this?
+A: He used a really big camera.
+- Outdoor photographs are always better than indoor photographs.
+- He used only the purest of chemicals in his darkroom.
+- He used linen rather than paper for his pictures.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was a great American photographer and one of the inventors of the Zone System. He is probably best known for his images of Yosemite National Park. What is his name?
+A: Ansel Adams
+- Jacob Riis
+- David Eugene Smith
+- Minor White
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which great singer/songwriter wrote the song Photographs and Memories?
+A: Jim Croce
+- Lionel Richie
+- Mariah Carey
+- Jim Webb
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which phrase refers to a costly victory that results in losses so high as to make you wonder whether it was worth it?
+A: Pyrrhic victory
+- Draconian victory
+- Macedonian victory
+- Gordian victory
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What term refers to amyotrophic lateral sclerosis?
+A: Lou Gehrigs Disease
+- Tourette syndrome
+- Parkinsons disease
+- Brocas disease
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was Edward Hoppers occupation in his forties?
+A: A commercial illustrator
+- An art school professor
+- He ran his familys grocery store
+- A sailing instructor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where does Edward Hoppers most famous painting, “Nighthawks”, reside?
+A: The Art Institute of Chicago
+- Museum of Modern Art in New York
+- The Whitney Museum of American Art
+- The Des Moines Art Center
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What family member does the Spanish noun ‘abuela’ denote?
+A: Grandmother
+- Sister
+- Niece
+- Daughter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Spanish word for mirror?
+A: Espejo
+- Pelo
+- Queso
+- Tenedor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the Spanish expression ‘tengo sed’?
+A: I am thirsty
+- I need to speak
+- I am lonely
+- I am pregnant
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What part of the human body does the Spanish word ‘dedo’ denote?
+A: Finger
+- Foot
+- Kidney
+- Elbow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the Spanish phrase ‘Le invito a almorzar’?
+A: I’m inviting you to lunch
+- I was invited to a wedding
+- Life leads to death
+- We are moving to a house
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What color does the Spanish word ‘verde’ denote?
+A: Green
+- Brown
+- Blue
+- Grey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the Spanish word ‘ordenador’?
+A: Computer
+- Waiter
+- Perambulator
+- Doctor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Spanish expression ‘Me he perdido el bolso’ mean?
+A: I lost my bag
+- My ex-husband wants me back
+- All this stuff is mine
+- I need to see the doctor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which day of the week does the Spanish word ‘martes’ denote?
+A: Tuesday
+- Wednesday
+- Monday
+- Friday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What number does the Spanish word ‘cien’ denote?
+A: A hundred
+- Zero
+- Forty
+- Sixty
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Greek god guides the dead to the river Styx to pay their toll to Charon so that they can get into the underworld?
+A: Hermes
+- Isis
+- Hades
+- Gaia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How was Prometheus punished for stealing fire and bringing it to humans?
+A: None of these
+- He was killed.
+- He was hung up on a mountain where every day a crow came and ate his liver.
+- He had to hold the sky up.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the mother of Dionysus?
+A: Semele
+- Hera
+- Maia
+- none of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Afrikaans language is one of the official languages in this African country.
+A: South Africa
+- Botswana
+- Lesotho
+- Namibia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what Asian country is the Nuosu language, also called Northern Yi, Liangshan Yi, Nosu, and Sichuan Yi, spoken?
+A: China
+- Vietnam
+- North Korea and South Korea
+- All of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the official language of Denmark?
+A: Danish
+- Finnish
+- Dutch
+- All of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On what continent is the Ga language spoken?
+A: Africa
+- South America
+- Australia
+- Asia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the official language in Scotland?
+A: None of these
+- Scots
+- Gaelic
+- Scottish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of language is the Tigre language, which is the native language of the Tigre people?
+A: Semitic
+- Indo-European
+- Slavic
+- West Germanic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which of these countries is Spanish not an official language?
+A: Brazil
+- Colombia
+- Honduras
+- Peru
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the official language of Andorra, a small country in southwestern Europe bordered by Spain and France?
+A: Catalan
+- Portuguese
+- French
+- Spanish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Greek language has an official status on this Mediterranean island.
+A: Cyprus
+- Malta
+- Sardinia
+- Corsica
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Igbo language is one of the official languages in this African country.
+A: Nigeria
+- Niger
+- Chad
+- Ethiopia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Western part of the U.S. this word is used to express great enthusiasm.
+A: wahoo
+- yoohaw
+- whoahoa
+- woohaw
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which statement is not true about Bill Robinson?
+A: His younger brother became his agent.
+- He was making $3,500 a week by 1910.
+- He switched names with his younger brother.
+- He appeared in Stormy Weather with Lena Horne.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This award winning tap dancer, inspired by Bojangles Robinson, had a unique technique. He danced as if he were on ice.
+A: Jimmy Slyde
+- Honi Coles
+- Bill Bailey
+- Sandman Sims
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Bill Robinsons style of dance emphasizes clean toe taps. Which tap great developed a style that put emphasis on percussive heel stomps?
+A: John W. Bubbles
+- Chuck Green
+- George Primrose
+- Cholly Atkins
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Clayton Bates was an excellent tap dancer who lived from 1907-1998. What was special about his tap dancing?
+A: He had one leg.
+- He combined ballet and tap.
+- He danced on sand and salt.
+- He tapped shoeless.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was unique about Howard Simms tap dancing style?
+A: He danced on a 3 square foot plank.
+- He danced backwards.
+- He did acrobatics while dancing.
+- He danced barefooted.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He first became famous dancing with Cholly Atkins but later had a single career. He was in Dirty Dancing and won a Tony Award for My One and Only. Who was he?
+A: Honi Coles
+- Johnny Browne
+- Fayard Berry
+- Eddie Lee Parker
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sammy Davis, Jr. was a great tap dancer, actor, singer, comic actor, and a member of the Rat Pack. What was the name of the act that led to his fame?
+A: The Will Mastin Trio
+- The Hoofers
+- The Stylistics
+- The Tappers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What step is defined as a solo tap dance with sharp foot accents, springs, leg flings, and heel clicks.?
+A: Buck and wing
+- slap step
+- Buffalo
+- ball change
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word hoxter mean?
+A: the inside pocket on a suit or coat
+- someone who teaches magic
+- one who advocates equal rights for men
+- any drug which relieves depression
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does a tegestologist do?
+A: collects beer mugs and beer coasters
+- predicts the movement of stellar objects
+- studies porcelain and items made of porcelain
+- trades with old coins and notes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is the meaning of the word quodlibertarian?
+A: a pedantic person who engages in elaborate arguments about minor things
+- someone who either has been married four times or who is married to four people
+- a person who will testify to anything for the right price
+- one who can talk about numerous subjects
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the definition of the word buccula?
+A: a double chin
+- an extremely ugly young woman
+- a person with huge eyebrows
+- a piece of firewood
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the world kalling?
+A: fortunetelling based on what variety of cabbage a blindfolded person picks
+- a headache which covers the entire head
+- the use of foul or abusive language to relieve stress or ease pain
+- living under rocks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word tarantism mean?
+A: an urge to overcome melancholy by dancing
+- the act of eating raw flesh
+- tyrannical rulership of a woman by her husband
+- showing off by using words
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Tomecide is a word referring to which of the following?
+A: murdering or destroying a book
+- the philosophy that society is built upon individuals helping each other
+- a neurosis caused by serving in the military
+- a place with few or no men
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is the definition for the word funkify?
+A: to run away in fear
+- to cause a frog or a toad to fly through the air
+- to quickly eat ones meal, not taking time to savor it
+- to spend all your time trying to make money
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word hadeharia refer to?
+A: the practice of constantly using the word hell in speaking
+- a government of saints
+- anything considered holy or sacred
+- the crime of beating a person in their own home
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of the riverboat in the Kern/Hammerstein musical, Showboat?
+A: Cotton Blossom
+- Lady Lily
+- Mississippi Rambler
+- Mississippi Belle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The song Ole Man River from Showboat was written for a notorious basso. Although not in the original production, this basso came on board for the revival in 1932. Who was he?
+A: Paul Robeson
+- Robert Goulet
+- William Warfield
+- John Raitt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Laurie Williams creepy farm-hand stalker in Oklahoma!?
+A: Jud Fry
+- Will Parker
+- Andrew Carnes
+- Ali Hakim
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In South Pacific what circumstance of Emile de Becque at first repulsed naive nurse, Nellie Forbush and threatened their Enchanted love for one another.
+A: He had two inter-racial children from a former marriage.
+- He was a secret Nazi sympathizer.
+- He had a third nipple.
+- He cultivated his plantation using slave labor.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was unusual about Luther Billiss performance of Honey Bun in South Pacific?
+A: He performed it in drag.
+- He performed it in both Act 1 and Act 2.
+- He performed it in the shower.
+- He performed it off stage.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who composed the music for West Side Story?
+A: Leonard Bernstein
+- Stephen Sondheim
+- Andrew Lloyd Webber
+- Oscar Hammerstein
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following actors was not a performer in the original Broadway production of Hair?
+A: Matthew Broderick
+- Ben Vereen
+- Meatloaf
+- Keith Carradine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: I Enjoy Being a Girl is from what Broadway musical?
+A: Flower Drum Song
+- La Cage aux Folles
+- Legally Blond
+- Oklahoma!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which cat sings Memory in the Andrew Lloyd Weber hit musical, Cats?
+A: Grizabella
+- Griddlebone
+- Jemina
+- Jellylorum
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The musical Miss Saigon is based on what classical opera?
+A: Madame Butterfly
+- The Mikado
+- Pirates of Penzance
+- La Boheme
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where do Christine and Raoul sing their love duet, All I Ask of You in The Phantom of the Opera?
+A: On the roof of the Paris Opera House
+- On stage during a performance of Il Muto
+- In box 5 during a performance of Il Muto
+- On the grand staircase of the Paris Opera House
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Wicked Elfaba puts a spell on the monkeys enabling them to fly. Why did she cast the spell which earned her the loyalty of the monkeys?
+A: To save them from the clutches of the Wizard
+- To save them from the approaching tornado
+- To save them from the lions
+- To save them from Glenda who had them caged as pets
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the mother of Zeus?
+A: Rhea
+- Maia
+- Hera
+- Gaia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the mother of the nine muses in Greek mythology?
+A: Mnemosyne
+- Urania
+- Melpomene
+- Clio
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the mother of the Greek god Hephaestus?
+A: Hera
+- Artimas
+- Athena
+- Aphrodite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the mother of Athena, the goddess of wisdom?
+A: Metis
+- Thaila
+- Echo
+- none of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The first legends about werewolves originated on this continent.
+A: Europe
+- Asia
+- Africa
+- South America
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to legends, a human can initiate their transformation into a werewolf if they drink rainwater from this source.
+A: Wolfs footprint
+- All of these
+- Dogs water bowl
+- Rainwater collected on a rooftop
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What metal are werewolves afraid of according to modern legends and stories?
+A: Silver
+- Gold
+- Copper
+- Iron
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What method of turning a werewolf back into a normal human being was practiced during the Middle Ages?
+A: All of these
+- Exorcism
+- Medical treatment
+- Surgery
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: People suffering from this mental disorder believe they are able to turn into wolves or werewolves, or any other animal form.
+A: Clinical lycanthropy
+- Lupus
+- Wolf psychiatric syndrome
+- Split canid personality
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What physical characteristic was used in the past as an indicator that a werewolf is in their human form?
+A: All of these
+- Unibrow
+- Curved nails
+- Low set ears
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of people turn into werewolves according to Scandinavian mythology?
+A: Old women
+- Murderers
+- Orphans
+- Homeless people
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What accident turns Jack Nicholsons character into a werewolf in the 1994 horror movie Wolf?
+A: He is bitten by a wolf.
+- He is struck by lightning.
+- He almost drowns and is saved by a wolf.
+- He finds a cursed statue and takes it home.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Greek mythology, Lycaon, king of Arcadia, was turned into a werewolf-like creature because he served Zeus a dish of which of the following?
+A: Lycaons child
+- A wolf
+- A dog
+- Lycaons servant
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the wolf-like creature called nahual steal from people according to Mexican legends?
+A: Cheese
+- Children
+- Sheep
+- Chickens
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In this passionate and dramatic dance, the man plays the part of a matador and the lady usually represents his cape.
+A: Paso Doble
+- Bolero
+- Flamenco
+- Tango
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Abrazo, ocho, caminada and giro are terms typically associated with this dance that originated in South America.
+A: Argentinian tango
+- Rumba
+- Salsa
+- Mambo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What 1995 film, directed by Carlos Saura, features performances by Paco de Lucía, Joaquín Cortés and Manolo Sanlúcar?
+A: Flamenco
+- Carmen
+- Bolero
+- Tango
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pas de basque, pas de chat, pas de deux are terms related to ballet. What does the French word pas mean in English?
+A: step
+- position
+- jump
+- turn
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Latin dance is not performed in International Style Ballroom competitions?
+A: Merengue
+- Rumba
+- Samba
+- Cha-cha-cha
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which country is not correctly paired with its national dance?
+A: Brazil - Salsa
+- Dominican Republic - Merengue
+- Hungary - Czardas
+- Chile - Cueca
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who recorded the Academy Award-winning song to which Baby and Johnny performed their final dance in the 1987 movie Dirty Dancing?
+A: Bill Medley and Jennifer Warnes
+- Maurice Williams the Zodiacs
+- Otis Redding
+- Patrick Swayze
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the International Ballroom dances is possibly named after a 1930s Mickey Mouse cartoon?
+A: Jive
+- Charleston
+- Foxtrot
+- Quickstep
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The classical tutu, worn by ballerinas, is featured in this French artists ballet paintings.
+A: Edgar Degas
+- Claude Monet
+- Henri Matisse
+- Pierre-Auguste Renoir
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What dance style, that evolved in the 1970s in New York City, involves moves known as Toprock and Downrock?
+A: Breakdance
+- Juba dance
+- Swing
+- Tap dance
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the time line of art history impressionism was part of which period?
+A: Modern art
+- Neoclassicism
+- Renaissance
+- Romanticism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Impressionism took its name from a painting by this artist called Impression, Sunrise.
+A: Claude Monet
+- Camille Pissarro
+- Édouard Manet
+- Paul Cézanne
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was known as the Father of Impressionism?
+A: Camille Pissarro
+- Edgar Degas
+- Pierre-Auguste Renoir
+- Claude Monet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who of the following was not an impressionist?
+A: Jean-Léon Gérôme
+- Gustave Caillebotte
+- Berthe Morisot
+- Mary Cassatt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the British artist, born in 1839 in France, who painted Street in Moret and Sand Heaps?
+A: Alfred Sisley
+- John Sargent
+- Walter Sickert
+- Philip Steer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This French impressionist, whose most famous works were The Pink Dress and Family Reunion, died in the Franco-Prussian War when he was only 29 years old.
+A: Frédéric Bazille
+- Camille Pissarro
+- Édouard Manet
+- Gustave Caillebotte
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these works was not painted by Claude Monet?
+A: The Luncheon on the Grass
+- Woman with a Parasol
+- The Woman in the Green Dress
+- Bridge over a Pond of Water Lilies
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the late 19th century a group of impressionists, writers and art lovers centered around Edouard Manet, gathered at this site in Paris for discussions.
+A: Café Guerbois
+- Café Manet
+- Café Royal
+- Café Soleil levant
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This artist, who hated the term impressionist and insisted on being called realist, was famous for painting ballet dancers.
+A: Edgar Degas
+- Armand Guillaumin
+- Paul Cézanne
+- Frédéric Bazille
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What American impressionist painted the works Tea, The Boating Party, and Summertime?
+A: Mary Cassatt
+- Frank W. Benson
+- Alfred Sisley
+- Childe Hassam
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not one of the siblings of Helen of Troy?
+A: Asclepius
+- Clytemnestra
+- Castor
+- Polydeuces
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these is the name of Helen of Troys daughter from Menelaus?
+A: Hermione
+- Iphigenia
+- Clytemnestra
+- Aethra
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Some legends state that Helen of Troy’s mother was Nemesis and she threw the egg from which Helen was born. Who did Helen share this egg with?
+A: Dioscuri
+- Pleisthenes
+- Asclepius
+- Castor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The most common hardcore move two step was taken from which dance?
+A: Skanking
+- Pogo
+- Mosh
+- Headbanging
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Ska music was born in Jamaica in the 1960s. Which of these names appears very often in ska lyrics?
+A: Rudy
+- Bobby
+- Johny
+- Jimmy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which New York hardcore punk band did parody hardcore dancing in their music video Step Down?
+A: Sick of it All
+- Minor Threat
+- Agnostic Front
+- Comeback Kid
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the act of getting on the stage during a concert and then jumping in the crowd below?
+A: Stage diving
+- Crowd diving
+- Moshing
+- Crowd surfing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At the 2000 Roskilde festival nine people died while crowd-surfing at the concert of which band?
+A: Pearl Jam
+- Fantomas
+- Green Day
+- Sick of it all
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which hardcore dance involves people jumping around and pushing each other in a circle in front of the stage?
+A: Moshing
+- Pogo
+- None of these
+- Headbanging
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the act of pretending to play the guitar with your hands and moving your body as if you are following the rhythm of the music?
+A: Air guitar
+- Air strings
+- Pseudo guitar
+- No strings attached
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Swedish metal band pretends to play instruments in the video New Millennium Cyanide Christ, while actually only moving their hands and bodies?
+A: Meshuggah
+- In Flames
+- Therion
+- Opeth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which of these countries does the Judaeo-Spanish, or Ladino language, have an official status?
+A: None of these
+- Israel
+- Spain
+- Brazil
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What major language is one of the official languages in New Zealand?
+A: English
+- German
+- Spanish
+- French
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what country is the Slavey language spoken?
+A: Canada
+- Slovenia
+- Australia
+- South Africa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On what continent is the Urdu language spoken?
+A: Asia
+- Australia
+- North America
+- Africa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What other name is used for the language known as Siksika and Pikanii, which is spoken in North America?
+A: Blackfoot
+- Bigfoot
+- Blackmouth
+- Bigmouth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the official language in Egypt?
+A: Arabic
+- English
+- French
+- Egyptian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of language is the Manx language, spoken on the Isle of Man?
+A: Celtic
+- Slavic
+- Semitic
+- Germanic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the official language in Ukraine?
+A: Ukrainian
+- All of these
+- Russian
+- Moldovan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these languages is extinct?
+A: All of these
+- Gafat language
+- Egyptian language
+- Miami-Illinois language
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What major official language do Senegal, Monaco, Luxembourg, Haiti and Madagascar share?
+A: French
+- Spanish
+- English
+- All of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these mythological figures is not one of the Titanides?
+A: Selene
+- Themis
+- Thetis
+- Rhea
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Meter Megale mean?
+A: Great Mother
+- Mother of Earth
+- Gods Mother
+- Mother of Universe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Salvador Dalís birth name?
+A: Salvador Domingo Felipe Jacinto Dalí i Domènech
+- Francisco Salvador Jacinto Dalí i Domènech
+- Silvester Pedro Anjel Domingo Dalí
+- Domènech Salvador Maria Felipe Dalí
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When was Salvador Dalí born?
+A: May 11, 1904
+- April 17, 1907
+- August 13, 1900
+- March 14, 19010
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Salvador Dalis works can be attributed to this art movement.
+A: All of these
+- Cubism
+- Dada
+- Surrealism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What title did King Juan Carlos of Spain bestow on Salvador Dali in 1982?
+A: Marquis of Pubol
+- Viscount of Pubol
+- Duke of Pubol
+- Baron of Pubol
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the cause of Salvador Dalis death?
+A: He died from a heart failure.
+- He died from food poisoning.
+- He committed suicide.
+- He died in a fire that broke out in his house.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Salvador Dalis wife, who was also his muse?
+A: Gala
+- Frida
+- Josephine
+- Hanna
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Dali collaborated with British poet Edward James on these two notable surrealist art works.
+A: Lobster Telephone and the Mae West Lips Sofa
+- Ballerina in a Deaths Head and The Temptation of St. Anthony
+- The Persistence of Memory and Swans Reflecting Elephants
+- Dematerialization Near the Nose of Nero and Galatea of The Spheres
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these art works does not belong to Salvador Dali?
+A: Lady With Ermine
+- Meditative Rose
+- Crucifixion (Corpus Hypercubus)
+- Honey is Sweeter Than Blood
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Dali engages these recurring images in a large number of his paintings.
+A: All of these
+- Eggs
+- Watches
+- Elephants
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the name Salvador?
+A: Savior
+- Silver
+- Messenger
+- Blessing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The European dragon, which is part of the English mythology, is depicted on the national flag of this country.
+A: Wales
+- England
+- Scotland
+- Ireland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The yale, a creature from English and European mythology, resembles this animal.
+A: Goat
+- Cat
+- Wolf
+- Rooster
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of creature is the Melusine according to European folklore?
+A: A woman with serpent body
+- A two-headed witch
+- A fairy
+- A dog with an eagle head
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What animal does the English mythological creature Enfield resemble?
+A: All of these
+- Lion
+- Wolf
+- Fox
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the creature from British and European mythology which is shaped like a serpent or dragon and swallows its own tail.
+A: Ouroboros
+- Basilisk
+- Crocotta
+- Salamander
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What head does the mythological creature called manticore have?
+A: Human head
+- Lions head
+- Dragons head
+- Horse head
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where does the British mythological creature Afanc live according to legend?
+A: In lakes
+- Under beds
+- In graveyards
+- In the woods
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What creature from Arthurian legends has a serpents head, a leopards body and deers feet?
+A: Questing Beast
+- Cockatrice
+- Azure Dragon
+- Mandragora
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of creature is the Fuath according to Celtic mythology?
+A: Water spirit
+- Werewolf
+- Witch
+- Flower fairy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Banshee spirit from Irish mythology associated with?
+A: Death
+- Wealth
+- Food
+- Birth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Giovanni Battista Tiepolo, an Italian painter who became most famous in Europe between 1750 and 1770, is a representative of which art movement?
+A: Rococo
+- Renaissance
+- Humanism
+- Romanticism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the nickname of Jacopo Robusti (1518-1594), an Italian artist, often compared to Furioso?
+A: Tintoretto
+- Scheggia
+- Michelangelo
+- Uccello
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sfumato, which means blended in Italian is an art technique, created by which Italian Renaissance artist?
+A: Leonardo da Vinci
+- Michelangelo
+- Tintoretto
+- Titian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following works was painted by Titian, one of the most famous painters of the Renaissance and the Vetian school?
+A: Penitent Mery Magdalen
+- Madona and Child Blessing
+- Marta and Mary Magdalen
+- Madona della Scala
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The paintings of Italian painter Giorgio Morandi, who was born in Bologna in 1890, were featured in which film by Federico Fellini?
+A: La Dolce Vita
+- Lici del Varieta
+- Satyricon
+- Roma
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The movement Pittura Metafisica (metaphysical painting), that presents an alternative and illogical reality, was founded in 1917 by which Italian artists?
+A: Carlo Carra and Giorgio de Chirico
+- Amedio Clemente Modigliani and Giorgio de Chirico
+- Emilio Vedova and Amedio Clemente Modigliani
+- Emilio Vedova and Carlo Carra
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Leonardo da Vinci was hired to paint one of the walls of the Palazzo Vecchio in Florence. Who was his rival that painted the opposite wall?
+A: Michelangello
+- Raphael
+- Donatello
+- Bernini
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Italian artist made the sculpture Neptune and Triton, displayed in the Victoria and Albert Museum in London?
+A: Gian lorenzo Bernini
+- Francesco di Giorgio Martini
+- Donatello
+- Ernesto Biondi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: It is widely believed that the foxtrot dance got its name from which of the following?
+A: An actor
+- A flower
+- A type of food
+- An animal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what country did the Bachata dance originate?
+A: Dominican Republic
+- Jamaica
+- Cuba
+- Brazil
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What dance does Al Pacinos character perform in the 1992 movie Scent of a Woman, when he gets enchanted by the perfume of his dancing partner?
+A: Tango
+- Bolero
+- Flamenco
+- Rumba
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the popular dance style Charleston named after?
+A: A city
+- Its inventor
+- A piece of clothing
+- A composer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Toprock, footwork, power moves, freezes, and suicides are techniques used in this popular dance style.
+A: B-boying
+- Locking
+- Krumping
+- Popping
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which country did the Mambo music and dance originate in the 1930s?
+A: Cuba
+- Paraguay
+- Argentina
+- Nicaragua
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is the oldest of the so-called ballroom dances?
+A: Viennese Waltz
+- Quickstep
+- Peabody
+- Foxtrot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what country did the Cha-cha-cha dance originate?
+A: Cuba
+- Colombia
+- Brazil
+- Dominican Republic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Cali, Rueda and Casino are different styles of this popular Latin dance.
+A: Salsa
+- Rumba
+- Bachata
+- Samba
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Tagalog word for tree?
+A: puno
+- kahoy
+- bahay
+- bola
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Tagalog word pera mean in English?
+A: money
+- candle
+- book
+- pen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Tagalog phrase Saan ka nakatira? mean in English?
+A: Where do you live?
+- What is your name?
+- How do you know?
+- When is your birthday?
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Beautiful is to the Tagalog word maganda, as fat is to this word.
+A: mataba
+- pangit
+- makulay
+- mainit
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One is to the Tagalog word isa as two is to this Tagalog word.
+A: dalawa
+- lima
+- tatlo
+- apat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Tagalog word means Monday?
+A: Lunes
+- Miyerkules
+- Martes
+- Huwebes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Tagalog word Sabado mean in English?
+A: Saturday
+- Friday
+- Monday
+- Thursday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the lyrical dance a mix of?
+A: Jazz and Ballet
+- Tap and Jazz
+- Ballet and tap
+- Jazz tap and ballet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In dancing, what is Triple Threat?
+A: Singing, Dancing and Acting
+- Hip Hop, Jazz and Point
+- Tap, Jazz and Ballet
+- Point, Ballet and Jazz
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Of what origin was painter and etcher Rembrandt?
+A: Dutch
+- Italian
+- French
+- Spanish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Rembrandt initially achieved success as a painter of what type of paintings?
+A: Portraits
+- Murals
+- Marine paintings
+- Icons
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What personal tragedy did Rembrandt experience after he got married?
+A: All of these
+- His first child died.
+- His second child died.
+- His third child died.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why did Rembrandt nearly go bankrupt at a certain point of his life?
+A: He collected tons of art pieces.
+- He was a gambler.
+- He spent his money on alcohol.
+- All of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What common name was given to Rembrandts famous painting, The Company of Frans Banning Cocq and Willem van Ruytenburch?
+A: The Night Watch
+- The Guard of the Tower
+- The Evening Council
+- The Men in Armor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Rembrandt is believed to have suffered from this medical condition.
+A: Stereoblindness
+- Shortsightedness
+- Night blindness
+- All of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the man whose corpse is depicted in Rembrandts famous painting The Anatomy Lesson of Dr. Nicolaes Tulp?
+A: A criminal
+- Rembrandts father
+- Rembrandt himself
+- Rembrandts son
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During what century did painter Rembrandt live and work?
+A: Seventeenth century
+- Eighteenth century
+- Sixteenth century
+- Fifteenth century
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did Rembrandt seek to achieve in his art according to a statement he made in a letter?
+A: the greatest and most natural movement
+- to provoke the beholder to create a story in his own head
+- to keep the eye of the beholder on the painting
+- the best possible combination of light, shadow and color
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is true about Rembrandts famous painting The Storm on the Sea of Galilee that was stolen in 1990?
+A: It is the only marine painting by Rembrandt.
+- It is Rembrandts only work to feature the image of Jesus.
+- All of these
+- It is the only painting by Rembrandt to feature religious images.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word from the Chinese proverb: If the wind comes from an empty ..., its not without a reason?
+A: Cave
+- Room
+- Chest
+- House
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the Chinese proverb, Riding a mule while looking for a horse?
+A: Keeping what you have but looking for better options
+- Looking for something that you already have
+- Looking for trouble, not being satisfied with what you have
+- Taking what you have for granted
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word is missing from the Chinese proverb: A ... can start a fire that burns the entire prairie?
+A: Spark
+- Child
+- Match
+- Straw
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete the Chinese proverb, ‘… must be chiseled before it can be considered a gem’.
+A: Jade
+- Amethyst
+- Diamond
+- Sapphire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing verb from the Chinese proverb originating from the works of Chinese philosopher Confucius, I hear and I ...; I see and I remember; I do and I understand?
+A: Forget
+- Ignore
+- Learn
+- Discover
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The name of what animal is missing in the Chinese proverb, A ... father has no canine sons?
+A: Tiger
+- Panda
+- Dragon
+- Crocodile
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete the Chinese proverb, If you have money you can make ... push your grind stone.
+A: the devil
+- everyone
+- the Emperor
+- your neighbor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing word from the following Chinese proverb: To hit a ... with a meat-bun?
+A: Dog
+- Cook
+- Wall
+- Rock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the Chinese proverb, A drop of water shall be returned with a burst of spring?
+A: You should respond to small favor with a larger one.
+- Small things can lead to big results.
+- A small investment will pay back generously.
+- Seemingly insignificant things can grow with time.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the missing phrase from the Chinese proverb, A single day of sub-zero temperature is not enough to create ...?
+A: Three feet of ice
+- Ice cream
+- An ice palace
+- Winter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word wan mean?
+A: pale
+- enigmatic
+- happy or cheerful
+- memorable
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word kirk refer to?
+A: A church
+- Type of redwood tree
+- A species of conifer tree
+- Type of horsedrawn carriage used in Victorian times
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The following sentence is written in what language: I trädgården låg ett gammalt hus, och i huset bodde Pippi Långstrump?
+A: Swedish
+- Dutch
+- Danish
+- German
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what language is this line: Mariachi me acompaña cuando canto mi canción?
+A: Spanish
+- Swedish
+- French
+- Hebrew
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the language in which this sentence is written: He otunwahe kin el tuktel owotetipi wanzi han hwo.
+A: Lakota
+- Japanese
+- Icelandic
+- Hawaiian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what language is the sentence: Kalevala on inspiroinut monia kirjailijoita myös Suomen ulkopuolella?
+A: Finnish
+- Hungarian
+- German
+- Bulgarian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The main function of this nucleic acid, consisting of a string of covalently-bound nucleotides, is to copy genetic information.
+A: RNA
+- REO
+- RSI
+- RAROC
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Egyptian mythology this is known as the soul/personality of a person. It is sometimes depicted as a human-headed bird.
+A: Ba
+- Akh
+- Sheut
+- Thoth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Camulatz is the bird that ate the heads of the first men according to this mythology.
+A: Maya
+- Chippewa
+- Persian
+- Chinese
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The griffin is a legendary creature with the body of this animal and the head and wings of an eagle.
+A: Lion
+- Snake
+- Dog
+- Horse
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Greek mythology, the Harpies were beautiful winged women best known for doing this to Phineas (a King of Thrace, son of Agenor who had the gift of prophecy).
+A: Constantly stealing food from him
+- Constantly lying to him
+- Constantly seducing him
+- Constantly stealing gold from him
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Hugin and Munin are Odins two companion birds in Norse mythology. They are these bird species.
+A: Ravens
+- Hawks
+- Doves
+- Eagles
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The second time Noah sent the dove from the Ark, the bird returned with this.
+A: Olive leaf
+- Grass leaf
+- Palm leaf
+- Apple leaf
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Garuda is one of the main forms of God in Hinduism. He is described as having all of these except one.
+A: Ravens beak
+- Red wings
+- Golden body
+- White face
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: To which language group does English belong?
+A: Germanic
+- Italic
+- Slavic
+- Celtic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Central European language is not a Slavic one?
+A: Hungarian
+- Czech
+- Polish
+- Slovak
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language is spoken in Austria?
+A: German
+- Hungarian
+- English
+- Austrian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Many neighbouring European countries have similar languages. The languages of which two countries belong to different language groups?
+A: Sweden and Finland
+- Portugal and Spain
+- Poland and Czech Republic
+- France and Belgium
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which country is called Tyskland, Niemcy or Allemagne by some of its neighbors?
+A: Germany
+- Ukraine
+- Turkey
+- Norway
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The people of which Balkan country do not use a Cyrillic alphabet?
+A: Greece
+- Poland
+- Macedonia
+- Bulgaria
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these languages is closest to Italian?
+A: Romanian
+- Serbian
+- Greek
+- Bulgarian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Esperanto is the official language of which country?
+A: It is not a language of any country.
+- Vatican
+- Estonia
+- Poland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which part of Germany will you most likely find people speaking Wendish (also called Sorbian)?
+A: Saxony and Brandenburg
+- Bavaria
+- Lower Saxony
+- Holstein
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language is spoken by the most people in the European Union as their native language?
+A: German
+- English
+- French
+- Spanish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which country is Flemish mostly spoken?
+A: Belgium
+- France
+- Luxembourg
+- Holland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In ancient times items made of unicorn parts were very valuable for what reason?
+A: All of these
+- Unicorn horns and parts were thought to be medicinal.
+- They were very rare
+- The parts were thought to be aphrodisiacs.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these countries has a unicorn on its coat of arms?
+A: Scotland
+- Italy
+- Spain
+- France
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1814 we took a little trip Along with Colonel Jackson down the mighty Mississip. This is the beginning line of what ballad by John Horton?
+A: The Ballad of New Orleans
+- The Ballad of Mighty Mississip
+- The Ballad of Colonel Jackson
+- The Ballad of Davey Crockett
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which term is preferred by more and more female performers of stage and screen?
+A: Actor
+- Actress
+- Diva
+- Thespian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following refers to the female side of the family?
+A: Distaff
+- Maternal patronage
+- Mastif
+- Maternity
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Grammatically correct gender terminology includes which of the following?
+A: All of these
+- Neuter
+- Masculine
+- Feminine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the term for a male sibling?
+A: Brother
+- Cousine
+- Cousin
+- Uncle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is a female octopus called?
+A: Hen
+- Cow
+- Sow
+- Dam
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the more common term for a male or female ecdysiast?
+A: Stripper
+- Novice
+- Dilettante
+- Orator
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word bachelorette has replaced which offensive term for an unmarried older woman?
+A: Spinster
+- All of these
+- Ugly Sister
+- Loser
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following terms refers to a female homeless child who roams the streets?
+A: Gamine
+- Gamin
+- Orphan
+- Prostitute
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which term applies to a woman who has earned a PhD?
+A: Doctor
+- Academic
+- Philosopher
+- Doctorate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the term for a female baby kangaroo?
+A: Joey
+- Fawn
+- Filly
+- Josephine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where will you most likely hear howdy as a greeting?
+A: Texas
+- Scotland
+- Singapore
+- Zimbabwe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Shalom aleichem and Salam alaikum are common greetings in Hebrew and Arabic, respectively. What is the meaning of both?
+A: Peace to you
+- How are you
+- Good day
+- May God be with you
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which language is Hola used as a greeting?
+A: Spanish
+- Greek
+- Japanese
+- Polish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A Japanese greeting meaning good morning is pronounced like the name of this US state.
+A: Ohio
+- Utah
+- Idaho
+- Mississippi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How could you welcome your Italian friend in his/her native language?
+A: Salve
+- Hasta luege
+- Ahoj
+- Cześć
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At what time of the day is it proper to use the Dutch greeting goedenavond?
+A: Evening
+- Morning
+- Noon
+- All day
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the literal meaning of the French greeting bon jour?
+A: Good day
+- Hello
+- How are you
+- Peace to you
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Chinese term Kowtow refers to an act of deep respect. How is it performed?
+A: By kneeling and bowing so low as to touch the head to the ground
+- By kissing hand
+- By kissing cheek
+- By bowing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: You probably wouldn't be able to pronounce the word cześć, but try to guess in which language is it used as a greeting.
+A: Polish
+- Malay
+- Hindu
+- Danish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In south Germany and Austria, Grüß Gott is commonly used as a greeting. What does it literally mean?
+A: God bless you
+- Good day
+- How are you
+- Peace to you
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sik Jo Fan Mei means have you eaten yet?. In which country it is used as a greeting?
+A: China
+- Vietnam
+- Japan
+- Korea
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which culture is pressing noses used as a greeting?
+A: Maori (New Zealand)
+- Eskimo (Finland)
+- Inca (Peru,Bolivia)
+- Zulu (South Africa)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word means the same as meager?
+A: paltry
+- same
+- alot
+- multiply
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these words is a synonym of research?
+A: investigate
+- populate
+- regulate
+- try
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: There many words that have the same meaning as low. Which of the following is NOT one of them?
+A: escape
+- soft
+- miserable
+- humble
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The words barbed, biting, nipping or pungent could mean what?
+A: sarcastic
+- morbid
+- moronic
+- casual
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What's the name of the singer who was involved with bicyclist Lance Armstrong?
+A: Sheryl Crow
+- Sheila Winestein
+- Sheryl Underwood
+- Laura Sheen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This prolific author was also a screenwriter, penning the likes of I Dream of Jeannie, Hart to Hart and The Patty Duke Show.
+A: Sidney Sheldon
+- Paul Sheldon
+- Shelby Davis
+- Arthur Sherwood
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This actress is best known for playing Olive Oyl in 1979 and Wendy Torrance in 1980.
+A: Shelley Duvall
+- Laura Sheath
+- Norma Sheer
+- Shelly Winters
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This influential English political philosopher believed in rule by absolute sovereign and the need for a social contract. His masterwork is Leviathan.
+A: Thomas Hobbes
+- John Locke
+- Rene Descarte
+- Bertrand Russell
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This early scholastic philosopher was a Franciscan friar best known for his principle that opposes multiplying unnecessary entities in making propositions or drawing conclusions.
+A: William of Ockham
+- St. Jerome
+- John Scottus
+- St. Augustine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Twentieth Century English pacifist was the founder of analytic philosophy. His History of Western Philosophy helped him garner the Nobel Prize for Literature in 1950.
+A: Bertrand Russell
+- Georg Hegel
+- G.E. Moore
+- Alfred Whitehead
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This influential philosopher espoused the master-slave theory of morality and believed in the will to power as the motivating force behind animal and human behavior.
+A: Nietzsche
+- Wittgenstein
+- Hegel
+- Dewey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Andrew Lloyd Webber song I Don't Know How to Love Him is about what character?
+A: Jesus Christ
+- The Phantom of the Opera
+- Judas Iscariot
+- Juan Perón
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these songs from the movie Cabaret originated in the Broadway version?
+A: Tomorrow Belongs to Me
+- Mein Herr
+- Maybe this Time
+- Money, Money
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These songs all appear in the original Broadway version of The Sound of Music, but not in the movie version. Which one of them is NOT sung by Max and the Baroness?
+A: An Ordinary Couple
+- None of these
+- No Way to Stop It
+- How Can Love Survive?
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This ensemble song was removed just prior to the opening of the musical Show Boat, but its music remained as part of the overture.
+A: Misrys Comin Around
+- Cotton Blossom
+- Til Good Luck Comes My Way
+- Life Upon the Wicked Stage
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The song Send in the Clowns from the musical A Little Night Music was specifically written for which actress?
+A: Glynis Johns
+- Shirley Jones
+- Elizabeth Taylor
+- Barbra Streisand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these movie musical numbers was NOT nominated for a Best Original Song Oscar?
+A: Come What May, Moulin Rouge
+- Blame Canada, South Park: Bigger, Longer and Uncut
+- Under the Sea, The Little Mermaid
+- Somewhere Over the Rainbow, The Wizard of Oz
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The song A Little Priest, from Stephen Sondheims 1979 musical Sweeney Todd, is about what?
+A: Cannibalism
+- Christian Charity
+- Catholicism vs. Protestantism
+- Clergy Corruption
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to a popular song from the 2003 puppet musical Avenue Q, what is the Internet for?
+A: Porn
+- Quizzes
+- MySpace
+- Scholarly Research
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of the best-known tales of Arthurian times is The Sword in the Stone, written by T. H. White. In the book, the soon-to-be-king, Arthur, is lives with which of these people?
+A: Sir Ector
+- King Pellinore
+- Merlyn
+- Sir Grummore Grummursum
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the popular childrens animated musical, Quest For Camelot, what well-known female singer provided the singing voice for Lady Juliana?
+A: Cèline Dion
+- Brittney Spears
+- Faith Hill
+- Amy Grant
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During the reign of King Henry II, what is thought to be the grave of King Arthur, was discovered where in England?
+A: Glastonbury
+- Salisbury
+- London (or, as it was once called, Londres)
+- Avalon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Gigantoleteira mean?
+A: The giants destroyer
+- The worshipper of giants
+- The giant hero
+- The friend of giants
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the name Ergane mean?
+A: Worker
+- Hero
+- Maiden
+- Strong
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of musical instrument did Athena invent?
+A: Flute
+- Harp
+- Lyre
+- Guitar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Korih, one of Athenas names, mean?
+A: Virgin
+- Hero
+- Goddess
+- Worker
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Ancient Greeks believed that this Titan created man.
+A: Prometheus
+- Ouranos
+- Kronos
+- Epimetheus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Titan overthrew his father, Ouranos and ruled over the Earth before the gods.
+A: Cronus
+- Oceanus
+- None of these
+- Zeus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These mythological figures were gigantic beings with one hundred hands.
+A: Hecatoncheires
+- Cyclops
+- Gorgons
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Greek god is known as the Earth-shaker?
+A: Poseidon
+- Neptune
+- Hephaestus
+- Hades
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the mythological giant three-headed dog that guarded the gate to the underworld.
+A: Cerberus
+- Chimaera
+- Echidna
+- Orthrus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the home of the gods in Greek mythology?
+A: Mt. Olympus
+- the Elysian Fields
+- Tartarus
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Greek mythology, Pegasus and his brother, Chrysaor were born when Perseus decapitated this monster.
+A: Medusa
+- Akimbo
+- None of these
+- Minotaur
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Polyphemus, the one-eyed son of Poseidon, asked his father not to allow this mythological hero to return home.
+A: Odysseus
+- Eurymachus
+- Telemachus
+- Maron
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Diego Velazquez, a Spanish Baroque Era painter, became most famous with what kind of paintings?
+A: Portraits
+- Paintings on war subject
+- Still lives
+- Paintings on biblical subject
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Boy Blowing a Horn, a sculpture created by Italian Baroque Era sculptor Pietro Tacca, is displayed where?
+A: in the Hermitage Museum, Saint Petersburg, Russia
+- in the Courtauld Institute of Art, London, UK
+- in the National Gallery of Art, Washington D. C.
+- in the Art Gallery of the University of Rochester, New York
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Works of Pietro Bernini, a Baroque Era sculptor, are displayed in which American museum?
+A: The Metropolian Museum of Art, New York City
+- Asheville Art Museum, North Carolina
+- Boston University Art Gallery, Massachusetts
+- Huntington Museum of Art, West Virginia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Ottavio Leoni, an Italian Baroque Era printmaker and painter, painted which of the following drawings?
+A: Urban III
+- Ritratto di Paolo Morigia
+- Judith with the Head of Holofernes
+- Grotesque Head
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where did Diego Velazquez, a Spanish Baroque Era painter, spend his middle period?
+A: Madrid
+- Genoa
+- Barcelona
+- Florence
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In India dacoit is a synonym for what word?
+A: bandit
+- miner
+- wagon
+- mongoose
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What division is based on the different treatment of the three original velar rows?
+A: Satem and Centum languages
+- Balto-Slavic and Indo-Hittite languages
+- Proto-Indo-European and Indo-European languages
+- Anatolian and Tocharian languages
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Venetic is an extinct language from the Indo-European family that was spoken in what country?
+A: Italy
+- Spain
+- France
+- Belgium
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The official language of the Hittite Empire, the Hittite language, is part of what group of extinct Indo-European languages?
+A: Anatolian
+- Celtic
+- Tocharian
+- Indo-Iranian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language of the Baltic group is extinct?
+A: Selonian
+- Samogitian
+- Latgalian
+- New Curonian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: English belongs to what group of languages in the Indo-European family?
+A: Germanic
+- Celtic
+- Italic
+- Baltic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Grimms law describes what Proto-Indo-European language?
+A: Proto-Germanic language
+- Proto-Celtic language
+- Proto-Greek language
+- Proto-Balto-Slavic language
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: To what group belongs the Spanish language?
+A: Italic
+- Anatolian
+- Germanic
+- Celtic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What language from the South-Slavic branch usees Cyrillic script?
+A: Bulgarian
+- Slovenian
+- Croatian
+- Bosnian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Scythians, who dominated the Pontic steppe throughout Classical Antiquity. spoke a language that belongs to what Indo-European group?
+A: Indo-Iranian
+- Tocharian
+- Slavic
+- Anatolian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the largest subdivision of Indo-European as regards the largest number of native speakers and of individual languages?
+A: Indo-Iranian
+- Slavic
+- Italic
+- Germanic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How is the Echidna described Greek mythology?
+A: Half-woman, half-serpent
+- Womans body, with a fish tail
+- None of these
+- Womans body, with serpents instead of hair
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of creature is Pegasus according to Greek legends?
+A: Winged horse
+- Winged ram
+- Winged dog
+- Winged dragon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to painter and sculpture Michelangelo, art originated from which of the following?
+A: Inner inspiration
+- Madness
+- Pain
+- Divine gift
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was Michelangelos view of nature and its place in art?
+A: He saw it as an enemy.
+- He believed the human being was a masterpiece of Mother Nature.
+- He saw nature as a miracle.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these statements is true about Michelangelo?
+A: He lived in poverty.
+- He lived an extravagant life.
+- He enjoyed eating and drinking most of all.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these phrases is a synonym of limbo?
+A: Middle ground
+- Social ground
+- Core ground
+- Muddy ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these phrases refers to cemetery?
+A: Burying ground
+- Isoglosses ground
+- Exclusive ground
+- Social ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What phrase is a synonym of jungle?
+A: Uncultivated ground
+- Kindred ground
+- Solid ground
+- Wet ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the term swale refer to?
+A: Low ground
+- Grooved ground
+- Atomic ground
+- Middle ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which phrase is a synonym of chase?
+A: Hunting ground
+- Low ground
+- Quick ground
+- Sacred ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word bog mean?
+A: Spongy ground
+- Low ground
+- Dumping ground
+- Bleery ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the word hardpan?
+A: Hard ground
+- Still ground
+- Spongy ground
+- Low ground
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What syntactic element is not part of the predicate?
+A: Subject
+- Adjunct
+- Subject Complement
+- Direct Object
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What category is never marked on Non-Finite Verb Phrases such us to have been studying, being studied, etc?
+A: Tense
+- Correlation
+- Aspect
+- Voice
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the sentence Cristiano Ronaldo was the best player available, what is the syntactic function of the Noun Phrase the best player available?
+A: Subject Complement
+- Object Direct
+- Subject
+- Object Indirect
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What sentence is not in the indicative clause type (or mood)?
+A: Don't move!
+- Are you alone?
+- You are beautiful.
+- What a clever girl she is!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What sentence contains an Obligatory Adjunct, also known as Predicator Complement?
+A: The baby weighs 9 pounds.
+- The bus stopped suddenly.
+- The police found him without much difficulty.
+- She has left her husband for him.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Identify the Operator in the sentence: The football match must have been played last Saturday.
+A: must
+- have
+- been
+- played
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where do we have an example of code, one of the NICE constructions (negation, inversion, code and emphasis)?
+A: I will stay, if you will.
+- Please, stay!
+- I do want to stay.
+- I don't want to stay.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what sentence is there a modifier in the Adverbial Phrase?
+A: My shoes are bright red.
+- The French have come to sigh the contract.
+- They left for good.
+- I will find the person responsible.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Of what kind is the coordination between the clauses in the sentence You should neither ask him for money nor accept it if he offers?
+A: Alternation
+- Addition
+- Variation
+- Explanation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete this line from a song, featured in the movie Cannibal! The Musical: The sky is blue and all the leaves are green. The airs as warm as ...
+A: a baked potato
+- a toaster oven
+- an apple pie
+- a furnace
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.

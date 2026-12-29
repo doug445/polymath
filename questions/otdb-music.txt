@@ -1,7 +1,9 @@
 # category: Music (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Which one of these Pink Floyd albums were also a movie?
 A: The Wall
@@ -2235,3 +2237,838 @@ A: Armando Christian Pérez
 - Benito Antonio Martinez Ocasio
 - Belcalis Marlenis Almánzar
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: From which country did the song "Gangnam Style" originate from?
+A: South Korea
+- Japan
+- North Korea
+- China
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the lead singer of Pearl Jam?
+A: Eddie Vedder
+- Ozzy Osbourne
+- Stone Gossard
+- Kurt Cobain
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Ozzy Osbourne was the lead singer for what metal band?
+A: Black Sabbath
+- AC/DC
+- Iron Maiden
+- Judas Priest
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Some people call me the space cowboy" is the first line from what song?
+A: The Joker
+- Fandango
+- Take The Money and Run
+- Fly Like an Eagle
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In an orchestra, what is the lowest member of the brass family?
+A: Tuba
+- Trombone
+- Contrabass
+- Bassoon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which rap group released the album "Straight Outta Compton"?
+A: N.W.A
+- Wu-Tang Clan
+- Run-D.M.C.
+- Beastie Boys
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many members are there in the band Nirvana?
+A: Three
+- Two
+- Four
+- Five
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who had a 1983 hit with the song 'Africa'?
+A: Toto
+- Foreigner
+- Steely Dan
+- Journey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many strings are there on a cello?
+A: 4
+- 5
+- 6
+- 8
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Nirvana album had a naked baby on the cover?
+A: Nevermind
+- Bleach
+- In Utero
+- Incesticide
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which former boy-band star released hit solo single "Angels" in 1997?
+A: Robbie Williams
+- Justin Timberlake
+- Harry Styles
+- Gary Barlow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Finish these lyrics from the 2016 song "Panda" by Desiigner: "I got broads in _______".
+A: Atlanta
+- Savannah
+- Augusta
+- Marietta
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which brass instrument has the lowest pitch in an orchestra?
+A: Tuba
+- Trumpet
+- Saxophone
+- Trombone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Red Hot Chili Pepper song "Give It Away" is from what album?
+A: Blood Sugar Sex Magik
+- One Hot Minute
+- By the Way
+- Stadium Arcadium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The band Muse released their first album, Showbiz, in what year?
+A: 1999
+- 1998
+- 2000
+- 2001
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is not a wind instrument?
+A: Viola
+- Oboe
+- Trombone
+- Duduk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who released the song "Photograph" in 2005?
+A: Nickelback
+- Fall Out Boy
+- Coldplay
+- Green Day
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the words of his 1973 song, Bob Dylan is "knock, knock, knockin" on which door?
+A: Heaven's
+- Opportunity's
+- Angie's
+- Eileen's
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "K" in "K-Pop" stands for which word?
+A: Korean
+- Kenyan
+- Kazakhstan
+- Kuwaiti
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the best selling album of 2015?
+A: Adele, 25
+- Fetty Wap, Fetty Wap
+- Taylor Swift, 1989
+- Justin Bieber, Purpose
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Kanye West at 2009 VMA's interrupted which celebrity?
+A: Taylor Swift
+- MF DOOM
+- Beyonce
+- Beck
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which classical composer wrote the "Moonlight Sonata"?
+A: Ludvig Van Beethoven
+- Chief Keef
+- Wolfgang Amadeus Mozart
+- Johannes Brahms
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Rage Against the Machine's debut album?
+A: Rage Against the Machine
+- Evil Empire
+- Bombtrack
+- The Battle Of Los Angeles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Daft Punk album is the song "Harder, Better, Faster, Stronger" from?
+A: Discovery
+- Homework
+- Random Access Memories
+- Human After All
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which genre of music is John Coltrane primarily associated with?
+A: Jazz
+- Rock and Roll
+- Death Metal
+- Folk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the Sinead O`Connor hit 'Nothing Compares 2 U'?
+A: Prince
+- Michael Jackson
+- Cameo
+- Rick James
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Grande Valse" is a phrase from the song "Gran Vals". What is that song segment known as?
+A: Nokia Tune
+- Hello Moto [Motorola Ringtone]
+- Droid Ringtone
+- Microsoft Ringtone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following songs was not originally released by Sir Elton John?
+A: You'll Be In My Heart
+- Crocodile Rock
+- Candle in the Wind
+- I Don't Wanna Go On With You Like That
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the lead singer of the British pop rock band Coldplay?
+A: Chris Martin
+- Jonny Buckland
+- Guy Berryman
+- Will Champion
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following songs did Elton John perform following Princess Diane's passing?
+A: Candles in the Wind
+- I Guess That's Why They Call It The Blues
+- Your Song
+- Island Girl
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country does the band Rammstein hail from?
+A: Germany
+- Austria
+- Armenia
+- Belgium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the real name of American rapper Eminem, also known as Slim Shady?
+A: Marshall Mathers
+- Calvin Broadus
+- Shawn Carter
+- Nasir Jones
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Daft Punk's first studio album?
+A: Homework
+- Discovery
+- Random Access Memories
+- Human After All
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Rush song "YYZ" derives its name from the IATA aiport identification code for which city?
+A: Toronto
+- Vancouver
+- Ottawa
+- Calgary
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Rivers Cuomo's wife?
+A: Kyoko Ito
+- Yoko Ono
+- Kyary Pamyu Pamyu
+- LiSA
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Sting, the lead vocalist of The Police, primarily plays what instrument?
+A: Bass Guitar
+- Drums
+- Guitar
+- Keyboards
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which artist released the 2012 single "Harlem Shake", which was used in numerous YouTube videos in 2013?
+A: Baauer
+- RL Grime
+- NGHTMRE
+- Flosstradamus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What album did Bon Iver release in 2016?
+A: 22, A Million
+- Bon Iver, Bon Iver
+- Blood Bank EP
+- For Emma, Forever Ago
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Whose albums included "Back in Black" and "Ballbreaker"?
+A: AC/DC
+- Iron Maiden
+- Black Sabbath
+- Metallica
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "British Invasion" was a cultural phenomenon in music where British boy bands became popular in the USA in what decade?
+A: 60's
+- 50's
+- 40's
+- 30's
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Brian May was the guitarist for which band?
+A: Queen
+- Pink Floyd
+- Rolling Stones
+- The Doors
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In 2006, which band released their debut album "A Fever You Can't Sweat Out"?
+A: Panic! At the Disco
+- Twenty One Pilots
+- My Chemical Romance
+- Fall Out Boy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the most streamed artist on Spotify in 2019?
+A: Post Malone
+- Billie Eilish
+- Ariana Grande
+- Drake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Death Grips Front Man, MC Ride?
+A: Stefan Burnett
+- Zach Hill
+- Andy Morin
+- Stanley Burrell
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Disney character sings the song "A Dream is a Wish Your Heart Makes"?
+A: Cinderella
+- Belle
+- Snow White
+- Pocahontas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Metallica's debut album, released in 1983?
+A: Kill 'Em All
+- ...And Justice for All
+- Master of Puppets
+- Countdown to Extinction
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT the name of an album released by English singer-songwriter Adele?
+A: 12
+- 19
+- 21
+- 25
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What 1970's American ballad referred to the 1959 plane crash as the "the day the music died"?
+A: American Pie
+- Kentucky Rain
+- I Will Always Love You
+- Rock 'n' Roll Suicide
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Twitch streamer is the vocalist for Red Vox?
+A: Vinesauce
+- The8BitDrummer
+- LIRIK
+- Sodapoppin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who had a 1969 top 5 hit with the song, 'A Boy Named Sue'?
+A: Johnny Cash
+- Bob Dylan
+- Willie Nelson
+- Kris Kristofferson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What genre of music did the band Type O Negative play?
+A: Gothic Metal
+- Thrash Metal
+- Hard Rock
+- Pop Rock
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which song is NOT by singer Tom Jones?
+A: Never Gonna Give You Up
+- It's Not Unusual
+- What's New Pussycat
+- Delilah
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these are NOT a Men at Work song?
+A: Basket Case
+- Dr. Heckyll and Mr. Jive
+- Who Can It Be Now?
+- Be Good Johnny
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Beatles album does NOT feature any of the band members on it's cover?
+A: The Beatles (White Album)
+- Rubber Soul
+- Abbey Road
+- Magical Mystery Tour
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is the name of a song by Tears for Fears?
+A: Shout
+- Scream
+- Yell
+- Shriek
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which term best describes the connection of two sections of a musical piece through a transitional passage?
+A: Bridge
+- Coda
+- Capo
+- Binary Form
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who performed "I Took A Pill In Ibiza"?
+A: Mike Posner
+- Avicii
+- Robbie Williams
+- Harry Styles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was Avril Lavigne’s first studio album, “Let Go”, released?
+A: 2002
+- 2001
+- 2004
+- 2005
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which punk rock band released hit songs such as "Californication", "Can't Stop" and "Under the Bridge"?
+A: Red Hot Chilli Peppers
+- Green Day
+- Linkin Park
+- Foo Fighters
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Swedish DJ Tim Bergling, who produced songs such as "Levels" and "Wake Me Up", is better known under what alias?
+A: Avicii
+- deadmau5
+- Alesso
+- Skrillex
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which music publication is often abbreviated to NME?
+A: New Musical Express
+- New Metro Entertainment
+- Next Musical Enterprise
+- North Manchester Express
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which band recorded the album "Parallel Lines"?
+A: Blondie
+- Paramore
+- Coldplay
+- The Police
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the frontman of the band 30 Seconds to Mars?
+A: Jared Leto
+- Gerard Way
+- Matthew Bellamy
+- Mike Shinoda
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous rapper is featured in Jack Ü (Skrillex and Diplo)'s 2015 single called "Febreze"?
+A: 2 Chainz
+- Kendrick Lamar
+- Future
+- Fatman Scoop
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the musical artist who released the hit song, "Love Song," in 2007?
+A: Sara Bareilles
+- Taylor Swift
+- Katy Perry
+- Sarah Silverman
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT considered a woodwind instrument?
+A: Trombone
+- Oboe
+- Clarinet
+- Bassoon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which song on Daft Punk's "Random Access Memories" features Pharrell Williams?
+A: Get Lucky
+- Doin' It Right
+- Instant Crush
+- The Game of Love
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was featured in the song "Words" by Feint?
+A: Laura Brehm
+- Anna Yvette
+- Danyka Nadeau
+- Veela
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the stage name of English female rapper Mathangi Arulpragasam, who is known for the song "Paper Planes"?
+A: M.I.A.
+- K.I.A.
+- C.I.A.
+- A.I.A.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is an album by punk rock band Anti-Flag?
+A: For Blood And Empire
+- Infinity On High
+- 21st Century Breakdown
+- No Pads, No Helmets...Just Balls
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Gangnam Style uploaded to YouTube?
+A: 2012
+- 2013
+- 2014
+- 2011
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which group performs the song "Crash into Me"?
+A: Dave Matthews Band
+- Phish
+- The Grateful Dead
+- Destiny's Child
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many studio albums have the duo Daft Punk released?
+A: 4
+- 1
+- 5
+- 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Doctor Jones", "Turn Back Time" and "Barbie Girl" were UK number ones for which Eurodance group?
+A: Aqua
+- Vengaboys
+- Eiffel 65
+- Sash!
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Sleepyhead" is the debut single from which Electronic band?
+A: Passion Pit
+- The Chemical Brothers
+- LadyTron
+- Kraftwerk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the lead singer of Arctic Monkeys?
+A: Alex Turner
+- Jamie Cook
+- Matt Helders
+- Nick O'Malley
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the lead singer of the band Coldplay?
+A: Chris Martin
+- Chris Isaak
+- Chris Wallace
+- Chris Connelly
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where does the Mac part of the name Fleetwood Mac come from?
+A: John McVie
+- Christine McVie
+- Mac McAnally
+- David Tennant
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the American rapper Nelly, what should you do when its hot in here?
+A: Take off all your clothes
+- Take a cool shower
+- Drink some water
+- Go skinny dipping
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which year was the album "Year of the Snitch" by Death Grips released?
+A: 2018
+- 2013
+- 2017
+- 2011
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Canadian reggae musician had a 1993 hit with the song 'Informer'?
+A: Snow
+- Rain
+- Hail
+- Sleet
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What album did The Lumineers release in 2016?
+A: Cleopatra
+- Winter
+- The Lumineers
+- Tracks From The Attic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Led Zeppelin album contains "Stairway to Heaven"?
+A: Led Zeppelin IV
+- Houses of the Holy
+- Physical Graffiti
+- Led Zeppelin III
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to a song by Belinda Carlisle, Heaven is a place on what?
+A: Earth
+- Venus
+- Mars
+- Uranus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 2016 song "Starboy" by Canadian singer The Weeknd features which prominent electronic artist?
+A: Daft Punk
+- deadmau5
+- Disclosure
+- DJ Shadow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What band featured Sting, Stewart Copeland and Andy Summers?
+A: The Police
+- Def Leppard
+- The Cure
+- Bon Jovi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the subject of the 2014 song "CoCo" by American rapper O. T. Genasis?
+A: Cocaine
+- Conan O'Brien
+- Cobalt(II) carbonate
+- Coconut cream pie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the album released in 2014 by American band Maroon 5?
+A: V
+- X
+- III
+- IV
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many albums did King Gizzard & the Lizard Wizard release in 2017?
+A: 5
+- 3
+- 6
+- 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of singer Frank Ocean's second studio album, which was released on August 20, 2016?
+A: Blonde
+- Brunette
+- Black
+- Burgundy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the lead singer of Green Day?
+A: Billie Joe Armstrong
+- Mike Dirnt
+- Sean Hughes
+- Tré Cool
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Kanye West's "Gold Digger" featured which Oscar-winning actor?
+A: Jamie Foxx
+- Alec Baldwin
+- Dwayne Johnson
+- Bruce Willis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the best selling album of all time from 1976 to 2018?
+A: Thriller
+- Back in Black
+- Abbey Road
+- The Dark Side of the Moon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the lead singer of Foo Fighters?
+A: Dave Grohl
+- Dave Mustaine
+- James Hetfield
+- Little Red Riding Hood
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "The Singing Cowboy" Gene Autry is credited with the first recording for all but which classic Christmas jingle?
+A: White Christmas
+- Frosty the Snowman
+- Rudolph the Red-Nosed Reindeer
+- Here Comes Santa Claus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The four strings on a violin are the G string, D string, A string, and...
+A: E string
+- C string
+- B string
+- F string
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What collaborative album was released by Kanye West and Jay-Z in 2011?
+A: Watch the Throne
+- Distant Relatives
+- What a Time to be Alive
+- Unfinished Business
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous artist featured on Rowdy Rebel's 2015 song "Computers"?
+A: Bobby Shmurda
+- Lil Wayne
+- Will.I.AM
+- Kendrick Lamar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Finnish DJ Darude's hit single released in October 1999?
+A: Sandstorm
+- Dust Devil
+- Sirocco
+- Khamsin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: 'The Safety Dance' was the biggest hit single for which Canadian act?
+A: Men Without Hats
+- Crash Test Dummies
+- The Tragically Hip
+- Broken Social Scene
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a studio album by the band Pink Floyd?
+A: Moving Pictures
+- The Dark Side of the Moon
+- Wish You Were Here
+- Animals
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these artists has Lil A collaborated with?
+A: Lil Fortnite
+- Lil Pump
+- Boonk Gang
+- 6ix9ine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The tuba is a part of which musical family?
+A: Brass
+- Percussion
+- Strings
+- Woodwind
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Ringo Starr of The Beatles mainly played what instrument?
+A: Drums
+- Bass
+- Guitar
+- Piano
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Whose signature guitar technique is called the "windmill"?
+A: Pete Townshend
+- Jimmy Page
+- Eddie Van Halen
+- Jimi Hendrix
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these songs did the group "Men At Work" NOT make?
+A: Safety Dance
+- Down Under
+- Who Can It Be Now?
+- It's a Mistake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: A classic 1976 song by Blue Oyster Cult features the advice “Don’t Fear The” what?
+A: Reaper
+- Dark
+- Silence
+- Clowns
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which band released songs suchs as "Rio", "Girls on Film", and "The Reflex"?
+A: Duran Duran
+- The Cure
+- New Order
+- Depeche Mode
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Of which 90s boy band was Justin Timberlake a member?
+A: *NSYNC
+- Backstreet Boys
+- Westlife
+- Boyzone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Hallelujah" is a song written by which Canadian recording artist?
+A: Leonard Cohen
+- Kory Lefkowits
+- Ryan Letourneau
+- Justin Bieber
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the frontman's name of the metal band Megadeth?
+A: Dave Mustaine
+- Rob Halford
+- Vince Neil
+- James Hetfield
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What kind of instrument is a "Mandolin"?
+A: String
+- Brass
+- Percussion
+- Woodwind
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which 80s band is fronted by singer/guitarist Robert Smith?
+A: The Cure
+- The Smiths
+- Echo & the Bunnymen
+- New Order
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which member of the Foo Fighters was previously the drummer for Nirvana?
+A: Dave Grohl
+- Taylor Hawkins
+- Nate Mendel
+- Chris Shiflett
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these songs by Skrillex features Fatman Scoop as a side artist?
+A: Recess
+- All is Fair in Love and Brostep
+- Rock N Roll (Will Take You to the Mountain)
+- Scary Monsters and Nice Sprites
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was "Kung Fu Fighting" in 1974?
+A: Carl Douglas
+- The Bee Gees
+- Heatwave
+- Kool & the Gang
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of the following musical instruments is NOT a part of the Woodwind section?
+A: Trumpet
+- Clarinet
+- Oboe
+- Alto Saxophone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Rossini opera, what was the name of 'The Barber of Seville'?
+A: Figaro
+- Angelo
+- Fernando
+- Dave
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which English guitarist has the nickname "Slowhand"?
+A: Eric Clapton
+- Mark Knopfler
+- Jeff Beck
+- Jimmy Page
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

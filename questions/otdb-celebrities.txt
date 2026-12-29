@@ -1,7 +1,9 @@
 # category: Celebrities (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: In which of these TV shows did the chef Gordon Ramsay not appear?
 A: Auction Hunters
@@ -254,3 +256,82 @@ A: The Nostalgia Critic
 - AngryJoeShow
 - The Cinema Snob
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Neil Hamburger is played by which comedian?
+A: Gregg Turkington
+- Nathan Fielder
+- Tim Heidecker
+- Todd Glass
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: By what name is Carlos Estevez better known?
+A: Charlie Sheen
+- Ricky Martin
+- Bruno Mars
+- Joaquin Phoenix
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Aubrey Graham is better known as
+A: Drake
+- Travis Scott
+- Lil Wayne
+- 2 Chainz
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Gwyneth Paltrow has a daughter named...?
+A: Apple
+- Lily
+- French
+- Dakota
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Named after a character he played in a 1969 film, what is the name of the ski resort in Utah that Robert Redford bought in 1968?
+A: Sundance
+- Woodward
+- Turner
+- Booker
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which celebrity announced his presidency in 2015?
+A: Kanye West
+- Donald Trump
+- Leonardo DiCaprio
+- Miley Cyrus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: By which name is Ramon Estevez better known as?
+A: Martin Sheen
+- Charlie Sheen
+- Ramon Sheen
+- Emilio Estevez
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was James Coburn's last film role before his death?
+A: American Gun
+- Monsters Inc
+- Texas Rangers
+- Snow Dogs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actress married Michael Douglas in 2000?
+A: Catherine Zeta-Jones
+- Ruth Jones
+- Pam Ferris
+- Sara Sugarman
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does film maker Dan Bell typically focus his films on?
+A: Abandoned Buildings and Dead Malls
+- Historic Landmarks
+- Action Films
+- Documentaries
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the cause of Marilyn Monroes suicide?
+A: Drug Overdose
+- Knife Attack
+- House Fire
+- Gunshot
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

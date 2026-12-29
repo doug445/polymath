@@ -1,7 +1,9 @@
 # category: Cartoons (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: In "SpongeBob SquarePants", what is the name of Sandy Cheek's place of residence?
 A: Sandy's Treedome
@@ -422,3 +424,264 @@ A: Viacom
 - FOX
 - ABC
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Which of these characters from "SpongeBob SquarePants" is not a squid?
+A: Gary
+- Orvillie
+- Squidward
+- Squidette
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Everest's favorite food in the Nickelodeon/Nick Jr. series "PAW Patrol"?
+A: Liver
+- Chicken
+- Steak
+- Caribou
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a Flintstones character?
+A: Lord Rockingham IX
+- Rockhead Slate
+- The Great Gazoo
+- Barney Rubble
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the relationship between Rick and Morty in the show "Rick and Morty"?
+A: Grandfather and Grandson
+- Father and Son
+- Best Friends
+- Crimefighting Partners
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voiced the Genie in Disney's "Aladdin"?
+A: Robin Williams
+- Billy Crystal
+- Adam Sandler
+- Jim Carrey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the villain of ''The Lion King''?
+A: Scar
+- Fred
+- Jafar
+- Vada
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created the Cartoon Network series "Adventure Time"?
+A: Pendleton Ward
+- J. G. Quintel
+- Ben Bocquelet
+- Rebecca Sugar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voices for Ruby in the animated series RWBY?
+A: Lindsay Jones
+- Tara Strong
+- Jessica Nigri
+- Hayden Panettiere
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Teenage Mutant Ninja Turtle traditionally wears an orange bandana?
+A: Michelangelo
+- Leonardo
+- Donatello
+- Raphael
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a catchphrase used by Rick Sanchez in the TV show "Rick and Morty"?
+A: Slam dunk, nothing but net!
+- Hit the sack, Jack!
+- Rikki-Tikki-Tavi, biatch!
+- Wubba-lubba-dub-dub!
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is lost in Hawaiian and is also the name of a little girl in a 2002 film which features a alien named "Stitch"?
+A: Lilo
+- Lolo
+- Lucy
+- Lulu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Wendy O. Koopa appeared in the Super Mario DIC Cartoons, but what was she known as?
+A: Kootie Pie
+- Sweetie Pie
+- Wendy Pie
+- Honey Pie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the city that The Flintstones is based in?
+A: Bedrock
+- Stoneville
+- Rockhampton
+- Boulder City
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In The Simpsons, which war did Seymour Skinner serve in the USA Army as a Green Beret?
+A: Vietnam War
+- World War 2
+- World War 1
+- Cold War
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a Disney cartoon character?
+A: Daffy Duck
+- Donald Duck
+- Daisy Duck
+- Scrooge McDuck
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the only voice actor to have a speaking part in all of the Disney Pixar feature films?
+A: John Ratzenberger
+- Tom Hanks
+- Dave Foley
+- Geoffrey Rush
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which 'Family Guy' character got his own spin-off show in 2009?
+A: Cleveland Brown
+- Glenn Quagmire
+- Joe Swanson
+- The Greased-up Deaf Guy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of animal is Disney's Bambi?
+A: Deer
+- Elephant
+- Wolf
+- Mouse
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created the Cartoon Network series "Regular Show"?
+A: J. G. Quintel
+- Ben Bocquelet
+- Pendleton Ward
+- Rebecca Sugar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first Disney movie to use CGI?
+A: The Black Cauldron
+- Tron
+- Toy Story
+- Fantasia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the creatures that the protagonists of the webshow RWBY fight against?
+A: Grimm
+- Reavers
+- Heartless
+- Dark Ones
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is Winnie the Pooh's gloomy donkey friend?
+A: Eeyore
+- Piglet
+- Tigger
+- Kanga
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these cartoons had a character named Heinz Doofenshmirtz?
+A: Phineas & Ferb
+- Ren & Stimpy
+- Ben 10
+- Batman: The Animated Series
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the surname of one of the male teachers in the BBC series Postman Pat?
+A: Pringle
+- Walker
+- Dorito
+- Lays
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Butters Stotch, Pip Pirrup, and Wendy Testaburger are all characters in which long running animated TV series?
+A: South Park
+- The Simpsons
+- Family Guy
+- Bob's Burgers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Avatar: The Last Airbender", which element does Aang begin to learn after being defrosted?
+A: Water
+- Air
+- Earth
+- Fire
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show "Foster's Home For Imaginary Friends", which character had an obsession with basketball?
+A: Wilt
+- Coco
+- Mac
+- Cheese
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Pixar film, "Toy Story" what was the name of the child who owned the toys?
+A: Andy
+- Edward
+- Danny
+- Matt
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the sea witch in the 1989 Disney film "The Little Mermaid"?
+A: Ursula
+- Madam Mim
+- Maleficent
+- Lady Tremaine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following did not feature in the cartoon 'Wacky Races'?
+A: The Dragon Wagon
+- The Bouldermobile
+- The Crimson Haybailer
+- The Compact Pussycat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In South Park, what is Stan's surname?
+A: Marsh
+- Stotch
+- Broflovski
+- Tweak
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show "Steven Universe", who are the main two employees of The Big Donut?
+A: Sadie and Lars
+- Steven and James
+- Erik and Julie
+- Bob and May
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The song 'Little April Shower' features in which Disney cartoon film?
+A: Bambi
+- Cinderella
+- Pinocchio
+- The Jungle Book
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 1993 Disney animated series "Bonkers", what is the name of Bonker's second partner?
+A: Miranda Wright
+- Dick Tracy
+- Eddie Valiant
+- Dr. Ludwig von Drake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which cartoon family lives in 742 Evergreen Terrace, Springfield USA?
+A: The Simpsons
+- The Hills
+- The Flintstones
+- The Griffins
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these characters live in a pineapple under the sea in the cartoon "SpongeBob SquarePants".
+A: SpongeBob SquarePants
+- Patrick Star
+- Squidward Tentacles
+- Mr. Krabs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In My Little Pony, what is the name of Applejack's younger sister?
+A: Apple Bloom
+- Red Delicious
+- Apple Sweets
+- Apple Fritter
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,0 +1,2855 @@
+# category: Video Games (OTQA)
+# Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+
+# level: easy
+
+Q: In what fictional city is the TV show Futurama set?
+A: New New York
+- New Chicago
+- New San Francisco
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the lowest ranking species in the Covenant hierarchy in the Halo series?
+A: Grunt
+- Drone
+- Brute
+- Elite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who controls the Flood in the Halo series?
+A: Gravemind
+- The Prophet of Truth
+- The Arbiter
+- No one
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is a SPARTAN in the Halo series?
+A: All of these
+- A Genetically modified super soldier
+- A higher ranking soldier than a ODST
+- Troopers that went through military training at the age of five
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What species is the Didact in the Halo series?
+A: Forerunner
+- Precursor
+- Promethean
+- Yamne
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following does the UNSC use to transport troops in the halo series?
+A: Pelicans
+- Falcons
+- Hornets
+- Phantoms
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does UNSC stand for in the Halo series?
+A: United Nations Space Command
+- None of the above
+- United Nations Space Council
+- Unified Nations Supreme Court
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the largest UNSC ship in the Halo series?
+A: UNSC Infinity
+- UNSC In Amber Clad
+- UNSC Spirit of Fire
+- UNSC Pillar of Autumn
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What city does Halo 3 ODST take place in?
+A: New Mombasa
+- Voi
+- Toronto
+- New York
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the largest species of the Covenant in the Halo series?
+A: Hunter
+- Brute
+- Jackal
+- Elite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who made the fictional Mother Brain and for what purpose?
+A: The Chozo built her to be a organic Supercomputer.
+- The Galactic Federation built her as a next generation Aurora Unit.
+- It is unknown who made her but she was made to control Zebes.
+- The Space Pirates built her to be one of their generals.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What creature passes on the X Parasite to Samus in the Metroid series?
+A: Hornoad
+- Metroid
+- Space Pirate
+- Kihunter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the Deleter in the Metroid series?
+A: James Pierce
+- Lyle Smithsonian
+- Adam Malkovich
+- K.G Misawa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do Steamlords keep as pets in the Metroid series of games?
+A: Vaporwing
+- Steambot
+- Warp Hound
+- Steamspider
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: An ancient Chozo prophecy predicts the coming of Phazon and the Metroid Prime. In this prophecy the Metroid Prime is referred to as which of the following?
+A: Worm
+- Beast
+- Destroyer
+- Consumer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What planet are Kihunters from in the Metroid games?
+A: Unknown
+- Space Pirate Homeworld
+- SR388
+- Zebes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What planet is Samus from in the Metorid games?
+A: K-2L
+- It is unknown
+- Norion
+- Zebes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the enemy faction in the first N.O.V.A?
+A: Xenos
+- Volterites
+- Judgers
+- The Dominion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On which planet does the first two missions in N.O.V.A 2 take place?
+A: Aquarius
+- Sagittarius
+- Earth
+- New Ceres
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who helps Kal Wardin find the Judger artifact aboard Therrius in N.O.V.A?
+A: MazRah
+- Prometheus
+- Yelena
+- Rufus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the leader of the Volterites in N.O.V.A?
+A: The Overseer
+- MazRah
+- None of the above
+- Prometheus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Xeno is capable of teleporting in N.O.V.A?
+A: Heavy Demon
+- Red Demon
+- Imp
+- Fiend
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the damsel you have to save in the classic arcade game Donkey Kong?
+A: Pauline
+- Peach
+- Daisy
+- Dixie Kong
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these was a name that game character, Mario, was once called?
+A: Jumpman
+- Koopa
+- Plumberio
+- Luigi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who or what turned Warios treasure into monsters in the game, Wario World?
+A: The black jewel
+- Kemmy Koopa
+- Lemmy Koopa
+- Bowser
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Mario games, what animal is a paratroopa?
+A: A turtle
+- A bird
+- A lizard
+- A tiger
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When first created, Mario game character, Birdo, was what?
+A: A boy
+- A dog
+- A girl
+- A bird
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Mario video games, Bowser is the king of what?
+A: Koopas
+- Bowsers
+- The Jungle
+- Mushroom Kingdom
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the last boss in video game Paper Mario 2?
+A: Shadow Queen
+- Gloom Tail
+- Bowser
+- Cackletta
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where does the popular video game character Mario live?
+A: The Mushroom Kingdom
+- The Koopa Kingdom
+- The Kingdom of Sarasaland
+- Yoshi Island
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Marios nationality according to Nintendo video games?
+A: Italian
+- American
+- Mexican
+- British
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the first video game in which Mario appeared?
+A: Donkey Kong
+- Mario
+- The Mario Bros.
+- Super Mario
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why does Mario wear a red cap in the Mario series of games?
+A: The creators didn't have the technology to animate his hair.
+- He is bald.
+- He cant make his hair neat.
+- He likes his cap.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Fire Flower do to Mario in the Mario video games?
+A: Allows him to throw fire balls.
+- Allows him to breath fire.
+- Nothing
+- It makes him angry.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What effect does the Super Mushroom have on Mario in the popular series of video games?
+A: It makes him bigger.
+- None
+- It makes him impervious to danger.
+- It makes him smaller.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Marios occupation in the Mario series of games?
+A: plumber
+- engineer
+- doctor
+- electrician
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the land where most of the Legend of Zelda games take place?
+A: Hyrule
+- Hylia
+- Sacred Realm
+- Termania
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which monster made its first appearance in the game The Legend of Zelda: Majoras Mask?
+A: Chu-Chu
+- Armos
+- Keese
+- Octorok
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of the Legend of Zelda games does not feature the same Link as the others?
+A: Wind Waker
+- Ocarina of Time
+- Links Awakening
+- Majoras Mask
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not an item that Link uses in the Legend of Zelda series of games?
+A: A spear used for immobilizing enemies
+- A magical leaf used for flying
+- A jar that can suck stuff into it and shoot out gusts of wind
+- A candle for shooting fire at enemies
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Legend of Zelda series of games Link has not worn a tunic in what colour?
+A: yellow
+- blue
+- red
+- green
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which games were included in the 2003 Legend of Zelda Collectors edition that became available on the Nintendo GameCube?
+A: The Legend of Zelda, The Adventure of Link, Ocarina of Time, Majoras Mask
+- The Legenda of Zelda, The Adventure of Link, A Link to the Past, Ocarina of TIme
+- Orcale of Seasons, Orcale of Ages, Links Awakening, and Minish Cap
+- A Link to the Past, Majoras Mask, Ocarina of Time, Wind Waker
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Final Fantasy 3 character is known for blitzes such as Bum Rush, Pummel, and Suplex?
+A: Sabin
+- Edgar
+- Setzer
+- Locke
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What character from the Final Fantasy series used a weapon called the Buster Sword?
+A: Cloud Strife
+- Sephiroth
+- Squall Leonhart
+- Seifer Almasy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of the summoned creatures that aided the characters in the Final Fantasy 8 game?
+A: Guardian Forces
+- Materia
+- Summonings
+- Espers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character was the main villain in the American Final Fantasy 3 game?
+A: Kefka
+- Sin
+- Garland
+- Sephiroth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Final Fantasy game was released in North America on 7 September 1999?
+A: Final Fantasy 8
+- Final Fantasy 10
+- Final Fantasy 9
+- Final Fantasy 7
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these Final Fantasy characters didn't own an airship?
+A: Rinoa Heartilly
+- Setzer Gabbiani
+- Daryl
+- Cid Highwind
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This character, who has appeared in nearly every Final Fantasy game, usually provides transportation to the main characters.
+A: Cid
+- Edgar
+- Sabin
+- Squall
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In this Final Fantasy spin-off every new recruit starts out as a Squire or a Chemist.
+A: Final Fantasy Tactics
+- Final Fantasy Mystic Quest
+- Final Fantasy Tactics Advance
+- Kingdom Hearts
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Final Fantasy X featured which mini-game?
+A: Blitzball
+- Snowboarding
+- Triple Triad
+- Tetra Master
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the cheat for getting 50 000 simoleans in the computer game The Sims 2?
+A: motherlode
+- kaching
+- all of these
+- simoleons_$$$
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the expansion packs available for The Sims 2 game?
+A: University, Night Life, Family Fun, Open for Business
+- Odd Jobs, Pets
+- All of these
+- Makin Magic, Holiday, Party
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On the cover of the Sims 2 University expansion pack there is a picture of two Sims, one male and one female. What is the male Sim wearing?
+A: toga
+- hippie outfit
+- mascot costume
+- football equipment
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the robot in The Sims 2, that fetches take-away food?
+A: MunchieBot
+- HungryBot
+- Bot
+- FoodBot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is not an actual die?
+A: d18
+- d10
+- d100
+- d4
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This class has the ability to smite evil.
+A: Paladin
+- Rogue
+- Ranger
+- Sorcerer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This race doesn't sleep, they meditate instead.
+A: Elf
+- Dwarf
+- Human
+- Changeling
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a feat?
+A: Knowledge Arcana
+- Quick Draw
+- Forge Ring
+- Toughness
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which item costs the most according to the Players Handbook?
+A: Full Plate Mail
+- Whetstone
+- Two-Bladed Sword
+- Heavy Repeating Crossbow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which class casts arcane magic innately?
+A: Sorcerer
+- Ranger
+- Cleric
+- Wizard
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This 9th level wizard spell is sought after by many characters as a reward. Many wizards also strive to learn this spell.
+A: Wish
+- Power Word Kill
+- Imprisonment
+- Gate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This class must choose 2 weapon fighting or archery as their weapon style at 2nd level.
+A: Ranger
+- Bard
+- Cleric
+- Fighter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where is the first warp whistle located in the game Super Mario 3?
+A: world 1-3
+- world 1 fortress
+- world 2-5
+- world 1-4
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Mario Kart: Double Dash, what is the last thing you unlock by getting gold in the all cup tour in mirror mode?
+A: Parade car
+- Bullet car
+- Super Mario car
+- Ganondorf car
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following characters can bounce off walls in the game Super Smash Brothers Melee?
+A: Young Link
+- Luigi
+- Ness
+- Yoshi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the game Luigis Mansion, which of these in not one of Marios lost items?
+A: Marios belt
+- Marios shoe
+- Marios hat
+- Marios star
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the boss at the end of world 5 in the game Super Mario 2?
+A: Clawgrip
+- Birdo
+- Tryclide
+- Bowser
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Super Mario World, you start the game on which island?
+A: Yoshis Island
+- Toads Island
+- Peachs Island
+- Bowsers Island
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a playable character in the video game Mario Party 4?
+A: Toad
+- Peach
+- Donkey Kong
+- Mario
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the game Super Mario Sunshine, where is Bowser when you fight him at the end?
+A: in a hot tub
+- in his castle
+- in a volcano
+- in the windmill with Petey Piranha
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Mario use for his power shot in the game Mario Power Tennis?
+A: a hammer
+- a fiery racket
+- a star
+- a fire fist
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the God Pokemon called in Pokemon Pearl and Diamond?
+A: Arceus
+- Giratina
+- Dialga
+- Cresselia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Pokemon creature Snorunt can evolve in which of the following?
+A: Glalie Froslass
+- Glalie Snolie
+- Glalie Galrunt
+- Glalie Probopass
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what Pokemon version can Palkia be obtained?
+A: Pearl
+- Blue
+- Diamond
+- Red
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the first ever ghost Pokemon to appear in a Pokemon episiode?
+A: Gengar
+- Misdreavus
+- Ghastly
+- Haunter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Pokemon abducted Professor Spencer Haled in the movie Pokemon 3?
+A: Unknown
+- Aipom
+- Gengar
+- Entei
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Edmund Duke leads which group of elite fighters?
+A: Alpha Squadron
+- Beta Squadron
+- Delta Squadron
+- Omega Squadron
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of unit is Zeratul?
+A: Dark Templar
+- Dark Archon
+- High Templar
+- Zealot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Alexei Stukovs rank?
+A: Vice Admiral
+- General
+- Admiral
+- Corporal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During which mission do Edmund Duke and Fenix die?
+A: True colors
+- Omega station
+- Day of lightning
+- Hammer falls
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who leads the UED (United Earth Directorate forces)?
+A: Gerard DuGalle
+- Samir Duran
+- Jim Raynor
+- Alexei Stukov
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is Kerrigan talking to?
+A: Fenix
+- Zeratul
+- Edmund Duke
+- Artanis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the Italian plumber, that's also the mascot of Nintendo?
+A: Mario
+- Luigi
+- Donkey Kong
+- Sonic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does KOTOR stand for?
+A: Knights of the Old Republic
+- Kings Of The Old Realm
+- Know One Tells Our Ruses
+- Kin Of Time Or Rain
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Age of Empires game expansion pack allows you to play as Native Americans?
+A: The War Chiefs
+- The Tribal Warriors
+- The Lakota Warriors
+- Asian Dynasty
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of Donkey Kongs tiny sidekick?
+A: Diddy Kong
+- Tiny Kong
+- Donkey Kong Jr.
+- Mini Donkey Kong
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which GTA game features Tommy Vercetti?
+A: Vice City
+- Grand Theft Auto III
+- San Andreas
+- GTA 9,000
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which game is Luis Sera featured in?
+A: Resident Evil 4
+- Burnout Revenge
+- Dead Rising
+- Midnight Mayhem
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games is not based on a comic book?
+A: Kingdom Hearts
+- The Darkness
+- Ghost Rider
+- X-Men The Game
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these songs is not in Guitar Hero 2?
+A: We Will Rock You
+- Carry on My Wayward Son
+- Strutter
+- War Pigs
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 2007, this game was named by IGN the 3rd best GameCube game of all time.
+A: Super Smash Bros Melee
+- Pikmin
+- Resident Evil 4
+- Nicktoons Unite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Legend of Zelda: Twilight Princess, what is the name of the first sword you get?
+A: Wooden sword
+- Ordon sword
+- Four sword
+- Master sword
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In The Legend of Zelda: Majoras Mask, how many days do you have until the moon crashes down on Temina?
+A: three
+- one
+- nine
+- six
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the owner of lon-lon ranch in the Zelda series of games?
+A: Talon
+- Zelda
+- Ingo
+- Minda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In The Legend of Zelda: Twilight Princess, what was the name of the villain that had been fired from a joker at Hyrule Castle?
+A: None of these
+- Gannondorf
+- Navi
+- Vati
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Zelda series of games, what is the name of the tribe Gannondorf comes from?
+A: Gerudo
+- Zora
+- Goron
+- Hylian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Link, one of the main characters in the Zelda series of games, is a member of what race?
+A: Hylians
+- Kokiri
+- Zora
+- Goron
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Links fathers name according to the Zelda series of games?
+A: It has never been revealed.
+- Gerald
+- Sam
+- Lance
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which Zelda game does Link turn into a bunny when he goes into the dark world without a pearl?
+A: Link to the Past
+- Twilight Princess
+- Ocarina of Time
+- Links Awakening
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which computer game is this soundtrack from?
+A: Double Dragon
+- Final Fight
+- Punisher
+- Street Fighter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What island do you start on in the online role-playing game RuneScape?
+A: Tutorial Island
+- Beginners Island
+- Noobonia Island
+- Startagonia Island
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What icon is used to start a low detail RuneScape game?
+A: A warrior
+- A skeleton
+- An imp
+- A barbarian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the sword used to defeat the demon in the demon slayer quest of the online role-playing game RuneScape?
+A: Silverlight
+- Brightheart
+- Demonbane
+- The Shining Light
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the online role-playing game RuneScape, what kind of fruit is grown in Karajama?
+A: Bananas
+- Apples
+- Oranges
+- Pineapples
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the highest weapon type available to nonmembers in the online role-playing game RuneScape?
+A: Rune
+- Dragon
+- Granite
+- Adamantite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the fantasy realm in which the RuneScape game is set?
+A: Gielinor
+- None of these
+- Modor
+- Gomor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Traiborn call you in the online role-playing game RuneScape?
+A: Thingummywut
+- Bungdungydingdong
+- Hugmugabugger
+- Trindindlekindy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The action in the survival horror game Resident Evil 4 takes place in what country?
+A: Spain
+- Germany
+- France
+- USA
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the guns listed is available before you beat the Resident Evil 4 game?
+A: Killer7
+- Chicago typewriter
+- Handcannon
+- Infinite Launcher
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the merchants real name in the video game Resident Evil 4?
+A: It is not mentioned
+- Jeremy
+- Krauser
+- Robert
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This creature from the game Resident Evil 4 was created by splicing genes from reptiles, insects and a human into one organism.
+A: U3
+- None of the above
+- Verdugo
+- Garrador
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Not including the rocket launcher, what is the second most powerful weapon in Resident Evil 4, according to its damage per shot?
+A: Broken butterfly
+- Semi-auto rifle
+- Chicago typewriter
+- Killer7
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Whose final speech ends in We shall win through no matter the cost!
+A: Arcturus Mengsk
+- Alexei Stukov
+- Edmund Duke
+- Jim Raynor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who kills the Matriarch?
+A: Zeratul
+- Sarah Kerrigan
+- Aldaris
+- Samir Duran
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The words Doom to all who threaten the homeworld belong to which unit?
+A: Zealot
+- Dark Templar
+- Archon
+- Dark Archon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What were the words of Sarah Kerrigan to Jim Raynor when they first met?
+A: You pig!
+- Hello, Jimmy
+- Hello, sheriff
+- Hello, marshal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Listen to the dialogue and determine what name is missing at the end
+A: Alexei
+- Raynor
+- Gerard
+- Kerrigan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the official version for the death of Alexei Stukov?
+A: He dies during the final assault on planet Char
+- He commits suicide after his fleet is destroyed
+- He is killed by Samir Duran, because he was a traitor
+- His spaceship is blown up by Prottos forces
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sound clip is from what classic Nintendo game?
+A: Super Mario Bros
+- Star Fox
+- Donkey Kong
+- The Legend of Zelda
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sound clip is from what NES game featuring a creature that could eat anything?
+A: Kirbys Adventure
+- Metroid
+- Legend of Zelda
+- Super Mario Bros.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is the theme to what Xbox video game?
+A: Halo
+- Final Fantasy
+- Eldar Scrolls IV: Oblivion
+- Rainbow 6
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is the overworld theme to this NES game that introduced the save function because the game took so long to complete.
+A: Legend of Zelda
+- Metroid
+- Donkey Kong
+- Super Mario Bros.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is the victory theme to what popular video game series?
+A: Final Fantasy
+- Mortal Combat
+- Legend of Zelda
+- Super Mario
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: From which fighting game is this sound clip?
+A: Super Smash Bros. Melee
+- Street Fighter II
+- Teken 4
+- Soul Caliber II
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sound clip is from what Game Boy game that spawned an anime TV show and a collectible card game?
+A: Pokemon
+- Final Fantasy
+- Magic the Gathering
+- Yu-Gi-Oh
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sound clip is from what PC RTS game?
+A: Age of Empires II
+- StarCraft
+- Command and Conquer
+- Warcraft III
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sound clip is a theme in which of the following Legend of Zelda games?
+A: The Legend of Zelda: Ocarina of Time
+- The Legend of Zelda: A Link to the Past
+- The Legend of Zelda
+- The Legend of Zelda: The Wind Waker
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sound clip is from what video game series?
+A: Star Fox
+- Star Wars: Rouge Squadron
+- Final Fantasy
+- Halo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these levels is on both Star Wars: Battlefront 1 and 2?
+A: Kamino
+- Death Star
+- Bespin
+- Mustafar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Choose the correct order for player points bonuses in Star Wars: Battlefront from least to greatest.
+A: Endurance, Guardian, War Hero
+- Guardian, Endurance, War Hero
+- War Hero, Guardian, Endurance
+- Marksman, Demolition, Technician
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On the Star Wars: Battlefront game, which of these is among the non-player characters of the game?
+A: Jawas
+- Mace Windu
+- Heavy weapons soldier
+- Luke Skywalker
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who controls the AT-ATs on Hoth in Star Wars: Battlefront?
+A: Empire
+- Rebels
+- Republic
+- CIS
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Warchief Thrall is the leader of which clan?
+A: Doomhammer
+- Warsong
+- Death Spear
+- Black Rock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of creature is the DeathWing?
+A: Black Dragon
+- Red Dragon
+- Bone Dragon
+- Green Dragon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What unit or hero does the phrase Speak up fool belong to?
+A: Prince Arthas as Dead Knight
+- Ghoul
+- Druid of the Claw
+- Prince Arthas
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who kills Mannoroth?
+A: Grom Hellscream
+- Thrall
+- Prince Arthas
+- Illidan Stormrage
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What unit or hero does this phrase belong to?
+A: Dwarf Rifleman
+- muradin bronzebeard
+- Human Footman
+- Throll Hunter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which building makes the Druid of the Claw unit?
+A: Ancient of Lore
+- Ancient of Wind
+- Ancient of Wisdom
+- Ancient of War
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who rides “Nightsabre Panthers”?
+A: Huntresses
+- Wind Druids
+- Head Hunters
+- Archers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On what other character is Ash Ketchum loosely based in the Pokemon video games?
+A: Red
+- Blue
+- Yellow
+- Green
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the first season of Johto called in Pokemon series?
+A: Johto Journeys
+- Johto
+- Johto Quest
+- Master Quest
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where can you find the gym leader Blaine in the video games Pokemon Gold and Silver and Pokemon Crystal?
+A: Seaform Islands
+- Celadon City
+- Cinnabar Island
+- Fusia city
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the very first car you drive in the Need for Speed: Most Wanted game?
+A: BMW M3 GTR
+- Golf GTI
+- Corvette C6
+- Lamborghini Gallardo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the racing game Need for Speed: Most Wanted, what are the street names of Blacklist numbers 1, 4, 7, and 15?
+A: Razor, JV, Kaze, Sonny
+- Taz, Big Lou, Baron, Ronnie
+- Kaze, Big Lou, Bull, Razor
+- Webster, Vic, Izzy, Bull
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following refers to the ability to win a Blacklist opponents car in the game Need for Speed: Most Wanted?
+A: pink slip
+- gold bars
+- orange tye
+- thong wrap
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the racing game Need for Speed: Most Wanted, where is is Blacklist number one located?
+A: Rockport
+- Johan City
+- Goodwales
+- Amberhill
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who created the theme song of the Super Mario Brothers game?
+A: Koji Kondo
+- Nobuo Uematsu
+- Yasunori Mitsuda
+- Shigeru Miyamoto
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the listed bonuses in the game Dungeons and Dragons stacks?
+A: Dodge
+- Enchantment
+- Armor
+- Divine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these feats does not prevent attacks of opportunity in one form or another in the role-playing game Dungeons and Dragons?
+A: Flyby Attack
+- Spring Attack
+- Improved Unarmed Strike
+- Improved Trip
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Knowledge Skill would allow you to determine the type of Giant you are facing in Dungeons and Dragons?
+A: Nature
+- Dungeoneering
+- Religion
+- Arcane
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the game Dungeons and Dragons, a character with 5 ranks in Bluff gains a +2 synergy bonus to all these skills but one. Which is the odd one?
+A: Gather Information
+- Diplomacy
+- Intimidate
+- Sleight of Hand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a correct entrance requirement to join the Assassin Prestige Class in Dungeons and Dragons?
+A: Disguise 8 ranks
+- Move Silently 8 ranks
+- Hide 8 ranks
+- Alignment: Any evil
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the game Dungeons and Dragons, Aamonks Ki Strike ability evolves in what order?
+A: Magic, Lawful, Adamantine
+- Magic, Adamantine, Lawful
+- Lawful, Magic, Adamantine
+- Adamantine, Magic, Lawful
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which class in Dungeons and Dragons does not get evasion?
+A: Barbarian
+- Monk
+- Rogue
+- Ranger
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the video game The Legend of Zelda: Ocarina of Time, what are the two places where you can get the hylian shield?
+A: Kakariko Graveyard and Hyrule town market.
+- lake Hylia and Hyrule castle.
+- Haunted Wasteland and Zoras domain.
+- Goron city and Kokiri forest.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In The Legend of Zelda: Ocarina of Time, how many items do you get that are improved later in the game?
+A: four
+- one
+- six
+- three
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a character class in World of Warcraft?
+A: Blood-Elf
+- Warlock
+- Paladin
+- Druid
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following races cannot play a Hunter in World of Warcraft?
+A: Gnome
+- Draenei
+- Dwarf
+- Tauren
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not a realm type in World of Warcraft?
+A: RP
+- PvP
+- RP-PvP
+- Normal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Iron Maiden song performed in Guitar Hero 3?
+A: The Number of the Beast
+- The Metal
+- Enter Sandman
+- One
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who sings Slow Ride, one of the songs included in Guitar Hero 3?
+A: Foghat
+- Metallica
+- ZZ Top
+- Sonic Youth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What song by Tenacious D appeared in the video game Guitar Hero 3?
+A: The Metal
+- Lou
+- Bulls On Parade
+- Anarchy in the U.K.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the first place you get a gig at on Guitar Hero 3?
+A: Backyard Bash
+- Fenway Park
+- Yankee Stadium
+- Mitchs Moose Lounge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the way to evolve the pokemon Tangela to tangrowth in the Diamond and Pearl Pokemon series?
+A: Level it up after learning ancient power.
+- Trade it while holding a growth incense.
+- Use a leaf stone on it.
+- Level it up.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do you evolve Rhydon into Rhyperior in the Diamond and Pearl Pokemon series?
+A: Trade Rhydon up while holding a protector.
+- Level Rhydon up.
+- Trade Rhydon up while holding a hard stone.
+- Trade Rhydon.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what way can you evolve the pokemon Gilgar into Gliscor in the Diamond and Pearl Pokemon series for Nintendo DS?
+A: None of these
+- Trade it.
+- Trade it holding a razor fang.
+- Level up.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do you evolve an Electabuzz into an Electrivire in the Diamond and Pearl Pokemon series?
+A: Trade it while holding a electrizer.
+- None of these
+- Give it a electrizer.
+- Train it while holding a electrizer.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Pokemon Diamond and Pearl, in what way do you evolve a Porygon2 into a Porygon-Z?
+A: Give it a dubious disc and trade it.
+- Give it an upgrade and trade it.
+- Give it a tech disc and trade it.
+- Level it up.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the way to evolve a Yanma into a Yanmega in the Diamond and Pearl Pokemon series for Nintendo DS?
+A: At level 33 let Yanma learn anchient power.
+- At level 33 let Yanma learn rollout.
+- At level 33 let Yanma learn silver wind.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is the correct way to evolve a Kirlia into a Gallade in Pokemon Diamond and Pearl?
+A: None of these
+- Use a dawn stone on Kirlia.
+- Trade Kirlia.
+- Use a dawn stone on a female Kirlia.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what way can you evolve the pokemon Snorunt into a Frosslass in the Diamond and Pearl Pokemon series for Nintendo DS?
+A: Use a dawn stone on a female Snorunt.
+- Use a dawn stone on a male Snorunt.
+- Use a shiny stone on a male Snorunt.
+- Use a shiny stone on a females Snorunt.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How do you evolve a Dusclops into a Duskinoir in Pokemon Diamond and Pearl?
+A: Trade a Dusclops that is holding a reapers cloth.
+- Trade a Dusclops.
+- Train Dusclops at night.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At what location does the PS2 role-playing game Final Fantasy X start?
+A: Zanarkand
+- Mt. Gagazet
+- Besaid
+- Kilika
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which other team member do you meet first in the PS2 game Final Fantasy X?
+A: Auron
+- Rikku
+- Kimhari
+- Yuna
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Final Fantasy X, where does Yuna perform her first Sending?
+A: Kilika
+- Besaid
+- Djosé
+- Home
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a blitzball team from the PS2 game Final Fantasy X?
+A: Ronso Rovers
+- Guado Glories
+- Besiad Aurochs
+- Luca Goers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Final Fantasy X, where do you get each of the following aeons respectively: Ifrit, Shiva, Yojimbo, Valefor, Magus Sisters, Ixion?
+A: Kilika, Macalania, Calm Lands, Besaid, Requiem, Djose
+- Djose, Requiem, Besaid, Macalania, Calm Lands, Kilika
+- Macalania, Kilika, Calm Lands, Gagazet, Requiem, Djose.
+- Kilika, Djose, Calm Lands, Requiem, Besiad, Macalania
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where is Maester Seymour the final time you have to fight him in the PS2 role-playing game Final Fantasy X?
+A: In the Sea of Sorrows inside Sin
+- On top of Mt. Gagazet
+- On the Highroad in Bevelle
+- Outside Besaid
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Final Fantasy X, what does this sentence in the Al Bhed language translate to: Xna ehi ayo degurk e wouj?
+A: Why are you taking a quiz?
+- How can you ignore a call?
+- Did you see Tidus swim?
+- Why not see snakes a rule!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Yunas speech at the end of Final Fantasy X, what phrase is an almost direct reference to Tidus?
+A: The dreams that have faded
+- The friends who have gone
+- Stand by your friends
+- Life is a game of blitzball
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Sarias Song do in Legend of Zelda Ocarina of Time?
+A: Enables you to talk to Saria
+- Enables you to fly
+- Teleports you to the Hyrule Castle
+- Teleports you anywhere
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where can you find the Spiritual Gem of Water in Legend of Zelda and the Ocarina of Time?
+A: Zoras Domain
+- Deku Tree
+- Death Moutain
+- Sky World
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What game console is the strategy video game Thrillville available on?
+A: Xbox/PSP/PS2
+- DS/Gamecube/PS3
+- PSP/PS3/PS2
+- PS3/PS2/DS
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the simulation and strategy Thrillville, what is the best way to increase your attraction meter?
+A: Play the flirt mini-game
+- Talk with the person
+- A challenge the person to a mini-game off
+- Ride rides together
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who are the people that save the gang from Tabuu in Super Smash Bros. Brawl?
+A: Ness, King Dedede, Luigi, Kirby
+- Mario, Luigi, Pit, Bowser
+- Nobody saves them.
+- R.O.B., Lucario, Snake
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How many rooms are there in the Great Maze in Super Smash Bros. Brawl?
+A: 40
+- There is no great maze.
+- 126
+- 999999
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What character from Super Smash Bros. Brawl was not in Super Smash Bros. Melee?
+A: Ike
+- Pikachu
+- Falco
+- Link
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the function of the the Astral Amulet in the computer game Chrono Cross?
+A: Serves as a key to open dimension ports to other worlds
+- To see the future
+- Makes you invisible
+- Upgrades your weapons
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the computer game Chrono Cross, the water dragon gives you what ability?
+A: Ice Breath
+- Fire attack
+- Blizzard storm
+- Water attack
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who made the following statement in the game Chrono Cross: I love you so much... That is why I sometimes desire to smash you to bits!!!?
+A: Fate
+- Kid
+- Lynx
+- Sarge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these songs from the Chrono Cross soundtrack is on the sound clip?
+A: Radical Dreamers
+- Garden of the Gods
+- Frozen Flame
+- Dream of the Shore Near Another World
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Chrono Cross character delivered the following words: In your eyes, I perceive both the look of a beauty and the look of a beast.?
+A: Fortune Teller
+- Harle
+- Kid
+- Serge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Listen to the sound clip and name the song from the Chrono Cross soundtrack.
+A: Dreamwatch of time
+- Radical Dreamers
+- Time Scar
+- Dragon Knight
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of Pokemon is Sableye?
+A: Ghost dark
+- Ghost
+- Ghost psychic
+- Ghost poison
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of Pokemon is Tyranitar?
+A: Rock dark
+- Ground dark
+- Ground
+- Ground rock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the RuneScape character who is the duke of Lumberidge.
+A: Horacio
+- Haracio
+- Roald
+- Royald
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At the start of the RPG game Final Fantasy VIII, which characters are shown in the opening movie?
+A: Squall, Seifer, Rinoa, Edea
+- Squall, Rinoa
+- Squall, Seifer, Quistis
+- Zell, Selphie, Squall
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is inside the lamp given to you by Headmaster Cid before your first official SEED mission in the role-playing game Final Fantasy VIII?
+A: Diablos
+- Ethers
+- Ifrit
+- Potions
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Final Fantasy VIII, what is Seifers romantic dream?
+A: To be Edeas knight
+- To marry Selphie
+- To date Rinoa
+- To go on holiday with Ade
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did Squall say to the torturer in D-District Prison about SEED in Final Fantasy VIII?
+A: They want to plant flowers and then invade the countries.
+- They want to kill as many Galbadians as possible.
+- They want to nuke the planet and fly to a sanctuary.
+- They want to master as many GFs as possible.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which two characters played Rock, Paper, Scissors in the role-playing game Final Fantasy VIII?
+A: The Brothers
+- Seifer and Squall
+- Adel and Edea
+- Squall and Zell
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the last fight of the role-playing game Final Fantasy VIII, who does Ultimecia summon?
+A: Griever
+- None of these
+- Rinoa
+- Ultima Weapon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not included in the game Animal Crossing?
+A: A barbers shop.
+- A tailors shop
+- A dump
+- A museum
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What can you have in your house in the game Animal Crossing?
+A: A basement
+- Rats
+- A mailbox
+- A roller-coaster
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Runescape, what creature lives in the basement of Draynor Manor?
+A: a vampire
+- a witch
+- a werewolf
+- a zombie
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the highest level your character can go up to in the Runescape game for non-members?
+A: 126
+- 99
+- 113
+- It never ends
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What fruit grows on Karmaja in the Runescape video game?
+A: bananas
+- peaches
+- oranges
+- apples
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What item do you obtain from the 2006 Runescape Christmas Special?
+A: a reindeer hat
+- a pair of Santas magical boots
+- a Santa hat
+- a polar bear suit
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these anime characters can use the technique, known as Rasengan?
+A: Naruto
+- Kakashi
+- Lee
+- Tenten
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did anime character Sasuke say when he received the cursed seal?
+A: Im an avenger.
+- Ill destroy your whole clan.
+- With this power Ill brake every bone in your body.
+- You are dead.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Narutos favorite food?
+A: ramen
+- tomatoes
+- pizza
+- brocoli
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who taught Sasuke the Chidori technique in the Naruto series?
+A: Kakashi
+- Naruto
+- Itachi
+- Orochimaru
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What technique in the Naruto series was created by Kakashi?
+A: Chidori
+- Primary lotus
+- Rasengan
+- Leaf whirlwind
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Naruto dream of being in the self-titled anime series?
+A: hokage
+- real estate salesman
+- singer
+- a pizza man
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Naruto character was initially infatuated with Sasuke?
+A: Sakura
+- Ino
+- None of these
+- Hinata
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a stage in the first game of Banjo and Kazooie for Nintendo 64?
+A: Cloud Cuckooland
+- Gobis Valley
+- Mumbos Mountain
+- Freezeezy Peak
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Mad Monster Mansion from the Banjo-Kazooie video game, what is the time shown on the clock above the church?
+A: None of these
+- 13 oclock
+- The hands are moving
+- Midnight
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete the title of the 2nd quest in Act III of the computer game Diablo II: Blade of the _____ Religion.
+A: Old
+- New
+- Lost
+- Found
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who must you talk to, in order to activate the Lam Esens Tome quest in the computer game Diablo II?
+A: Alkor
+- Asheara
+- Ormus
+- Deckard Cain
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The 5th quest in Act III of Diablo II is activated by Ormus, only if you are able to find this place.
+A: Travincal
+- Kurast Bazaar
+- Durance of Hate
+- Upper Kurast
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What boss must be fought in the last quest in Act III of the computer game Diablo II?
+A: Mephisto
+- Andariel
+- Diablo
+- Baal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What reward will you receive upon completing the first quest in Act IV of the game Diablo II?
+A: Two skill points
+- Free repair
+- Free potions
+- Two points in your attributes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: You must talk to this person in order to activate your 2nd quest in Act IV of the computer game Diablo II.
+A: Deckard Cain
+- Tyrael
+- Halbu
+- Jamella
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the title of the last quest in Act IV of the computer game Diablo II?
+A: Terrors End
+- Diablo: Lord of Terror
+- Revenge
+- Restoration of Goodness
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these songs is NOT in the final section of Guitar Hero III, Lous Inferno?
+A: Stricken
+- Raining Blood
+- One
+- The Number of the Beast
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What song is unlocked after beating Tom Morello in a guitar battle in the video game Guitar Hero III?
+A: Bulls on Parade
+- She Bangs the Drums
+- Schools out
+- Slow Ride
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: After you beat Guitar Hero III on Expert, you are informed that you can really test your skill by doing this.
+A: playing Expert in Precision Mode
+- playing people online
+- trying to get 5 stars on every song
+- battling against a friend
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On what date was the release of Call of Duty 4: Modern Warfare announced?
+A: April 25, 2007
+- March 10, 2007
+- June 30, 2007
+- June 22, 2007
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who do you have to talk in order to receive your first quest after creating a character in the game Diablo II?
+A: Akara
+- Kashya
+- Warriv
+- Charsi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the 2nd quest in the first chapter of the computer game Diablo II?
+A: Sisters Burial Grounds
+- The Forgotten Tower
+- Den of Evil
+- The Search for Cain
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who must be rescued in the third quest of the game Diablo II?
+A: Deckard Cain
+- Raven
+- Gheed
+- Flavie
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What must be retrieved in the fifth quest of the first act of the computer game Diablo II?
+A: Horadric Malus
+- Horadric Headpiece
+- Horadric Staff
+- Horadric Cube
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the last quest in Chapter I of the computer game Diablo II?
+A: Sisters to the Slaughter
+- Fathers to the Slaughter
+- Brothers to the Slaughter
+- Mothers to the Slaughter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who must be defeated in the first quest of the second chapter of the computer game Diablo II?
+A: Radament
+- Duriel
+- Tal Rasha
+- Summoner
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which item must be formed, to succeed in the second quest of Chapter II of the computer game Diablo II?
+A: Horadric Staff
+- Horadric Malus
+- Horadric Shaft
+- Horadric Headpiece
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is your objective of the 4th quest of Chapter II in the game Diablo II?
+A: to get the Journal
+- to kill the Summoner
+- to kill all monsters in the Arcane Sanctuary
+- to open the portal to the Kurast Docks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who must be killed in the 5th quest in Chapter II of Diablo II?
+A: Summoner
+- Hell Clan
+- Ghoul Lord
+- Specter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who must be saved in the last quest in Chapter II (The Seven Tombs) of the computer game Diablo II?
+A: Tyrael
+- Ormus
+- Jamella
+- Halbu
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name Master Chiefs partners in the video game Halo 1.
+A: Green Horns
+- Alienators
+- Alien Hunters
+- Green Toads
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the aliens with the shields in the game Halo 1.
+A: Jackals
+- Hunters
+- Grunts
+- Elites
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the Halo 1 aliens with plasma cannons?
+A: Hunters
+- Grunts
+- Elites
+- Jackals
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the smallest aliens you face in the video game Halo 1?
+A: Grunts
+- Jackals
+- Hunters
+- Elites
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These aliens are the protectors of halo in the video game Halo 1.
+A: Elites
+- Jackals
+- Hunters
+- Grunts
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of Samus enemies common to nearly every Metroid video game
+A: Space Pirates
+- The Federation
+- The Chozo
+- X Parasites
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the suit Samus starts out with in almost every Metroid video game?
+A: Varia Suit
+- Power Suit
+- Gravity Suit
+- Phazon Suit
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word is always attached to the names of the shots that come from Samus arm-mounted gun in the Metroid video game?
+A: Beam
+- Rocket
+- Gun
+- Launcher
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of character is Samus from the Metroid video game?
+A: Human Female
+- Chozo Male
+- Human Male
+- Luminoth Female
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Metroid video game, what is Samus profession?
+A: Bounty Hunter
+- Professional Collector
+- Soldier
+- Pirate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What special abilities are unique to Metroids in the video game series Metroid?
+A: They can suck out your life energy.
+- They can kill by physical contact.
+- They can create lifelike illusions.
+- They can kill by eye contact.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not an upgrade Samus receives in the Metroid game series?
+A: Grenade Launcher
+- Morph Ball
+- Missile Launcher
+- Grapple Beam
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Metroid video game series, what species created the suit and most of the upgrades available to Samus?
+A: The Chozo
+- The Lords of Science
+- The Luminoth
+- The X
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not an ability available to Samus while in Morph Ball Mode of the Metroid video game?
+A: Phazon Bomb
+- Bomb
+- Power Bomb
+- Boost Ball
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Naruto was first published in 1999, in this magazine.
+A: Weekly Shonen Jump
+- Weekly Shonen Run
+- Monthly Shonen Jump
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the only female Akatsuki member in the Naruto manga series?
+A: Konan
+- Jugo
+- Madara
+- Kanan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the first ninja recruited for the fictional team Hawk?
+A: Suigetsu Hozuki
+- Shunsuke Sakuya
+- Sasuke Uchiha
+- Akeno Watanabe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What can you wield after the Monkey Madness Quest in RuneScape?
+A: Dragon Scimitar
+- Dragon Spear
+- Dragon Halberd
+- Dragon Longsword
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following RuneScape defence armors is the best?
+A: Veracs (full)
+- Dragon (full)
+- Guthans (full)
+- Dharoks (full)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When was the first version of RuneScape released to the public?
+A: January 4th 2001
+- July 4th, 2003
+- Febuary 8th 1998
+- June 5th 2001
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was RuneScape originally named?
+A: DeviousMUD
+- Runeworld
+- DeviousWOF
+- RuneLand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the evil god in RunesSape whose rival is Saradomin?
+A: Zamorak
+- Guthan
+- Guthix
+- Dharok
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What weapon do you wield after the Regicide Quest in RuneScape?
+A: Dragon hally
+- Flaming sword of death
+- Dragon longsword
+- Dagon scimitar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Ash Ketchum, the main protagonist in the Pokémon anime, is loosely based on what other character?
+A: Red
+- Blue
+- Green
+- Yellow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not a game in The Last Half of Darkness series?
+A: The Last Half of Darkness: New Ways to Die
+- The Last Half of Darkness 3
+- The Last Half of Darkness: Shadows of the Servants
+- The Last Half of Darkness VGA
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not the title of an actual PC game?
+A: Last Warrior of Orion
+- Power Rangers Time Force
+- Master of Magic
+- Archon Ultra
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is part of the game Archon Ultra?
+A: Valkyrie
+- Black Knight
+- Witch
+- Orc
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these horror movie based games isn't a PC game?
+A: Blade
+- The Mist
+- Alien Trilogy
+- Clive Barkers Undying
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games was not developed by New World Computing?
+A: X-COM: UFO Defense
+- Heroes of Might and Magic
+- Planets Edge
+- Might and Magic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not an adventure game?
+A: Raptor: Call of the Shadows
+- Dragon Lore: The Legend Begins
+- The Nine Lives of the Secret Agent Katt
+- 7th Guest
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of game is Power Rangers Time Force?
+A: All of these
+- 3D Action game
+- Mini-game collection
+- 2D Side-scroller
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who created the game Last Half of Darkness?
+A: William R. Fisher III
+- Brian Moriarty
+- Bill Gates
+- Roberta Williams
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not a real role-playing game?
+A: Last Guardian
+- Albion
+- Dungeon Master
+- Bloodnet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the evil dragon in RuneScape that players have to kill in the Dragon Slayer quest?
+A: Elvarg
+- Delrith
+- Hector
+- Verac
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the RuneScape game, on the Construction Skillcape emote, the character performing the emote does which of the following?
+A: Builds a small house around himself
+- Hammers down nails on a board
+- Makes a workbench with a saw
+- Builds a bridge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the reward in RuneScapes 2008 Easter Seasonal Event?
+A: a chocatrice cape that turns you into a wrapped egg
+- a chocolate sword that you can eat off of 3 times a day healing 10hp
+- Easter bunny ears that make your speed increase
+- a giant cookie
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: To start the Demon Slayer Quest in RuneScape, you must talk to which one of these?
+A: The Gypsy
+- a dwarf
+- Sir Vyrinn
+- The duke of Lumbridge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what RuneScape quest do you have to use a friend from the opposite gang?
+A: Shield of Arrav
+- Dragon Slayer
+- Vampire Slayer
+- Romeo and Juliet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the game Super Mario Kart, what does the mushroom item do to the racer?
+A: gives the racer a short burst of speed
+- poisons the racer so they cant steer correctly
+- makes the racer large to run over other racers
+- slows the racer so they don't go as fast
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: All of the following cups are in the game Super Mario Kart, except which one of these?
+A: Lightning cup
+- Star cup
+- Mushroom cup
+- Special cup
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Flower cup, in the game Super Mario Kart, on which track do you start?
+A: Choco Island
+- Donut Plains 2
+- Koopa Beach 1
+- Mario Circuit 1
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: All of the following are items used in the game Super Mario Kart, for the Super NES, except which one of the following?
+A: blue shell
+- coins
+- banana peel
+- ghost
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On the Nintendo 64 version of Mario Kart, Wario replaced which of the following playable characters from the Super NES version?
+A: Koopa Troopa
+- Princess Peach
+- Donkey Kong
+- Yoshi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Might and Magic 8, which of these classes are unselectable for the main character?
+A: Dragon
+- Vampire
+- Dark Elf
+- Knight
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which of these games does the player take the role of Kirt?
+A: Shadowcaster
+- Marvel: Ultimate Alliance
+- Quest for Glory
+- Freedom Force
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games is rogue-like?
+A: Ancient Domains of Mystery
+- Neverwinter Nights
+- Baldurs Gate
+- The Elder Scrolls 4 Obvilion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do you transform into in stage 4 of Altered Beast?
+A: Weretiger
+- Werewolf
+- Werebear
+- Weredragon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games isn't an action/adventure hybrid?
+A: Grand Theft Auto
+- Kings Quest: Mask of Eternity
+- The Nine Lives of the Secret Agent Katt
+- The Adventures of Maddog Williams
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the protagonist of the PC game Blood?
+A: Caleb
+- Ellen Ripley
+- Hugo
+- Blake Stone
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these isn't a game from the Hugo series?
+A: Hugos Castle of Death
+- Hugos House of Horror
+- Nightmare 3D
+- Whodunit?
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the odd game.
+A: Archon
+- The Terminator
+- Doom
+- Twilight 2000
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games was not developed by Blizzard?
+A: Hammer of the Gods
+- Blackthrone
+- Diablo
+- The Lost Vikings
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games was developed by New World Computing?
+A: Planets Edge
+- Pizza Tycoon
+- Blackthrone
+- One Must Fall 2097
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these isn't a Sega collection for PC?
+A: Sega Genesis Collection
+- Sonic 3 and Knuckles
+- Sega Smash Pack
+- Sonic Adventure DX: Directors Cut
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Nancy Drew conputer games, Nancy Drews trusty sidekicks are cousins George Fayne and this slightly plump blonde.
+A: Bess
+- Jenny
+- Beth
+- Tess
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These two detective brothers appear several times in the Nancy Drew computer games to help Nancy solve mysteries.
+A: Frank and Joe
+- Frank and Moe
+- Fred and Joseph
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the very first Nancy Drew computer game?
+A: Secrets Can Kill
+- Treasure in the Royal Tower
+- Message in a Haunted Mansion
+- Secret of the Old Clock
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did Nancy Drew find along with a message in the computer game Message in a Haunted Mansion?
+A: A shark tooth
+- A piece of glass
+- A bat wing
+- She did not find anything along with the note.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which of these computer games did Nancy Drew wake up in the middle of the night because of a nightmare?
+A: Ghost of Blackmoor Manor
+- Creature of Kapu Cave
+- Secrets Can Kill
+- She never had a nightmare.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these characters appears in the Nancy Drew computer game Lights, Camera, Curses!?
+A: Molly McOwens
+- Rick Arlen
+- None of these
+- Sally McDonald
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the computer game Warnings at Waverly Academy, what was pictured on Nancy Drews cabin door?
+A: Mr. Mingles, the cat
+- A butterfly with you and your roommates names in it
+- it was blank
+- The Waverly Academy crow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Rick Arlen is known as an arrogant television star from Stay Tuned for Danger, but his picture appears in what place in another Nancy Drew game?
+A: In a briefcase
+- His picture never appears in another game
+- In a bottle
+- In a bedside picture frame
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Nancy Drew computer game Ghost Dogs of Moon Lake, what is the rangers last name?
+A: Smith
+- Wilkinson
+- Madison
+- His last name was never revealed
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When you first start Wonderland Online, where do you find yourself?
+A: On a ship
+- On an island
+- On a dock
+- In a volcano
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When your raft gets washed up, what is the place it lands (for the first time) in the game Wonderland Online?
+A: Starter Beach
+- Beginners Island
+- Tutorial Ridge
+- Newbie Point
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these is not a jelly monster you can find on North Island in the game Wonderland Online?
+A: Pear
+- Pineapple
+- Kiwi
+- Grape
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Wonderland Online, which of these makes your level go up?
+A: Killing monsters
+- Fishing
+- Setting up shops
+- Compounding items
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What game starts when you talk to some fierce rabbits at Kelan Village in Wonderland Online?
+A: Reaction
+- Operation
+- Situation
+- Conversation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does a mermaid at North Island ask you to fetch for her as a quest in the game Wonderland Online?
+A: A shell
+- Her true love
+- Her will
+- A message in a bottle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How many characters in Super Smash Bros Brawl have the Final Smash Attack of Landmaster?
+A: 3
+- none
+- 2
+- 4
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the bosses in the first Metroid game?
+A: Ridley, Kraid, Mother Brain
+- Alpha Metroid, Gamma Metroid, Zeta Metroid, Omega Metroid, Queen Metroid
+- Ridley, Mother Brain, Queen Metroid
+- Ridley, Kraid, Queen Metroid
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Chronologically what is the last boss Samus has faced in the Metroid series?
+A: Omega Metroid
+- Queen Metroid
+- Mother Brain
+- Aurora Unit 313
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Metroid Prime 3: Corruption Samus fights Meta Ridley while falling down which of the following?
+A: Generator Shaft
+- Elevator Shaft
+- Ventilation System
+- Garbage Disposal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why is Phatoons eye his weak point in the Metroid series?
+A: His eye is the only thing that connects him to the material world.
+- He will run away if blinded.
+- His eye is his only weapon.
+- It is unknown.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Pinnacle of Project Helix is what kind of Phazon Infused Space Pirate?
+A: Omega Pirate
+- Berserker Lord
+- Berserker Knight
+- Elite Pirate
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Nightmares main weapon in the Metroid series?
+A: Multi-laser system
+- Gravity Manipultain Device
+- Phazon Cannons
+- The ability to create hallucinations
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where does the first game of the Crysis series take place?
+A: Lingshan Islands
+- Mars
+- Caribbean Islands
+- North Korea
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Of the Crysis characters below, who is not a member of Raptor Team?
+A: Alcatraz
+- Psycho
+- Aztec
+- Prophet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Crysis character founded C.E.L.L?
+A: Jacob Hargreave
+- Dr. Gould
+- Tara Strickland
+- Major Lockhart
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which city is not a Ceph point of interest in the Crysis game series?
+A: Paris
+- London
+- Cairo
+- Hawaii
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Typhoons Rate of Fire in the Crysis games?
+A: 500 Rounds Per second
+- 500 Rounds per minute
+- 720 Rounds per second
+- None, the Typhoon fires a beam that you must focus on the target
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which map is considered as a remake of the much loved Halo 3 map Valhalla?
+A: Ragnarok
+- Exile
+- Haven
+- Vortex
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the only two weapons you can use in Grifball in Halo 4 Multiplayer?
+A: Gravity Hammer and Energy Sword
+- Sniper Rifle and Binary Rifle
+- Rocket Launcher and Incinerator Canon
+- Storm Rifle and Supressor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the award you get for infecting every player in Flood mode in Halo 4 Multiplayer?
+A: Gravemind
+- Hunter
+- Floodifier
+- Flood Master
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Halo 4 Multiplayer map has a Mantis being constructed in the center of the map?
+A: None
+- Adrift
+- Ragnarok
+- Longbow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On what ship does the Halo 4 Multiplayer take place?
+A: UNSC Infinity
+- UNSC Pillar of Autumn
+- UNSC Spirit of Fire
+- None
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Promethean pistol called in Halo 4?
+A: Boltshot
+- Hardlight Pistol
+- Plasma Pistol
+- Light Pistol
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which armor ability allows the user to see through walls in Halo 4?
+A: Promethean Vision
+- Advanced Vision googles
+- X-ray Vision
+- Heat Scanner
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What happens when you die in the 2006 Runescape Halloween Event?
+A: The Grim Reaper comes to claim your body.
+- You burst into flames of different colors.
+- Saradomin reincarnates your body after you die.
+- nothing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When were Runescape Bots introduced?
+A: January 2001
+- September 2001
+- May 1997
+- January 1997
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How many sub-quests are there in the quest Recipe for Disaster?
+A: 10
+- six
+- 91
+- 5
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The King Black Dragon was the highest level monster in Runescape until 7 September 2004, when it was replaced by which of the following?
+A: The Kalphite Queen
+- Mithril Dragon
+- Dust Devil
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these RuneScape weapons is the most powerful?
+A: Ahrims staff
+- Ancient staff
+- Sardomin staff
+- Iban staff
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is the best type of RuneScape weapon for non members?
+A: Dragon
+- Rune
+- Granite
+- Barrow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these RuneScape quests is the most difficult?
+A: Monkey Madness
+- Final Showdown of Death
+- Prince Ali Rescue
+- Dragon Slayer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not a place in RuneScape?
+A: Duel Wars
+- Bounty Hunter
+- Castle Wars
+- Clan Wars
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the female character and one of the four survivors in LFD1.
+A: Zoey
+- Marylin
+- Roxanne
+- Mimi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the main difference between LFD1 and LFD2 in regard to use of weapons?
+A: In LFD1 there are no melee weapons like the ax or the machete.
+- In LFD2 you can use a flame thrower.
+- In LFD1 there are no pipe bombs.
+- In LFD2 you can throw hand grenades.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Name the fictional government agency or organization that was supposed to fight the infection and evacuate people from infected areas in LFD.
+A: CEDA
+- UNSC
+- PETA
+- USAA
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In LFD2 the Parish campaign takes place in this city.
+A: New Orleans
+- Savannah
+- Miami
+- Atlanta
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of fictional band featured in LFD2?
+A: The Midnight Riders
+- The Runarounds
+- The Rockabillies
+- Stagnant Water
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What pestilence or disease caused people to turn into zombies and deformed some of them into super mutants in LFD?
+A: The green flu
+- Swines disease
+- The mutant virus
+- Nuclear malaria
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the race car driver encountered in the Dead Center campaign of LFD2?
+A: Jimmy Gibbs Jr.
+- Hank Buffet
+- Speedy Weedy
+- Herb Gonzales
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In LFD2 the achievement known as the CHAIN OF COMMAND is awarded for which of the following?
+A: Killing 100 Common Infected with the chainsaw
+- Tying up one of the special infected with some chain
+- Using a chainsaw to cut through some dense brush
+- Whipping one of the zombies with a piece of chain
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What unique Zord do the Time Force Rangers have?
+A: Time Shadow
+- Last Time
+- Time Knight
+- Dark Time
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Zelda, featured in The Legend of Zelda series of video games, is what kind of character?
+A: The princess
+- The main villain
+- The old lady
+- The elfin hero
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the currency used in the Legend of Zelda video game series?
+A: Rupees
+- Coins
+- Triangles
+- Rings
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a race featured in the Legend of Zelda video games?
+A: Hobbit
+- Zora
+- Hylian
+- Rito
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these items is always in Links arsenal in the Legend of Zelda games?
+A: Boomerang
+- Wand of Gamelon
+- Hookshot
+- Magic cape
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In The Legend of Zelda series of video games Zelda possesses which piece of the Triforce?
+A: Wisdom
+- Power
+- All of them
+- Courage
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following characters is NOT a sidekick in Super Mario Strikers?
+A: Paratroopa
+- Birdo
+- Toad
+- Hammer bros.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Mario Superstar Baseball what do you have to you use to unleash your characters super pitch?
+A: A star
+- A heart
+- A fire flower
+- A credit
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Luigis power shot in Mario Power Tennis?
+A: A hammer
+- He sucks the ball with a vacuum.
+- He jumps really high and slams the ball.
+- A super big tennis racket
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the most basic court in Mario Power Tennis?
+A: Peach Dome
+- Mario Mansion
+- Peach Palace
+- Mario Yard
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these game systems was released by Nintendo?
+A: snes
+- Playstation
+- None of these
+- Xbox
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these games was not released by Nintendo?
+A: Assassins Creed
+- Warioware
+- Mario Galaxy
+- Star Fox
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Super Smash Bros. Melee character can be unlocked by defeating the 10-minute melee?
+A: Falco
+- Jigglypuff
+- Roy
+- Mr. Game and Watch
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee can be unlocked by beating the game with every character?
+A: Mr. Game and Watch
+- Luigi
+- Falco
+- Roy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee did not have a grapple ability?
+A: Zelda
+- Young Link
+- Link
+- Samus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Pokemon character in Super Smash Bros. Melee damages itself by using its B button moves?
+A: Pichu
+- Mewtwo
+- Jigglypuff
+- Pikachu
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee is the final boss of the normal game (Classic Mode)?
+A: Master Hand
+- Poorly Coordinated Hand
+- Crazy Hand
+- Power Hand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee could jump more than once in midair?
+A: Kirby
+- Peach
+- Meta Knight
+- Yoshi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee is unlocked by beating the game with a character from the same game?
+A: Roy
+- Falco
+- Mewtwo
+- Captain Falcon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee had the ability to pick up other characters and walk with them?
+A: Donkey Kong
+- Ganondorf
+- Bowser
+- Mario
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following game series featured the most Super Smash Bros. Melee characters?
+A: Mario
+- Zelda
+- Star Fox
+- Pokemon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which character in Super Smash Bros. Melee does not have a saving Up B button move?
+A: Yoshi
+- Bowser
+- Dr. Mario
+- Peach
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the main character in the 2006 third-person shooter Gears of War?
+A: Marcus Fenix
+- Lt. Kim
+- Dominic Santiago
+- Baird
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In video game Gears of War, these creatures let loose loud piercing shrieks when they attack but are generally easy to kill.
+A: Wretches
+- Drones
+- Corpsers
+- Theron Guards
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Gears of War, which of these creatures is blind, walks upright and hunts by smell?
+A: Berserker
+- Drone
+- Corpser
+- Wretch
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the Colonel who is in command according to the scenarios in Gears of War?
+A: Hoffman
+- Raam
+- Cole
+- Santiago
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Gears of War game, which member of Alpha Team is first found fighting in a small courtyard, alone and taunting the Locust?
+A: Cole
+- Baird
+- Rojas
+- Kim
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which difficulty setting can only be unlocked by completing Gears of War once on any difficulty?
+A: Insane
+- Normal
+- Casual
+- Hardcore
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these dragons is the strongest in the Runescape game?
+A: Black Dragon
+- Red Dragon
+- Blue Dragon
+- Green Dragon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these Runescape creatures drops a Dragon 2H Sword?
+A: Chaos Elemental
+- Mithral Dragon
+- King Black Dragon
+- Calphite Queen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the city in Runescape that you unlock after the Lost City Quest?
+A: Zanaris
+- Falador
+- Catherbys
+- Camalot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is the postal service in Runescape?
+A: RPDT
+- NYER
+- LPOG
+- LAPD
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these pets can you own in Runescape?
+A: Kitten
+- Hamster
+- Dog
+- Bird
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which persona from the Killer7 game is the one with the Scope on his/her Automatic?
+A: Kaede
+- Harman
+- Con
+- Dan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Killer7, what is the character Con Smiths’ age?
+A: 14
+- 17
+- It is not stated.
+- 25
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which voice-over actress, who has also done voices for Nickelodeon, is the voice of Kaede in Killer7?
+A: Tara Strong
+- Debby Derryberry
+- Lacey Chabert
+- E.G Daily
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of character Iwazarus ex-wife in the action/adventure game Killer7?
+A: Mizaru
+- None of the above
+- Mizaro
+- Mizari
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the game Killer7, what is the name of Harmans maid?
+A: Samantha
+- Susan
+- Suzie
+- Polly
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The only time you can use the save feature in Killer7 is when character Samantha is in what costume?
+A: Maid uniform
+- Tight black overall
+- Normal clothing
+- Evening gown
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was Mask De Smith’s profession before coming apart of the killers’ team in Killer7?
+A: Professional wrestler
+- Costume artist
+- Professional boxer
+- Bodyguard
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the action/adventure Killer7, who is the only informant able to contact the Killer7 team?
+A: Christopher Mills
+- Kun Lan
+- Heaven Smile
+- Travis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Besides your Avatar, what other characters can you get at the beginning of the game Baldurs Gate II: Shadows of Amn?
+A: Imoen, Jahiera, Minsc
+- Aerie, Jahiera, Jan
+- Khalid, Jahiera, Minsc
+- Valygar, Jahiera, Minsc
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where can you get the gauntlets of ogre power in the game Baldurs Gate II: Shadows of Amn?
+A: The Planar Sphere
+- The Shadow thieves cellar
+- The Temple ruins
+- The Planar prison
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What ranger can you save in the game Baldurs Gate II: Shadows of Amn by defeating the Shadow lord in the ruin temple?
+A: Merella
+- Valygar
+- Minsc
+- Drizzt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What organization takes Imoen from you, after you escape the first level in the game Baldurs Gate II: Shadows of Amn?
+A: The Cowled Wizards
+- The Athkatla Guard
+- The Emerald warriors
+- The Shadow Thieves
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who kidnaps Nalia in the game Baldurs Gate II: Shadows of Amn?
+A: Isaea Roenal
+- Jon Irenicus
+- Corieg Axehand
+- Stumpy Ironfoot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the 2007 RuneScape Easter special, what item or items do you earn by helping the Easter bunny?
+A: A chicken suit
+- An egg that you eat that brings you up one level
+- A bunny suit
+- A ring that transforms you into an egg
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What two special benefits do RuneScape members get?
+A: special tree logs and special locations
+- rainbow boots and fighting boots
+- special money and no extra lands
+- you can kill demons and go to the barbarian village
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What animal is Santa on the 2005 RuneScape Christmas special?
+A: wolf
+- polar bear
+- reindeer
+- penguin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the dog the main character is trying to save in the Dogs Life video game?
+A: Daisy
+- Butter
+- Jesse
+- Katie
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What changes on the dog every time you go to a different Poodle Parlour in the video game Dogs Life?
+A: his collar
+- his attitude
+- the markings on his coat
+- his leash
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At what location do you first have to run away from the dog catcher in the Dogs Life video game?
+A: Village center
+- Boom City Park
+- Lake Minniwahwah Cafe
+- Farmhouse
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When you pick up scents in the game Dogs Life, which of the following is not part of a competition with another dog?
+A: Barking competition
+- Marking territory
+- Digging holes
+- Doing tricks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the names of Miss Peaches henchmen in the Dogs Life game?
+A: Wayne and Dwayne
+- Bob and Rob
+- Ryan and Bryan
+- John and Ron
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Dogs Life video game, what challenge do the purple scents start?
+A: Collect them all before time runs out
+- Obtain more territory than the other dog
+- Dig holes faster than the other dog
+- Get all the food before the other dog does
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What improves your speed, stamina, and health in the game Dogs Life?
+A: bones
+- washing
+- people
+- collars
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is NOT found at the grooming parlour in the video game Dogs Life?
+A: shaver
+- scissors
+- shower head
+- a sponge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the radio show in the game Dogs Life?
+A: The Loud Brothers Live
+- Lake Minniwahah Chat
+- Miss Peaches Radio Show
+- Blues, Smooths, and Clues Live
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What button do you press to dig in Dogs Life (PS2)?
+A: Circle
+- Cross
+- Square
+- Triangle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What color is Miss Peaches hair in the video game Dogs Life?
+A: Orange
+- Brown
+- Blonde
+- Black
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where is the Lucky 7s Machine located in the game Dogs Life?
+A: Lake Minniwahwah Cafe
+- Lake Minniwahwah Slopes
+- Lake Minniwahwah Hotel
+- Lake Minniwahwah Mountain Top
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Dogs Life video game, what is the name of the group of bandits at Boom City?
+A: The Sleeping Bandits
+- The Danger Bandits
+- The Ruthless Bandits
+- The Masked Bandits
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What color is the jacket the girl wants you to get from the ski slopes in the video game Dogs Life?
+A: yellow
+- black
+- white
+- red
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Dogs Life video game, what does the girl NOT ask you to bring to make her snowman?
+A: a scarf
+- a hat
+- twigs
+- coal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.

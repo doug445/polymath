@@ -1,7 +1,9 @@
 # category: Books (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: According to The Hitchhiker's Guide to the Galaxy book, the answer to life, the universe and everything else is...
 A: 42
@@ -548,3 +550,222 @@ A: Antoine de Saint-Exupéry
 - Jane Austen
 - F. Scott Fitzgerald
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: What's Harry Potter's dad's name?
+A: James Potter
+- Joey Potter
+- Frank Potter
+- Hairy Potter Sr.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote "Harry Potter"?
+A: J.K. Rowling
+- J.R.R. Tolkien
+- Terry Pratchett
+- Daniel Radcliffe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote "The Scarlet Letter", published in 1850?
+A: Nathaniel Hawthorne
+- Washington Irving
+- James Fenimore Cooper
+- Catherine Maria Sedgwick
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which classic book opens with the line "Call me Ishmael"?
+A: Moby Dick
+- A Tale of Two Cities
+- Kidnapped
+- Wuthering Heights
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the young adult novel "The Fault in Our Stars"?
+A: John Green
+- Stephenie Meyer
+- Suzanne Collins
+- Stephen Chbosky
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Sir Handel's original name in "The Railway Series" and it's animated counterpart "Thomas and Friends?"
+A: Falcon
+- Eagle
+- Kyte
+- Swallow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the original author of Frankenstein?
+A: Mary Shelley
+- Edgar Allan Poe
+- Bram Stoker
+- H. P. Lovecraft
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the author of the "A Song of Ice and Fire" book series, starting with "A Game of Thrones"?
+A: George R. R. Martin
+- Brandon Sanderson
+- J. R. R. Tolkien
+- Steven Erikson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Green Eggs And Ham" is a book by which author?
+A: Dr. Seuss
+- Beatrix Potter
+- Roald Dahl
+- A.A. Milne
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Under what pseudonym did Stephen King publish five novels between 1977 and 1984?
+A: Richard Bachman
+- J. D. Robb
+- Mark Twain
+- Lewis Carroll
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what Harry Potter book was a Horcrux first encountered?
+A: The Chamber of Secrets
+- The Half-Blood Prince
+- The Goblet of Fire
+- The Deathly Hallows
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous spy novelist wrote the childrens' story "Chitty-Chitty-Bang-Bang"?
+A: Ian Fleming
+- Joseph Conrad
+- John Buchan
+- Graham Greene
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of Captain Nemo's submarine in "20,000 Leagues Under the Sea"?
+A: The Nautilus
+- The Neptune
+- The Poseidon
+- The Atlantis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote "A Tale of Two Cities"?
+A: Charles Dickens
+- Charles Darwin
+- Mark Twain
+- Roald Dahl
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the author of the 1954 novel, "Lord of the Flies"?
+A: William Golding
+- Stephen King
+- F. Scott Fitzgerald
+- Hunter Fox
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which famous book is sub-titled 'The Modern Prometheus'?
+A: Frankenstein
+- Dracula
+- The Strange Case of Dr. Jekyll and Mr. Hyde
+- The Legend of Sleepy Hollow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This play is generally considered to be the most adaptable of Shakespeare’s works, and follows two “star-crossed lovers”.
+A: Romeo and Juliet
+- Hamlet
+- The Tempest
+- King Lear
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Sherlock Holmes's brother?
+A: Mycroft Holmes
+- Mederi Holmes
+- Martin Holmes
+- Herbie Hancock Holmes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: American illustrator and writer Maurice Sendak is most well-known for writing which children's book?
+A: Where The Wild Things Are
+- The Neverending Story
+- Charlie and the Chocolate Factory
+- The Cat in the Hat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the second book in George R. R. Martin's 'A Song of Ice and Fire' series?
+A: A Clash of Kings
+- A Dance with Dragons
+- A Storm of Swords
+- A Feast for Crows
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: George Orwell wrote this book, which is often considered a statement on government oversight.
+A: 1984
+- The Old Man and the Sea
+- Catcher and the Rye
+- To Kill a Mockingbird
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the fourth book in Stephen King's The Dark Tower series?
+A: Wizard and Glass
+- Wolves of the Calla
+- Hearts in Atlantis
+- The Dark Half
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the protagonist of J.D. Salinger's novel Catcher in the Rye?
+A: Holden Caulfield
+- Fletcher Christian
+- Jay Gatsby
+- Randall Flagg
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first ever entry written for the SCP Foundation collaborative writing project?
+A: SCP-173
+- SCP-001
+- SCP-999
+- SCP-1459
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the title of the first Sherlock Holmes book by Arthur Conan Doyle?
+A: A Study in Scarlet
+- The Sign of the Four
+- A Case of Identity
+- The Doings of Raffles Haw
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is the world's best-selling book?
+A: The Lord of the Rings
+- The Little Prince
+- Harry Potter and the Philosopher's Stone
+- The Da Vinci Code
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is NOT a book in the Harry Potter Series?
+A: The House Elf
+- The Chamber of Secrets
+- The Prisoner of Azkaban
+- The Deathly Hallows
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the three headed dog in Harry Potter and the Sorcerer's Stone?
+A: Fluffy
+- Spike
+- Poofy
+- Spot
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many Harry Potter books are there?
+A: 7
+- 8
+- 5
+- 6
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the novel 'Fear And Loathing In Las Vegas'?
+A: Hunter S. Thompson
+- F. Scott Fitzgerald
+- Henry Miller
+- William S. Burroughs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the novel 1984, written by George Orwell, what is the name of the totalitarian regime that controls Oceania?
+A: INGSOC
+- Neo-Bolshevism
+- Obliteration of the Self
+- Earth Alliance
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -40,7 +40,7 @@ async function up(base, code) {
   }
 }
 
-async function find(code, name) {
+async function find(code, name, own) {
   const box = Array.from((await derive(code, "mailbox")).slice(0, 20), (b) => b.toString(16).padStart(2, "0")).join("");
   const key = await crypto.subtle.importKey("raw", await derive(code, "key"), "AES-GCM", false, ["decrypt"]);
   for (let failed = 0; ; await sleep(8000)) {
@@ -48,7 +48,7 @@ async function find(code, name) {
       const base = await lookup(box, key);
       failed = 0;
       if (base && await up(base, code)) {
-        location.replace(base + "/?" + new URLSearchParams({ code }) + "#" + new URLSearchParams({ name }));
+        location.replace(base + "/?" + new URLSearchParams({ code }) + "#" + new URLSearchParams(own ? { name, own: 1 } : { name }));
         return;
       }
       $("status").textContent = "Your friend is not hosting yet. Leave this page open and the game starts here when they do.";
@@ -58,15 +58,18 @@ async function find(code, name) {
   }
 }
 
-function join(name) {
-  localStorage.setItem("name", name);
+function join(name, own) {
+  if (!own) localStorage.setItem("name", name); // this browser may be somebody else's
   $("join").hidden = true;
   $("status").hidden = false;
   $("status").textContent = "Looking for the game…";
-  find(code, name);
+  find(code, name, own);
 }
 
-const code = location.hash.slice(1);
+// A player's own link is the host's code, a slash, and the player's name.
+const [code, given] = location.hash.slice(1).split("/");
+let self = "";
+try { self = decodeURIComponent(given || "").trim().slice(0, 18); } catch { /* damaged: ask */ }
 const known = localStorage.getItem("name");
 addEventListener("hashchange", () => location.reload());
 $("join").addEventListener("submit", (e) => {
@@ -78,6 +81,9 @@ $("join").addEventListener("submit", (e) => {
 if (!/^[A-Z2-7]{26}$/.test(code)) {
   $("join").hidden = true;
   $("about").textContent = "This link is incomplete. Ask your friend to copy it again.";
+} else if (self) {
+  $("about").textContent = `This is ${self}'s own link. It works on any computer, so bookmark this page.`;
+  join(self, true);
 } else if (known) {
   join(known);
 } else {

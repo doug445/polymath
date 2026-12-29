@@ -1,7 +1,9 @@
 # category: Geography (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Which country is completely landlocked by South Africa?
 A: Lesotho
@@ -1591,3 +1593,628 @@ A: Victoria
 - Hope
 - Kelowna
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: How many countries does Mexico border?
+A: 3
+- 2
+- 4
+- 1
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Vatican City, the smallest country in the world, is fully enclosed by which country?
+A: Italy
+- France
+- Spain
+- Germany
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of the US State of New York?
+A: Albany
+- Buffalo
+- New York
+- Rochester
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many countries does the United States share a land border with?
+A: 2
+- 1
+- 3
+- 4
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country was NOT part of the Soviet Union?
+A: Romania
+- Turkmenistan
+- Belarus
+- Tajikistan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The derisive acronym "PIIGS" refers to which of the following European countries and their economic statuses?
+A: Portugal, Ireland, Italy, Greece, Spain
+- Poland, Iceland, Italy, Greece, Serbia
+- Poland, Iceland, Italy, Greenland, Spain
+- Portugal, Iceland, Ireland, Greece, Serbia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Guyana is in which continent?
+A: South America
+- Africa
+- North America
+- Asia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the 15th letter of the Greek alphabet?
+A: Omicron (Ο)
+- Sigma (Σ)
+- Pi (Π)
+- Nu (Ν)
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country is the home of the largest Japanese population outside of Japan?
+A: Brazil
+- China
+- Russia
+- The United States
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country is the second largest in the world by area?
+A: Canada
+- Russia
+- China
+- United States of America
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these places is a location in Cornwall?
+A: Barcelona
+- Madrid
+- Alicante
+- Lisbon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the peninsula containing Spain and Portugal?
+A: Iberian Peninsula
+- European Peninsula
+- Peloponnesian Peninsula
+- Scandinavian Peninsula
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: About how many countries are there in the world?
+A: 200
+- 100
+- 300
+- 500
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which Indian city can the Taj Mahal be found?
+A: Agra
+- Mumbai
+- Faridabad
+- Thane
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many US states start with the letter K?
+A: Two
+- One
+- None
+- Three
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which US state is furthest north east?
+A: Maine
+- New York
+- Georgia
+- Florida
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Scotland?
+A: Edinburgh
+- Glasgow
+- Dundee
+- London
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these African countries list "Spanish" as an official language?
+A: Equatorial Guinea
+- Guinea
+- Cameroon
+- Angola
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The country of Belize borders which country?
+A: Guatemala
+- Laos
+- Perú
+- Kenya
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following former Yugoslavian states is landlocked?
+A: Serbia
+- Bosnia and Herzegovina
+- Montenegro
+- Croatia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On which continent does the Andes mountain range lie?
+A: South America
+- Europe
+- Asia
+- Africa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following languages does NOT use the Latin alphabet?
+A: Georgian
+- Turkish
+- Swahili
+- Vietnamese
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Alps are a mountain range on which continent?
+A: Europe
+- North America
+- Asia
+- Africa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many stars are featured on New Zealand's flag?
+A: 4
+- 5
+- 2
+- 0
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official language in Liechtenstein?
+A: German
+- French
+- English
+- Italian
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which nation claims ownership of Antarctica?
+A: No one, but there are claims.
+- United States of America
+- United Nations
+- Australia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city is the biggest in Canada?
+A: Toronto
+- Montreal
+- Vancouver
+- Ottawa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which US state is nicknamed "The Golden State"?
+A: California
+- Florida
+- New Mexico
+- Alaska
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Denmark?
+A: Copenhagen
+- Aarhus
+- Odense
+- Aalborg
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which ocean is the Réunion island?
+A: Indian Ocean
+- Atlantic Ocean
+- South Pacific Ocean
+- North Pacific Ocean
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is the name of the largest city in the US state Tennessee?
+A: Memphis
+- Thebes
+- Alexandria
+- Luxor
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Greenland is a part of which kingdom?
+A: Denmark
+- Sweden
+- Norway
+- United Kingdom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which area of Eastern Europe is famous for its association with vampires?
+A: Transylvania
+- Silesia
+- Macedonia
+- Slovakia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Finland?
+A: Helsinki
+- Jabraltar
+- Macedonia
+- Oslo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: All of the following are classified as Finno-Ugric languages EXCEPT:
+A: Samoyedic
+- Hungarian
+- Finnish
+- Estonian
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which ocean borders the west coast of the United States?
+A: Pacific
+- Atlantic
+- Indian
+- Arctic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Harvard University is located in which city?
+A: Cambridge
+- Providence
+- New York
+- Washington D.C.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Spain?
+A: Madrid
+- Barcelona
+- Sevilla
+- Toledo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of New Zealand's indigenous people?
+A: Maori
+- Vikings
+- Polynesians
+- Samoans
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country does Austria not border?
+A: France
+- Slovenia
+- Switzerland
+- Slovakia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Indonesia?
+A: Jakarta
+- Bandung
+- Medan
+- Palembang
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Russian oblast forms a border with Poland?
+A: Kaliningrad
+- Samara
+- Nizhny Novgorod
+- Omsk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Borough is the farthest in the north of New York City?
+A: Bronx
+- Queens
+- Brooklyn
+- Manhattan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Polish city known to Germans as Danzig?
+A: Gdańsk
+- Warsaw
+- Zakopane
+- Poznań
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where was the ancient city of Pompeii?
+A: Italy
+- East Africa
+- South America
+- Pompilanus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of India?
+A: New Delhi
+- Beijing
+- Montreal
+- Tithi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the only state in the United States that does not have a flag in a shape with 4 edges?
+A: Ohio
+- Florida
+- Idaho
+- New Mexico
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Space Needle is located in which city?
+A: Seattle
+- Los Angles
+- Toronto
+- Vancouver
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which US state is also known as the "Lone Star State"?
+A: Texas
+- Alabama
+- Tennessee
+- Kentucky
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of South Korea?
+A: Seoul
+- Pyongyang
+- Taegu
+- Kitakyushu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Capital of the United States?
+A: Washington, D.C.
+- Los Angelas, CA
+- New York City, NY
+- Houston, TX
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many time zones does China have?
+A: 1
+- 3
+- 4
+- 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country has a horizontal bicolor red and white flag?
+A: Monaco
+- Bahrain
+- Malta
+- Liechenstein
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Jamaica?
+A: Kingston
+- San Juan
+- Port-au-Prince
+- Bridgetown
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many federal states does Germany have?
+A: 16
+- 13
+- 32
+- 25
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Bangladesh?
+A: Dhaka
+- Khulna
+- London
+- Lahore
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which small country is located between the borders of France and Spain?
+A: Andorra
+- San Marino
+- Vatican City
+- Lichtenstein
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official language of Costa Rica?
+A: Spanish
+- English
+- Portuguese
+- Creole
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which country is the city of Rio de Janeiro?
+A: Brazil
+- Peru
+- Chile
+- Venezuela
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT an Australian state or territory?
+A: Alberta
+- New South Wales
+- Victoria
+- Queensland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest country in the world ?
+A: Russian Federation
+- China
+- Canada
+- Brazil
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following countries has a flag featuring a yellow lion wielding a sword on a dark red background?
+A: Sri Lanka
+- Kiribati
+- Scotland
+- Bhutan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Canada's smallest province?
+A: Prince Edward Island
+- New Brunswick
+- Nova Scotia
+- Yukon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What colour is the circle on the Japanese flag?
+A: Red
+- White
+- Yellow
+- Black
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country features a maple leaf on its flag?
+A: Canada
+- Mexico
+- Brazil
+- India
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following geographic features is a ring-shaped coral reef, island, or series of islets?
+A: Atoll
+- Peninsula
+- Isthmus
+- Delta
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the ocean that Hawaii is located in?
+A: Pacific
+- Atlantic
+- Indian
+- Arctic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which continent is considered the largest and most populous continent in the world?
+A: Asia
+- Africa
+- Europe
+- North America
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which European city is known as the "City of Light"?
+A: Paris
+- Rome
+- London
+- Madrid
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of the American state of Arizona?
+A: Phoenix
+- Montgomery
+- Tallahassee
+- Raleigh
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which US state has the highest population?
+A: California
+- New York
+- Texas
+- Florida
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which UK country features a dragon on their flag?
+A: Wales
+- England
+- North Ireland
+- Scotland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Laos?
+A: Country
+- Region
+- River
+- City
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What state is the largest state of the United States of America?
+A: Alaska
+- California
+- Texas
+- Washington
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Russia's second-largest city?
+A: Saint Petersburg
+- Minsk
+- Nizhny Novgorod
+- Vladivostok
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Japanese islands is the biggest?
+A: Honshu
+- Hokkaido
+- Shikoku
+- Kyushu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these African regions does *not* directly border the Democratic Republic of The Congo?
+A: Sudan
+- Central African Republic
+- Tanzania
+- Zambia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the smallest country in the world?
+A: Vatican City
+- Maldives
+- Monaco
+- Malta
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city is the capital of the United States of America?
+A: Washington D.C
+- Seattle
+- Albany
+- Los Angeles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Arab countries does NOT have a flag containing only Pan-Arab colours?
+A: Qatar
+- Kuwait
+- United Arab Emirates
+- Jordan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where would you find the "Spanish Steps"?
+A: Rome, Italy
+- Barcelona, Spain
+- Berlin, Germany
+- London, England
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the capital of Romania?
+A: Bucharest
+- Bratislava
+- Belgrade
+- Budapest
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The body of the Egyptian Sphinx was based on which animal?
+A: Lion
+- Bull
+- Horse
+- Dog
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the nickname for the US state Delaware?
+A: The First State
+- The Fiftieth State
+- The Second State
+- The Sixteenth State
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest country, by area, that has only one time zone?
+A: China
+- Canada
+- India
+- Russia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The longest shared border in the world can be found between which two nations?
+A: Canada and the United States
+- Chile and Argentina
+- Russia and China
+- India and Pakistan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If soccer is called football in England, what is American football called in England?
+A: American football
+- Combball
+- Handball
+- Touchdown
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following European languages is classified as a "language isolate?"
+A: Basque
+- Galician
+- Maltese
+- Hungarian
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest hot desert in the world?
+A: Sahara
+- Gobi
+- Mojave
+- Kalahari
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

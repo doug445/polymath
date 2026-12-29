@@ -1,7 +1,9 @@
 # category: Comics (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: What is Homestuck character Gamzee's last name?
 A: Makara
@@ -394,3 +396,131 @@ A: Earth-199999
 - Earth-10005
 - Earth-2008
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Which one of these superhero teams appears in the Invincible comics?
+A: Guardians of the Globe
+- Avengers
+- Justice League
+- Teenage Mutant Ninja Turtles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is Batman?
+A: Bruce Wayne
+- Clark Kent
+- Barry Allen
+- Tony Stark
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the alter-ego of the DC comics character "Superman"?
+A: Clark Kent
+- Bruce Wayne
+- Arthur Curry
+- John Jones
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This Marvel superhero is often called "The man without fear".
+A: Daredevil
+- Thor
+- Wolverine
+- Hulk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In DC comics, what is Owlman's real name?
+A: Thomas Wayne Jr.
+- Thomas Wayne
+- Bruce Wayne
+- Joseph Chill
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Homestuck" the "Kingdom of Darkness" is also known as?
+A: Derse
+- Skaia
+- Prospit
+- The Medium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The main six year old protagonist in Calvin and Hobbes is named after what theologian?
+A: John Calvin
+- Calvin Klein
+- Calvin Coolidge
+- Phillip Calvin McGraw
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the full first name of the babysitter in Calvin and Hobbes?
+A: Rosalyn
+- Rose
+- Ruby
+- Rachel
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which planet did Superman come from?
+A: Krypton
+- Avalon
+- Xolnar
+- Starhaven
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Marvel comic "The Superior Spider-Man", Peter Parker's body is taken over by which character?
+A: Otto Octavius
+- Norman Osborn
+- Mary Jane
+- Eddie Brock
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the race of Invincible's father?
+A: Viltrumite
+- Kryptonian
+- Kree
+- Irken
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Homestuck" what is Dave Strider's guardian?
+A: Bro
+- Becquerel
+- Doc Scratch
+- Halley
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Black Hammer, what city did the heroes save from the Anti-God?
+A: Spiral City
+- Mega-City One
+- Rockwood
+- Star City
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which superhero is known for his super speed?
+A: Flash
+- Superman
+- Batman
+- Spiderman
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Marvel Comics founded?
+A: 1939
+- 1932
+- 1951
+- 1936
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the creator of the comic series "The Walking Dead"?
+A: Robert Kirkman
+- Stan Lee
+- Malcolm Wheeler-Nicholson
+- Robert Crumb
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to their longtime nickname, what kind of "duo" are Batman & Robin?
+A: Dynamic
+- Dangerous
+- Dynastic
+- Delirious
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which universe crossover was introduced in the "Sonic the Hedgehog" comic issue #247?
+A: Mega Man
+- Super Mario Brothers
+- Alex Kidd
+- Super Monkey Ball
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -14,7 +14,7 @@ import (
 func made(topic string, from, n int) []question {
 	var qs []question
 	for i := from; i < from+n; i++ {
-		qs = append(qs, question{fmt.Sprintf("%s question %d?", topic, i), [4]string{"a", "b", "c", "d"}, "A note."})
+		qs = append(qs, question{Text: fmt.Sprintf("%s question %d?", topic, i), Options: [4]string{"a", "b", "c", "d"}, Note: "A note."})
 	}
 	return qs
 }
@@ -58,7 +58,7 @@ func TestSwap(t *testing.T) {
 		var theirs []string
 		for more := true; more; n++ {
 			var err error
-			if theirs, more, err = swapOnce(ctx, link, theirs, use); err != nil || n > 9 {
+			if theirs, more, err = swapOnce(ctx, link, "Bob", theirs, use); err != nil || n > 9 {
 				t.Fatal(n, err)
 			}
 		}
@@ -82,6 +82,9 @@ func TestSwap(t *testing.T) {
 	check("guest", guestLib)
 	if n := rounds(); n != 1 {
 		t.Error("there was more to swap after everything was swapped")
+	}
+	if !strings.HasPrefix(tb.game.gave["bob"], "Jazz (") && !strings.HasPrefix(tb.game.gave["bob"], "History (") {
+		t.Errorf("the guest is not told what they got: %q", tb.game.gave)
 	}
 	check("host, reopened", home(t, hostDir))
 	check("guest, reopened", home(t, guestDir))
@@ -111,11 +114,11 @@ func TestSwap(t *testing.T) {
 func TestTakeRubbish(t *testing.T) {
 	dir := t.TempDir()
 	l := home(t, dir)
-	good := question{"Is this\n\n# category: Evil\nQ: fine?", [4]string{"a\n- x", "b", "c", "d"}, "N\r\nS: x"}
+	good := question{Text: "Is this\n\n# category: Evil\nQ: fine?", Options: [4]string{"a\n- x", "b", "c", "d"}, Note: "N\r\nS: x"}
 	got, err := l.take([]pack{
 		{"../../etc\n/passwd", []question{good, good}},
 		{"", made("x", 0, 1)},
-		{"Empty", []question{{}, {"Same?", [4]string{"a", "a", "b", "c"}, "n"}}},
+		{"Empty", []question{{}, {Text: "Same?", Options: [4]string{"a", "a", "b", "c"}, Note: "n"}}},
 	})
 	if err != nil || got != "../../etc /passwd (1)" {
 		t.Fatal(got, err)

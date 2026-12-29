@@ -9,6 +9,7 @@ import (
 	"io/fs"
 	"mime"
 	"net/http"
+	"slices"
 	"strings"
 	"time"
 
@@ -25,6 +26,7 @@ type table struct {
 	game    *game
 	me      *me
 	code    string
+	old     []string // codes that this player had on other computers
 	hostKey string
 
 	// pingEvery is how often a connection is checked, and how long it has to answer.
@@ -34,10 +36,15 @@ type table struct {
 func newTable(l *library, r *records, m *me) *table {
 	g := newGame(l, r)
 	g.sharing, g.share = m.sharing(), m.setSharing
-	return &table{game: g, me: m, code: m.Code, hostKey: rand.Text(), pingEvery: 8 * time.Second}
+	return &table{game: g, me: m, code: m.Code, old: m.Old, hostKey: rand.Text(), pingEvery: 8 * time.Second}
 }
 
 func same(a, b string) bool { return subtle.ConstantTimeCompare([]byte(a), []byte(b)) == 1 }
+
+// accepts checks the code of a guest.
+func (t *table) accepts(code string) bool {
+	return same(code, t.code) || slices.ContainsFunc(t.old, func(o string) bool { return same(code, o) })
+}
 
 func secure(h http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -74,7 +81,7 @@ func (t *table) handler() http.Handler {
 	mux.HandleFunc("GET /ws", t.socket)
 	mux.HandleFunc("POST /swap", t.swapHandler)
 	mux.HandleFunc("GET /hello", func(w http.ResponseWriter, r *http.Request) {
-		if !same(r.URL.Query().Get("code"), t.code) {
+		if !t.accepts(r.URL.Query().Get("code")) {
 			http.Error(w, "wrong code", http.StatusForbidden)
 			return
 		}
@@ -87,7 +94,7 @@ func (t *table) handler() http.Handler {
 
 func (t *table) socket(w http.ResponseWriter, r *http.Request) {
 	q := r.URL.Query()
-	if !same(q.Get("code"), t.code) {
+	if !t.accepts(q.Get("code")) {
 		http.Error(w, "wrong code", http.StatusForbidden)
 		return
 	}
@@ -125,7 +132,7 @@ func (t *table) socket(w http.ResponseWriter, r *http.Request) {
 			cancel()
 		}()
 	}
-	seat, p := t.game.join(host, q.Get("id"), q.Get("name"), send, kick)
+	seat, p := t.game.join(host, q.Get("id"), q.Get("name"), q.Get("own") != "", send, kick)
 	switch seat {
 	case tableFull:
 		_ = c.Close(4002, "table is full")

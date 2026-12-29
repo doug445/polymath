@@ -38,7 +38,13 @@ cat >>dist/THIRD-PARTY-LICENSES.txt <<'EOT'
 
 From Open Trivia DB, https://opentdb.com, by its contributors.
 License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-Changed: converted to Polymath's format; easy, dated and duplicate questions left out.
+Changed: converted to Polymath's format; dated and duplicate questions left out.
+
+==== Questions in the (OTQA) categories ====
+
+From OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept.
 EOT
 (cd dist && sha256sum -- * >SHA256SUMS)
 ls -l dist

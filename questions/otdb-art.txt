@@ -1,7 +1,9 @@
 # category: Art (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Which of these are the name of a famous marker brand?
 A: Copic
@@ -233,3 +235,110 @@ A: Phidias
 - Hesiod
 - Praxiteles
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Who painted "The Starry Night"?
+A: Vincent van Gogh
+- Edvard Munch
+- Pablo Picasso
+- Claude Monet
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is another name for La Gioconda / La Joconde?
+A: The Mona Lisa
+- The Girl with a Pearl Earring
+- The Starry Night
+- Sunflowers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who painted "Swans Reflecting Elephants", "Sleep", and "The Persistence of Memory"?
+A: Salvador Dali
+- Jackson Pollock
+- Vincent van Gogh
+- Edgar Degas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which artist is famous for cutting off his ear?
+A: Vincent van Gogh
+- Salvador Dali
+- Rembrandt
+- Michelangelo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who painted the Mona Lisa?
+A: Leonardo da Vinci
+- Pablo Picasso
+- Claude Monet
+- Vincent van Gogh
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the Japanese art of folding paper into decorative shapes and figures?
+A: Origami
+- Sumi-e
+- Ukiyo-e
+- Haiku
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the world's oldest known piece of fiction?
+A: Epic of Gilgamesh
+- Papyrus of Ani
+- Code of Hammurabi
+- Rosetta Stone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?
+A: The Starry Night
+- Wheatfields with Crows
+- The Sower with Setting Sun
+- The Church at Auvers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who painted the biblical fresco The Creation of Adam?
+A: Michelangelo
+- Leonardo da Vinci
+- Caravaggio
+- Rembrandt
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which artist painted the late 15th century mural 'The Last Supper'?
+A: Leonardo da Vinci
+- Piero della Francesca
+- Paolo Uccello
+- Luca Pacioli
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What color is produced by mixing black and white?
+A: Grey
+- Black
+- Brown
+- White
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who painted the Sistine Chapel?
+A: Michelangelo
+- Leonardo da Vinci
+- Pablo Picasso
+- Raphael
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is a fundamental element of the Gothic style of architecture?
+A: pointed arch
+- coffered ceilings
+- façades surmounted by a pediment
+- internal frescoes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which painting was not made by Vincent Van Gogh?
+A: The Ninth Wave
+- Café Terrace at Night
+- Bedroom In Arles
+- Starry Night
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who sculpted the statue of David?
+A: Michelangelo
+- Gian Lorenzo Bernini
+- Auguste Rodin
+- Donatello
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

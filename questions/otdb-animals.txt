@@ -1,7 +1,9 @@
 # category: Animals (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: To which biological phylum do all mammals, birds and reptiles belong?
 A: Chordata
@@ -352,3 +354,138 @@ A: Drone
 - Worker
 - Male
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: What is the scientific name for modern day humans?
+A: Homo Sapiens
+- Homo Ergaster
+- Homo Erectus
+- Homo Neanderthalensis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of a rabbit's abode?
+A: Burrow
+- Nest
+- Den
+- Dray
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the national animal of India?
+A: Tiger
+- Lion
+- Horse
+- Camel
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Grumpy Cat's real name?
+A: Tardar Sauce
+- Sauce
+- Minnie
+- Broccoli
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which breed of dog is traditionally associated with firefighters?
+A: Dalmatians
+- German Shepard
+- Great Dane
+- Mastiff
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What colour is the female blackbird?
+A: Brown
+- Black
+- White
+- Yellow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the fastest land animal?
+A: Cheetah
+- Lion
+- Thomson’s Gazelle
+- Pronghorn Antelope
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many teeth does an adult rabbit have?
+A: 28
+- 30
+- 26
+- 24
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many legs do butterflies have?
+A: 6
+- 2
+- 4
+- 0
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What do you call a baby bat?
+A: Pup
+- Cub
+- Chick
+- Kid
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: By definition, where does an abyssopelagic animal live?
+A: At the bottom of the ocean
+- In the desert
+- On top of a mountain
+- Inside a tree
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Hippocampus is the Latin name for which marine creature?
+A: Seahorse
+- Dolphin
+- Whale
+- Octopus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What color is a Steller's Jay?
+A: blue and black
+- blue and grey
+- blue and white
+- grey and black
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which class of animals are newts members of?
+A: Amphibian
+- Fish
+- Reptiles
+- Mammals
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Snakes and lizards are known to flick their tongue, this behavior is to?
+A: Capture scent particles
+- Taste the sweet air
+- Threaten other species
+- Attract female mates
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the collective noun for a group of crows?
+A: Murder
+- Pack
+- Gaggle
+- Herd
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these animals are not real?
+A: Nemean Lion
+- Sea Dragon
+- Tasmanian Devil
+- Giant Squid
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Wombats are native to which Country?
+A: Australia
+- New Zealand
+- Papua New Guinea
+- Palau
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Kākāpō is a large, flightless, nocturnal parrot native to which country?
+A: New Zealand
+- South Africa
+- Australia
+- Madagascar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,5 +1,7 @@
 # category: Geography
 
+# level: hard
+
 Q: Which is the only country that borders both the Caspian Sea and the Persian Gulf?
 A: Iran
 - Iraq

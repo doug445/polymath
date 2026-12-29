@@ -1,5 +1,7 @@
 # category: Art & Music
 
+# level: hard
+
 Q: Which painter used the strong contrast of light and dark called tenebrism and fled Rome in 1606 after killing a man?
 A: Caravaggio
 - Artemisia Gentileschi

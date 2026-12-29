@@ -1,7 +1,9 @@
 # category: Science (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: What is the standard SI unit for luminous intensity?
 A: Candela
@@ -1241,3 +1243,481 @@ A: Helium
 - Neon
 - Nitrogen
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: How many planets are in our Solar System?
+A: Eight
+- Nine
+- Seven
+- Ten
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which element has the chemical symbol 'Fe'?
+A: Iron
+- Gold
+- Silver
+- Tin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the chemical symbol for Helium?
+A: He
+- H
+- Hg
+- Hs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the longest bone in the human body?
+A: Femur
+- Scapula
+- Fibula
+- Ulna
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The medical term for the belly button is which of the following?
+A: Umbilicus
+- Nevus
+- Nares
+- Paxillus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following blood vessels carries deoxygenated blood?
+A: Pulmonary Artery
+- Pulmonary Vein
+- Aorta
+- Coronary Artery
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who discovered the Law of Gravity?
+A: Sir Isaac Newton
+- Galileo Galilei
+- Charles Darwin
+- Albert Einstein
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the largest planet in the Solar System?
+A: Jupiter
+- Saturn
+- Earth
+- Mars
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which gas forms about 78% of the Earth’s atmosphere?
+A: Nitrogen
+- Oxygen
+- Argon
+- Carbon Dioxide
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the standard SI unit for mass?
+A: Kilogram
+- Tonne
+- Pound
+- Gram
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does DNA stand for?
+A: Deoxyribonucleic Acid
+- Deoxyribogenetic Acid
+- Deoxyribogenetic Atoms
+- Detoxic Acid
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Apollo mission was the first one to land on the Moon?
+A: Apollo 11
+- Apollo 10
+- Apollo 9
+- Apollo 13
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many planets are there in the Solar System?
+A: 8
+- 9
+- 11
+- 10
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What name is given to all baby marsupials?
+A: Joey
+- Calf
+- Pup
+- Cub
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the speed of light in a vacuum?
+A: 299,792,458 m/s
+- 50,461 m/s
+- 308,215,043 m/s
+- 751,665,014,151 m/s
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not one of the groups on the periodic table?
+A: Fluorines
+- Alkali Metals
+- Halogens
+- Noble Gases
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is an example of a bacterial pathogen?
+A: Cholera
+- Measles
+- AIDS
+- Ringworm
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the atomic mass of Carbon?
+A: 12
+- 14
+- 16
+- 10
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the first artificial Earth satellite, launched by the Soviet Union in 1957?
+A: Sputnik 1
+- Soyuz 7K-OK
+- Zenit-2
+- Voskhod 3KV
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What organelle aids in synthesis of DNA in cells?
+A: Ribosomes
+- Nuclei
+- Lysosomes
+- Mitochondria
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many bones are in the human body?
+A: 206
+- 203
+- 209
+- 200
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Dry ice is the solid form of what substance?
+A: Carbon dioxide
+- Nitrogen
+- Ammonia
+- Oxygen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the unit of electrical resistance?
+A: Ohm
+- Mho
+- Tesla
+- Joule
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the common name of the chemical compound "dihydrogen monoxide"?
+A: Water
+- Methane
+- Ammonia
+- Laughing Gas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following bones is not in the leg?
+A: Radius
+- Patella
+- Tibia
+- Fibula
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the powerhouse of the cell?
+A: Mitochondria
+- Ribosome
+- Redbull
+- Nucleus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: 71% of the Earth's surface is made up of
+A: Water
+- Deserts
+- Continents
+- Forests
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the primary addictive substance found in tobacco?
+A: Nicotine
+- Cathinone
+- Ephedrine
+- Glaucine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The human heart has how many chambers?
+A: 4
+- 2
+- 6
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these bones is hardest to break?
+A: Femur
+- Cranium
+- Humerus
+- Tibia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the thin, outermost layer of the Earth?
+A: Crust
+- Exosphere
+- Mantle
+- Outer Core
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Stars consist mainly of hydrogen and which other gas?
+A: Helium
+- Oxygen
+- Argon
+- Nitrogen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which noble gas has the lowest atomic number?
+A: Helium
+- Neon
+- Argon
+- Krypton
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the official name of the star located closest to the North Celestial Pole?
+A: Polaris
+- Eridanus
+- Gamma Cephei
+- Iota Cephei
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which is the most abundant element in the universe?
+A: Hydrogen
+- Helium
+- Lithium
+- Oxygen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the standard SI unit for time?
+A: Second
+- Minute
+- Hour
+- Day
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the standard atomic weight of a Plutonium nucleus?
+A: 244
+- 94
+- 481
+- 128
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the first element on the periodic table?
+A: Hydrogen
+- Helium
+- Oxygen
+- Lithium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This element, when overcome with extreme heat and pressure, creates diamonds.
+A: Carbon
+- Nitrogen
+- Oxygen
+- Hydrogen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the chemical makeup of water?
+A: H20
+- C12H6O2
+- CO2
+- H
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The biggest distinction between a eukaryotic cell and a prokaryotic cell is:
+A: The presence or absence of a nucleus
+- The overall size
+- The presence or absence of certain organelles
+- The mode of reproduction
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Naturally occuring uranium primarily consists of which isotope?
+A: 238
+- 235
+- 239
+- 233
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many moons does Pluto have?
+A: Five
+- Two
+- Three
+- One
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the letter 'S' stand for in 'NASA'?
+A: Space
+- Science
+- Society
+- Star
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the elemental symbol for mercury?
+A: Hg
+- Me
+- Mc
+- Hy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the "powerhouse" of the Eukaryotic animal cell?
+A: Mitochondria
+- Nucleus
+- Chloroplast
+- Endoplasmic Reticulum
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Rhinoplasty is a surgical procedure on what part of the human body?
+A: Nose
+- Ears
+- Chin
+- Neck
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Elements is a metalloid?
+A: Antimony
+- Tin
+- Bromine
+- Rubidium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The element involved in making human blood red is which of the following?
+A: Iron
+- Copper
+- Iridium
+- Cobalt
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What produces the green colour of most plant leaves?
+A: Chlorophyll
+- Light refraction
+- Natural pigments
+- UV radiation
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many moons does the Earth have?
+A: 1
+- 0
+- 2
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the standard SI unit for temperature?
+A: Kelvin
+- Fahrenheit
+- Celsius
+- Rankine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the hottest planet in the solar system
+A: Venus
+- Jupiter
+- Mercury
+- Mars
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What did Gregory Mendel use to test genetic crossovers?
+A: Peas
+- Cats
+- Flowers
+- Parrots
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the standard SI unit for distance?
+A: Metre
+- Angstrom
+- Foot
+- Fathom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: About what percentage of the Earth's surface is water?
+A: 70%
+- 30%
+- 50%
+- 90%
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Human cells typically have how many copies of each gene?
+A: 2
+- 1
+- 4
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which element has the highest melting point?
+A: Carbon
+- Tungsten
+- Platinum
+- Osmium
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which type of rock is created by intense heat AND pressure?
+A: Metamorphic
+- Sedimentary
+- Igneous
+- Diamond
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many chromosomes are in your body cells?
+A: 23
+- 21
+- 22
+- 24
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the chemical element Curium named after?
+A: Marie & Pierre Curie
+- The Curiosity Rover
+- Curious George
+- Stephen Curry
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What lies at the center of our galaxy?
+A: A black hole
+- A wormhole
+- A supernova
+- A quasar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The asteroid belt is located between which two planets?
+A: Mars and Jupiter
+- Jupiter and Saturn
+- Mercury and Venus
+- Earth and Mars
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many laws of thermodynamics are there?
+A: Four
+- Three
+- Two
+- Five
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does LASER stand for?
+A: Light amplification by stimulated emission of radiation
+- Lite analysing by stereo ecorazer
+- Light amplifier by standby energy of radio
+- Life antimatter by standing entry of range
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Alzheimer's disease primarily affects which part of the human body?
+A: Brain
+- Lungs
+- Skin
+- Heart
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What animal takes part in Schrödinger's most famous thought experiment?
+A: Cat
+- Dog
+- Bat
+- Butterfly
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many planets make up our Solar System?
+A: 8
+- 7
+- 9
+- 6
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

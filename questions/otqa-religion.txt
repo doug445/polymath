@@ -1,0 +1,3051 @@
+# category: Religion (OTQA)
+# Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
+# Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+
+# level: easy
+
+Q: What Hollywood actor portrayed Casanova in the 2005 movie entitled Casanova, based on the life of the popular adventurer?
+A: Heath Ledger
+- Johnny Depp
+- Antonio Banderas
+- Ryan Phillippe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is NOT a son of Adam and Eve?
+A: Enoch
+- Cain
+- Abel
+- Seth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Noah sent these two birds out of the ark to search for land:
+A: raven and dove
+- raven and hawk
+- hawk and jay
+- dove and hawk
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jacob had 12 sons. Which of his wives/maids bore the most babies?
+A: Leah
+- Zilpah
+- Rachel
+- Bilhah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these animals did the Israelites worship while Moses was on the mountain?
+A: calf
+- bull
+- duck
+- ram
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Mary was visited by this angel.
+A: Gabriel
+- Uriel
+- Raphael
+- Michael
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jesus was fond of using parables to give his messages. Which of these was NOT one he used?
+A: The Parable of the Old Men and the Young
+- The Parable of the Mustard Seed
+- The Parable of the Prodigal Son
+- The Parable of the Ten Servants
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the Horsemen of the Apocalypse is the first to be called out?
+A: White Horse (Conquest )
+- Black Horse (Famine)
+- Red Horse (War)
+- Pale/Green Horse (Death)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Complete the following quote from Matthew 5:3: Blessed are the poor in spirit, for ________
+A: theirs is the Kindgom of Heaven.
+- they shall be comforted.
+- shall be called children of God.
+- they shall see Heaven.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote the first five books of the Bible?
+A: Moses
+- Adam
+- Joseph
+- Abraham
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote most of the books in the New Testament?
+A: Paul
+- David
+- John
+- Peter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote the Book of Revelation while in exile?
+A: John
+- Paul
+- Peter
+- James
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the New Testament, who obtained permission to take Jesus Christs body down from the cross and place it in the tomb?
+A: Joseph of Arimathea
+- Joseph of Antioch
+- Mary Magdalene
+- Apostle Peter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the profession of Luke the Apostle according to the New Testament?
+A: Physician
+- Tax collector
+- Carpenter
+- Boat builder
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who committed the first murder in the Bible?
+A: Cain
+- Solomon
+- Adam
+- Abel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Gods son according to the Bible?
+A: Jesus
+- John
+- Peter
+- Solomon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the angel that God sent to tell Mary she was to conceive Jesus?
+A: Gabriel
+- Abraham
+- Michael
+- Peter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Jesus earthly father according to the Bible?
+A: Joseph
+- Solomon
+- no one
+- David
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not generally considered one of the seven deadly sins?
+A: obfuscation
+- hatred
+- lust
+- envy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Matthew and Luke, in what city was Jesus born?
+A: Bethlehem
+- Jerusalem
+- Babylon
+- Nazareth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: You drink the coffee and turn the cup upside down. The reader predicts the future, deciphering various patterns formed inside the cup.
+A: Tasseomancy
+- Hakata
+- Scrying
+- I Ching
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is a deck of 78 cards with pictures and inscriptions on them. They are divided into several suits and the person extracts cards that the reader interprets.
+A: Tarot
+- Cartopedy
+- Belote
+- Cledonism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is the careful screening of your palm, its shapes and lines in order to guess some events from the past and see events in the future.
+A: Palmistry
+- Cledonism
+- Tasseomancy
+- Cartopedy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This method uses climate conditions to predict the future. It was considered that climate is the attitude of gods towards men, and that each atmospheric event had its own meaning.
+A: Aeromancy
+- Cephalomancy
+- Graphology
+- Bibliomancy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This method uses books for predicting ones future. The person should take a book, open to a random page and read a passage. Then he should interpret it.
+A: Bibliomancy
+- Geomancy
+- Hydromancy
+- Chiromancy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This method uses birds to predict the future. The divinator scatters grains and then he carefully observes the way the birds peck at the grain.
+A: Alectryomancy
+- Austromancy
+- Captopromancy
+- Botanomancy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Ancient Babylonian priests were one of the first exorcists. They meant to destroy the evil spirit, possessing the victim, by performing this ritual.
+A: They destroyed a wax or clay image of a demon.
+- They killed the possessed person by stabbing them with a sacrificial knife.
+- They drew mighty symbols on the forehead of the victim.
+- They drilled a hole in the skull of the possessed.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Judaism the evil spirit that possesses the soul of its victim is called dybbuk. It is exorcised through this part of the body.
+A: Small toe
+- Mouth
+- Chest
+- Left Arm
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The exorcist must feel as free of sin as possible. Why?
+A: So demons cannot easily possess the exorcist
+- So the exorcist does not die
+- So the exorcist can easily absorb the demons
+- So the possessed victim does not die
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Exorcism is related to ASC. What does ASC stand for?
+A: Altered State Of Consciousness
+- Affecting Spirit of Cataclysm
+- Affected Soul by Craziness
+- Affected Soul by Cabala
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During Christian exorcism, the victim is to hold a crucifix and the exorcist is encouraged to use holy water and relics. These two other objects should also be present.
+A: Salt and Wine
+- Skull and Bones
+- Feather and Ink-pot
+- Sword and Shield
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Although all exorcisms proceed differently, some stages are common. There are five common stages - The Presence, Break-point, The Voice, The Clash and this.
+A: Expulsion
+- Expatriation
+- Deportation
+- Redemption
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The magic wand is a must have accessory of every witch, if she wants to work wonders. What is the wand is made of?
+A: Hazel
+- Glass
+- Metal
+- Chestnut
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Every new witch receives a special craft name, which they only disclose to coven members and keep a secret from everyone else. Why?
+A: Knowing the craft name gives magical powers
+- It would bring ill fate upon the person
+- It would take away the magical powers of the coven
+- It would kill the person who knows the secret name
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Incense is often used in witchcraft. What is the meaning of jasmine scented incense?
+A: Luck in love
+- To ease hurt caused by love
+- True love
+- Intense desire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is when the spell casting powers are at their fullest. It is the hour of midnight on a full moon.
+A: The Witching Hour
+- The Midnight Hour
+- The Power Hour
+- The Moon Hour
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is this spell used for? Dear Father, tsar fire, be gentle and kind to me. Burn away all my aches pains, tears worries.
+A: Happiness
+- Love
+- Wealth
+- Faith
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Catholic term describing a place of purification after bodily death, but before the soul enters heaven?
+A: purgatory
+- apocalypse
+- limbo
+- apocrypha
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This part of the Catholic mass, in which the priest asks God to change the bread and wine into Jesus body and blood, is called what?
+A: consecration
+- invocation
+- offertory
+- communion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the church council that revised the prayers used in the Catholic mass and authorized masses to be said in the language of the local people?
+A: Vatican II
+- Nicea
+- Vatican I
+- Trent
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A schism in the Christian church culminated in two bishops excommunicating each other in 1054, resulting in what?
+A: the division between Catholicism and Orthodoxy
+- the Protestant Reformation
+- the ecumenical movement
+- the Crusades
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Catholic term for a person who, after death, goes to heaven?
+A: saint
+- cherub
+- seraph
+- angel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Catholic church teach about Mary, Jesus mother?
+A: She was a virgin until her death.
+- She was a virgin when Jesus was born, but not necessarily after.
+- Joseph divorced her quietly after Jesus was born.
+- She was a virgin when Jesus was conceived, but not necessarily after.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bibles description of the creation of the world, on what day of the week were the sun, moon, and stars formed?
+A: Fourth
+- Second
+- Third
+- Fifth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who begged for the body of Jesus to give it a proper burial?
+A: Joseph of Arimathaea
+- Peter
+- Mark
+- Matthew
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What scripture of the King James Bible is most noted for the story of the birth of Jesus?
+A: Luke, Chapter 2
+- Luke, Chapter 1
+- Luke, Chapter 3
+- Matthew, Chapter 2
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the biblical texts, whom do these words belong to: Thou shalt have no other gods before me!?
+A: God
+- Moses
+- Aaron
+- Miriam
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Ruths mother-in-law according to biblical texts?
+A: Naomi
+- Mara
+- Orpah
+- Boaz
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote Epistle to the Romans, included in the New Testament canon of the Christian Bible?
+A: Paul
+- Peter
+- Mark
+- Luke
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Christian beliefs, what was the nature of the first sin man ever committed?
+A: Disobedience
+- Greed
+- Murder
+- Blasphemy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bibles interpretation of Moses life, who ran along the bank to make sure that Moses was alright in his basket after he was set adrift on the Nile river?
+A: His sister
+- His brother
+- His mother
+- His father
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the name Moses mean according to the Biblical texts?
+A: Drawn out
+- Found
+- Child of the river
+- Conceived by a Hebrew
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Mosess brother according to the Bible?
+A: Aaron
+- Clive
+- Peter
+- John
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Exodus, what was the ninth plague that God inflicted on Egypt in order to convince Pharaoh to let the Israelite slaves leave?
+A: Darkness
+- Death of First Born Child
+- Lice
+- Frogs
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why did Moses have to flee out of Egypt and settle on the Sinai Peninsula according to the Bible?
+A: He killed an Egyptian
+- He was banned for disrespectable behaviour towards the Pharaoh.
+- None of these
+- He killed the Pharaoh
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the last chapters of Exodus, what was the Tabernacle, which was built after the Israelites passed safely the Red Sea with Gods help?
+A: A portable place of worship
+- A vehicle with a prayer altar
+- A portable prayer altar
+- A portable irrigating system
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the second oldest living man according to the Bible?
+A: Jared
+- Enoch
+- Mahalalel
+- Methuselah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the only Archangel mentioned in the Bible?
+A: Michael
+- Lucifer
+- Jesus
+- Gabriel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was emperor of Rome at the time of Jesus death?
+A: Tiberius
+- Augustus
+- Caligula
+- Claudius
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This tradition was founded in England in the 1960s by Alex Sanders, who referred to himself as the King of his Witches.
+A: Alexandrian
+- Strega
+- Gardnerian
+- Celtic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Caledonii tradition comes from this country.
+A: Scotland
+- France
+- Italy
+- England
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This system is indigenous to South Central Pennsylvania, USA.
+A: Pow-Wow
+- Strega
+- Satanic
+- Seax-Wica
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This tradition was founded by Raymond Buckland in 1973.
+A: Seax-Wica
+- Dianic
+- Teutonic
+- Hereditary
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This tradtion is also know as the Nordic tradition.
+A: Teutonic
+- Eclectic
+- British Traditional Witch
+- Pictish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If I practice the Craft by myself, not as part of a coven, I am said to be this.
+A: Solitary
+- Strega
+- Alexandrian
+- Pictish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Voodoo is actually a religion, which originated in Africa. Voodoo comes from the West African word vodun. What does vodun mean?
+A: Spirit
+- Revenge
+- Doll
+- Death
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The high Voodoo priest and priestess are often called this.
+A: Papa and Maman
+- Supreme Magicians
+- Son and Daughter of the Serpent
+- Dad and Mum
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Voodoo, God is considered to be too distant for people to communicate with. Therefore, Voodoo priests communicate with God through Loa. What is Loa?
+A: The spirits
+- The dolls
+- The drums
+- The demons
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Voodoos equivalent in Cuba is Santeria. Do you know which the equivalent of Voodoo in Brazil is?
+A: Macumba
+- Maabaa
+- Mooboo
+- Mojo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How is New Year referred to in Judaism?
+A: Rosh Hashannah
+- Tzom Gedalia
+- Yom KIppur
+- Shabbat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At Passover, Jews eat a special meal done in a special order. What is that meal called?
+A: A seder
+- A festavus for the rest of us
+- A Shidduch
+- A circumcision
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the traditional Jewish prayer book called?
+A: Siddur
+- Seder
+- The United Psalmistry
+- Shofar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: We consider there to be three Patriarchs in Judaism. Who were they?
+A: Abraham, Issac, Jacob
+- Moses, David, Abraham
+- Abraham, David, Moses
+- David, Joshua, Solomon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Judaism, who was Joshuas father?
+A: Nun
+- Abraham
+- Solomon
+- Moses
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On the first day of which month do Jews celebrate New Year?
+A: Tishrei
+- Cheshvan
+- Adar
+- Av
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Hebrew phrase is most commonly associated with the English expression Good Luck and/or Congratulations?
+A: Mazel Tov
+- Laych lGehinnom
+- Hayem Yankel
+- Oy Vey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the Baal Shem Tov ?
+A: The founder of Chassidism
+- The founder of the Bnai Brith
+- The first Premier of Israel
+- The first President of Israel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the second half of the Acts of the Apostles, what was Pauls name before God changed it?
+A: Saul
+- Peter
+- Luke
+- John
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which line gives the correct order of the first 5 books of the Old Testament?
+A: Genesis, Exodus, Leviticus, Numbers, Deuteronomy
+- Genesis, Leviticus, Numbers, Deuteronomy, Exodus
+- Genesis, Exodus, Numbers, Deuteronomy, Leviticus
+- Genesis, Exodus, Leviticus, Deuteronomy, Numbers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What tribe of Israel was Moses born into?
+A: Levite
+- Reubon
+- Benjamin
+- Jacob
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The works of this Jewish thinker formed the basis of the writings of Thomas Aquinas.
+A: Maimonides
+- Rashi
+- Bal Shem Tov
+- Ibn Gabriol
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is prayer shawl worn by Jews in the morning Jewish services, during the Torah service, on Yom Kippur, and other holidays called?
+A: A tallit
+- A kippah
+- A mohel
+- A mezzuzah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Even when Jewish men are not reading Torah, they wear a garment with fringes with knots. It is worn under the shirt with the fringes exposed. What is this garment called ?
+A: Tallit katan
+- Yarmulka
+- Tephilin
+- Kippah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The night before Yom Kippur, called this, is the most important night service in Judaism.
+A: Kol Nidre
+- Rosh Hashannah
+- Musaff
+- Shabbat HaGadol
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The most important prayer in Judaism is called the Shema. What does it affirm?
+A: Our faith that there is one and only God.
+- That we will not be moved
+- That everyday problems will eventually solve if we have faith
+- We thank God for delivering us from at least some of our problems
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the first letter of the Hebrew alphabet?
+A: Aleph
+- Dalet
+- Gimmel
+- Bet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do Jews do when the case which houses the Torah is opened?
+A: Stand up
+- Become quiet
+- Close eyes
+- Bow heads
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On which Holy Day do Jews feast on unleavened bread?
+A: Passover
+- Rosh Hashannah
+- Channukah
+- Yom Kippur
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: There are two ways to pronounce Hebrew words. One is called Ashkanazi and the other one, this
+A: Sephardic
+- Galut
+- Asian
+- Sawphateet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: These fundamental statements have led to the formulation of the Buddhist philosophy, and contain the basic principles of the spiritual teacher, Buddha.
+A: The Four Noble Truths
+- The Seven Articles of Faith
+- The Three Scrolls
+- The Ten Paths
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the central theme of the teachings of religious teacher Buddha and of Buddhist philosophy as a whole?
+A: Suffering
+- Happiness
+- Achieving perfection
+- Achieving unity with nature
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the birth name of the historic figure known as Buddha, the founder of the Buddhist religion?
+A: Siddhartha Gautama
+- Jakili Saruputa
+- Elkini Baros
+- Malik Mohammed
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the formula to end or reduce suffering according to the principles of Buddhism?
+A: The Noble Eightfold Path
+- The Ten Righteous Practices
+- Deep Meditation
+- The Six Cures
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: After completing his religious reawakening, Buddha considered himself to be which of these?
+A: a man, who woke up to the nature of reality
+- a god
+- a prophet, sent by a supreme being to deliver the universal truth
+- pure spiritual energy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The beginning of the Buddhist religion can be traced back to the fifth century BC in which country?
+A: India
+- China
+- Thailand
+- Pakistan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Japanese variation of Buddhism, that emphasizes on the role of sitting meditation in pursuing enlightenment?
+A: Zen
+- Mahayana
+- Thervada
+- Tantric
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the definition of Zen Koan, one of the important aspects of Buddhist religious practices?
+A: A question, meant to challenge rational thinking
+- A clan of spiritual leaders in the Zen Buddhist religious community
+- A sitting pillow, used during mediation
+- An robe worn by Zen Buddhist monks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Creating complex, radial, and symbolic sand paintings is a practice typical for which branch of Buddhism?
+A: Tibetan Buddhism
+- Theravadic Buddhism
+- Nichiren Buddhism
+- Zen Buddhism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following statements best describes the essence of Buddhism?
+A: It is a means for people to save themselves.
+- It is the legacy of a prophet, sent to earth with a message of universal love.
+- It is a religion that seeks to attract and convert others.
+- It is a tradition aimed at spreading peace in the world.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Julius Vogel, a London born Jew, who first became involved in politics in 1862, was the first Jew to be on this political post.
+A: Prime Minister of New Zealand
+- Prime Minister of Australia
+- Prime Minister of Canada
+- Governor General of Canada
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During the 1968 presidential campaign, Rabbi Baruch Korff developed a personal relationship with this American president, who even referred to Korff as My Rabbi.
+A: Richard Nixon
+- Gerald Ford
+- Lyndon Johnson
+- Jimmy Carter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1927 Charles A. Levine was the first Jew to do what?
+A: Fly the Atlantic
+- Fly a USAF fighter
+- Get a degree in aerospace engineering
+- Build a monoplane
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what business did John M. Brunswick and his two half brothers, David and Emmanuel, make their fortune?
+A: Billiard table business
+- Entertaining industry
+- Aircraft industry
+- Cell phone business
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Isachar Zacharie, an English born Jew, who was related to important American politicians, worked as what?
+A: Lincolns podiatrist
+- Al Gores press secretary
+- The first Jewish Prime Minister
+- Washingtons lawyer in Virginia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why was Rabbi David Einhorn, a German rabbi and later leader of the Jewish reform movement in the United States, forced to leave Baltimore in 1861, during the Civil War?
+A: He preached against slavery
+- He expressed too radical views
+- He insulted the Governor of Maryland,Thomas Hicks
+- He insulted the Mayor of Baltimore, George Williams
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Bodhisattva is consciously seeking what?
+A: Enlightenment
+- Tranquility
+- Thangka
+- Buddha
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Dharma?
+A: The cosmic principles of existence
+- The Hindu Goddess of happiness
+- The extinction of desire and individual consciousness
+- Same as Adharma
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Buddhist believe that this depends on the actions that we have taken in the past.
+A: Our births
+- Our Nirvana
+- Our happiness
+- Our Karma
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Buddhism the cycle of rebirths is known as what?
+A: Samsara
+- Bodhi
+- Dharma
+- Thangka
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which saint is known as the patron of children?
+A: Nicholas
+- Anthony
+- Barbara
+- Martha
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is known as the patron of India?
+A: Francis Xavier
+- John the Divine
+- Giles
+- Catherine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: St. Benedict is known as the patron of which of these groups of people?
+A: Monks
+- Librarians
+- Musicians
+- Fishermen
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first Italian-American woman to be canonized as a saint of the Catholic Church?
+A: Frances Cabrini
+- Mother Catherine
+- Dorothea of the Angels
+- Agnes of God
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which saint is referred to as the patron of fishermen?
+A: Andrew the Apostle
+- Raphael the Archangel
+- Jerome
+- Sebastian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which saint is most often invoked for the recovery of a lost object?
+A: Anthony
+- Josephine
+- Rebecca
+- Jude
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who used to be the patron saint of travelers?
+A: St. Christopher
+- St. Michael
+- St. Theresa
+- St. Andrew
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which saint is the patron of all animals and living creatures?
+A: Francsis of Asissi
+- Francis de Salles
+- Francis of Rome
+- Francis Xavier
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the patron saint of writers and librarians?
+A: Jerome
+- Thomas Aquinas
+- Gregory
+- Edward the Confessor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: To which saint does one pray for healthy eyes?
+A: St. Lucy, Virgin
+- St. Mary of Naples
+- St. Frances of the Holy Redeemer
+- St. Anne
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Hindu Trinity?
+A: Vishnu, Brahma, Shiva
+- Shiva, Brahma, Krishna
+- Shiva, Lakshmi, Ganesh
+- Buddha, Brahma, Ganesh
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the most sacred river for Hindus?
+A: Gange
+- Jamuna
+- Siddharta
+- Goa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the main characters of the ancient Sanskrit epic Ramayana?
+A: Rama and Sita
+- Brahma and Vishnu
+- Rama and Krishna
+- Krishna and Shiva
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the founder of the International Society for Krishna Consciousness, known as the Hare Krishna?
+A: Prabhupada
+- George Harrison
+- Sai Baba
+- Dalai Lama
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Lord Ganesh, one of the most worshipped divinities in Hinduism, has the head of what animal?
+A: elephant
+- cobra
+- lion
+- bear
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these belonged to the highest-ranking Hindu caste?
+A: priests
+- widows
+- warriors
+- workers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Krishna is an incarnation of which Hindu god?
+A: Vishnu
+- Buddha
+- Shiva
+- Brahma
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Book of Esther, Esther replaced this disobedient Biblical queen.
+A: Queen Vashti
+- Queen Ruth
+- Queen Mary
+- Queen of Sheba
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This brave Biblical woman led the Israelites to victory in the battle against Sisera.
+A: Deborah
+- Rebecah
+- Leah
+- Sarah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, King David saw this beautiful woman bathing, and immediately desired her, but she was married.
+A: Bathsheba
+- Ahinoam
+- Abigail
+- Michal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Biblical woman couldn't have children, but finally God granted her a son, who was to be named Samuel and become one of the Bibles most prolific prophets of all time.
+A: Hannah
+- Abigail
+- Peninnah
+- Hagar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the New Testament, this woman had a son called John the Baptist.
+A: Elizabeth
+- Martha
+- Maacah
+- Mary
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Book of Exodus, this brave mother hid her young baby son, Moses, in a basket along the Nile River, so that no one could kill him.
+A: Jochebed
+- Miriam
+- Martha
+- Zipporah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This biblical heroine hid two Israelite spies in her house under stalks of flax.
+A: Rehab
+- Leah
+- Naomi
+- Rachel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Bible, this woman gave birth to male twins and as she was in labor the twins jostled each other, one babys hand grasping the heel of the other infants foot.
+A: Rebekah
+- Rachel
+- Leah
+- Hagar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Biblical woman poured perfume on Jesus feet and wiped them with her hair.
+A: Mary
+- Keturah
+- Samaritan woman
+- Sarah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, this woman became a widow and decided to live with her mother-in-law instead of going home to her family. She then married Boaz.
+A: Ruth
+- Naomi
+- Oprah
+- Esther
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these architects designed St. Peters Basilica in Rome?
+A: Carlo Marchionni
+- Donato di Niccolò di Betto Bardi
+- Michelangelo di Lodovico Buonarroti Simoni
+- Gian Lorenzo Bernini
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Temple of Vespasian was begun by Titus after whose death?
+A: his father, Vespasian
+- his brother-in-law, Jesus
+- his brother, Domitian
+- his best friend, Tiberius
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the only automobile brand named after a Jew?
+A: Citroen
+- Oldsmobile
+- Duesenberg
+- Auburn
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these great home run hitters was Jewish?
+A: Hank Greenberg
+- Tony Gwynn
+- Jimmy Foxx
+- King Kong Keller
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On Columbus first trip to the new world, many Jews were employed by Columbus. What was the highest job held by a Jew?
+A: Translator
+- Weatherman
+- Treasurer
+- Supply commander
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What religious article must every unmarried Jewish woman wear?
+A: None
+- Red String
+- Star of David
+- Fringes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the first human who murdered a human according to the Bible?
+A: Cain
+- Eve
+- Adam
+- Abel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Biblical figure built an ark on top of a mountain?
+A: Noah
+- Moses
+- Jacob
+- Joseph
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Biblical hero split the sea so that he and his people could go across?
+A: Moses
+- Noah
+- Joseph
+- Jacob
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the name Moses mean according to the Bible?
+A: taken from the water
+- Prince of Egypt
+- beautiful
+- sour
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the subject of the first Book of the Talmud ?
+A: Blessings
+- There is no first book
+- Civil Torts
+- Shabbat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: It is considered that the Jewish Golden Age occurred in this country.
+A: Spain
+- France
+- Israel
+- India
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1776, when we Jews declared themselves free from England, which British colony had the most Jews?
+A: Jamaica
+- Union of South Africa
+- Australia
+- Canada
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On the holy day, Simchat Torah, Jews finish reading the five books of the Torah and do what immediately after?
+A: Start again
+- Throw a party
+- Discuss the days events
+- Have a meal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jews build temporary huts for this holy day.
+A: Sukkot
+- Hannukah
+- Yom Kippur
+- Rosh Hashannah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the Hebrew expression Mazel Tov mean?
+A: Good luck
+- Have a great day
+- Have an easy fast
+- Sorry
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Judaism divides The Old Testament into three parts, called this in English.
+A: Torah, Prophets, Wisdom Literature
+- Torah, Pentatuch, Prophets
+- Torah, Histories, Pentatuch
+- Torah, Chronicles, Major Prophets
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what book of The New Testament was John the Baptist beheaded?
+A: Matthew
+- John
+- Luke
+- Mark
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the laws in the Ten Commandments of the New Testament is conceived to be the greatest one?
+A: Love the Lord with all your heart, soul and mind
+- Honor your father and your mother
+- You shall not steal
+- Love your neighbor as yourself
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the third book of the New Testament?
+A: Luke
+- Mark
+- Matthew
+- Jonh
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did Jesus do to the man with leprosy, according to The New Testament?
+A: touched him and cured him
+- ignored him
+- gave him medicine
+- prayed for him
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which book of The New Testament is the following passage found Ask and it will be given to you;seek and you will find;knock and the door will be opened to you?
+A: Matthew
+- Psalms
+- Acts
+- Luke
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Abrahams wife according to the book of Genesis?
+A: Sarah
+- Rebekah
+- Rachel
+- Leah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Isaacs wife according to the book of Genesis?
+A: Rebekah
+- Leah
+- Rachel
+- Sarah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The book of Genesis tells that when Esau and Jacob were born, Jacob grabbed hold of what?
+A: Esaus heel
+- Esaus hand
+- Esaus hair
+- Esaus food
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Torah, what did Esau trade his birthright with Jacob for?
+A: Bread and lentil stew
+- Bread and wild game
+- Bread and vegetables
+- Manna
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Jacobs first wife in the book of Genesis?
+A: Leah
+- Sarah
+- Rebekah
+- Rachel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who founded the Scientology philosophy and religion?
+A: L. Ron Hubbard
+- Marion Davis
+- Jason Beghue
+- Judson Lord
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This actor, who made it big as a high school gang member, delivering paint and flying airplanes, is one of the most famous Scientologists.
+A: John Travolta
+- Hayward Nelson
+- Christian Slater
+- Brad Pitt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these voice actors/actresses from The Simpsons series, is a Scientologist?
+A: Nancy Cartwright
+- Dan Castellaneta
+- Hank Azaria
+- Harry Shearer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Scientologist played the wife of “The King of Queens?
+A: Leah Remini
+- Juliette Lewis
+- Mimi Rogers
+- Ann Archer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these musicians is not a Scientologist?
+A: Michael Bolton
+- Chick Correa
+- Beck
+- Brandy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Scientologist started the EST movement?
+A: Werner Erhard
+- David Miscavige
+- Greta Van Susteren
+- Sonny Bono
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The title of what book in the Bible means departure?
+A: Exodus
+- Lamentations
+- Genesis
+- Deuteronomy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the book title Genesis?
+A: beginning
+- God
+- man
+- creation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What book in the Bible was named after the successor of Moses?
+A: Joshua
+- Isaiah
+- Ezekiel
+- Jeremiah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where can you find the story of Adam and Eve?
+A: Book of Genesis
+- Book of Jeremiah
+- Book of Lamentations
+- Book of Exodus
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which 10th century Ashkenazi Rabbi outlawed polygamy?
+A: Rabbi Gershom
+- Rabbi Levi Ben-Meir
+- Rabbi Judah
+- Rabbi Feinstein
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the collection of stories, legends, and allegorical interpretations of the Hebrew Bible Tanach?
+A: Midrash
+- Gemara
+- Kislev
+- Mishnah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The first day of the Jewish New Year, Rosh Hashanah, can only occur on which of these days?
+A: Monday, Tuesday, Thursday or Saturday
+- Sunday, Tuesday, Wednesday or Friday
+- Sunday, Monday, Wednesday or Friday
+- Monday, Thursday or Friday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Four Jewish jobs require ordination (or Smeecha). Which of these is not one of them?
+A: Cantor
+- Mohel
+- Shochet
+- Scribe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jewish American Sidney Franklin was greatly admired by Ernest Hemingway, as he was the first American to become successful in what occupation?
+A: Bullfighter
+- Boxer
+- Police officer
+- Politician
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Mike Epstein, Norm Sherry, Larry Sherry, and Barry Latman were all Jewish baseball players. What do they have in common?
+A: They all went to the same high school.
+- They all played for the Dodgers.
+- They all played for the Yankees.
+- The were all assassinated for political motives.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When did the Six Day War between Israel and the Arab states of Egypt, Jordan, and Syria begin?
+A: June 5, 1967
+- June 5, 1971
+- June 5, 1963
+- June 5, 1969
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1825, Jewish American diplomat and journalist Mordecai Manuel Noah tried to found what Jewish institution in the United States?
+A: A Jewish homeland in the United States
+- A Jewish rebellion organization in the United States
+- A Jewish government in the United States
+- A Jewish independent church in the United States
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first Jewish player in the United States National Hockey League?
+A: Sam Rothschild
+- Mathieu Schneider
+- Ernie Grunfield
+- Issac Berger
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these terms is used by Jews to refer to the Old Testament?
+A: Tanakh
+- Torah
+- Tehillim
+- Schmuel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The most important religious document for the Jews, Torah, is written in what language?
+A: Hebrew
+- Arabic
+- Syriac
+- Aramaic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these prayers is traditionally sung before sunset on Yom Kippur, the Jewish Day of Atonement?
+A: Kol Nidre
+- Slichot
+- Tanaim
+- Dor v Dor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This is the holiest city in Judaism and the spiritual center of the Jewish people. It also plays an important role in Christianity and Islam.
+A: Jerusalem
+- Constantinople
+- Medina
+- Mecca
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Temple Mount, the Church of Holy Sepulchre and the Western Wall are landmarks found in this city.
+A: Jerusalem
+- Baghdad
+- Ohrid
+- Constantinople
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who built the Temple of Jerusalem also known as the Holy Temple?
+A: King Solomon
+- Constantine I Emperor
+- King Ferdinand
+- Justinian Emperor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When was Jerusalem conquered by the Islamic Caliphate?
+A: In 638
+- In 1500
+- In 340
+- In 1040
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Jesus birthplace according to the Bible?
+A: Bethlehem
+- Jerusalem
+- Constantinople
+- Nazareth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where is The Milk Grotto Church of Virgin Mary located?
+A: Bethlehem
+- Jerusalem
+- Nazareth
+- Baghdad
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was king when Jesus was born?
+A: King Herod
+- King Solomon
+- King David
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Book of Matthew, what did Jesus say to the man with leprosy when he touched him?
+A: Be Clean!
+- Be cured!
+- Be Healed!
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Whose mother-in-law was lying in bed with a fever in the Book of Matthew?
+A: Peter
+- James
+- John
+- Mark
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the apostles betrayed Jesus?
+A: Judas Iscariot
+- Simon the Zealot
+- Philip
+- Matthew
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where did Ruth live when she met her first husband according to the Book of Ruth?
+A: Moab
+- Bethlehem
+- Jerusalem
+- Judah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Book of Ruth, who was Ruths mother-in-law that she would not abandon?
+A: Naomi
+- Mary
+- Orpah
+- Rahab
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Ruths sister-in-law according to the Book of Ruth?
+A: Orpah
+- Oprah
+- Rahab
+- Naomi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Book of Ruth, after the deaths of Naomis husband and her two sons, Naomi wanted to leave Moab. Where did she go?
+A: Bethlehem
+- Joppa
+- Jerusalem
+- Ninevah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Book of Ruth, what did Ruth do to indicate that she wanted to be redeemed?
+A: Sleep at Boaz feet.
+- Bow down to Boaz
+- Wash Boaz feet.
+- Sing to Boaz
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Book of Ruth, what did the kinsman-redeemer give to Boaz to indicate that Boaz would be the redeemer of Ruth?
+A: His sandal
+- A signed piece of paper
+- 500 shekels
+- His cloak
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Ruth and Boazs son in the Book of Ruth?
+A: Obed
+- Jesse
+- David
+- Salmon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Book of Ruth comes after this book.
+A: Judges
+- Joshua
+- Esther
+- Daniel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Finish the title of this book of the Old Testament: The Song of _____
+A: Solomon
+- Job
+- Ruth
+- Joel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which book of the Old Testament of the Bible has the least number of chapters?
+A: Obadiah
+- Haggai
+- Zephaniah
+- Habakkuk
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which book of the Old Testament has the most chapters?
+A: Psalms
+- Genesis
+- Isaiah
+- Jeremiah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The first two books in the Old Testament are Genesis and Exodus. What is the name of the third book?
+A: Leviticus
+- Deuteronomy
+- Numbers
+- Joshua
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the title of the last book of the Old Testament?
+A: Malachi
+- Job
+- Zechariah
+- Haggai
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these books doesn't belong with the others?
+A: Jude
+- Ezekiel
+- Lamentations
+- Genesis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these books of the Old Testament is not divided into parts I and II?
+A: Numbers
+- Kings
+- Samuel
+- Chronicles
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first US President whose name appeared on the charter of a synagogue?
+A: Franklin Pierce
+- Millard Fillmore
+- George Washington
+- John F. Kennedy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first Jew to serve as a diplomat for the USA?
+A: Mordechai Noah
+- Harvey Lembeck
+- Judah Benjamin
+- Noah Hershey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first Jew to be offered a position on the US Supreme Court?
+A: Judah Benjamin
+- Benjamin Cardoza
+- August Belmont
+- Louis Brandeis
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first Jew to serve as US Minister to The Hague?
+A: August Belmont
+- Judah Benjamin
+- John Hays
+- Henry Androwsky
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During the Revolutionary War many Jews volunteered to fight the British and there was even a Jew Company. Where were the members of this company from?
+A: Charleston, S.C.
+- Philadelphia, PA.
+- Boston, MA.
+- New York City, NY.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first President of Israel?
+A: Chaim Weizmann
+- David ben -Gurion
+- Golda Meir
+- Mosahe Dayan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was famous for saying We will fight the War [WWII] as if there were no White Paper and the White paper as if there were no war.?
+A: David Ben-Gurion
+- Menachem Begin
+- Moshe Dayan
+- Golda Meir
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which successful Israeli General lost an eye and was famous for wearing an eye patch?
+A: Moshe Dayan
+- Moshe Malone
+- Moshe ben-Aram
+- Moshe Sharrett
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the term Chabad, as in Chabad Hasidism, mean?
+A: It stands for wisdaom, understanding and knowledge.
+- Its the name of the place where this form of Hasidism began
+- Its the name of the first Chabad Rabbi.
+- It stands for healing the World.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What king of Babylon took over Jerusalem in the first chapter of the Book of Daniel?
+A: Nebuchadnezzar
+- Jehoiakim
+- Darius
+- Belshazzar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Book of Daniel, upon his arrival in Babylon, what was Daniels name changed to?
+A: Belteshazzar
+- Meshach
+- Belshazzar
+- Shadrach
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What were the Hebrew names of Shadrach, Meshach and Abednego according to the Book of Daniel?
+A: Hananiah, Mishael and Azariah
+- Hananiah, Michael and Amos
+- Hananiah, Mark and Amos
+- Hananiah, Michael and Abraham
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the second chapter of the Book of Daniel, what did King Nebuchadnezzar have a dream about?
+A: A statue
+- A tree
+- A goat
+- A temple
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In King Nebuchadnezzars dream from the second chapter of the Book of Daniel, what kingdom does the head of gold represent?
+A: Babylonian Empire
+- Roman Empire
+- Medo-Persia Empire
+- Greek Empire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kingdom do the legs of iron represent in King Nebuchadnezzars dream in the second chapter of the Book of Daniel?
+A: Roman Empire
+- Medo-Persian Empire
+- Greek Empire
+- Babylonian Empire
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Book of Daniel, what would Shadrach, Meshach and Abednego not bow down to?
+A: An image of gold
+- An image of silver
+- King Nebuchadnezzar
+- King Xerxes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Since they did not bow down, as King Nebuchadnezzar commanded, what happened to Shadrach, Meshach and Abednego in the Book of Daniel?
+A: They were thrown into a fiery furnace.
+- They were sent to the gallows.
+- They were thrown into a den of lions.
+- They were stoned with rocks.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was king of Babylon when Darius the Mede took over?
+A: Belshazzar
+- Nebuchadnezzar
+- Belteshazzar
+- Xerxes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the Book of Daniel, what did King Darius decree would happen if anyone prayed to any god or person, except for him for a period of 30 days?
+A: They would be thrown into the lions den.
+- They would be beheaded.
+- They would be stoned.
+- They would be thrown into a fiery furnace.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who led the Jewish revolt against the Roman Empire in the period from 132 to 135?
+A: Bar Kochba and Rabbi Akiva
+- The Savoraim
+- Judas Maccabee and his family
+- Eliezer Ben Ephraim
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What distinction does Moses Alexander hold?
+A: He was the first Jewish governor in the USA.
+- He was the first Jew to get an M.D. degree in the USA.
+- He was the first Jewish candidate for the American Presidency.
+- He was the first Jewish US Senator.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What distinction does Frank Wolf hold?
+A: He produced the first Yiddish play in then USA.
+- He was the first Jewish general in the US Army.
+- He was the first Jewish recipient of the Pulitzer Prize.
+- He was the first Jewish member of the House of Representatives.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of the first union for actors in the US?
+A: The Hebrew Actors Union
+- The Screen Actors Guild
+- The Yiddish Actors Union
+- The Jewish Actors Guild
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did Rose and Morris Michtom create in 1902?
+A: The Teddy Bear
+- The endoscope
+- The credit card
+- The vacuum tube
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Victor David Brenner remembered for?
+A: He made the portrait of Lincoln found on the US penny.
+- He was the first Jewish mayor in the USA.
+- He painted the painting Washington Crossing the Delaware.
+- He was the first Jewish general in the US Army.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which settlement is famous as the location of one of the most spectacular craters in Israel?
+A: Mitzpeh Ramon
+- Kfar Yaackov
+- Kiryat Shemona
+- Acre
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which organization was founded by Rabbi Ben Frankel in 1923?
+A: The Hillel Foundation
+- The Jewish National Fund
+- Hebrew Union College
+- Hadassah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Israeli city is a sister city of New York City?
+A: Tel Aviv
+- Haifa
+- Netanya
+- Jerusalem
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Can an egg laid on a holy day (a Yom Tov) be eaten?
+A: Rabbi Hillel says no, but Rabbi Shammai says yes.
+- Definitely no
+- Definitely yes
+- Rabbi Hillel says yes, but Rabbi Shammai says no.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Jewish woman is often considered the First Lady in Television News.
+A: Dorothy Fuldheim
+- Hannah Senesh
+- Barbara Walters
+- Glickl von Hamelin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This man and his partner, Mort Shuman, wrote almost 1,500 songs. His writings include: Viva Las Vegas, Prisoner of Love, Sweets for My Sweets, This Magic Moment, and Suspicion.
+A: Doc Pomus
+- Alex Bernstein
+- Davis Fuldheim
+- Brian Epstein
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is strange about the edible vegetable Salicornia, which Israel exports to Europe?
+A: The vegetable is also used in glass-making.
+- It can only be eaten cooked.
+- The plant is 100% edible.
+- It is completely salt-free.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What city is called The capital of the Negev (desert)?
+A: Beer Sheva
+- Netanya
+- Haifa
+- Jaffa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is Gal Friedman?
+A: He was the first Israeli to win an Olympic gold medal.
+- He was the first Israeli UN Ambassador.
+- She was Israels first Ambassador to the USA.
+- She was the first Israeli to win a Nobel Prize.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Israeli city, which features many beautiful beaches and beautiful seashore views, is also the site of the first IKEA in Israel.
+A: Netanya
+- Jaffa
+- Hadera
+- Kiryat Shemona
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: You can go snow skiing in the area of which Israeli mountain?
+A: Mt. Hermon
+- Mt. Nebo
+- Mt. Carmel
+- Mt. Sinai
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Knesset is the Israeli parliament. In the Knesset building there is a tapestry by this famous artist.
+A: Chagal
+- Ginsberg
+- Willensky
+- Picasso
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This great proponent for peace and understanding, who was Mayor of Jerusalem for 28 years, died in January , 2007.
+A: Teddy Kollek
+- Moshe Tellek
+- Ariel Sharon
+- Illiyon Golan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these holidays does not have a fast associated with it?
+A: Sukkot
+- Tisha BAv
+- Purim
+- Passover
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Ilon Ramon?
+A: The first Israeli astronaut
+- The first Israeli to win the Nobel Prize in Literature
+- The first Israeli tomplay in the NBA.
+- The first Israeli Ambassador to Egypt since Moses
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jewish women often wear a piece of jewelry with the shape of human hand and sometimes writings on it. What is it called?
+A: Hamsa
+- TziTzit
+- Aron
+- Mezzuzah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Jewish traditions, what is the ceremony for the naming of a female baby on the evening of her fifth day?
+A: The Eve of the Sixth
+- Sarahs Ceremony
+- The Confirmation
+- Pinyin Ha-ben
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During Jewish wedding ceremonies, the bride and groom stay under a canopy. What is this canopy called?
+A: Chupah
+- Chutzpah
+- Chanukia
+- Tallit katan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The word Channukah, which refers to a Jewish tradition, means what in Hebrew?
+A: Dedication
+- Celebration
+- Winter
+- Pilgrimage
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What meals are typically eaten during the celebrations of the Channukah holiday?
+A: Potato pancakes and jelly doughnuts
+- Potato pancakes and flat bread
+- Boiled chicken and dumplings
+- Jelly doughnuts and flat bread
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the traditional food for Shavuot, a major festival in Judaism?
+A: Dairy products
+- Boiled chicken
+- Fish
+- Potato dishes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which line contains the correct names of the three Pilgrimage Festivals in Judaism?
+A: Sukkot, Passover, and Shavuot
+- Passover, Channukah, and Shavuot
+- Rosh Hashannah, Yom Kippur, and Channukah
+- Rosh Hashannah, Yom Kippur, and Sukkot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which line represents the correct beginning of the Shema prayer?
+A: Hear, O Israel! The Lord is our God! The Lord is One!
+- Hear, O Israel! Bless the Lord who gave us the Torah!
+- Blessed be the name of the glory of His kingdom!
+- Blessed be the name of the Lord who made our bread!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these people do Jews consider to be their historical religious Patriarchs?
+A: Abraham, Issac, and Jacob
+- Abraham, Moses, and David
+- Abraham, Moses, and Solomon
+- Moses, David, and Solomon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is considered the father of the Jewish political movement and ideology of Zionism?
+A: Theodor Herzl
+- Alfred Dreyfus
+- I .L. Peretz
+- Sholom Aleichem
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Jewish children are considered grown up enough to be responsible for their actions at what age?
+A: Boys at 13, girls at 12
+- All children above 13
+- Boys at 14, girls at 13
+- Boys at 13, girls at 14
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the Hebrew toast lChaim!?
+A: To life!
+- To our country!
+- To health!
+- To success!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, God commanded this prophet to anoint David as king.
+A: Samuel
+- Abiathar
+- Ahimelech
+- Saul
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, David played this instrument to Israels first king, Saul.
+A: Harp
+- Bongos
+- Flute
+- Guitar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Davids father according to the Bible?
+A: Jesse
+- Samuel
+- Solomon
+- Eliab
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, David was very close friends with this son of King Saul.
+A: Jonathan
+- Shammah
+- Joshua
+- Abner
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, David married this daughter of Saul.
+A: Michal
+- Merab
+- Serah
+- Ruth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Jewish tribe did David belong to?
+A: Judah
+- Naphtali
+- Benjamin
+- Simon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How long has Tel Aviv been the capital of Israel?
+A: None of these
+- Since 1967
+- Since 1948
+- Since 1984
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who named Tel Aviv?
+A: Nahum Sokolow
+- David Ben Gurion
+- Chaim Nachman Bialik
+- Joshua
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the Arabic name for Tel Aviv?
+A: Tal al-rabey
+- Yaffa
+- Jebu al-Etzion
+- Gush Dan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of stone was used to build the Western or Wailing Wall in Jerusalem?
+A: Limestone
+- Safedstone
+- Gnesis
+- Granite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first mayor of Tel Aviv?
+A: Meir Dizengoff
+- Israel Rokach
+- David Bloch
+- Chaim Levanon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the Israeli National Theater?
+A: Habima
+- Notzar
+- Tzavata
+- Beit Lessin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what language do Ethiopian Jews read Torah?
+A: Gez
+- Arabic
+- Amharic
+- Hausau
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Israels number one agricultural export?
+A: flowers
+- bananas
+- seedless watermelon
+- oranges
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What term is used to describe a persons return to live in Israel?
+A: aliyah
+- midinayah
+- shiddoch
+- gaboniah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the organization that promotes a return to Israel?
+A: The Jewish Agency
+- The Gush Etzion
+- The Vaad Harabbonim
+- The Karaite
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of museum is the Batey Haosef Museum in Tel Aviv?
+A: military
+- jewelry
+- performance art
+- modern art
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which part of Israel is famous fro producing wine?
+A: Golan Heights
+- The Negev
+- Lod
+- Eilat
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is given credit for reviving the Hebrew language?
+A: Eliezer Ben Yehuda
+- Hannah Senesh
+- Joseph Trumpeldor
+- David Ben Gurion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What poem written by Chaim Nachman Bialik inspired many people to immigrate to Israel?
+A: The City of the Killings
+- The New Colossus
+- Rabbi BenEzra
+- Babi Yar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Arthur Loomis Harmon, who helped design the Empire State Building, designed what building in Jerusalem?
+A: The YMCA
+- The King David Hotel
+- The Kinnesset
+- The Water Clock Tower Hotel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where in Israel was the Mishna written?
+A: The Galilee
+- Qumran
+- Jerusalem
+- The Negev
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote Psalm 23?
+A: David
+- Moses
+- Solomon
+- Ethan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How many books is the Book of Psalms divided into?
+A: Five
+- Four
+- Two
+- Three
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are Psalms 120 to 134 referred to as?
+A: Psalms of Ascent
+- Psalms of David
+- Psalms of God
+- Hymns
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the earliest author of a psalm?
+A: Moses
+- David
+- Ezra
+- Asaph
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Psalm 23, the Lord is referred to as what?
+A: My Shepherd
+- My Provider
+- My God
+- My Hope
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The following lines are from which psalm? For You formed my inward parts; You wove me in my mothers womb. I will give thanks to You, for I am fearfully and wonderfully made.
+A: Psalm 139
+- Psalm 23
+- Psalm 150
+- Psalm 119
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Book of Psalms is classified as what type of book in the Bible?
+A: Poetic
+- Historical
+- Apocalyptic
+- Prophetic
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During her testimony at her trial, Joan of Arc stated she preferred which of the following to the sword?
+A: Banner
+- Knitting
+- Praying
+- Bible
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where was Joan of Arc captured by Burgundian forces?
+A: Compiegne
+- Reims
+- Orleans
+- Paris
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was Joan of Arc accused of at her trial?
+A: Heresy
+- Murder
+- Perjury
+- High treason
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: To what kind of capital punishment was Joan of Arc condemned?
+A: Burning at the stake
+- Hanging
+- Drowning
+- Beheading
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What extremely brave attempt to escape did Joan of Arc make while she was imprisoned in Rouen?
+A: She jumped from the tower where she was held prisoner.
+- All of these
+- She knocked a guard unconscious and tried to put on his armor and escape.
+- She pretended she was very sick and then tried to run away.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the famous sci-fi author that created Scientology?
+A: L. Ron Hubbard
+- Isaac Asimov
+- Robert A. Heinlein
+- Arthur C. Clarke
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the book, that states points of the scientologic doctrine for the first time?
+A: Dianetics: The Modern Science of Mental Health
+- The Study of Scientology
+- The Scientology Bible
+- Final Blackout
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the evil alien dictator who, according to Scientologists, placed millions of people on earth and killed them, using hydrogen bombs?
+A: Xenu
+- Space Hitler
+- Domo
+- Terl
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these celebrities is not a scientologist?
+A: Jack Nicholson
+- John Travolta
+- Juliette Lewis
+- Tom Cruise
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the term that scientologists use to describe traumatic recordings that cause mental and psychosomatic physical problems?
+A: engrams
+- scientogs
+- hate particles
+- dianetics
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do the eight corners of the Scientology cross symbolize?
+A: the eight dynamics of life
+- the eight planets orbiting the Sun
+- the eight messiahs of Scientology
+- the arms of the evil intergalactic emperor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these countries does not recognize Scientology as an official religion?
+A: Germany
+- Zimbabwe
+- Tanzania
+- Spain
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the literal meaning of the word scientology?
+A: The Study of Knowledge
+- The Study of the Self
+- The Study of Hubbard
+- The Study of the Universe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the term scientologists use to describe an immortal spiritual being?
+A: a thetan
+- a hubbard
+- a cleared one
+- a ghost
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Rosh Chodesh?
+A: Celebration of the new month
+- The first book of the Talmud
+- A fast day that occurs a day after Rosh Hashanah
+- The first book of the Torah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Yom Sheni shel Galuyot?
+A: The extra day of observance of some holidays in the Diaspora
+- The special prayer shawl worn by men every day
+- The last day of Passover
+- The second Torah read in synagogues on Saturday
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is Yichuss?
+A: Special honor you get from family members
+- The special prayer shawl worn by women
+- A fast day celebrated on the day before Passover
+- The first book of the Kabbalah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Yom Yerusalyim celebrate?
+A: The unification of the City of Jerusalem after the Six Days War
+- The building of the Second Temple in Jerusalem
+- The peace treaty between Egypt and Israel at Camp David
+- The building of the First Temple by Solomon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do we call the first written book of the Kabbalah?
+A: Zohar
+- Beraishees
+- Devarim
+- Shimote
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the two major pronunciations of Hebrew?
+A: Ashkenazi and Sephardeet
+- Giladi and Sawpharteet
+- Zechut and Akivat
+- Germaneet and Yemanee
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are Dam, Tzefardea, Kinim?
+A: The first three plagues G-D put upon the Egyptians
+- The names of the three major holidays Jews celebrate in September and October
+- The three books of the Torah
+- The national anthem of Israel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do we call the language spoken by Jews in Spain and Portugal, which consisted of mainly Spanish and Hebrew words written in Hebrew letters?
+A: Ladino
+- Yiddish
+- Esperanto
+- Esperanza
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does Aygel Hah Zahav refer to?
+A: The golden calf built by Aaron.
+- The Book of Psalms.
+- Special prayers said at bedtime and and sunrise.
+- The red heifer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Hebrew term means genius?
+A: gaon
+- Chassid
+- mitganaiyim
+- Chabad
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is considered the first Chassidic Rabbi?
+A: the Baal Shem Tov
+- Rabbi Akiba
+- Rabbi Hillel
+- Rabbi Shammai
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is not one of the four main forms of Tibetan Buddhism?
+A: Chan
+- Gelug
+- Nying
+- Sakya
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the title of the leader of the Kagyu, one of the four major schools of Tibetan Buddhism?
+A: Karmapa
+- Chogyum Trungpa
+- Pachen Lama
+- Dalai Lama
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the Tibetan King who is said to have brought and solidified Buddhism in Tibet?
+A: Songtsen Gampo
+- Marpa
+- Tilopa
+- Genghis Khan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which word refers to a Tibetan Buddhist lama or other religious figure, who has consciously decided to be reborn, in order to continue his/her religious pursuits?
+A: Tulku
+- Terma
+- Lama
+- Terton
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the founder of the first Tibetan Buddhist Dharma center in the West?
+A: Chogyam Trungpa
+- Dalai Lama
+- Thich Nhat Hanh
+- Pema Chodren
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the second highest lama in the Gelugpa lineage of Tibetan Buddhism?
+A: Panchen Lama
+- Khenpo Gangshar Rinpoche
+- Dalai Lama
+- Karmapa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Padmasambhava, a widely revered Indian Buddhist master who founded the Tantric school of Buddhism in the 8th century, is known by what other name?
+A: Guru Rinpoche
+- Shakyapa Rinpoche
+- Lama Zopa Rinpoche
+- Totally Awesome Indian Dude
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Dalai Lama and the Karmapa are believed to be emanations of what deity?
+A: Chenrenzig
+- Palden Lhamo
+- Tara
+- Dorje Shug-dun
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Holy Grail is sometimes associated with which magical object in Celtic mythology?
+A: The cauldron of Bran
+- The spear of Lug
+- The boat of Lyr
+- The stone of Fál
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who wrote Joseph dArimathie, the first literary work to link the Holy Grail with the Last Supper of Jesus and Joseph of Arimathea?
+A: Robert de Boron
+- Geoffrey of Monmouth
+- Chrétien de Troyes
+- Thomas Malory
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Arthurian legend Percival first saw the Holy Grail in the castle of the Fisher King, who was badly wounded in this part of the body.
+A: in the groin
+- in the shoulder
+- in the neck
+- in the arm
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Percival was the first knight in Arthurian legend to see the Holy Grail in the castle of the Fisher King. He could not heal the King’s wound, though. Why?
+A: He did not ask the right question.
+- He was not well-intentioned.
+- He was not the chosen one.
+- He was cursed by The Green Knight.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Three Knights of the Round Table get to see the Holy Grail. First Percival, then Bors and next who of the following?
+A: Galahad
+- Mordred
+- Gawain
+- Lancelot
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the mystery novel The Da Vinci Code by Dan Brown the secrets of the Holy Grail are kept by this secret society.
+A: The priory of Sion
+- The order of the Phoenix
+- The Illuminati
+- The order of the Dragon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Holy Grail was a popular theme in many literary works from the 19th century such as the Arthurian cycle The Idylls of the King. Who was its author?
+A: Alfred, Lord Tennyson
+- Dante Gabriel Rossetti
+- Jane Austin
+- Walter Scott
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The search for The Holy Grail is one of the central themes in the opera Persifal by this German composer.
+A: Richard Wagner
+- Karl Maria von Webber
+- Robert Schumann
+- Franz Fischer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At Christmas, Christians celebrates the Nativity or birth of Jesus Christ in which city?
+A: Bethlehem
+- None of these
+- Nazareth
+- Jerusalem
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Christian saint, regarded as the first martyr of Christianity, is commemorated on December 27 or 26?
+A: Saint Stephen
+- Saint Matthew
+- Saint Andrew
+- Saint Paul
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On September 8 or September 21, Eastern Orthodox Christians celebrate the birth of this important biblical figure to parents Joachim and Anna.
+A: Virgin Mary
+- King Solomon
+- John the Baptist
+- King David
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which event is regarded as the greatest feast in the Christian calendar?
+A: Resurrection of Jesus
+- Ascension of Christ
+- Epiphany
+- Nativity of Christ
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He is considered to be the first Jew to set foot on land that would become part of the USA.
+A: Joachim Gaunse
+- Asser Lev
+- Luis de Torres
+- Solomon Franco
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1649 he was warned out of trying to settle in Boston.
+A: Solomon Franco
+- Joachim Gaunse
+- Asser Lev
+- Luis de Torres
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1656 the first Jewish cemetery in the USA was founded in this city.
+A: New York City, NY
+- Philadelphia, PA
+- Newport , RI
+- Charleston, SC
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He is considered the first Jew on American land to get the right to serve in a militia.
+A: Asser Levy
+- Asser Lev
+- Solomon Franco
+- Myer Myers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This was the first colony to give Jews full political rights.
+A: New York
+- Pennsylvania
+- Rhode Island
+- South Carolina
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This offered Jews full equality in all future US territories and states.
+A: The Northwest Territory Act
+- The Future Farm and Territory Act
+- The Stamp Act
+- The Homestead Act
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was the first Jew to serve in a state legislature.
+A: Dr. Levi Myers
+- Jonas Phillips
+- Myer Myers
+- Asser Levy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This famous pirate, who was a marrano, played a significant role in American history.
+A: Jean Lafitte
+- Alexander Hamilton
+- Lafayette
+- John Jay
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was the first Jewish Commodore in the US Navy. He ended the practice of flogging which used to be an accepted form of punishment in the US Navy.
+A: Uriah Phillip Levy
+- Abraham Moise Silver
+- Myer Myers
+- Asser Lev
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Bnai Brit , a well known social welfare organization, was formed to help people who suffered in this American tragedy.
+A: The great Chicago fire.
+- The sinking of the Chalmers
+- The Civil War
+- The San Francisco earthquake
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was the first American-born Rabbi to lead a Chassidic group.
+A: Rabbi Levi Yitzach Halevi Horowitz
+- Rabbi Abba Hillel Silver
+- Rabbi Chaim Nathan Silver
+- Rabbi Jacob ben Yakov Halevy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following may save sinners according to the King James version of the Bible?
+A: personal relationship with God through His Son Jesus Christ
+- membership in a certain religion
+- good works like almsgiving and fasting
+- baptism
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the punishment for human sins as it is written according to the Bible?
+A: second or spiritual death
+- excommunication from the religion
+- longer life
+- physical death
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At Nazareth, this Biblical figure grew and waxed in spirit. His name means the anointed one.
+A: Jesus Christ
+- Isaac
+- Paul
+- Moses
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, Jesus turned water to wine in this wedding feast that He had attended in Cana. Which of His miracles was this?
+A: first miracle
+- last miracle
+- second miracle
+- least miracle
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, who should believers use as mediator between them and God when they pray?
+A: Jesus Christ
+- Mary
+- Joseph
+- John, the Baptist
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which epistle states that there is one mediator between God and men?
+A: Timothy
+- Ephesians
+- Philemon
+- Romans
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the King James Version of the Bible, what did God command people to do always, day and night?
+A: praying
+- rejoicing
+- drinking wine
+- sinning
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What three things does the religious concept of the Trimurti represent?
+A: Creator, Protector, and Destructor
+- Father, Grandfather, and Son
+- Heaven, Earth and Hell
+- Father, Mother, and Child
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Biology divides cellular life forms into three basic life domains. What are they?
+A: Archaea, Bacteria, and Eucaryota
+- Endoderm, Mesoderm, and Exoterm
+- Archaea, Glycosis, and Endoderm
+- Archaea, Mesoder, and Exoterm
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which one of these three basic chemical compounds can turn the blue litmus into red?
+A: Acid
+- Salt
+- Base
+- None of them
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: St. Nicholas the Wonderworker is the patron saint of which of the following?
+A: All of these
+- Merchants
+- Archers
+- Sailors
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where was the historical Saint Nicholas born?
+A: Asia Minor
+- Cartagena
+- His birthplace is unknown.
+- Rome
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Saint Nicholas was released from prison in 313, after this emperor issued the Edict of Milan, extending official tolerance to Christianity.
+A: Constantine the Great
+- Octavian
+- Marcus Aurelius
+- Diocletian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The historical Saint Nocholas was a Greek Bishop of what ancient town?
+A: Myra
+- Beit Jala
+- Patara
+- Paternopoli
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Nicknamed Black Angel, he was a prominent commander in the Chechen separatist movement against Russia.
+A: Ruslan Gelayev
+- Magomed Khanbiyev
+- Mukhtar Suleimanov
+- Abdulkhalik Kurbanov
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: His name means King of Kings and he ruled the Malian Empire for over twenty years.
+A: Mansa Musa
+- Mustapha Kartali
+- Malcolm X
+- Margery Kempe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What statement is true about Saint Godric of Finchale?
+A: Both of these
+- He was never formally canonized.
+- He was an English hermit.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was an African-American Muslim minister and an advocate for the rights of African Americans.
+A: Malcolm X
+- Lamen Kebe
+- Sali-Bul Ali
+- Abdul Rahman Ibrahim Sori
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: James, one of the Twelve Apostles of Jesus, was known by which of these names?
+A: All of these
+- James, son of Alphaeus
+- James the Greater
+- James the Less
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was a Supreme Pontiff of the Roman Catholic Church and Sovereign of Vatican City from 1978 until his death in 2005.
+A: Pope John Paul II
+- John Paul I
+- Benedict XVI
+- Paul VI
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Spanish knight founded the Society of Jesus in 1534.
+A: Ignatius of Loyola
+- Martin Luther
+- Pope Paul V
+- John Calvin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He wrote the third Gospel and the Acts of the Apostles.
+A: Luke the Evangelist
+- John the Evangelist
+- Matthew the Evangelist
+- Mark the Evangelist
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He was a Christian saint from Egypt and a prominent leader among the Desert Fathers.
+A: Anthony the Great
+- Saint Menas
+- Saint Varus
+- Saint Rais
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What statement is true about Ignatius Loyola, a Spanish knight from a Basque noble family?
+A: All of these
+- He was the founder of the Jesuit Order.
+- He was canonized by Pope Gregory Ksaverity.
+- He was a religious leader during the Counter-Reformation.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Christian tradition, this saint attached a silver hand to the icon of Theotokos, which has since then been known as Three-handed?
+A: John of Damascus
+- Ignatius of Antioch
+- Cosmas of Maiuma
+- Abraham the Writer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the earliest identified Christian house church?
+A: Dura-Europos church
+- Monastery of Saint Anthony
+- Megiddo church
+- Saint-Pierre-aux-Nonnains basilica
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Coptic Orthodox monastery is located in an oasis in the Eastern Desert of Egypt.
+A: St. Anthony Monastery
+- St. George Monastery
+- St. Bishoy Monastery
+- St. Mina Monastery
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which statement is true about Saint-Pierre-aux-Nonnains basilica in Metz, France?
+A: All of these
+- It was built in 380 AD.
+- It was originally built to be part of a Roman spa complex.
+- It is one of the oldest churches in Europe.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the oldest cathedral in Germany?
+A: Cathedral of Trier
+- Hildesheim Cathedral
+- Regensburg Cathedral
+- Aachen Cathedral
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these churches was designed by Isidore of Miletus and Anthemius of Tralles, who were professors of geometry at the University of Constantinople?
+A: Hagia Sophia
+- Saint Catherine’s Monastery
+- None of these
+- The Church of Our Lady Mary of Zion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which monastery lies at the foot of Mount Sinai, where, according to the Hebrew Bible, Moses received the Ten Commandments from God?
+A: Saint Catherine’s Monastery
+- St. Anthony Monastery
+- St. Simeon Monastery
+- St. Paul Monastery
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What church was built over the cave that tradition marks as the birthplace of Jesus of Nazareth?
+A: Church of the Nativity, Bethlehem
+- Church of the Nativity, Raleigh
+- All of these
+- Church of the Nativity, Arbanassi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What did Emanuel Swedenborg claim?
+A: all of these
+- that the presence of the spiritual sense makes the Word Divine
+- that the Second Coming of Jesus Christ had occurred
+- that the Last Judgement had already occurred
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What prominent Swedish author called Emanuel Swedenborg nothing but a fool?
+A: Johan Henrik Kellgren
+- Carl Jung
+- August Strindberg
+- Honoré de Balzac
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is a work by Emanuel Swedenborg?
+A: All of these
+- Heaven and Hell
+- The Last Judgment
+- Arcana Coelestia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What happened in April 1745, when Emanuel Swedenborg was having dinner in a private room at a London tavern.
+A: All of these
+- Darkness fell upon his eyes.
+- He hurried home.
+- He saw a man sitting in the corner, who told him: Do not eat too much!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The first five books of the Old Testament are referred to as what?
+A: The Torah
+- The Sacred Writings of Abraham
+- The Code
+- The Bible
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Judaism, who is considered to be the first Jew ?
+A: Abraham
+- Moses
+- Noah
+- Adam
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the context of Judaism, who was Abrahams wife ?
+A: Sarah
+- Leah
+- Rachel
+- Rebekkah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why will Jews not eat pork?
+A: Pigs do not chew their cud and they do not have cloven hoofs
+- Pigs are symbols of evil
+- Pigs cause disease if not properly cooked
+- Pigs are dirty
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Judaism, what do we call food that is permissible to be eaten?
+A: Kosher
+- Parve
+- Fleisch
+- Gribnitz
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Judaism, what work is permissible on Sunday?
+A: Any work
+- Only transportation to synagogue
+- Charity
+- None
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word Rabbi mean?
+A: My teacher
+- My overseer
+- MY priest
+- My leader
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The first woman accused of witchcraft was burned around 1275. This was the reason for her condemnation.
+A: Having intercourse with the devil
+- Bringing misfortune
+- Participating in witch ring-dance rituals
+- Healing a child with magical water
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Many of witchcraft confessions were extorted by means of torture, called ordeal. This method of torture was not used during the process of the ordeal.
+A: The sound of trickling water
+- The Iron Maiden
+- The Thumbscrew
+- Hot pincers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Burning women who were supposedly witches was a common practice on the European continent. In England, however, they punished witches in this way.
+A: Hanged them
+- Starved them to death
+- Buried them alive
+- Stabbed them with a silver lance
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Most of the victims of the witch hunts were women. However, there were some men also burned, accused of being witches. This is why.
+A: They tried to protect women accused of witchcraft
+- They were more intelligent than other people
+- They collected herbs
+- They often went out for a walk during full moon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: As the witch hunts expanded, any woman could be tried as a witch, but in the beginning these were the most common victims of the Holy Inquisition.
+A: Old, lonely women
+- Educated women
+- Beautiful young girls
+- Women of middle age who gave birth to twins
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to The Old Testament, the prophet Jonah was sent to which city to warn its inhabitants of the coming judgment on them?
+A: Ninevah
+- Joppa
+- Ai
+- Tarshish
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Book of Genesis, what did G-D create last, on the sixth day, as almost an afterthought?
+A: Adam
+- Eve
+- The fishes of the waters
+- The birds of prey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the name of Abrahams first wife?
+A: Sarah
+- Haggar
+- Haggai
+- Ruth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was Issacs wife according to Genesis?
+A: Rebecca
+- Leah
+- Rachel
+- Ruth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Judaism has three Patriarchs -Abraham, Issac, and Jacob. Who are the four Matriarchs?
+A: Sarah, Rebecca, Leah, Rachel
+- Sarah, Rebecca, Ruth, Naomi
+- Sarah , Rebecca , Rachel, Ruth
+- Sarah , Rebecca , Leah, Ruth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not one of Jacobs twelve sons?
+A: Ephraim
+- Naphtali
+- Gad
+- Zebulon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of Jacobs only daughter according to Genesis?
+A: Dina
+- Leah
+- Laban
+- Mileah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Book of Genesis contains the first Biblical reference to someone being put into prison. Who was put into prison?
+A: Joseph
+- Cain
+- Potiphar
+- Judah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the third son of Adam and Eve, sometimes described as the quiet one?
+A: Seth
+- Eli
+- Abel
+- Nahor
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Hebrew people lived in the first ghetto when they were in Egypt. Where was this place?
+A: Goshen
+- Cannan
+- Barnes-Kaddesh
+- Nubia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the genealogy of Jesus, who was the father of Jesse?
+A: Obed
+- David
+- Boaz
+- Samson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which of the following lands did Job live when he was first mentioned in the book of Job?
+A: Uz
+- Judea
+- Galilee
+- Nazareth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was king of Judaea during the birth of Jesus?
+A: King Herod
+- King David
+- King Solomon
+- King Darius
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible after Sarahs death, Abraham married another woman. What was her name?
+A: Keturah
+- Jessica
+- Naomi
+- Sheba
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: From what tribe of Israel was Samson according to the Bible?
+A: Dan
+- Benjamin
+- Gad
+- Levi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This Biblical character is Jacobs father-in-law as well as father of Rachel and Leah.
+A: Laban
+- Terah
+- Noah
+- Aram-balam
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is the sixth book of the New Testament?
+A: Romans
+- Mark
+- Galatians
+- Luke
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to the Bible, when Naomi told her two daughters-in-law to leave her and go to their homes, which daughter-in-law decided to stay?
+A: Ruth
+- Rebbecca
+- Judy
+- Beth
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following did Jesus call first to be his disciple?
+A: Simon
+- Philip
+- James
+- Judas
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of person may you call Judas?
+A: A friend who betrayed you
+- Someone who follows you
+- A thief
+- A person who committed suicide
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following events can be referred to as an Armageddon?
+A: The last and completely destructive battle
+- A battle between former allies
+- A death of a charismatic leader
+- The last gathering of a group of friends
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How would you describe a Samaritan?
+A: A person who helps people in need
+- An enemy
+- A person who migrates to a foreign country
+- An egoist
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who is the salt of the earth?
+A: Decent, reliable people
+- People who spread gossips
+- People who do not keep their word
+- All Christians
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who can be best described as doubting Thomas?
+A: Someone who believes only what he sees
+- Anyone who doesn't believe in God
+- A left-wing politician
+- A scientist (especially in physics, mathematics, chemistry and biology)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following can be described as a prodigal son?
+A: A young man who wastes his parents money on parties
+- The youngest son in the family
+- A son that is very obedient and does dutifully everything his parents tell him
+- The firstborn son
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the sentence Ann was the apple of Marks eye tell us about the relation between those two?
+A: Mark is deeply in love with Ann.
+- Mark hates Ann.
+- Ann is deeply in love with Mark.
+- Ann hates Mark.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What characteristic is commonly attributed to King Solomon?
+A: Wisdom
+- Wealth
+- Lust
+- Hunger
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What message am I conveying, if I say I don't know him from Adam?
+A: The person is completely unknown to me.
+- I know very little about the person.
+- In spite of the negative form, the idiom means that you know someone very well.
+- I don't know his true character.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the phrase of biblical proportions mean?
+A: of a vast, enormous scale
+- of little importance
+- related to a flood
+- very sinful in its nature
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If John knows Mary in the biblical sense, what can we say about the pair?
+A: They have had sex.
+- Mary is Johns sister.
+- Their parents decided about their marriage.
+- They are in a Platonic relationship (ie. love, but no sex).
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Biblical hero delivered these words? Out of the eater, something to eat; out of the strong, something sweet.
+A: Samson
+- Solomon
+- David
+- Samuel
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Biblical character asked the following question? Am I leading a rebellion, that you have come out with swords and clubs to capture me?
+A: Jesus
+- Peter
+- Jude
+- Paul
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What character from the Bible said the following? Get rid of that slave woman and her son, for that slave womans son will never share in the inheritance with my son Isaac.
+A: Sarah
+- Ruth
+- Leah
+- Rebeccah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What character from the Bible said this? Lord don't you care that my sister has left me to do the work by myself? Tell her to help me!
+A: Martha
+- Queen Vashti
+- Mary
+- Queen Sheba
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the symbol of the dhamma (dharma)?
+A: wheel
+- flag
+- chair
+- flower
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What Buddhist term refers to the cycle of reincarnation or rebirth?
+A: Samsara
+- Dharma
+- Naraka
+- Asura
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the word buddha mean?
+A: awake
+- light
+- the only one
+- god
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the path to happiness in Buddhism?
+A: middle way
+- ancient path
+- path of freedom
+- path of love
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: According to Buddhism what are the3 evil roots/defilements that hide the truth from us?
+A: delusion, hatred, greed
+- hatred, greed, selfishness
+- delusion, confusion, anger
+- delusion, hatred, jealousy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In Buddhism which of these beings inhabit Hells?
+A: Naraka beings
+- Brahmas
+- Preta
+- Asuras
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.

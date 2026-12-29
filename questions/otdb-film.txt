@@ -1,7 +1,9 @@
 # category: Film (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: In what movie does Eddie Murphy swap identities with Dan Aykroyd?
 A: Trading Places
@@ -1227,3 +1229,642 @@ A: Sierra Leone
 - Burkina Faso
 - Central African Republic
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Which animated movie was first to feature a celebrity as a voice actor?
+A: Aladdin
+- Toy Story
+- James and the Giant Peach
+- The Hunchback of Notre Dame
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: For the film "Raiders of The Lost Ark", what was Harrison Ford sick with during the filming of the Cairo chase?
+A: Dysentery
+- Anemia
+- Constipation
+- Acid Reflux
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first monster to appear alongside Godzilla?
+A: Anguirus
+- King Kong
+- Mothra
+- King Ghidora
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main protagonist in, the 1985 film, Back to the Future?
+A: Marty McFly
+- Emmett "Doc" Brown
+- Biff Tannen
+- George McFly
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who directed "E.T. the Extra-Terrestrial" (1982)?
+A: Steven Spielberg
+- Stanley Kubrick
+- James Cameron
+- Tim Burton
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which James Bond film had the theme song written and performed by English singer-songwriter Adele?
+A: Skyfall
+- Casino Royale
+- Quantum Solace
+- Spectre
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these actors/actresses is NOT a part of the cast for the 2016 movie "Suicide Squad"?
+A: Scarlett Johansson
+- Jared Leto
+- Will Smith
+- Margot Robbie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first feature-length computer-animated movie?
+A: Toy Story
+- Tron
+- Lion king
+- 101 Dalmatians
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who portrayed Han Solo in the Star Wars main film series?
+A: Harrison Ford
+- Peter Cushing
+- Mark Hamill
+- Alec Guinness
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which film has been critically regarded as the best film of all time?
+A: Citizen Kane
+- Avatar
+- The Godfather Part II
+- The Room
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who plays Jack Burton in the movie "Big Trouble in Little China?"
+A: Kurt Russell
+- Patrick Swayze
+- John Cusack
+- Harrison Ford
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who directed the Kill Bill movies?
+A: Quentin Tarantino
+- Arnold Schwarzenegger
+- David Lean
+- Stanley Kubrick
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who directed the movies "Pulp Fiction", "Reservoir Dogs" and "Django Unchained"?
+A: Quentin Tarantino
+- Martin Scorcese
+- Steven Spielberg
+- James Cameron
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Jurassic World", what is the name of the dinosaur that is a genetic hybrid?
+A: Indominus Rex
+- Mosasaurus
+- Pteranodon
+- Tyrannosaurus Rex
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?
+A: Isengard
+- Rivendell
+- Mordor
+- Moria
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: At the end of the 2001 film "Rat Race", whose concert do the contestants crash?
+A: Smash Mouth
+- Bowling for Soup
+- Sum 41
+- Linkin Park
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 2002 film "28 Days Later" is mainly set in which European country?
+A: United Kingdom
+- France
+- Italy
+- Germany
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the fictional retro-mod band starring Austin Powers as the lead vocalist?
+A: Ming Tea
+- Cough Fi
+- Spear Mint
+- Mister E
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What historical time period was the center of the Assassin’s Creed movie (2016)?
+A: Spanish Inquisition
+- Victorian England
+- French Revolution
+- Colonial America
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?
+A: The Collector
+- Doctor Strange
+- The Grandmaster
+- Scarlet Witch
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What superhero has been played in film by actors Michael Keaton, Val Kilmer, George Clooney and Christian Bale?
+A: Batman
+- Superman
+- Iron Man
+- Spiderman
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played Deputy Marshal Samuel Gerard in the 1993 film "The Fugitive"?
+A: Tommy Lee Jones
+- Harrison Ford
+- Harvey Keitel
+- Martin Landau
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was not one of "The Magnificent Seven"?
+A: Clint Eastwood
+- Steve McQueen
+- Charles Bronson
+- Robert Vaughn
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following movies was not based on a novel by Stephen King?
+A: The Thing
+- Carrie
+- Misery
+- The Green Mile
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the island that "Jurassic Park" is built on?
+A: Isla Nublar
+- Isla Sorna
+- Isla Muerta
+- Isla Pena
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who plays the character of Po in the Kung Fu Panda movies?
+A: Jack Black
+- Mirana Jonnes
+- McConahey Ramses
+- Jim Petersson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Where does the original Friday The 13th movie take place?
+A: Camp Crystal Lake
+- Packanack
+- Higgins Haven
+- Camp Forest Green
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Batman villain is Mark Hamill known for having voiced?
+A: The Joker
+- Two-Face
+- Bane
+- Hush
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first James Bond film?
+A: Dr. No
+- Goldfinger
+- From Russia With Love
+- Thunderball
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Bruce Campbell's iconic one-liner after getting a chainsaw hand in Evil Dead 2?
+A: Groovy.
+- Gnarly.
+- Perfect.
+- Nice.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 1996 film 'Fargo' is primarily set in which US state?
+A: Minnesota
+- North Dakota
+- South Dakota
+- Wisconsin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who starred as Bruce Wayne and Batman in Tim Burton's 1989 movie "Batman"?
+A: Michael Keaton
+- George Clooney
+- Val Kilmer
+- Adam West
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "The first rule is: you don't talk about it" is a reference to which movie?
+A: Fight Club
+- The Island
+- Unthinkable
+- American Pie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the title of the first Bond movie, released in 1962?
+A: Dr. No
+- From Russia with Love
+- Goldfinger
+- Thunderball
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote and directed the 1986 film 'Platoon'?
+A: Oliver Stone
+- Francis Ford Coppola
+- Stanley Kubrick
+- Michael Cimino
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 1986 film "The Wraith", what concept car is used for the Turbo Interceptor?
+A: Dodge M4S
+- Pontiac Banshee
+- General Motors Firebird
+- Dodge Copperhead
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The 2016 Disney animated film 'Moana' is based on which culture?
+A: Polynesian
+- Native American
+- Japanese
+- Nordic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the orange and white bot's name in "Star Wars: The Force Awakens"?
+A: BB-8
+- BB-3
+- AA-A
+- R2-D2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the movie 'Con Air' released?
+A: 1997
+- 1985
+- 1999
+- 1990
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: 7-Eleven stores were temporarily converted into Kwik E-marts to promote the release of what movie?
+A: The Simpsons Movie
+- Spider-Man 3
+- Shrek the Third
+- Ratatouille
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 1992 film "Army of Darkness", what name does Ash give to his double-barreled shotgun?
+A: Boomstick
+- Bloomstick
+- Blastbranch
+- 2-Pump Chump
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who directed the 2015 movie "The Revenant"?
+A: Alejandro G. Iñárritu
+- Christopher Nolan
+- David Fincher
+- Wes Anderson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?
+A: Ewan McGregor
+- Alec Guinness
+- Hayden Christensen
+- Liam Neeson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the movie "Blade Runner", what is the term used for human-like androids ?
+A: Replicants
+- Cylons
+- Synthetics
+- Skinjobs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actress danced the twist with John Travolta in 'Pulp Fiction'?
+A: Uma Thurman
+- Kathy Griffin
+- Pam Grier
+- Bridget Fonda
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these movies did Jeff Bridges not star in?
+A: The Hateful Eight
+- Tron: Legacy
+- The Giver
+- True Grit
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 2012 film, "The Lorax", who is the antagonist?
+A: Aloysius O'Hare
+- Ted Wiggins
+- The Once-Ler
+- Grammy Norma
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played the female lead in the 1933 film "King Kong"?
+A: Fay Wray
+- Jean Harlow
+- Vivien Leigh
+- Mae West
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This movie contains the quote, "I feel the need ... the need for speed!"
+A: Top Gun
+- Days of Thunder
+- The Color of Money
+- Cocktail
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which movie includes a giant bunny-like spirit who has magic powers including growing trees?
+A: My Neighbor Totoro
+- Hop
+- Rise of the Guardians
+- Alice in Wonderland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who directed the 2017 movie "The Shape of Water"?
+A: Guillermo del Toro
+- Steven Spielberg
+- James Cameron
+- Martin Scorsese
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When does "Rogue One: A Star Wars Story" take place chronologically in the series?
+A: Between Episode 3 and 4
+- After Episode 6
+- Before Episode 1
+- Between Episode 4 and 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the protagonist of the 2002 film "Kung Pow! Enter the Fist"?
+A: Chosen One
+- Dragon King
+- Iron Monkey
+- Master Tang
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which year was the first official Youtube Rewind released?
+A: 2010
+- 2012
+- 2011
+- 2013
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these actors have NOT played Spiderman in the movies?
+A: Michael Cera
+- Tobey Maguire
+- Andrew Garfield
+- Tom Holland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the movie "Cast Away" the main protagonist's best friend while on the island is named
+A: Wilson
+- Carson
+- Jackson
+- Willy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the movie "Spaceballs", what are the Spaceballs attempting to steal from Planet Druidia?
+A: Air
+- The Schwartz
+- Princess Lonestar
+- Meatballs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What movie starring Bruce Willis contains the line "I see dead people"?
+A: The Sixth Sense
+- The Fifth Element
+- Die Hard
+- Armageddon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the oldest Disney film?
+A: Snow White and the Seven Dwarfs
+- Pinocchio
+- Dumbo
+- Fantasia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Daniel Radcliffe became a global star in the film industry due to his performance in which film franchise?
+A: Harry Potter
+- Ted
+- Spy Kids
+- Pirates of the Caribbean
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who starred in the film 1973 movie "Enter The Dragon"?
+A: Bruce Lee
+- Jackie Chan
+- Jet Li
+- Yun-Fat Chow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is frozen at the end of the movie "Goldeneye"?
+A: Boris Grishenko
+- James Bond
+- Natalya Simonova
+- Alec Travelyan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Avengers: Infinity War, where was the Soul Stone located?
+A: Vormir
+- Xandar
+- Knowhere
+- Asgard
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played Thanos in Avengers: Infinity War and Avengers: End Game?
+A: Josh Brolin
+- Tom Hiddleston
+- Adam Sandler
+- Sean Gunn
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This movie contains the quote, "Houston, we have a problem."
+A: Apollo 13
+- The Right Stuff
+- Capricorn One
+- Marooned
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Max Schreck, a famous German silent film actor, plays a famous monster in which 1922 film?
+A: Nosferatu
+- Frankenstein
+- The Headless Horseman
+- Häxan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who directed Marvel's Avengers Endgame?
+A: The Russo Brothers
+- Zack Synder
+- Josh Whedon
+- Kevin Feige
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This movie contains the quote, "Nobody puts Baby in a corner."
+A: Dirty Dancing
+- Three Men and a Baby
+- Ferris Bueller's Day Off
+- Pretty in Pink
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Movies was NOT released in 1996?
+A: Gladiator
+- Independence Day
+- The Rock
+- Mission: Impossible
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "ALF", what was ALF's real name?
+A: Gordon Shumway
+- Gordon Milipp
+- Gordon Foster
+- Gordon von Gam
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Queen song `A Kind Of Magic` is featured in which 1986 film?
+A: Highlander
+- Flash Gordon
+- Labyrinth
+- Howard the Duck
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these actors does NOT appear in the 1998 movie "Saving Private Ryan"?
+A: Ralph Fiennes
+- Tom Hanks
+- Vin Diesel
+- Matt Damon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not the name of a "Bond Girl"?
+A: Vanessa Kensington
+- Pam Bouvier
+- Mary Goodnight
+- Wai Lin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who plays protagonist Ethan Hunt in the "Mission: Impossible" film-series?
+A: Tom Cruise
+- Johnny Depp
+- Sean Connery
+- Pierce Brosnan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main antagonist of Christopher Nolan's 2012 film "The Dark Knight Rises"?
+A: Bane
+- The Joker
+- CIA
+- The Riddler
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Super Mario Bros. Movie (2023), who plays Toad?
+A: Keegan-Michael Key
+- Seth Rogan
+- Charlie Day
+- Jack Black
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What breed of dog was Marley in the film "Marley & Me" (2008)?
+A: Labrador Retriever
+- Golden Retriever
+- Dalmatian
+- Shiba Inu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Big Hero 6, what fictional city is the Big Hero 6 from?
+A: San Fransokyo
+- San Tokyo
+- Tokysisco
+- Sankyo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who plays Alice in the Resident Evil movies?
+A: Milla Jovovich
+- Madison Derpe
+- Milla Johnson
+- Kim Demp
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 1995 film "Balto", who are Steele's accomplices?
+A: Kaltag, Nikki, and Star
+- Dusty, Kirby, and Ralph
+- Nuk, Yak, and Sumac
+- Jenna, Sylvie, and Dixie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these films is NOT set in Los Angeles?
+A: RoboCop
+- Blade Runner
+- The Terminator
+- Predator 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?
+A: Wilson
+- Friday
+- Jones
+- Billy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Dorothy's surname in 'The Wizard Of Oz'?
+A: Gale
+- Perkins
+- Day
+- Parker
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the movie "V for Vendetta," what is the date that masked vigilante "V" urges people to remember?
+A: November 5th
+- November 6th
+- November 4th
+- September 5th
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the movie Gremlins, after what time of day should you not feed Mogwai?
+A: Midnight
+- Evening
+- Morning
+- Afternoon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Mean Girls", who has breasts that tell when it's raining?
+A: Karen Smith
+- Gretchen Weiners
+- Janice Ian
+- Cady Heron
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which movie released in 2016 features Superman and Batman fighting?
+A: Batman v Superman: Dawn of Justice
+- Batman v Superman: Superapocalypse
+- Batman v Superman: Black of Knight
+- Batman v Superman: Knightfall
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which film does Humphrey Bogart say the famous line, "Here's looking at you, kid"?
+A: Casablanca
+- The Maltese Falcon
+- The Treasure of the Sierra Madre
+- Citizen Kane
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which movie contains the quote, "Say hello to my little friend!"?
+A: Scarface
+- Reservoir Dogs
+- Heat
+- Goodfellas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following actors has only been in a Quentin Tarantino directed film once?
+A: John Travolta
+- Christoph Waltz
+- Harvey Keitel
+- Samuel L. Jackson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who in Pulp Fiction says "No, they got the metric system there, they wouldn't know what the f*** a Quarter Pounder is."
+A: Vincent Vega
+- Jules Winnfield
+- Jimmie Dimmick
+- Butch Coolidge
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

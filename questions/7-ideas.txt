@@ -1,5 +1,7 @@
 # category: Ideas
 
+# level: hard
+
 Q: In Plato's allegory of the cave, what do the prisoners take for reality?
 A: Shadows on a wall
 - Reflections in water

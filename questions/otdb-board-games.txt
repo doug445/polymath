@@ -1,7 +1,9 @@
 # category: Board Games (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: What Magic: The Gathering card's flavor text is just 'Ribbit.'?
 A: Turn to Frog
@@ -338,3 +340,131 @@ A: Wyvern
 - Dominion
 - Yu-Gi-Oh
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: When was the board game Twister, released to the public?
+A: April 1966
+- September 1965
+- January 1969
+- February 1966
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a class in Dungeons and Dragons 5e?
+A: Engineer
+- Fighter
+- Paladin
+- Bard
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year was the pen and paper RPG "Deadlands" released?
+A: 1996
+- 2003
+- 1999
+- 1993
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many pieces are there on the board at the start of a game of chess?
+A: 32
+- 16
+- 20
+- 36
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these is not a real game in the Dungeons & Dragons series?
+A: Extreme Dungeons & Dragons
+- Advanced Dungeons & Dragons
+- Dungeons & Dragons 3.5th edition
+- Advanced Dungeons & Dragons 2nd edition
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Carcassonne is based on which French town?
+A: Carcassonne
+- Paris
+- Marseille
+- Clermont-Ferrand
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many dice are used in the game of Yahtzee?
+A: Five
+- Four
+- Six
+- Eight
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these games includes the phrase "Do not pass Go, do not collect $200"?
+A: Monopoly
+- Pay Day
+- Cluedo
+- Coppit
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The board game Monopoly takes its street names from which real American city?
+A: Atlantic City, New Jersey
+- Las Vegas, Nevada
+- Duluth, Minnesota
+- Charleston, South Carolina
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On a standard Monopoly board, which square is diagonally opposite 'Go'?
+A: Free Parking
+- Go to Jail
+- Jail
+- The Electric Company
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In chess, which is a characteristic of the King's Gambit?
+A: Sacrificing a pawn
+- Sacrificing the king for a queen
+- Castling kingside
+- Moving the king on the 2nd move
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these board games do NOT utilize standard 6-sided dice?
+A: The Game of Life
+- Monopoly
+- Risk
+- Snakes and Ladders
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Dungeons and Dragons (5th edition), what stat do you normally add onto your initiative die roll?
+A: Dexterity
+- Speed
+- Strength
+- Wisdom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the maximum level you can have in a single class in Dungeons and Dragons (5e)?
+A: 20
+- 30
+- 15
+- 25
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many dots are on a single die?
+A: 21
+- 24
+- 15
+- 18
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In board games, an additional or ammended rule that applies to a certain group or place is informally known as a "what" rule?
+A: House
+- Custom
+- Extra
+- Change
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In a standard game of Monopoly, what colour are the two cheapest properties?
+A: Brown
+- Green
+- Yellow
+- Blue
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many spaces are there on a standard Monopoly board?
+A: 40
+- 28
+- 55
+- 36
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

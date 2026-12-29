@@ -1,7 +1,9 @@
 # category: Video Games (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: How old is Chloe Price in Life is Strange: Before the Storm?
 A: 16
@@ -4902,3 +4904,2210 @@ A: Fleet of Particular Justice
 - Fleet of Furious Redemption
 - Fleet of Righteous Vigilance
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Which of the following Zelda games did not feature Ganon as a final boss?
+A: Majora's Mask
+- Ocarina of Time
+- Skyward Sword
+- Breath of the Wild
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The protagonist of the hit game, Half-Life 2 is called:
+A: Gordon Freeman
+- Alyx Vance
+- Isaac Kleiner
+- Wallace Breen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the game Dishonored released?
+A: 2012
+- 2011
+- 2008
+- 2013
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Super Mario video game when they introduce Bowser Jr. for the first time?
+A: Super Mario Sunshine
+- Mario Party series
+- Super Mario Galaxy
+- Mario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Ultimate does Makoto Naegi, protagonist of Danganronpa: Trigger Happy Havoc, have?
+A: Ultimate Lucky Student
+- Ultimate Unlucky Student
+- Ultimate Detective
+- Ultimate Runner
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What video game sparked controversy because of its hidden "Hot Coffee" minigame?
+A: Grand Theft Auto: San Andreas
+- Grand Theft Auto: Vice City
+- Hitman: Blood Money
+- Cooking Mama
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Minecraft" was released from beta in 2011 during a convention held in which city?
+A: Las Vegas
+- Paris
+- Bellevue
+- London
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which franchise does the creature "Slowpoke" originate from?
+A: Pokemon
+- Dragon Ball
+- Sonic The Hedgehog
+- Yugioh
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main protagonist in the game Life is Strange: Before The Storm?
+A: Chloe Price
+- Max Caulfield
+- Rachel Amber
+- Frank Bowers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Night In The Woods, where does Gregg work?
+A: Snack Falcon
+- Ol' Pickaxe
+- Video Outpost "Too"
+- Food Donkey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the leader of the Brotherhood of Nod in the Command and Conquer series?
+A: Kane
+- Joseph Stalin
+- CABAL
+- Yuri
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Mario & Sonic at the Olympic Games", characters are split into how many types?
+A: 4
+- 6
+- 5
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In The Elder Scrolls: Oblivion, the horse that goes by the name Shadowmere is given by what guild?
+A: Dark Brotherhood
+- Thieves
+- Fighters
+- Mages
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which student in Yandere Simulator is known for asking irritating and stupid questions?
+A: Midori Gurin
+- Kokona Hruka
+- Oka Ruto
+- Pipi Osu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the video game "Team Fortress 2", which class is able to double jump?
+A: Scout
+- Spy
+- Engineer
+- Pyro
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was Super Mario Bros. released?
+A: 1985
+- 1983
+- 1987
+- 1986
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What game was used to advertise Steam?
+A: Counter-Strike 1.6
+- Half-Life
+- Half-Life 2
+- Team Fortress
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following weapons in "Counter-Strike: Global Offensive" does not have a right-click function?
+A: XM1014
+- SG553
+- R8 Revolver
+- USP-S
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was NOT a playable character in the game Kingdom Hearts: Birth by Sleep?
+A: Ignis
+- Ventus
+- Terra
+- Aqua
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "The Potato Sack" was a collection of indie games released on Steam in 2011 as a promotion for which game?
+A: Portal 2
+- Left 4 Dead 2
+- Half-Life 3
+- Dota 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT the name of a rival gang in the video game Saint's Row 2?
+A: The Zin Empire
+- The Brotherhood
+- The Ronin
+- The Sons of Samedi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The “fairy” type made it’s debut in which generation of the Pokemon core series games?
+A: 6th
+- 2nd
+- 7th
+- 4th
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is a class in the game "Hearthstone"?
+A: Priest
+- Sage
+- Cleric
+- Monk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The most graphically violent game to precede the creation of the ESRB (Entertainment Software Rating Board) was...
+A: Mortal Kombat
+- Duke Nukem
+- Resident Evil
+- Doom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the video game Team Fortress 2, which of these is NOT a primary?
+A: Medigun
+- Scattergun
+- Grenade Launcher
+- Rocket Launcher
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: TF2: What code does Soldier put into the door keypad in "Meet the Spy"?
+A: 1111
+- 1432
+- 1337
+- No code
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was Frank West's job in "Dead Rising"?
+A: Photojournalist
+- Janitor
+- Chef
+- Taxi Driver
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Aperture Science CEO Cave Johnson is voiced by which American actor?
+A: J.K. Simmons
+- Nolan North
+- John Patrick Lowrie
+- Christopher Lloyd
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Valve Corporation is an American video game developer located in which city?
+A: Bellevue, Washington
+- Austin, Texas
+- Seattle, Washington
+- San Francisco, California
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the game developer who created "Call Of Duty: Zombies"?
+A: Treyarch
+- Sledgehammer Games
+- Infinity Ward
+- Naughty Dog
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the first Sony PlayStation console that runs on CD?
+A: PS
+- PS2
+- PS3
+- PS4
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a faction in Tom Clancy's The Division?
+A: CDC
+- Cleaners
+- Last Man Batallion
+- Rikers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Five Nights at Freddy's 1, how can you make Golden Freddy disappear?
+A: Enable cameras
+- Turn on the light
+- Shut the door
+- Do nothing
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the code name of Morgana the cat in Persona 5?
+A: Mona
+- Panther
+- Nightstalker
+- Zorro
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who out of these Team Fortress 2 characters, does not use a Shotgun as a secondary weapon?
+A: Engineer
+- Soldier
+- Pyro
+- Heavy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What vehicle in PUBG has the highest top speed?
+A: Motorcycle
+- PG-117
+- Dacia
+- Buggy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What company created and developed the game "Overwatch"?
+A: Blizzard Entertainment
+- Valve
+- Hi-Rez Studios
+- Gearbox Software
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Greek letter represents the "Half-Life" logo?
+A: Lambda
+- Omega
+- Alpha
+- Sigma
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Undertale, what's the prize for answering correctly?
+A: More questions
+- New car
+- Mercy
+- Money
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which franchise was NOT featured in the 2015 video game "Lego Dimensions"?
+A: Breaking Bad
+- Portal
+- Doctor Who
+- Back to the Future
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character in Undertale tells you that you're "gonna have a bad time"?
+A: Sans
+- Undyne
+- Asgore
+- Asriel Dreemurr
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Fallout: New Vegas, which one of these casinos can you not play in?
+A: Lucky 38
+- The Tops
+- Gammorah
+- Ultra-Luxe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following names is the "Mega Man" Franchise known as in Japan?
+A: Rockman
+- Paperman
+- Scissorsman
+- Mega Man
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who in this list is one of the co-founders of Valve?
+A: Gabe Newell
+- Robin Walker
+- Marc Laidlaw
+- Ray Ueno
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the voice actor for Snake in Metal Gear Solid V: The Phantom Pain?
+A: Kiefer Sutherland
+- David Hayter
+- Norman Reedus
+- Hideo Kojima
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Nuclear Throne, which character starts with the least HP?
+A: Melting
+- Crystal
+- Rebel
+- Yung Venuz (Y.V.)
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the boss round featured in the "Call Of Duty: Zombies" map "Five"?
+A: The Pentagon Thief
+- Hellhounds
+- Jumping Jacks
+- Napalm Zombie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main protagonist of Dead Space?
+A: Isaac Clarke
+- Commander Shepard
+- Gordon Freeman
+- Master Chief
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Lanky, Funky, and Chunky are all characters featured in which series owned by Nintendo?
+A: Donkey Kong
+- Mario
+- Kirby
+- Zelda
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Pokemon Red & Blue, what is the name of HM05?
+A: Flash
+- Strength
+- Cut
+- Fly
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Tomb Raider" icon Lara Croft was originally called...
+A: Laura Cruz
+- Laura Craft
+- Laura Croft
+- Lara Craft
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the main ship used by Commander Shepard in the Mass Effect Franchise called?
+A: Normandy
+- Osiris
+- Infinity
+- Endeavour
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year did the orignal Sims game release?
+A: 2000
+- 2001
+- 1999
+- 1998
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: If a "360 no-scope" is one full rotation before shooting, how many rotations would a "1080 no-scope" be?
+A: 3
+- 4
+- 2
+- 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Mario spin-off game did Waluigi make his debut?
+A: Mario Tennis
+- Mario Party 3
+- Mario Kart: Double Dash!!
+- Mario Golf: Toadstool Tour
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the leader of Team Valor in Pokémon Go?
+A: Candela
+- Willow
+- Blanche
+- Spark
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the first "Mass Effect" game released?
+A: 2007
+- 2008
+- 2009
+- 2010
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the talking cat in Persona 5?
+A: Morgana
+- Teddie
+- Marie
+- Ryuji
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What household item make the characters of "Steins; Gate" travel through time?
+A: Microwave
+- Computer
+- Refrigerator
+- Televison
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who voices GLaDOS in the Portal games?
+A: Ellen McLain
+- Michelle Forbes
+- Mary Kae Irvin
+- Natasha Radski
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company did Gabe Newell work at before founding Valve Corporation?
+A: Microsoft
+- Apple
+- Google
+- Yahoo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the original Spyro game who is the first villain?
+A: Gnasty Gnorc
+- Ripto
+- Sorceress
+- Cynder
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the lore of the PAYDAY series, which criminal was arrested and then latered rescued by the PAYDAY gang?
+A: Hoxton
+- Dallas
+- Wolf
+- Chains
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the first weapon you acquire in Half-Life?
+A: A crowbar
+- A pistol
+- The H.E.V suit
+- Your fists
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these characters is the mascot of the video game company SEGA?
+A: Sonic the Hedgehog
+- Dynamite Headdy
+- Alex Kidd
+- Opa-Opa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Sonic Forces, which of the following was not from a previous game?
+A: Infinite
+- Metal Sonic
+- Zavoc
+- Chaos
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In most FPS video games such as Counter-Strike, shooting which part of the body does the highest damage?
+A: Head
+- Arm
+- Leg
+- Chest
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which year was League of Legends released?
+A: 2009
+- 2010
+- 2003
+- 2001
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In PROTOTYPE 2. who is referred to as "Tango Primary"?
+A: James Heller
+- Alex Mercer
+- Dana Mercer
+- Any Goliaths roaming around
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Gabe Newell's favorite class in Team Fortress 2?
+A: Spy
+- Heavy
+- Medic
+- Pyro
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Grand Theft Auto V, what was Michael De Santa's former surname?
+A: Townley
+- De Santos
+- Watson
+- Simpson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main villain in Bendy and the ink machine?
+A: Bendy
+- Joey Drew
+- Alice
+- Boris
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Animal Crossing game was for the Nintendo Wii?
+A: Animal Crossing: City Folk
+- Animal Crossing: New Leaf
+- Animal Crossing: Wild World
+- Animal Crossing: Population Growing!
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of 2 Valve Games are set in the same universe?
+A: Half-life and Portal
+- Portal and Left 4 Dead
+- Half-life and Left 4 Dead
+- Half-life and Counter Strike
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Dota 2, Wraith King was previously known as...
+A: Skeleton King
+- Reaper King
+- Skull King
+- Hell King
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a character in the Street Fighter series?
+A: Mai Shiranui
+- Laura Matsuda
+- Sakura Kasugano
+- Ibuki
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many obsidian blocks are required to build a nether portal in Minecraft?
+A: 10
+- 14
+- 13
+- 16
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was Garry's Mod released as a standalone title on Valve's Steam distribution service?
+A: 2006
+- 2007
+- 2004
+- 2003
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the game "Overwatch" enter closed beta?
+A: 2015
+- 2013
+- 2011
+- 2016
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who made Garry's Mod?
+A: Garry Newman
+- Randy Newman
+- Facepunch Studios
+- Gabe Newell
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the videogame Bully, what is the protagonist's last name?
+A: Hopkins
+- Smith
+- Kowalski
+- Crabblesnitch
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Half-Life by Valve uses the GoldSrc game engine, which is a highly modified version of what engine?
+A: Quake Engine
+- Doom Engine
+- id Engine
+- Source Engine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was "Metal Gear Solid" released in North America?
+A: 1998
+- 1987
+- 2001
+- 2004
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the second-generation Pokémon games, which Pokémon can you start with?
+A: Chikorita, Cyndaquil, and Totodile
+- Bulbasaur, Charmander, and Squirtle
+- Treecko,Torchic, and Mudkip
+- Grassy, Firey, and Watery
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the maximum HP in Terraria?
+A: 500
+- 400
+- 1000
+- 100
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In World of Warcraft's Mists of Pandaria expansion, What was the level cap?
+A: 90
+- 85
+- 80
+- 75
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What video game engine does the videogame Quake 2 run in?
+A: iD Tech 2
+- iD Tech 3
+- iD Tech 1
+- Unreal Engine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character was introduced to the Super Smash Bros franchise in Super Smash Bros Melee?
+A: Sheik
+- Samus
+- Lucas
+- Mega Man
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Spyro the Dragon, what is Spyro's dragonfly friend called?
+A: Sparx
+- Sam
+- Sparky
+- Spinkles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the creator of the Super Smash Bros. Series?
+A: Masahiro Sakurai
+- Reggie Fils-Aimé
+- Bill Trinen
+- Hideo Kojima
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a playable character in the 2016 video game Overwatch?
+A: Invoker
+- Mercy
+- Winston
+- Zenyatta
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What war is Call Of Duty: Black Ops based on?
+A: Cold War
+- WW3
+- Vietnam
+- WW1
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of "Team Fortress 2" update, in which it became Free-to-play?
+A: Über Update
+- Pyromania Update
+- Mann-Conomy Update
+- Engineer Update
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following games was NOT included in Valve's "The Orange Box"?
+A: Left 4 Dead
+- Half-Life 2: Episode Two
+- Portal
+- Team Fortress 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who stars in Brutal Legend?
+A: Jack Black
+- Kanye West
+- Lemmy
+- Ozzy Osbourne
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Game Boy from the Game Boy series of portable video game consoles was released first?
+A: Game Boy Color
+- Game Boy Advance
+- Game Boy Micro
+- Game Boy Advance SP
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a team available in the game Pokémon Go?
+A: Team Rocket
+- Team Instinct
+- Team Valor
+- Team Mystic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Splatoon 2, who are the members of Off The Hook?
+A: Pearl & Marina
+- Callie & Marie
+- Diamond & Aquamarina
+- DJ Octavio & Crusty Sean
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is able to grab the survivors with his tongue in Left 4 Dead?
+A: Smoker
+- Jockey
+- Hunter
+- Boomer
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Nintendo 64 game did NOT have Luigi in it?
+A: Super Mario 64
+- Mario Party 2
+- Paper Mario
+- Super Smash Bros.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Left 4 Dead 2 released?
+A: November 17, 2009
+- May 3, 2008
+- November 30, 2009
+- June 30, 2010
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who made the video game, "Bendy and the Ink Machine"?
+A: TheMeatly
+- Scott Cawthon
+- Jeff Kaplan
+- Konami
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What company develops the Rock Band series of rhythm games?
+A: Harmonix
+- Activision
+- Konami
+- Electronic Arts
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which "Call Of Duty: Zombies" map introduced the "Staffs Of The Ancients"?
+A: Origins
+- Shangri-La
+- Revelations
+- Nuketown
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Phantasy Star Online 2", which is the first area that you are granted access to?
+A: Forest
+- Swamp
+- Plains
+- Caves
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the top-down online RPG "Space Station 13" released?
+A: 2003
+- 2000
+- 2010
+- 2006
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: League of Legends, DOTA 2, Smite and Heroes of the Storm are all part of which game genre?
+A: Multiplayer Online Battle Arena (MOBA)
+- Real Time Strategy (RTS)
+- First Person Shooter (FPS)
+- Role Playing Game (RPG)
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Animal Crossing, who is the manager of the town shop?
+A: Tom Nook
+- Mr. Resetti
+- Gracie
+- K.K. Slider
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the last name of the primary female protagonist of Final Fantasy VIII?
+A: Heartilly
+- Loire
+- Almasy
+- Trepe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company developed the free battle royale game Fortnite?
+A: Epic Games
+- Valve
+- Ubisoft
+- Square Enix
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following games has the largest map size?
+A: Just Cause 2
+- Grand Theft Auto 5
+- The Elder Scrolls 4: Oblivion
+- The Witcher 3: Wild Hunt
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the writer of the game "Half-Life"?
+A: Marc Laidlaw
+- Gabe Newell
+- Robin Walker
+- Chet Faliszek
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first game in the "Battlefield" series?
+A: Battlefield 1942
+- Battlefield Vietnam
+- Battlefield 2
+- Battlefield 1
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the hardest possible difficulty in "Deus Ex: Mankind Divided"?
+A: I Never Asked For This
+- Nightmare
+- Extreme
+- Guru
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Blinky, Pinky, Inky and Clyde are characters from which classic video game?
+A: Pac-Man
+- Gauntlet
+- Space Invaders
+- Street Fighter
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following characters from the game "Overwatch" was revealed to be homosexual in December of 2016?
+A: Tracer
+- Widowmaker
+- Sombra
+- Symmetra
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the Team Fortress 2 Scout's city of origin?
+A: Boston
+- Sydney
+- Detroit
+- New York
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Yo! Noid 2," The Noid can perform what special move?
+A: Dab
+- Pizza Throw
+- Dodge Roll
+- Spin Dash
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In vanilla Minecraft, which of the following cannot be made into a block?
+A: Charcoal
+- Coal
+- Wheat
+- String
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What were the first two blocks in "Minecraft"?
+A: Grass and Cobblestone
+- Grass and Stone
+- Crafting Table and Cobblestone
+- Cobblestone and Stone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main character of the game Half-Life: Opposing Force?
+A: Adrian Shephard
+- Gordon Freeman
+- Alyx Vance
+- Barney Calhoun
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Elite Four member from the first generation of Pokémon became the champion in the next generation?
+A: Lance
+- Agatha
+- Bruno
+- Lorelei
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does Solid Snake use to hide himself with?
+A: Cardboard Box
+- Cloaking Device
+- Metal Crate
+- Cardboard cut-out
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Undertale", how many main endings are there?
+A: 3
+- 2
+- 5
+- 13
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Call Of Duty: Zombies", what is the name of the Pack-A-Punched Crossbow?
+A: Awful Lawton
+- Longinus
+- V-R11
+- Predator
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game "Hearthstone", what is the best rank possible?
+A: Rank 1 Legend
+- Rank 1 Elite
+- Rank 1 Master
+- Rank 1 Supreme
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the protagonist in Dead Rising (2006)?
+A: Frank West
+- Chuck Greene
+- John North
+- Jason Grey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Slay the Spire, which of the following is NOT a playable character?
+A: Stoneheart
+- Silent
+- Defect
+- Ironclad
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the original Mega Man series, who is Mega Man's arch nemesis?
+A: Dr. Wily
+- Dr. Light
+- Dr. Bad
+- Mr. Z
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does IWHBYD stand for on the skull in the Halo series?
+A: I Would Have Been Your Daddy
+- I Wanna Have Babies You Down
+- I Would Hate Being Your Driver
+- I Would Have Bought Your Dog
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which game did NOT get financed via Crowdfunding?
+A: Enter the Gungeon
+- Town of Salem
+- Undertale
+- Tower Unite
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Final Fantasy XIV, what is the name of the Deep Dungeon that was introduced in the expansion pack, Heavensward?
+A: Palace of the Dead
+- Heaven on High
+- Aetherochemical Research Facility
+- Sunken Temple of Qarn
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Pokemon generation did the fan-named "Masuda Method" first appear in?
+A: Diamond/Pearl
+- Ruby/Sapphire
+- Black/White
+- X/Y
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Undertale, MEGALOVANIA is a theme for which character?
+A: Sans
+- Flowey
+- Papyrus
+- Undyne
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character in the "Animal Crossing" series uses the phrase "zip zoom" when talking to the player?
+A: Scoot
+- Drake
+- Bill
+- Mallary
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main character in Metal Gear Rising: Revengeance?
+A: Raiden
+- Solid Snake
+- Otacon
+- Revolver Ocelot
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The name of the Metroid series comes from what?
+A: An enemy in the game
+- The final boss's name
+- The main character's name
+- A spaceship's name
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the PAYDAY series, who betrayed the PAYDAY gang that got Hoxton arrested?
+A: Hector
+- Vlad
+- The Dentist
+- The Elephant
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Team Fortress 2's Heavy Weapons Guy's minigun?
+A: Sasha
+- Betty
+- Anna
+- Diana
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the world that the MMO "RuneScape" takes place in?
+A: Gielinor
+- Glindor
+- Azeroth
+- Zaros
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Battleblock Theater, what was the name of the voice actor who voiced the narrator?
+A: Will Stamper
+- Steve Blum
+- Richard Epcar
+- Yuri Lowenthal
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The acronym DOTA stands for
+A: Defense of the Ancients
+- Defense of the Artifacts
+- Defense of the Antiques
+- Defense of the Animated
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was Hearthstone released?
+A: 2014
+- 2011
+- 2013
+- 2012
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most expensive weapon in Counter-Strike: Global Offensive?
+A: Scar-20/G3SG1
+- M4A1
+- AWP
+- R8 Revolver
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many games in the Crash Bandicoot series were released on the original Playstation?
+A: 5
+- 4
+- 3
+- 6
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Divinity: Original Sin II, what is the name of the skeletal origin character?
+A: Fane
+- Lohse
+- The Red Prince
+- There are no skeletal origin characters
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Sonic the Hedgehog game was originally supposed to be packaged with Sonic 3, but was cut in half due to time constraints?
+A: Sonic & Knuckles
+- Sonic 2
+- Sonic CD
+- Sonic 3D Blast
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which mall does "Dead Rising" take place?
+A: Willamette Parkview Mall
+- Liberty Mall
+- Twin Pines Mall
+- Central Square Shopping Center
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the name of the main protagonist in the "Legend of Zelda" franchise?
+A: Link
+- Mario
+- Zelda
+- Pit
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the game 'Portal 2' released?
+A: 2011
+- 2014
+- 2009
+- 2007
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What company developed the Xbox line of video game consoles?
+A: Microsoft
+- Sony
+- Toshiba
+- IBM
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Pokémon Go is a location-based augmented reality game developed and published by which company?
+A: Niantic
+- Rovio
+- Zynga
+- Supercell
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Pokemon Types was present in the original games, Red and Blue?
+A: Ice
+- Steel
+- Dark
+- Fairy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the playable character in the 2018 video game Deltarune: Chapter 1?
+A: Kris
+- Frisk
+- Chara
+- Gaster
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was "Antichamber" released?
+A: 2013
+- 2012
+- 2014
+- 2011
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "A Hat in Time", what must Hat Kid collect to finish a level
+A: A time piece
+- A heart fragment
+- A relic fragment
+- A hat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Warframe, what is the bipedal robot from the Corpus faction called?
+A: MOA
+- Corpus Tech
+- Crewman
+- Corpus Walker
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the video game Overwatch, which playable character is infamous for saying "It's high noon."?
+A: McCree
+- Hanzo
+- Pharah
+- Soldier: 76
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who's the voice actor for Thrall in the Warcraft game series?
+A: Chris Metzen
+- Ben Affleck
+- Jason Derulo
+- Jim Carrey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In World of Warcraft the default UI color that signifies Druid is what?
+A: Orange
+- Brown
+- Green
+- Blue
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the 4-armed Chaos Witch from the 2016 video game "Battleborn"?
+A: Orendi
+- Orendoo
+- Oranda
+- Randy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game "Overwatch," what are the names of the two Australian criminals from the Junkers faction?
+A: Junkrat and Roadhog
+- Roadrat and Junkhog
+- Ana and Pharah
+- McCree and Deadeye
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Call Of Duty: Zombies", what is the name of the machine that upgrades weapons?
+A: Pack-A-Punch
+- Wunderfizz
+- Gersch Device
+- Mule Kick
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following was a map that was in Team Fortress 2 at launch?
+A: Gravel Pit
+- Hoodoo
+- Gold Rush
+- Upward
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In CoD: Black Ops III, what is the name of the rogue A.I. antagonist?
+A: Corvus
+- Cabal
+- Legion
+- Icarus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the largest planet in Kerbal Space Program?
+A: Jool
+- Eeloo
+- Kerbol
+- Minmus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The football video game series "Pro Evolution Soccer" is developed by which company?
+A: Konami
+- Square Enix
+- Electronic Arts
+- THQ
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a player class in Team Fortress 2?
+A: Healer
+- Demoman
+- Pyro
+- Spy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 2002 video game "Kingdom Hearts", how many Keyblades are usable?
+A: 18
+- 13
+- 16
+- 15
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Gordon Freeman is said to have burnt and destroyed what food in the break room microwave?
+A: Casserole
+- Sub Sandwich
+- Chicken Soup
+- Pepperoni Pizza
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What color is the iconic arcade character Q*Bert?
+A: Orange
+- Blue
+- Green
+- Brown
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Counter-Strike: Global Offensive, what's the rarity of discontinued skins called?
+A: Contraband
+- Discontinued
+- Diminished
+- Limited
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Portal 2, how did CEO of Aperture Science, Cave Johnson, presumably die?
+A: Moon Rock Poisoning
+- Accidentally sending a portal to the Moon
+- Slipped in the shower
+- Asbestos Poisoning
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is a type of monster found in Minecraft?
+A: Skeleton
+- Werewolf
+- Vampire
+- Minotaur
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game "Dead Rising", what is the profession of the main character Frank West?
+A: Photojournalist
+- Motorbike Performer
+- Bartender
+- Mechanic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Danganronpa: Trigger Happy Havoc, what is the protagonist's name?
+A: Makoto Naegi
+- Hajime Hinata
+- Nagito Komaeda
+- Komaru Naegi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the City in Saints Row The Third?
+A: Steelport
+- Stilwater
+- Carcer
+- Liberty
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Overwatch, which ape species is the hero Winston?
+A: Gorilla
+- Orangutan
+- Chimpanzee
+- Gibbon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company is the one responsible for creating the strategy videogame Stellaris?
+A: Paradox Development Studio
+- Overkill Software
+- Tripwire Interactive LLC
+- Ensemble Studios
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What power does Max Caulfield from "Life is Strange" have?
+A: Rewinding Time
+- Invisibility
+- Telepathy
+- Super Strength
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these levels does NOT appear in the console/PC versions of the game "Sonic Generations"?
+A: Mushroom Hill
+- City Escape
+- Planet Wisp
+- Sky Sanctuary
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of Pokémon is Charizard?
+A: Fire/Flying
+- Fire
+- Dragon
+- Fire/Dragon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "PUBATTLEGROUNDS" which ammo type does the M24 use?
+A: 7.62mm
+- 5.56mm
+- 9mm
+- .300 Magnum
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Half-Life series, Gordon Freeman's signature weapon is a:
+A: Crowbar
+- Sledgehammer
+- Fiber Wire
+- Katana
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a Nintendo game console?
+A: Dreamcast
+- SNES
+- Wii
+- Switch
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Xenoblade Chronicles 2", Which party member cannot use normal blades?
+A: Tora
+- Rex
+- Zeke
+- Nia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the Alien Race in the game "Lego Racers 2" known as?
+A: Ramas
+- Slizers
+- Roboriders
+- Turagas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the protagonist in Portal and Portal 2?
+A: Chell
+- Mel
+- Chloe
+- Christine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which popular First Person Shooter (FPS) franchise, got a Real Time Strategy (RTS) game developed based on its universe?
+A: Halo
+- Battlefield
+- Call of Duty
+- Borderlands
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Dark Souls, what is the name of the region you're in for the majority of the game?
+A: Lordran
+- Drangleic
+- Oolacile
+- Catarina
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which member of the Velvet Room is not a playable character in Persona 4 Arena Ultimax?
+A: Theodore
+- Elizabeth
+- Margaret
+- Marie
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created the "Metal Gear" Series?
+A: Hideo Kojima
+- Hiroshi Yamauchi
+- Shigeru Miyamoto
+- Gunpei Yokoi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the release date of "Grand Theft Auto IV"?
+A: April 29, 2008
+- May 21, 2009
+- June 22, 2010
+- July 28, 2008
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game "Fire Emblem: Shadow Dragon", what is the central protagonist's name?
+A: Marth
+- Roy
+- Eliwood
+- Robin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Yakuza series who is the Dragon of Dojima?
+A: Kazuma Kiryu
+- Sohei Dojima
+- Ryuji Goda
+- Haruka Sawamura
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created the digital distribution platform Steam?
+A: Valve
+- Pixeltail Games
+- Ubisoft
+- Electronic Arts
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the default alias that Princess Garnet goes by in Final Fantasy IX?
+A: Dagger
+- Dirk
+- Garnet
+- Quina
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main protagonist in the 'Ratchet and Clank' game series?
+A: Ratchet
+- Clank
+- Captin Qwark
+- Dr Nefarious
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the last boss in Night In The Woods' Demontower minigame?
+A: The Blood Thief
+- Mega Hairball
+- King Skellie
+- Krampus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was "Luigi's Mansion 3" released?
+A: October 31st, 2019
+- January 13th, 2019
+- September 6th, 2018
+- October 1st, 2019
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What are Sans and Papyrus named after in "Undertale"?
+A: Fonts
+- Plants
+- Companies
+- Ancient writing paper
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which one of these characters is NOT a playable fighter in Super Smash Bros. Ultimate?
+A: Kumatora
+- King K. Rool
+- Incineroar
+- Corrin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many times do you fight Gilgamesh in "Final Fantasy 5"?
+A: 6
+- 4
+- 5
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game "DELTARUNE", what is Ralsei's special ability?
+A: Pacify
+- Persuade
+- Eliminate
+- Hug
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The starting pistol of the Terrorist team in a competitive match of Counter Strike: Global Offensive is what?
+A: Glock-18
+- Tec-9
+- Desert Eagle
+- Dual Berretas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the canceled projected by Blizzard Entertainment that would be later become Overwatch?
+A: Titan
+- Omnic
+- Omega
+- Ghost
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main antagonist in the Portal franchise?
+A: GLaDOS
+- Chell
+- Wheatley
+- Rick
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the creator of Touhou project?
+A: Zun
+- Jun
+- Twilight Frontier
+- Tasofro
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these following weapon or equipment exists in Counter Strike but not in Counter Strike: Source?
+A: Tactical Shield
+- Molotov Cocktail
+- MP5 Navy
+- TMP
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In World of Warcraft, What was the name of the spell that caused a plague that famously killed millions of players in 2005?
+A: Corrupted Blood
+- Necrotic Plague
+- Unbound Infestation
+- Mutated Infection
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Starbound races has a Wild West culture?
+A: Novakid
+- Avian
+- Human
+- Hylotl
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created the indie adventure game "Night in the Woods"?
+A: Alec Holowka
+- Ron Gilbert
+- Tim Schafer
+- Tommy Refenes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Before it's redesign of the company logo in the year 2000, which 3D shape is NOT represented in the Electronic Arts logo?
+A: Cylinder
+- Pyramid
+- Cube
+- Sphere
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main character in "The Stanley Parable"?
+A: Stanley
+- The Adventure Line
+- The Narrator
+- The Boss
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Pokemon, the ability Wonder Guard is exclusive to which Pokemon?
+A: Shedinja
+- Sableye
+- Spiritomb
+- Silvally
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the cancelled sequel of Team Fortress?
+A: Team Fortress 2: Brotherhood of Arms
+- Team Fortress 2: Desert Mercenaries
+- Team Fortress 2: Operation Gear Grinder
+- Team Fortress 2: Return to Classic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many playable characters are there in Yakuza 5?
+A: 5
+- 2
+- 3
+- 1
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Kingdom Hearts, how many members does Organization XIII have in total?
+A: 14
+- 10
+- 13
+- 12
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the original name of Crash Bandicoot?
+A: Willie Wombat
+- Coco Bandicoot
+- Marvelous Mole
+- Wally Wombat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the leader of Team Mystic in Pokémon Go?
+A: Blanche
+- Candela
+- Spark
+- Willow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the game Team Fortress 2 released?
+A: 2007
+- 2009
+- 2005
+- 2010
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Final Fantasy game consisted of a female-only cast of party members?
+A: Final Fantasy X-2
+- Final Fantasy IX
+- Final Fantasy V
+- Final Fantasy XIII-2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Rocket League is a game which features..
+A: Cars
+- Helicopters
+- Planes
+- Submarines
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many Chaos Emeralds are there in the "Sonic the Hedgehog" universe?
+A: 7
+- 6
+- 8
+- 14
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main antagonist of Ori and the Blind Forest?
+A: Kuro
+- Nibel
+- Gumo
+- King Rammer XII
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which race in Guild Wars 2 believes in the Eternal Alchemy?
+A: Asura
+- Humans
+- Norn
+- Charr
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the game "FTL: Faster Than Light" released?
+A: 2012
+- 2014
+- 2013
+- 2011
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a map included in the game Counter-Strike: Global Offensive?
+A: Oilrig
+- Assault
+- Mirage
+- Cache
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the adventurer you meet at the mines in Stardew Valley?
+A: Marlon
+- Marnie
+- Morris
+- Marvin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What ingredients are required to make a cake in Minecraft?
+A: Milk, Sugar, Egg, and Wheat
+- Milk, Bread, Egg, and Wheat
+- Milk, Sugar Cane, Egg, and Wheat
+- Milk, Sugar, and Wheat
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Pokémon can learn the move "Secret Power" by leveling up?
+A: Audino
+- Type:Null
+- Arceus
+- Silvally
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which psychopath(s) in Dead Rising 1 gave you the small chainsaw?
+A: Adam the Clown
+- Cliff Hudson
+- The convicts
+- Larry the butcher
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Nintendo DS game 'Ghost Trick: Phantom Detective', what is the name of the hitman seen at the start of the game?
+A: Nearsighted Jeego
+- One Step Ahead Tengo
+- Missile
+- Cabanela
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the protagonist in the game "The Walking Dead: Season One"?
+A: Lee Everett
+- Clementine
+- Kenny
+- Rick Grimes
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Phoenix Wright: Ace Attorney" which character is the District Chief of Police?
+A: Damon Gant
+- Miles Edgeworth
+- Lana Skye
+- Mike Meekins
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the protagonist's title given by the demons in DOOM (2016)?
+A: Doom Slayer
+- Doom Guy
+- Doom Marine
+- Doom Reaper
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Need for Speed: Most Wanted (2005), what was the name of the main antagonist?
+A: Clarence "Razor" Callahan
+- Hector "Ming" Domingo
+- Toru "Bull" Sato
+- Karl "Baron" Smit
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The games Cry of Fear, Natural Selection and Counter-Strike were originally mods for what video game?
+A: Half-Life
+- Warcraft III
+- Arma 2
+- Doom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Grand Theft Auto (GTA) games have the same setting?
+A: GTA V and GTA San Andreas
+- GTA V and GTA Vice City
+- GTA IV and GTA San Andreas
+- GTA IV and GTA Vice City
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the title of song on the main menu in Halo?
+A: Halo
+- Opening Suite
+- Shadows
+- Suite Autumn
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Hitman" series, what is the name of the main character?
+A: Agent 47
+- Agent 27
+- Agent Smith
+- Agent 67
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was Minecraft first released to the public?
+A: May 17th, 2009
+- September 17th, 2009
+- November 18th, 2011
+- October 7th, 2011
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How do you tame a horse in Minecraft?
+A: By continually mounting it
+- By feeding it Wheat
+- By feeding it Sugar
+- By petting it
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which eSports team came first place in The International Dota 2 Championship 2016?
+A: Wings Gaming
+- Digital Chaos
+- Evil Geniuses
+- Fnatic
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what year was the game "Fallout" released?
+A: 1997
+- 1998
+- 1999
+- 1996
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many differently shaped Tetris pieces are there?
+A: 7
+- 5
+- 6
+- 8
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who are the original creators of Rachet & Clank?
+A: Insomniac Games
+- PixelTail Games
+- Rare
+- Bethesda
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Touhou Project series of games is often associated with which genre?
+A: Shoot 'em up
+- Strategy
+- FPS
+- Casual
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Nationality is D.Va from Overwatch?
+A: Korean
+- Japanese
+- Chinese
+- Vietnamese
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the main protagonist in "Xenoblade Chronicles"?
+A: Shulk
+- Reyn
+- Fiora
+- Dunban
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Civilization 5", which civilization can only settle one city?
+A: Venice
+- India
+- Liechtenstein
+- Portugal
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Kirby game first introduced Copy Abilities?
+A: Kirby's Adventure
+- Kirby Super Star
+- Kirby's Dream Land 2
+- Kirby's Dream Land
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT one of the main characters in Grand Theft Auto V’s story mode?
+A: Tommy Vercetti
+- Michael de Santa
+- Franklin Clinton
+- Trevor Phillips
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Halo series, which era of SPARTAN is Master Chief?
+A: SPARTAN-II
+- SPARTAN-I
+- SPARTAN-III
+- SPARTAN-IV
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Metal Gear Solid" series, what's the name of Solid Snake's brother?
+A: Liquid Snake
+- Kulus Snake
+- Billy Snake
+- Gilur Snake
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a character in the video game Doki Doki Literature Club?
+A: Nico
+- Monika
+- Natsuki
+- Sayori
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Assassin's Creed series,what was the name of Desmond Miles given by Abstergo?
+A: Subject 17
+- Subject 16
+- Subject 18
+- Altaïr Ibn-La'Ahad
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Overwatch", which hero is able to wallride?
+A: Lucio
+- Reinhardt
+- Sombra
+- Mercy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does the D stand for in D-pad, found on most video game controllers?
+A: Directional
+- Dynamic
+- Dial-up
+- Design
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Street Fighter franchise, what's Ken's surname?
+A: Masters
+- Mitchell
+- Michaels
+- Morrison
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who created the 2011 Video Game "Minecraft"?
+A: Markus Persson
+- Jens Bergensten
+- Daniel Rosenfeld
+- Carl Manneh
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Rust, how many Timed Explosive Charges does it take to destroy a Ladder Hatch?
+A: 1
+- 3
+- 2
+- 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the leader of Team Instinct in Pokémon Go?
+A: Spark
+- Candela
+- Blanche
+- Willow
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who turns out to be the true victor in the Battle of Armageddon in Mortal Kombat?
+A: Shao Kahn
+- Liu Kang
+- Shang Tsung
+- Raiden
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is not a Dragon Age Origins "Origin":
+A: Human Commoner
+- Dwarf Commoner
+- Dwarf Noble
+- Human Noble
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a playable character in "Left 4 Dead"?
+A: Nick
+- Louis
+- Zoey
+- Bill
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which series of games do you collect souls to empower you and buy weaponry and armor with?
+A: Souls
+- Final Fantasy
+- Monster Hunter
+- The Legend of Zelda
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which "Fallout: New Vegas" quest is NOT named after a real-life song?
+A: They Went That-a-Way
+- Come Fly With Me
+- Ain't That a Kick in the Head
+- Ring-a-Ding Ding
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main protagonist in Danganronpa 2: Goodbye Despair?
+A: Hajime Hinata
+- Nagito Komaeda
+- Makoto Naegi
+- Junko Enoshima
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What minimum level in the Defence skill is needed to equip Dragon Armour in the MMO RuneScape?
+A: 60
+- 65
+- 55
+- 70
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Video Game, Half-life, what type of US military force starts clearing out the Black Mesa Research Facility?
+A: The HECU
+- Navy Seals
+- The Combine
+- The Marines
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the founder of Team Fortress 2's fictional company "Mann Co"?
+A: Zepheniah Mann
+- Cave Johnson
+- Wallace Breem
+- Saxton Hale
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a main playable character in "Grand Theft Auto V"?
+A: Lamar
+- Trevor
+- Michael
+- Franklin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what city in the dystopia alternate future of Half-Life 2 do you first start in?
+A: City 17
+- City 18
+- City 6
+- City 45
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What game mode was not in the original "Wii Sports"?
+A: Table Tennis
+- Boxing
+- Baseball
+- Bowling
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: M.U.G.E.N. is the name for what type of Game Engine?
+A: Fighting Game
+- Platforming Game
+- Shooter Game
+- Puzzle Game
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "Day of Defeat" series of games take place during which war?
+A: World War II
+- World War I
+- Vietnam War
+- Iraq War
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is not a wonder weapon in "Call Of Duty: Zombies"?
+A: R115 Resonator
+- GKZ-45 Mk3
+- Ray Gun
+- Scavenger
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these video game engines was made by the company Epic Games?
+A: Unreal
+- Unity
+- Game Maker: Studio
+- Cry Engine
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In World of Warcraft, What was the original level cap?
+A: 60
+- 70
+- 50
+- 100
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is Sonic's sidekick?
+A: Tails
+- Shadow
+- Amy
+- Knuckles
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the first video game in the Batman "Arkham" series?
+A: Arkham Asylum
+- Arkham Knight
+- Arkham City
+- Arkham Origins
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which game did "Sonic The Hedgehog" make his first appearance in?
+A: Rad Mobile
+- Sonic The Hedgehog
+- Super Mario 64
+- Mega Man
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Overwatch", what is the name of the company that made D.Va's mech?
+A: MEKA
+- MI8
+- KPAMC
+- JSAMB
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these is NOT a Humongous Entertainment game franchise?
+A: Commander Keen
+- Pajama Sam
+- Putt-Putt
+- Freddi Fish
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the main character in "Life is Strange"?
+A: Maxine Caulfield
+- Victoria Chase
+- Stella Hill
+- Chloe Price
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the first game of the Sly Cooper franchise, what family heirloom did Sly Cooper want to steal back?
+A: Thievius Raccoonus
+- Raccoon Training 101
+- The Art of Sneak
+- Raccoonus Teachus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Rincewind from the 1995 Discworld game was voiced by which member of Monty Python?
+A: Eric Idle
+- John Cleese
+- Terry Gilliam
+- Michael Palin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Minecraft, which two items must be combined to craft a torch?
+A: Stick and Coal
+- Stick and Fire
+- Wood and Coal
+- Wood and Fire
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many carbon cars are there in Burnout Paradise?
+A: 6
+- 4
+- 3
+- 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the survival horror game, "Cry of Fear," what was the name of Simon's close friend/potential love interest?
+A: Sophie
+- Olivia
+- Jessica
+- Alice
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the "Worms" series of video games, which of these weapons is affected by wind?
+A: Bazooka
+- Grenade
+- Air Strike
+- Mortar
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Fallout 4" which faction is not present in the game?
+A: The Enclave
+- The Minutemen
+- The Brotherhood of Steel
+- The Institute
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many flagship monsters appear in Monster Hunter Gernerations?
+A: 4
+- 1
+- 2
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following characters is NOT a female marriage candidate in the game Stardew Valley?
+A: Caroline
+- Abigail
+- Haley
+- Leah
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these covert groups employs Sam Fisher to work as a Splinter Cell?
+A: Third Echelon
+- Voron
+- Black Arrow
+- The Engineers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the fighting game "Skullgirls," which character utilizes a folding chair called the "Hurting" as a weapon?
+A: Beowulf
+- Big Band
+- Squigly
+- Cerebella
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Nuclear Throne, what character is only usable in a play through with Melting?
+A: Skeleton
+- Frog
+- Horror
+- Plant
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Pikachu's National PokéDex Number?
+A: #025
+- #001
+- #031
+- #109
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Super Mario Bros., who informs Mario that the princess is in another castle?
+A: Toad
+- Luigi
+- Yoshi
+- Bowser
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which water-type Pokémon starter was introduced in the 4th generation of the series?
+A: Piplup
+- Totodile
+- Oshawott
+- Mudkip
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Khajiit are a race of cat-like creatures from which epic series of role-playing games, set across the land of Tamriel?
+A: The Elder Scrolls
+- Lord of the Rings
+- The Witcher
+- Neverwinter Nights
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "World of Warcraft," which of the following can be found outside of every instanced dungeon?
+A: A Meeting Stone
+- A Summoning Stone
+- A Gathering Stone
+- A Hearthstone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the game Half-Life, which enemy is showcased as the final boss?
+A: The Nihilanth
+- Dr. Wallace Breen
+- G-Man
+- The Gonarch
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Elite Four members from the 6th Generation of Pokémon was a member of Team Flare?
+A: Malva
+- Siebold
+- Wikstrom
+- Drasna
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Rainbow Six: Siege", which of the following operators cannot breach reinforced walls?
+A: Buck
+- Thermite
+- Hibana
+- Maverick
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the main healing item in Dark Souls?
+A: Estus Flask
+- Health Potion
+- Orange Juice
+- Ashen Flask
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the Maximum Level in World of Warcraft: Battle for Azeroth?
+A: 120
+- 100
+- 90
+- 150
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is NOT a summon in the game "South Park: The Stick of Truth"?
+A: Towelie
+- Jesus
+- Mr. Hankey
+- Mr. Slave
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Super Smash Bros. series, which character was the first one to return to the series after being absent from a previous game?
+A: Dr. Mario
+- Mewtwo
+- Lucas
+- Roy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of a popular franchise that includes placing blocks down and surviving in an open world?
+A: Minecraft
+- Unturned
+- Roblox
+- Grand Theft Auto V
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the video game franchise "Halo", what is the UNSC's main opposing faction called?
+A: The Covenant
+- The Reckoning
+- The Peoples
+- The Slaughterers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the video game "Postal 2", what is the name of Postal Dude's dog?
+A: Champ
+- Snoopy
+- Krotchy
+- Duke
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What ingredient is NOT used to craft a cake in Minecraft?
+A: Bread
+- Wheat
+- Milk
+- Egg
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year was the game "Overwatch" revealed?
+A: 2014
+- 2015
+- 2011
+- 2008
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

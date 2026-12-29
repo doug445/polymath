@@ -1,7 +1,9 @@
 # category: Gadgets (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Which of the following is the standard THX subwoofer crossover frequency?
 A: 80 Hz
@@ -142,3 +144,103 @@ A: iPhone 4S
 - iPhone 3GS
 - iPhone 5S
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: What is the name of a simple machine that is made up of a stiff arm that can move freely around a fixed point?
+A: Lever
+- Wedge
+- Screw
+- Pulley
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not a type of computer mouse?
+A: Smoothie mouse
+- Drum mouse
+- Trackball mouse
+- Optical mouse
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which buzzword did Apple Inc. use to describe their removal of the headphone jack?
+A: Courage
+- Innovation
+- Revolution
+- Bravery
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the Tamagotchi digital pet released?
+A: 1996
+- 1989
+- 1992
+- 1990
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the CD begin to appear on the consumer market?
+A: 1982
+- 1992
+- 1972
+- 1962
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which virtual assistant is developed by Amazon?
+A: Alexa
+- Google Assistant
+- Siri
+- Cortana
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does SSD stand for in the context of computer storage?
+A: Solid State Drive
+- Software Storage Device
+- Super Speed Data
+- Secure System Disk
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What does GPS stand for?
+A: Global Positioning System
+- Global Personal System
+- General Positioning System
+- General Personal Satellite
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which gaming console is developed by Sony?
+A: PlayStation
+- Xbox
+- Atari
+- Nintendo Switch
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the iPhone released?
+A: 2007
+- 2005
+- 2006
+- 2004
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What round is a classic AK-47 chambered in?
+A: 7.62x39mm
+- 7.62x51mm
+- 5.56x45mm
+- 5.45x39mm
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the SI unit for resistance?
+A: Ohms
+- Ampheres
+- Siemens
+- Volts
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the DVD invented?
+A: 1995
+- 2000
+- 1990
+- 1980
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The term "battery" to describe an electrical storage device was coined by?
+A: Benjamin Franklin
+- Nikola Tesla
+- Luigi Galvani
+- Alessandro Volta
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

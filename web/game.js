@@ -3,7 +3,7 @@ const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 
 // el builds an element. Text always goes in as text, never as HTML, because
-// names come from the other player.
+// names come from the other players.
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(props)) {
@@ -19,7 +19,8 @@ function el(tag, props = {}, ...kids) {
 // ---- connection ----
 
 let sock = null, state = null, clockEnd = 0, clockLen = 1, over = false, tries = 0;
-let myName = "", drawn = "", copied = false, newLink = false;
+let myName = "", drawn = "", copied = "", newLink = false;
+let lostAt = 0, cut = false; // the connection, and whether we gave up waiting for it
 
 let id = sessionStorage.getItem("id");
 if (!id) {
@@ -36,13 +37,15 @@ function connect() {
   const u = new URL("ws", location.href);
   u.protocol = u.protocol === "https:" ? "wss:" : "ws:";
   u.hash = "";
-  u.search = new URLSearchParams({ code: params.get("code") || "", host: params.get("host") || "", id, name: myName });
+  u.search = new URLSearchParams({ code: params.get("code") || "", host: params.get("host") || "", id, name: myName, own });
   const s = sock = new WebSocket(u);
   s.onmessage = (e) => {
-    tries = 0;
+    tries = lostAt = 0;
+    cut = false;
     notice("");
     const before = state;
     state = JSON.parse(e.data);
+    idleEnd = performance.now() + state.idleMs;
     clockEnd = state.remainMs < 0 ? 0 : performance.now() + state.remainMs;
     clockLen = (state.phase === "question" ? state.secs * 1000 : 60000);
     if (!before) {
@@ -56,15 +59,22 @@ function connect() {
   s.onclose = (e) => {
     if (s !== sock || over) return;
     if (e.code === 4001) { over = true; return notice("This game is open in another window. Close this one."); }
-    if (e.code === 4002) { over = true; return notice("Two people are already playing here. Ask the host for a new game."); }
+    if (e.code === 4002) { over = true; return notice("Eight people are already playing here, and that is the limit."); }
     if (e.code === 4003) {
       notice("Your friend is playing alone right now. You join as soon as that game is over.");
       return setTimeout(connect, 4000);
     }
     tries++;
-    notice(!state && tries > 2
-      ? "Cannot reach the game. Check that the host is still running it and that you have the newest link. Still trying…"
-      : "Connection lost. Reconnecting…");
+    lostAt ||= performance.now();
+    // The host's computer runs the game, so without it the last state is all there is.
+    if (state && state.you !== 0 && !cut && playing() && performance.now() - lostAt > 10000) {
+      cut = true;
+      render();
+    }
+    notice(cut ? "The host has left, or lost the connection. If they come back, the game goes on here."
+      : !state && tries > 2
+        ? "Cannot reach the game. Check that the host is still running it and that you have the newest link. Still trying…"
+        : "Connection lost. Reconnecting…");
     setTimeout(connect, Math.min(500 * tries, 4000));
   };
 }
@@ -81,24 +91,25 @@ let lastTick = 0;
 // first state after (re)connecting is silent.
 function playFor(a, b) {
   if (!a) return;
-  const my = b.players[b.you], other = b.players[1 - b.you];
+  const my = b.players[b.you], rest = b.players.filter((p, i) => p && i !== b.you);
+  const best = Math.max(...rest.filter(played).map((p) => p.score));
   if (!a.knock && b.knock) sound.play("joined");
   if (a.phase !== b.phase) {
     lastTick = 0;
     if (b.phase === "pick") sound.play(a.phase === "lobby" || a.phase === "over" ? "start" : b.picker === b.you ? "yourPick" : "theirPick");
     if (b.phase === "question") sound.play("question");
-    if (b.phase === "over") sound.play(b.solo ? (b.newBest ? "win" : "soloOver") : my.score > other.score ? "win" : my.score < other.score ? "lose" : "tie");
+    if (b.phase === "over") sound.play(b.solo ? (b.newBest ? "win" : "soloOver") : my.score > best ? "win" : my.score < best ? "lose" : "tie");
     if (b.phase === "reveal") {
       const cat = b.question.cat;
       sound.play(my.bonus ? "wheel" : my.points ? (a.players[a.you].wedges[cat] ? "right" : "wedge") : my.choice < 0 ? "timeUp" : "wrong");
     }
     return;
   }
-  if (b.phase === "lobby" && !a.players[1 - a.you] && other) sound.play("joined");
+  if (b.players.some((p, i) => p && !a.players[i])) sound.play("joined");
   if (b.phase === "question") {
     if (my.tip && !a.players[a.you].tip) sound.play("tip");
     else if (!a.players[a.you].locked && my.locked) sound.play("lock");
-    else if (other && !a.players[1 - a.you].locked && other.locked) sound.play("theyLocked");
+    else if (b.players.some((p, i) => p && i !== b.you && p.locked && a.players[i] && !a.players[i].locked)) sound.play("theyLocked");
   }
 }
 
@@ -120,6 +131,19 @@ const toggleMusic = () => setAudio(sound.quiet, !sound.noMusic);
 $("mute").addEventListener("click", toggleMute);
 $("music").addEventListener("click", toggleMusic);
 $("leave").addEventListener("click", () => act("lobby"));
+// Ending the game is for everybody, so it takes a second click.
+let sure = 0;
+$("finish").addEventListener("click", () => {
+  if (sure) {
+    clearTimeout(sure);
+    sure = 0;
+    act("finish");
+  } else {
+    sure = setTimeout(() => { sure = 0; drawButtons(); }, 4000);
+  }
+  drawButtons();
+});
+$("mylink").addEventListener("click", () => copy("mylink", ownLink(me().name)));
 sound.onTrack = drawAudio;
 drawAudio();
 
@@ -171,9 +195,12 @@ const wonLost = (r) => `${r.wins}–${r.losses}` + (r.ties ? `–${r.ties}` : ""
 
 function status(p, seat) {
   const s = state;
-  if (!p.here) return ["Disconnected", ""];
+  if (cut) return ["", ""];
+  if (!p.here) return [playing() && !p.out ? "Lost the connection" : "Has left", ""];
+  if (p.out && playing()) return ["Away, so skipped", ""];
   if (s.phase === "pick") return [s.picker === seat ? "Choosing a category" : "", ""];
   if (s.phase === "question") return [p.locked ? "Answer locked in" : "Thinking", ""];
+  if (s.phase === "reveal" && p.marks[s.round - 1] === -2) return ["Not there for this one", ""];
   if (s.phase === "reveal") return p.points ? [`+${p.points}${p.bonus ? ", full wheel!" : ""}`, "up"] : ["+0", ""];
   if (s.phase === "over" && p.ready) return ["Wants a rematch", ""];
   return ["", ""];
@@ -182,18 +209,18 @@ function status(p, seat) {
 function drawPlayer(box, seat) {
   const p = state.players[seat];
   if (!p) {
-    box.replaceChildren(el("p", { class: "muted" }, "Waiting for your friend to join."));
+    box.replaceChildren(el("p", { class: "muted" }, "Waiting for your friends to join."));
     return;
   }
   const [text, cls] = status(p, seat);
   const r = p.record, games = r.wins + r.losses + r.ties;
-  const stat = (k, now, all) => el("tr", {}, el("th", { scope: "row" }, k), el("td", {}, now), el("td", {}, all));
+  const stat = (k, now, all) => el("tr", {}, el("th", { scope: "row" }, k), now !== "" && el("td", {}, now), el("td", { colSpan: now === "" ? 2 : 1 }, all));
   const f = form(p);
   const marks = [];
   for (let i = 0; i < state.rounds; i++) {
     const m = p.marks[i];
     marks.push(el("i", { class: m === undefined ? "" : "m" + m, title: `Round ${i + 1}` },
-      m === undefined ? "" : { 1: "✓", 0: "✕", "-1": "–" }[m]));
+      { 1: "✓", 0: "✕", "-1": "–" }[m] || ""));
   }
   box.replaceChildren(
     el("div", { class: "who" }, el("b", { title: p.name }, p.name), seat === state.you && el("span", {}, "you")),
@@ -218,22 +245,53 @@ function drawPlayer(box, seat) {
     el("div", { class: "marks" }, marks));
 }
 
+// drawCrowd lists everybody in short when there are more than two. The style
+// sheet hides your own line where your full panel is on the screen.
+function drawCrowd(box) {
+  box.replaceChildren(el("ol", { class: "crowd" }, seats().map((seat) => {
+    const p = state.players[seat], [text, cls] = status(p, seat), won = p.wedges.filter(Boolean).length;
+    return el("li", { class: `s${seat}${seat === state.you ? " self" : ""}${p.here && !p.out ? "" : " off"}` },
+      el("div", { class: "who" }, el("b", { title: p.name }, p.name), el("strong", {}, p.score)),
+      state.phase === "lobby"
+        ? el("p", { class: "brief" }, el("span", {}, "All time"), el("span", {}, `won–lost ${wonLost(p.record)}`))
+        : el("p", { class: "brief" }, el("span", { title: "Right answers" }, `${accuracy(p.cats)} right`),
+            el("span", { class: "dots", role: "img", "aria-label": `${won} of 8 wedges` }, p.wedges.map((w, i) => el("i", { class: `c${i}${w ? " won" : ""}` })))),
+      el("p", { class: "state " + cls }, text));
+  })));
+}
+
 // ---- the middle ----
 
 const me = () => state.players[state.you];
-const them = () => state.players[1 - state.you];
-const alone = () => state.solo || (state.alone && !them());
-const allHere = () => state.solo || (them() && them().here);
-const theirName = () => them() ? them().name : "your friend";
+const seats = () => state.players.map((p, i) => p ? i : -1).filter((i) => i >= 0);
+const rest = () => seats().filter((i) => i !== state.you);
+const crowd = () => seats().length > 2;
+const alone = () => state.solo || (state.alone && !rest().length);
+const playing = () => ["pick", "question", "reveal"].includes(state.phase);
+const played = (p) => p && p.marks.some((m) => m !== -2); // was there for a question
+const deserted = () => !state.solo && playing() && rest().length > 0 && rest().every((i) => state.players[i].out);
+const ownLink = (name) => `${state.permanent}/${encodeURIComponent(name)}`;
+
+function list(names) {
+  if (names.length > 4) names = [...names.slice(0, 3), `${names.length - 3} others`];
+  return names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+}
+const nameOf = (i) => i === state.you ? "you" : state.players[i] ? state.players[i].name : "somebody";
+const hostName = () => state.players[0] ? state.players[0].name : "The host";
+const holding = () => state.waiting.filter((i) => i !== state.you);
+const waitText = () => holding().length ? `Waiting for ${list(holding().map(nameOf))}.` : "";
+// The host need not wait for somebody who walked away.
+const skips = () => state.you === 0 ? holding().map((i) =>
+  el("button", { id: "skip" + i, class: "small", title: "Go on without them until they are back", onclick: () => act("skip", { seat: i }) }, `Skip ${nameOf(i)}`)) : [];
 
 // library is the host's question browser: search it, choose the eight categories
 // for the game, or have Claude write more.
-let search = "", amount = 20;
+let search = "", amount = 20, whose = "";
 
 function library() {
   const want = search.trim().toLowerCase();
   const exact = state.library.find((t) => t.name.toLowerCase() === want);
-  const hits = state.library.map((t, i) => ({ ...t, i })).filter((t) => !want || t.name.toLowerCase().includes(want));
+  const hits = state.library.filter((t) => !want || t.name.toLowerCase().includes(want));
   const full = state.categories.length >= 8;
   const write = () => {
     if (!search.trim() || state.writing) return;
@@ -243,10 +301,10 @@ function library() {
   };
   return el("section", { id: "library" },
     el("h3", {}, "Questions"),
-    el("p", { class: "muted" }, `${state.categories.length} of 8 categories chosen. Click one to add it or take it off.`),
+    el("p", { class: "muted" }, `${state.categories.length} of 8 categories chosen. Click one to add it or take it off. The questions you added yourself are in both the hard and the easier game.`),
     el("div", { class: "chips" },
-      hits.map((t) => el("button", { id: "topic" + t.i, class: `topic c${t.slot}`, "aria-pressed": t.slot >= 0, disabled: t.slot < 0 && (full || t.count < 3),
-        title: t.slot < 0 && full ? "Take another category off first" : "", onclick: () => act("board", { cat: t.i }) }, t.name, el("small", {}, t.count))),
+      hits.map((t) => el("button", { id: "topic" + t.id, class: `topic c${t.slot}`, "aria-pressed": t.slot >= 0, disabled: t.slot < 0 && (full || t.count < 3),
+        title: t.slot < 0 && full ? "Take another category off first" : "", onclick: () => act("board", { cat: t.id }) }, t.name, el("small", {}, t.count))),
       !hits.length && el("span", { class: "muted" }, `Nothing on “${search.trim()}” yet. Claude can write it.`)),
     el("form", { class: "ask", onsubmit: (e) => { e.preventDefault(); write(); } },
       el("div", {},
@@ -259,7 +317,7 @@ function library() {
       el("button", { id: "write", disabled: !want || state.writing }, exact ? `Add more to ${exact.name}` : "Write a new category")),
     el("label", { class: "check" },
       el("input", { id: "sharing", type: "checkbox", checked: state.sharing, onchange: (e) => act("share", { on: e.target.checked }) }),
-      "Swap added questions with your friend's Polymath app"),
+      "Swap added questions with your friends' Polymath apps"),
     state.news && el("p", { id: "news", role: "status", class: state.newsBad ? "error" : state.writing ? "busy" : "good" }, state.news));
 }
 
@@ -286,34 +344,50 @@ const stages = {
       el("select", { id: key, disabled: !host, onchange: () => act("config", { rounds: +$("rounds").value, secs: +$("secs").value }) },
         choices.map(([v, t]) => el("option", { value: v, selected: v === state[key] }, t))));
     const lasting = state.permanent && !newLink;
+    const link = () => !lasting ? state.invite : whose.trim() ? ownLink(whose.trim()) : state.permanent;
     const kind = (id, on, title, text) => el("label", { class: "kind" },
       el("input", { id, type: "radio", name: "kind", checked: on, disabled: !state.permanent, onchange: () => { newLink = id === "newlink"; render(); } }),
+      el("span", {}, el("b", {}, title), el("small", {}, text)));
+    const level = (id, easy, title, text) => el("label", { class: "kind" },
+      el("input", { id, type: "radio", name: "level", checked: state.easy === easy, disabled: !host, onchange: () => act("level", { on: easy }) }),
       el("span", {}, el("b", {}, title), el("small", {}, text)));
     const invite = host && !state.alone && (state.inviteErr ? el("p", { class: "error" }, state.inviteErr)
       : !state.invite ? el("p", { class: "busy", role: "status" }, state.inviteNews)
       : el("div", {},
-          el("div", { class: "kinds", role: "radiogroup", ariaLabel: "Who is joining" },
-            kind("established", lasting, "Established player", state.permanent ? "Permanent link, the same for every game" : "Not available right now. Still trying."),
+          el("div", { class: "kinds", role: "radiogroup", ariaLabel: "Which link to send" },
+            kind("established", lasting, "Permanent link", state.permanent ? "Works for every game you host" : "Not available right now. Still trying."),
             kind("newlink", !lasting, "New link", "For this game only, changes every time")),
-          el("label", { for: "invite" }, lasting ? "Your friend needs this only once. After that they reopen it, or click your name in the Polymath app." : "Send this link to your friend."),
+          lasting && el("label", { for: "whose" }, "Who is it for? With a name, it becomes that player's own link for life: on any computer, it opens your game with their name and stats."),
+          lasting && el("input", { id: "whose", value: whose, maxLength: 18, autocomplete: "off", spellcheck: false, placeholder: "Name, or leave this empty for everybody",
+            oninput: (e) => { whose = e.target.value; $("invite").value = link(); } }),
+          el("label", { for: "invite" }, lasting ? "Send this link. Nobody needs a new one after that." : "Send this link to your friends."),
           el("div", { class: "invite" },
-            el("input", { id: "invite", readOnly: true, value: lasting ? state.permanent : state.invite, onfocus: (e) => e.target.select() }),
-            el("button", { id: "copy", onclick: copyInvite }, copied ? "Copied" : "Copy"))));
+            el("input", { id: "invite", readOnly: true, value: link(), onfocus: (e) => e.target.select() }),
+            el("button", { id: "copy", onclick: () => copy("copy", $("invite").value) }, copied === "copy" ? "Copied" : "Copy"))));
+    const others = rest().map(nameOf), ready = state.categories.length === 8;
     return [
-      el("h2", {}, them() ? `${theirName()} is here` : state.alone ? "Play alone" : host ? "Invite your friend" : "Joining the game"),
+      el("h2", {}, others.length ? `${list(others)} ${others.length > 1 ? "are" : "is"} here` : state.alone ? "Play alone" : host ? "Invite your friends" : "Joining the game"),
       invite,
+      el("div", { class: "kinds", role: "radiogroup", ariaLabel: "Difficulty" },
+        level("hard", false, "Hard trivia", "Polymath's own questions, and the harder ones from Open Trivia DB"),
+        level("easy", true, "Easier trivia", "The easy ones from Open Trivia DB, and OpenTriviaQA")),
       el("div", { class: "settings" },
         pick("rounds", "Length", [[8, "8 rounds"], [16, "16 rounds"], [24, "24 rounds"]]),
         pick("secs", "Time per question", [[20, "20 seconds"], [30, "30 seconds"], [45, "45 seconds"], [0, "No time limit"]])),
       host ? el("div", { class: "row" },
-          !state.alone && el("button", { id: "go", class: "primary", disabled: !them() || state.categories.length !== 8, onclick: () => act("start") }, "Start the game"),
-          !them() && el("button", { id: "solo", class: state.alone ? "primary" : "", disabled: state.categories.length !== 8, onclick: () => act("solo") }, state.alone ? "Start the game" : "Play alone"),
-          el("span", { class: "muted" }, state.categories.length !== 8 ? "Choose eight categories below." : !them() && !state.alone ? "Start once your friend has joined, or play alone while you wait." : ""))
-           : el("p", { class: "muted" }, `${theirName()} starts the game.`),
-      state.gave && el("p", { class: "good" }, `New questions from ${theirName()}, saved in your Polymath app: ${state.gave}.`),
+          !state.alone && el("button", { id: "go", class: "primary", disabled: !ready, onclick: () => act("start") }, others.length ? "Start the game" : "Start without waiting"),
+          !others.length && el("button", { id: "solo", class: state.alone ? "primary" : "", disabled: !ready, onclick: () => act("solo") }, state.alone ? "Start the game" : "Play alone"),
+          el("span", { class: "muted" }, !ready ? "Choose eight categories below." : state.alone ? "" : others.length === 7 ? "The table is full." : "Up to 8 can play. Whoever is late can still join after the start."))
+           : el("p", { class: "muted" }, `${hostName()} starts the game.`),
+      !host && state.permanent && el("div", {},
+        el("label", { for: "own" }, "Your own link, for life. Keep it, and open it on any computer to play here with your name and stats."),
+        el("div", { class: "invite" },
+          el("input", { id: "own", readOnly: true, value: ownLink(me().name), onfocus: (e) => e.target.select() }),
+          el("button", { id: "copyown", onclick: () => copy("copyown", $("own").value) }, copied === "copyown" ? "Copied" : "Copy"))),
+      state.gave && el("p", { class: "good" }, `New questions from ${hostName()}, saved in your Polymath app: ${state.gave}.`),
       host && library(),
       el("ul", { class: "rules" },
-        el("li", {}, state.alone ? "You choose every category yourself, and play against your own best score." : "You take turns choosing a category. Both of you answer the same question."),
+        el("li", {}, state.alone ? "You choose every category yourself, and play against your own best score." : "You take turns choosing a category, and everybody answers the same question."),
         el("li", {}, state.secs ? "A right answer is worth 100, plus up to 50 for speed." : "A right answer is worth 100. Without a time limit, speed earns nothing."),
         !state.alone && el("li", {}, "Get it right on your own pick for 50 more, so choose what you know."),
         el("li", {}, "Your first right answer in a category fills its wedge. All eight wedges add 200."),
@@ -324,10 +398,12 @@ const stages = {
   pick() {
     const mine = state.picker === state.you;
     return [
-      el("h2", {}, mine ? "Choose a category" : `${theirName()} is choosing a category`),
-      el("p", { class: "muted" }, state.solo ? "Each one comes up equally often." : mine ? "You earn 50 extra points if you get this one right." : "You will both get the question."),
+      el("h2", {}, mine ? "Choose a category" : `${nameOf(state.picker)} is choosing a category`),
+      el("div", { class: "row" },
+        el("p", { class: "muted" }, state.solo ? "Each one comes up equally often." : !mine ? "Everybody will get the question." : deserted() ? "Each one comes up equally often." : "You earn 50 extra points if you get this one right."),
+        skips()),
       el("div", { class: "tiles" }, state.categories.map((c, i) =>
-        el("button", { id: "tile" + i, class: `tile c${i}${state.left[i] ? "" : " used"}`, disabled: !mine || !state.left[i] || !allHere(),
+        el("button", { id: "tile" + i, class: `tile c${i}${state.left[i] ? "" : " used"}`, disabled: !mine || !state.left[i],
           onclick: () => act("pick", { cat: i }) },
           el("b", {}, c), el("small", {}, state.left[i] ? `${state.left[i]} left` : "none left")))),
     ];
@@ -335,7 +411,6 @@ const stages = {
 
   question() {
     const q = state.question, open = state.phase === "reveal";
-    const picker = state.players[state.picker];
     const options = q.options.map((text, i) => {
       const cls = ["option"];
       if (me().choice === i) cls.push("mine");
@@ -343,7 +418,7 @@ const stages = {
       if (out) cls.push("out");
       if (open && i === q.correct) cls.push("right");
       else if (open && me().choice === i) cls.push("wrong");
-      const tags = open ? state.players.filter((p) => p && p.choice === i).map((p) => el("span", { class: "tag" }, `${p.name}${state.secs ? ", " + secs(p.tookMs) : ""}${p.tip ? ", with a tip" : ""}`)) : [];
+      const tags = open ? state.players.filter((p) => p && p.choice === i).map((p) => el("span", { class: "tag" }, `${p.name}${state.secs ? ", " + secs(p.tookMs) : ""}${p.tip ? crowd() ? ", tip" : ", with a tip" : ""}`)) : [];
       return el("button", { id: "opt" + i, class: cls.join(" "), disabled: open || out || me().locked, onclick: () => answer(i) },
         el("kbd", {}, "ABCD"[i]), el("span", {}, text), el("span", { class: "tags" }, tags));
     });
@@ -351,18 +426,20 @@ const stages = {
     if (!open) {
       foot = el("div", { class: "row" },
         !me().locked && el("button", { id: "tip", class: "tipper", disabled: !!me().tip, onclick: tip }, me().tip ? "Tip used" : "Tip: remove two wrong answers (−30)"),
-        el("p", { class: "muted" }, me().locked ? `Locked in. Waiting for ${theirName()}.` : "Press A to D to answer, T for a tip. An answer is final."));
+        el("p", { class: "muted" }, me().locked ? `Locked in. ${waitText()}` : "Press A to D to answer, T for a tip. An answer is final."),
+        me().locked && skips());
     } else {
       const last = state.round === state.rounds;
       foot = [
         el("p", { class: "note" }, q.note),
         el("div", { class: "row" },
           el("button", { id: "go", class: "primary", disabled: me().ready, onclick: next }, last ? "See the result" : "Next round"),
-          el("span", { class: "muted" }, me().ready ? `Waiting for ${theirName()}.` : !state.solo && them().ready ? `${theirName()} is ready.` : "")),
+          el("span", { class: "muted" }, me().ready ? waitText() : readyText("is ready", "are ready")),
+          me().ready && skips()),
       ];
     }
     return [
-      el("p", { class: "catname" }, state.categories[q.cat] + (state.solo ? "" : `, picked by ${state.picker === state.you ? "you" : picker.name}`)),
+      el("p", { class: "catname" }, state.categories[q.cat] + (state.solo ? "" : `, picked by ${nameOf(state.picker)}`)),
       el("h2", { class: "question" }, q.text),
       el("div", { class: "options" + (me().locked || open ? " locked" : "") }, options),
       foot,
@@ -371,30 +448,65 @@ const stages = {
 
   over() {
     if (state.solo) return soloOver();
-    const [a, b] = state.players, diff = me().score - them().score;
-    const row = (name, x, y, better) => el("tr", {}, el("th", { scope: "row" }, name),
-      el("td", { class: better > 0 ? "win" : "" }, x), el("td", { class: better < 0 ? "win" : "" }, y));
-    const ta = total(a.cats), tb = total(b.cats);
+    const ranked = seats().map((i) => state.players[i]).filter(played).sort((a, b) => b.score - a.score);
+    const top = ranked.filter((p) => p.score === ranked[0].score), diff = ranked.length > 1 ? ranked[0].score - ranked[1].score : 0;
+    const here = rest().filter((i) => state.players[i].here), more = here.length > 0;
+    const title = ranked.length < 2 ? "Game over" : top.length > 1 ? (top.length === ranked.length ? "A draw" : `A draw between ${list(top.map((p) => p === me() ? "you" : p.name))}`)
+      : top[0] === me() ? "You win" : `${top[0].name} wins`;
+    const text = cut || state.early ? "The game ended early, so it does not count as won or lost."
+      : ranked.length < 2 ? "" : diff ? `By ${diff} points.` : "Dead level. That calls for a rematch.";
     return [
-      el("h2", {}, diff > 0 ? "You win" : diff < 0 ? `${theirName()} wins` : "A draw"),
-      el("p", { class: "muted" }, diff ? `By ${Math.abs(diff)} points. All-time record: ${a.name} ${wonLost(a.record)}, ${b.name} ${wonLost(b.record)}.` : "Dead level. That calls for a rematch."),
-      el("table", {},
-        el("thead", {}, el("tr", {}, el("th", {}, ""), el("th", { scope: "col" }, a.name), el("th", { scope: "col" }, b.name))),
-        el("tbody", {},
-          row("Score", a.score, b.score, a.score - b.score),
-          row("Accuracy", accuracy(a.cats), accuracy(b.cats), ta.right - tb.right),
-          row("Average time", a.avgMs ? secs(a.avgMs) : "–", b.avgMs ? secs(b.avgMs) : "–", a.avgMs && b.avgMs ? b.avgMs - a.avgMs : 0),
-          row("Tips used", a.tips, b.tips, 0),
-          row("Best streak", a.best, b.best, a.best - b.best),
-          state.categories.map((c, i) => row(c, `${a.cats[i].right}/${a.cats[i].asked}`, `${b.cats[i].right}/${b.cats[i].asked}`, a.cats[i].right - b.cats[i].right)))),
-      el("div", { class: "row" },
-        el("button", { id: "go", class: "primary", disabled: me().ready || !them().here, onclick: () => act("rematch") }, "Rematch"),
-        state.you === 0 && el("button", { id: "tolobby", onclick: () => act("lobby") }, "Change settings"),
-        el("span", { class: "muted" }, !them().here ? `${theirName()} has left.` : me().ready ? `Waiting for ${theirName()}.` : them().ready ? `${theirName()} wants a rematch.` : "")),
+      el("h2", {}, title),
+      text && el("p", { class: "muted" }, text),
+      !ranked.length ? el("p", { class: "muted" }, "Nobody answered a question.") : ranked.length > 2 ? ranking(ranked) : versus(ranked),
+      !cut && el("div", { class: "row" },
+        el("button", { id: "go", class: "primary", disabled: me().ready || !more, onclick: () => act("rematch") }, "Rematch"),
+        state.you === 0 && more && me().ready && el("button", { id: "now", onclick: () => act("start") }, "Start without waiting"),
+        state.you === 0 && el("button", { id: "tolobby", onclick: () => act("lobby") }, more ? "Change settings" : "Back to the lobby"),
+        el("span", { class: "muted" }, !more ? "Everybody else has left."
+          : me().ready ? `Waiting for ${list(here.filter((i) => !state.players[i].ready).map(nameOf))}.` : readyText("wants a rematch", "want a rematch"))),
     ];
   },
 };
 stages.reveal = stages.question;
+
+function readyText(one, many) {
+  const who = rest().filter((i) => state.players[i].ready).map(nameOf);
+  return who.length ? `${list(who)} ${who.length > 1 ? many : one}.` : "";
+}
+
+const gone = (p) => p.here ? "" : ", left";
+const avg = (p) => p.avgMs ? secs(p.avgMs) : "–";
+
+// versus compares one or two players in every detail.
+function versus([a, b]) {
+  const row = (name, show, by = () => 0) => {
+    const d = b ? by(a) - by(b) : 0;
+    return el("tr", {}, el("th", { scope: "row" }, name), el("td", { class: d > 0 ? "win" : "" }, show(a)), b && el("td", { class: d < 0 ? "win" : "" }, show(b)));
+  };
+  return el("table", {},
+    el("thead", {}, el("tr", {}, el("th", {}, ""), [a, b].map((p) => p && el("th", { scope: "col" }, p.name + gone(p))))),
+    el("tbody", {},
+      row("Score", (p) => p.score, (p) => p.score),
+      row("Accuracy", (p) => accuracy(p.cats), (p) => { const t = total(p.cats); return t.asked ? t.right / t.asked : 0; }),
+      row("Average time", avg, (p) => a.avgMs && b.avgMs ? -p.avgMs : 0),
+      row("Tips used", (p) => p.tips),
+      row("Best streak", (p) => p.best, (p) => p.best),
+      row("Won–lost, all time", (p) => wonLost(p.record)),
+      state.categories.map((c, i) => row(c, (p) => `${p.cats[i].right}/${p.cats[i].asked}`, (p) => p.cats[i].right))));
+}
+
+// ranking has one line for each player, so that eight fit.
+function ranking(ps) {
+  const head = (t, wide) => el("th", { scope: "col", class: wide ? "wide" : "" }, t);
+  return el("table", { class: "ranking" },
+    el("thead", {}, el("tr", {}, head("Player"), head("Score"), head("Right"), head("Time", true), head("Streak", true), head("Wedges", true), head("Won–lost", true))),
+    el("tbody", {}, ps.map((p) => el("tr", { class: p === me() ? "self" : "" },
+      el("th", { scope: "row" }, `${1 + ps.filter((o) => o.score > p.score).length}. ${p.name}${gone(p)}`),
+      el("td", { class: p.score === ps[0].score ? "win" : "" }, p.score), el("td", {}, accuracy(p.cats)),
+      el("td", { class: "wide" }, avg(p)), el("td", { class: "wide" }, p.best),
+      el("td", { class: "wide" }, `${p.wedges.filter(Boolean).length}/8`), el("td", { class: "wide" }, wonLost(p.record))))));
+}
 
 function soloOver() {
   const p = me(), row = (name, x) => el("tr", {}, el("th", { scope: "row" }, name), el("td", {}, x));
@@ -416,48 +528,82 @@ const answer = (i) => act("answer", { choice: i, round: state.round });
 const tip = () => act("tip", { round: state.round });
 const next = () => act("next", { round: state.round });
 
-async function copyInvite() {
-  const box = $("invite");
+// copy puts a link on the clipboard, and says so on the button with that id.
+async function copy(button, text) {
   try {
-    await navigator.clipboard.writeText(box.value);
+    await navigator.clipboard.writeText(text);
   } catch {
+    const box = el("input", { value: text });
+    document.body.append(box);
     box.select();
     document.execCommand("copy");
+    box.remove();
   }
-  copied = true;
-  setTimeout(() => { copied = false; const b = $("copy"); if (b) b.textContent = "Copy"; }, 2000);
-  const b = $("copy");
-  if (b) b.textContent = "Copied";
+  const say = () => { const b = $(button); if (b) b.textContent = copied === button ? "Copied" : button === "mylink" ? "Copy my link" : "Copy"; };
+  copied = button;
+  say();
+  setTimeout(() => { copied = ""; say(); }, 2000);
+}
+
+function drawButtons() {
+  $("leave").hidden = !state.solo || state.phase === "over";
+  $("finish").hidden = cut || state.solo || !playing() || (state.you !== 0 && !deserted());
+  $("finish").textContent = sure ? (deserted() ? "Really end it?" : "End it for everybody?") : "End the game";
+  $("mylink").hidden = state.you === 0 || !state.permanent || state.phase === "lobby";
 }
 
 function render() {
-  $("table").className = alone() ? "alone" : "";
+  $("table").className = alone() ? "alone" : crowd() ? "many" : "";
   drawPlayer($("p0"), state.you);
-  drawPlayer($("p1"), 1 - state.you);
+  if (crowd()) drawCrowd($("p1"));
+  else drawPlayer($("p1"), rest()[0]);
+  $("p0").className = "player s" + state.you;
+  $("p1").className = "player" + (crowd() ? "" : " s" + (rest()[0] ?? 1));
 
   const stage = $("stage");
   // Only a new screen animates in. The reveal keeps the question where it was.
-  const key = (state.phase === "reveal" ? "question" : state.phase) + state.round;
+  const phase = cut ? "over" : state.phase;
+  const key = (phase === "reveal" ? "question" : phase) + state.round;
   const cat = state.question ? " c" + state.question.cat : "";
   document.body.className = cat.trim(); // tints the background
-  keepFocus(() => stage.replaceChildren(...stages[state.phase]().filter(Boolean)));
+  keepFocus(() => stage.replaceChildren(...stages[phase]().filter(Boolean)));
   if (key !== drawn) {
     drawn = key;
     stage.className = "";
     void stage.offsetWidth; // restart the animation
-    stage.className = "enter at-" + state.phase + cat;
+    stage.className = "enter at-" + phase + cat;
   } else {
-    stage.className = "at-" + state.phase + cat + (stage.classList.contains("enter") ? " enter" : "");
+    stage.className = "at-" + phase + cat + (stage.classList.contains("enter") ? " enter" : "");
   }
-  $("clock").hidden = state.phase === "lobby" || state.phase === "over";
+  $("clock").hidden = cut || !playing();
   $("round").textContent = `Round ${state.round} of ${state.rounds}`;
-  $("leave").hidden = !state.solo || state.phase === "over";
-  if (state.solo) notice(state.knock && `${state.knock} is waiting to join you. They come in when you leave this game.`);
-  else if (them() && !them().here && state.phase !== "lobby" && state.phase !== "over") {
-    notice(`${theirName()} lost the connection. The game continues when they are back.`);
-  }
+  drawButtons();
+  say();
   tick();
 }
+
+// say shows what matters most right now above the game.
+function say() {
+  if (!state || cut || lostAt) return;
+  const lost = holding().filter((i) => !state.players[i].here);
+  const left = state.idleMs < 0 ? Infinity : idleEnd - performance.now();
+  if (state.solo) notice(state.knock && `${state.knock} ${state.knock.includes(",") ? "are" : "is"} waiting to join you. They come in when you leave this game.`);
+  else if (left < 45000) notice(`Are you still there? In ${Math.max(0, Math.ceil(left / 1000))} seconds the game goes on without you. Press a key or move the mouse to stay.`);
+  else if (deserted()) notice(`Everybody else has left. Play on, or click “End the game” for the final stats.`);
+  else if (lost.length) notice(`${list(lost.map(nameOf))} lost the connection. The game goes on without them in a moment, and they can come back at any time.`);
+  else notice("");
+}
+
+// The host's side only skips players who give no sign of life.
+let idleEnd = 0, lastSign = 0;
+function sign() {
+  if (!state || cut || state.solo || !playing()) return;
+  const now = performance.now();
+  if (now - lastSign < (me().out ? 1000 : 8000)) return;
+  lastSign = now;
+  act("awake");
+}
+for (const e of ["pointermove", "pointerdown", "keydown", "wheel", "touchstart"]) addEventListener(e, sign, { passive: true });
 
 // Picks have no time limit, and some games have none at all.
 const untimed = () => state.phase === "pick" || !state.secs;
@@ -478,12 +624,14 @@ function tick() {
   }
 }
 setInterval(tick, 100);
+setInterval(say, 1000);
 
 document.addEventListener("keydown", (e) => {
   if (!state || e.repeat || e.ctrlKey || e.altKey || e.metaKey) return;
   if (/^(INPUT|SELECT)$/.test(e.target.tagName)) return;
   if (e.key.toLowerCase() === "m") return toggleMute();
   if (e.key.toLowerCase() === "n") return toggleMusic();
+  if (cut) return;
   if (state.phase === "question" && !me().locked) {
     const k = e.key.toLowerCase();
     const i = "abcd".includes(k) ? "abcd".indexOf(k) : "1234".indexOf(k);
@@ -505,7 +653,7 @@ function askName() {
     enter(input.value.trim());
   } },
     el("h1", {}, "Polymath"),
-    el("p", { class: "muted" }, "Hard trivia for two. You have been invited to a game."),
+    el("p", { class: "muted" }, "Trivia for up to eight. You have been invited to a game."),
     el("label", { for: "name" }, "Your name"), input,
     el("button", { class: "primary" }, "Join the game")));
   input.focus();
@@ -518,7 +666,9 @@ function enter(name) {
   connect();
 }
 
-const given = new URLSearchParams(location.hash.slice(1)).get("name") ||
+const hash = new URLSearchParams(location.hash.slice(1));
+const own = hash.get("own") || ""; // came by their own link, which says who they are
+const given = hash.get("name") ||
   (sessionStorage.getItem("in") && localStorage.getItem("name"));
 if (!params.get("code")) {
   notice("This link is incomplete. Ask the host to copy it again.");

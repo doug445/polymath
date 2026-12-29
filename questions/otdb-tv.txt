@@ -1,7 +1,9 @@
 # category: TV (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: What is the name of the main antagonists in Battlestar Galactica?
 A: The Cylons
@@ -751,3 +753,467 @@ A: TT Type 40, Mark 3 (TARDIS)
 - TT Type 40, Mark 5 (TARDIS)
 - TT Type 1, Mark 5 (TARDIS)
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: In the show "Futurama" what is Fry's full name?
+A: Philip J. Fry
+- Fry J. Philip
+- Fry Rodríguez
+- Fry Philip
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Game of Thrones, what is Littlefinger's real name?
+A: Petyr Baelish
+- Podrick Payne
+- Lancel Lannister
+- Torrhen Karstark
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: British actor David Morrissey stars as which role in "The Walking Dead"?
+A: The Governor
+- Negan
+- Rick Grimes
+- Daryl Dixon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Two and a Half Men, what is Alan Harper's son's name?
+A: Jake
+- John
+- Jeremy
+- James
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The HBO series "Game of Thrones" is based on which series of books?
+A: A Song of Ice and Fire
+- The Wheel of Time
+- Harry Potter
+- The Notebook
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In season one of the Netflix political drama "House of Cards", what government position does Frank Underwood hold?
+A: House Majority Whip
+- Attorney General
+- President
+- Chief of Staff
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Grant Gustin plays which superhero on the CW show of the same name?
+A: The Flash
+- The Arrow
+- Black Canary
+- Daredevil
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Chris's brother in "Everybody Hates Chris"?
+A: Drew
+- Jerome
+- Greg
+- Joe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played the Waitress in the Spam sketch of "Monty Python's Flying Circus"?
+A: Terry Jones
+- Eric Idle
+- Graham Chapman
+- John Cleese
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show "Tengen Toppa Gurren Lagann" what is the name of the character who force everyone to live underground?
+A: Lordgenome
+- Kingloname
+- Lord Genome
+- King Loname
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?
+A: Every Villain Is Lemons
+- Every Villain Is Lemonade
+- Every Villain Is Limes
+- Each Villain Is Lemonade
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the 10th season of Big Brother in the United States?
+A: Dan Gheesling
+- Adam Jasinski
+- Hayden Moss
+- Dick Donato
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the the first episode of Doctor Who to air in 1963?
+A: An Unearthly Child
+- The Daleks
+- The Aztecs
+- The Edge of Destruction
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the TV show "Mad Men", what was Donald Draper's birthname?
+A: Richard "Dick" Whitman
+- Donald Draper
+- John Ashbury
+- Michael "Mikey" Wilhelm
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?
+A: Seinfeld
+- Frasier
+- Becker
+- Friends
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the police officer in the cartoon "Top Cat"?
+A: Dibble
+- Barbrady
+- Mahoney
+- Murphy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In DuckTales, what is the name of the city where all the main characters live?
+A: Duckburg
+- Duckwing
+- Tailspin
+- Wingford
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which show is known for the songs "You are a Pirate", "Cooking by the Book" and "We Are Number One"?
+A: LazyTown
+- Sofia the First
+- DuckTales
+- Tom and Jerry
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the name of the teenage witch played by Melisa Joan Hart who lives with her witch aunts Hilda and Zelda?
+A: Sabrina
+- Hermione
+- Dorothy
+- Dahlia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many seasons did the Sci-Fi television show "Stargate Universe" have?
+A: 2
+- 10
+- 5
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country is Cory in the House set in?
+A: The United States of America
+- Canada
+- Venezuala
+- England
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When did the TV show Rick and Morty first air on Adult Swim?
+A: 2013
+- 2014
+- 2016
+- 2015
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show "Dragonball Z", what is the name of Cell's most powerful attack?
+A: Solar Kamehameha
+- Super Kamehameha
+- Cell Kamehameha
+- Android Kamehameha
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the original Star Trek TV series, what was Captain James T. Kirk's middle name?
+A: Tiberius
+- Trevor
+- Travis
+- Tyrone
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the first ever actor to play "The Doctor" on "Doctor Who"?
+A: William Hartnell
+- David Tennant
+- Peter Capaldi
+- Tom Baker
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the television show Breaking Bad, what is the street name of Walter and Jesse's notorious product?
+A: Blue Sky
+- Baby Blue
+- Rock Candy
+- Pure Glass
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the main character in "The Flash" TV series?
+A: Barry Allen
+- Oliver Queen
+- Bart Allen
+- Bruce Wayne
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When Donkey Kong died in the "Donkey Kong Country" episode "It's a Wonderful Life", who was his guardian angel?
+A: Eddie the Mean Old Yeti
+- Kiddy Kong
+- Diddy Kong
+- King K. Rool
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these characters in "Stranger Things" has the power of Telekinesis?
+A: Eleven
+- Mike
+- Lucas
+- Karen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What TV show featured older women named Blanche, Rose, Dorothy and Sophia?
+A: The Golden Girls
+- Cheers
+- The Wonder Years
+- Family Ties
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the TV show 'M*A*S*H', what was the nickname of Corporal Walter O'Reilly?
+A: Radar
+- Hawkeye
+- Hot Lips
+- Trapper
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Supernatural, what's is Sam's brothers name?
+A: Dean
+- Dave
+- Steve
+- Mike
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who played Agent Fox Mulder in the TV sci-fi drama "The X-Files"?
+A: David Duchovny
+- Gillian Anderson
+- Robert Patrick
+- Mitch Pileggi
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On the NBC show Community, whose catch-phrase was "Pop! Pop!"?
+A: Magnitude
+- Star Burns
+- Leonard
+- Senoir Chang
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the main character in the show "Burn Notice"?
+A: Michael Westen
+- Sam Axe
+- Fiona Glenanne
+- Madeline Westen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Rick And Morty", who shot "Mr. Poopybutthole" in the episode "Total Rickall"?
+A: Beth
+- Rick
+- Jerry
+- Morty
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the planet that the Doctor from television series "Doctor Who" comes from?
+A: Gallifrey
+- Sontar
+- Skaro
+- Mondas
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Guy's Grocery Games is hosted by which presenter?
+A: Guy Fieri
+- Guy Martin
+- Guy Ritchie
+- Ainsley Harriott
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following won the first season of American Idol in 2002?
+A: Kelly Clarkson
+- Justin Guarini
+- Ruben Studdard
+- Chris Daughtry
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following awards do Matt Stone and Trey Parker NOT have?
+A: Oscar
+- Emmy
+- Tony
+- Grammy
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Breaking Bad", Walter White is a high school teacher diagnosed with which form of cancer?
+A: Lung Cancer
+- Prostate Cancer
+- Brain Cancer
+- Testicular Cancer
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show, Doctor Who, what does T.A.R.D.I.S stand for?
+A: Time And Relative Dimensions In Space
+- Time And Resting Dimensions In Space
+- Time And Relative Dimensions In Style
+- Toilet Aid Rope Dog Is Soup
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which actor portrays "Walter White" in the series "Breaking Bad"?
+A: Bryan Cranston
+- Andrew Lincoln
+- Aaron Paul
+- RJ Mitte
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which British seaside town was the BBC sitcom "Fawlty Towers" set?
+A: Torquay
+- Blackpool
+- Bournemouth
+- Great Yarmouth
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In which state of America was the Fresh Prince of Bel-Air born and raised in?
+A: Pennsylvania
+- Florida
+- California
+- New Jersey
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Game of Thrones, what continent lies across the Narrow Sea from Westeros?
+A: Essos
+- Easteros
+- Westereast
+- Esuntos
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won Big Brother 2014 UK?
+A: Helen Wood
+- Christopher Hall
+- Pauline Bennett
+- Pavandeep "Pav" Paul
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In AMC's TV Series "The Walking Dead" what are "Zombies" referred to as?
+A: Walkers
+- Creepers
+- Maggots
+- Hell Pigs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Bojack Horseman characters is a human?
+A: Todd Chavez
+- Lennie Turtletaub
+- Princess Carolyn
+- Tom Jumbo-Grumbo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many seasons did "Stargate SG-1" have?
+A: 10
+- 3
+- 7
+- 12
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the real name of the famous spanish humorist, El Risitas?
+A: Juan Joya Borga
+- Gabriel Garcia Marquez
+- Jesus Quintero
+- Ernesto Guevara
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The "Psycho" series of videos on YouTube was created by which of the following?
+A: RiDGiD STUDiOS
+- Dan Bell
+- Billy Familia
+- VeganGainz
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Star Trek race advances itself through assimilation?
+A: Borg
+- Vulcan
+- Betazoid
+- Klingon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is the star of the AMC series Breaking Bad?
+A: Walter White
+- Saul Goodman
+- Jesse Pinkman
+- Skyler White
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In "Star Trek: Voyager", which episode did Voyager establish real-time communication with Starfleet Headquarters?
+A: Pathfinder
+- Message In A Bottle
+- Someone To Watch Over Me
+- Counterpoint
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?
+A: Screech
+- Zack
+- Mr. Belding
+- A.C. Slater
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?
+A: Finders Keepers
+- Double Dare
+- Nickelodeon Guts
+- Nick Arcade
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the show Stranger Things, what is Eleven's favorite breakfast food?
+A: Eggo Waffles
+- Toast
+- Captain Crunch
+- Bacon and Eggs
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the TV show "Cheers", Sam Malone was a former relief pitcher for which baseball team?
+A: Boston Red Sox
+- New York Mets
+- Baltimore Orioles
+- Milwaukee Brewers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the Star Trek universe, what color is Vulcan blood?
+A: Green
+- Blue
+- Red
+- Purple
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many seasons did the Sci-Fi television show "Stargate Atlantis" have?
+A: 5
+- 10
+- 2
+- 7
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: On the show "Rick and Morty", in episode "Total Rickall", who was a parasite?
+A: Pencilvester
+- Beth Smith
+- Summer Smith
+- Mr. Poopy Butthole
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these Disney shows is classified as an anime?
+A: Stitch!
+- Cory in the House
+- The Emperor's New School
+- Hannah Montana
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What TV show is about a grandfather dragging his grandson around on adventures?
+A: Rick & Morty
+- Family Guy
+- South Park
+- American Dad
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Star Trek: The Next Generation, what is the name of Data's cat?
+A: Spot
+- Mittens
+- Tom
+- Kitty
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which company has exclusive rights to air episodes of the "The Grand Tour"?
+A: Amazon
+- Netflix
+- BBC
+- CCTV
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

@@ -1,7 +1,9 @@
 # category: Theatre (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Which of these plays was famously first performed posthumously after the playwright committed suicide?
 A: 4.48 Psychosis
@@ -170,3 +172,61 @@ A: Alex Lacamoire
 - Renee Elise-Goldberry
 - Leslie Odom Jr.
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: Who wrote the musical "Hamilton"?
+A: Lin-Manuel Miranda
+- Andrew Lloyd Webber
+- Nell Benjamin
+- Tom Kitt
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Doctor Who" star David Tennant performed in a rendition of which Shakespearean play?
+A: Hamlet
+- The Tempest
+- Othello
+- The Taming of the Shrew
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is Jean ValJean's first prisoner number?
+A: 24601
+- 9430
+- 1729
+- 32769
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many plays is Shakespeare generally considered to have written?
+A: 37
+- 18
+- 54
+- 25
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Shakespeare's play Julius Caesar, Caesar's last words were...
+A: Et tu, Brute?
+- Iacta alea est!
+- Vidi, vini, vici.
+- Aegri somnia vana.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Shakespeare play inspired the musical 'West Side Story'?
+A: Romeo & Juliet
+- Hamlet
+- Macbeth
+- Othello
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the award winning musical "In The Heights"?
+A: Lin-Manuel Miranda
+- Steven Sondheim
+- Francis Scott Key
+- John Phillips Sousa
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who wrote the play 'Angels in America'?
+A: Tony Kusher
+- Tom Stoppard
+- Matthew Lopez
+- Anthony Neilson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

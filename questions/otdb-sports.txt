@@ -1,21 +1,9 @@
 # category: Sports (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
 
-Q: Which country hosted the 2018 FIFA World Cup?
-A: Russia
-- Germany
-- United States
-- Saudi Arabia
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Who won the 2017 Formula One World Drivers' Championship?
-A: Lewis Hamilton
-- Sebastian Vettel
-- Nico Rosberg
-- Max Verstappen
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+# level: hard
 
 Q: Prior to 2018, which car company is the only Japanese company which won the 24 Hours of Le Mans?
 A: Mazda
@@ -24,33 +12,12 @@ A: Mazda
 - Nissan
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?
-A: 1-7
-- 1-5
-- 1-6
-- 2-6
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: What team did England beat in the semi-final stage to win in the 1966 World Cup final?
 A: Portugal
 - West Germany
 - Soviet Union
 - Brazil
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which player holds the NHL record of 2,857 points?
-A: Wayne Gretzky
-- Mario Lemieux
-- Sidney Crosby
-- Gordie Howe
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?
-A: 4
-- 1
-- 2
-- 3
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: What is the oldest team in the NFL?
 A: Arizona Cardinals
@@ -73,20 +40,6 @@ A: Shaquille O'Neal
 - Paul Pierce
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which city did the former NHL team "The Nordiques" originiate from?
-A: Quebec City
-- Houston
-- Montreal
-- New York
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which African American is in part responsible for integrating Major League baseball?
-A: Jackie Robinson
-- Curt Flood
-- Roy Campanella
-- Satchell Paige
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Who won the 2015 College Football Playoff (CFP) National Championship?
 A: Ohio State Buckeyes
 - Alabama Crimson Tide
@@ -100,13 +53,6 @@ A: London
 - Athens
 - Rome
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: "Stadium of Light" is the home stadium for which soccer team?
-A: Sunderland FC
-- Barcelona FC
-- Paris Saints-Germain
-- Manchester United
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which NBA player has the most games played over the course of their career?
 A: Robert Parish
@@ -149,13 +95,6 @@ A: Wayne Rooney
 - Steven Gerrard
 - Michael Owen
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country produced football players such as Cafu, Roberto Carlos and Pelé?
-A: Brazil
-- Argentina
-- Portugal
-- Spain
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: How many premier league trophies did Sir Alex Ferguson win during his time at Manchester United?
 A: 13
@@ -220,41 +159,6 @@ A: 35
 - 32
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?
-A: 7 - 1
-- 0 - 1
-- 3 - 4
-- 16 - 0
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which NFL team plays for New England?
-A: Patriots
-- Chiefs
-- Dolphins
-- 49ers
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which English football club has the nickname 'The Foxes'?
-A: Leicester City
-- Northampton Town
-- Bradford City
-- West Bromwich Albion
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Who won the premier league title in the 2015-2016 season following a fairy tale run?
-A: Leicester City
-- Tottenham Hotspur
-- Watford
-- Stoke City
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: The Rio 2016 Summer Olympics held it's closing ceremony on what date?
-A: August 21
-- August 23
-- August 19
-- August 17
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which portuguese island is soccer player Cristiano Ronaldo from?
 A: Madeira
 - Terceira
@@ -318,13 +222,6 @@ A: James Rodríguez
 - Neymar
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who won the 2016 Formula 1 World Driver's Championship?
-A: Nico Rosberg
-- Lewis Hamilton
-- Max Verstappen
-- Kimi Raikkonen
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which sport is NOT traditionally played during the Mongolian Naadam festival?
 A: American Football
 - Wrestling
@@ -339,26 +236,12 @@ A: St. Louis Blues
 - Dallas Stars
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which driver has been the Formula 1 world champion for a record 7 times?
-A: Michael Schumacher
-- Ayrton Senna
-- Fernando Alonso
-- Jim Clark
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: What year was hockey legend Wayne Gretzky born?
 A: 1961
 - 1965
 - 1959
 - 1963
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country hosted the 2020 Summer Olympics?
-A: Japan
-- China
-- Australia
-- Germany
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which player has scored the most goals in the England Premier League (EPL)?
 A: Alan Shearer
@@ -373,13 +256,6 @@ A: Los Angeles Lakers
 - Philadelphia 76ers
 - Golden State Warriors
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country hosted the 2022 FIFA World Cup?
-A: Qatar
-- USA
-- Japan
-- Switzerland
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Etihad Stadium is the home stadium for which team?
 A: Manchester City
@@ -416,20 +292,6 @@ A: Providence Bruins
 - Hartford Bruins
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which team has won the most Stanley Cups in the NHL?
-A: Montreal Canadians
-- Chicago Blackhawks
-- Toronto Maple Leafs
-- Detroit Red Wings
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country won the 2018 FIFA World Cup hosted in Russia?
-A: France
-- Croatia
-- Belgium
-- England
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which nation hosted the FIFA World Cup in 2006?
 A: Germany
 - United Kingdom
@@ -444,27 +306,6 @@ A: Big Daddy
 - Masambula
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How many soccer players should be on the field at the same time?
-A: 22
-- 20
-- 24
-- 26
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which wrestler won the 2019 Men’s Royal Rumble?
-A: Seth Rollins
-- Braun Strowman
-- AJ Styles
-- Andrade
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the most common type of pitch thrown by pitchers in baseball?
-A: Fastball
-- Slowball
-- Screwball
-- Palmball
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which Formula 1 driver switched teams in the middle of the 2017 season?
 A: Carlos Sainz Jr.
 - Daniil Kvyat
@@ -478,20 +319,6 @@ A: Peyton Manning
 - Dan Marino
 - Joe Montana
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What year did the New Orleans Saints win the Super Bowl?
-A: 2010
-- 2008
-- 2009
-- 2011
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Who is often called "the Maestro" in the men's tennis circuit?
-A: Roger Federer
-- Bill Tilden
-- Boris Becker
-- Pete Sampras
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which of these track-and-field events is NOT included in the Olympic men's decathlon?
 A: Hammer throw
@@ -535,13 +362,6 @@ A: Gheorghe Hagi
 - Gheorghe Popescu
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of these teams has Jaromir Jagr not played for?
-A: New York Islanders
-- Calgary Flames
-- New Jersey Devils
-- Dallas Stars
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Josh Mansour is part of what NRL team?
 A: Penrith Panthers
 - Melbourne Storm
@@ -562,13 +382,6 @@ A: Chile
 - Brazil
 - Paraguay
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: In baseball, how many fouls are an out?
-A: 0
-- 5
-- 3
-- 2
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which car manufacturer won the 2017 24 Hours of Le Mans?
 A: Porsche
@@ -591,33 +404,12 @@ A: Nine
 - Eight
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In golf, what name is given to a hole score of two under par?
-A: Eagle
-- Birdie
-- Bogey
-- Albatross
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What was the year of estabilishment of the Bari Italian Football Club?
-A: 1908
-- 1945
-- 2014
-- 1895
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which darts player has won the most World Championship titles?
 A: Phil Taylor
 - Michael van Gerwen
 - Raymond van Barneveld
 - Eric Bristow
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Who won the UEFA Champions League in 2017?
-A: Real Madrid C.F.
-- Atletico Madrid
-- AS Monaco FC
-- Juventus F.C.
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Who was the first footballer to score 200 goals in the English Premier League?
 A: Alan Shearer
@@ -633,26 +425,12 @@ A: Pelle
 - Giaccherini
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of these NHL teams originally played in Atlanta?
-A: Calgary Flames
-- St. Louis Blues
-- Minnesota Wild
-- Vancouver Canucks
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which team was the 2015-2016 NBA Champions?
 A: Cleveland Cavaliers
 - Golden State Warriors
 - Toronto Raptors
 - Oklahoma City Thunders
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the name of Manchester United's home stadium?
-A: Old Trafford
-- Anfield
-- City of Manchester Stadium
-- St James Park
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which football manager won more trophies than any other during his tenure at English football club Manchester United?
 A: Sir Alex Ferguson
@@ -682,13 +460,6 @@ A: Eric Cantona
 - Mark Hughes
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: When was the FC Schalke 04 founded?
-A: 1904
-- 1909
-- 2008
-- 1999
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which soccer team won the Copa América Centenario 2016?
 A: Chile
 - Argentina
@@ -696,47 +467,12 @@ A: Chile
 - Colombia
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who did Steven Gerrard win the Champions League with?
-A: Liverpool
-- Real Madrid
-- Chelsea
-- Man City
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: When was the first official international game played?
-A: 1872
-- 1880
-- 1863
-- 1865
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: In what country were the 2014 Winter Olympics held in the town of Sochi?
 A: Russia
 - South Korea
 - Norway
 - Canada
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which team won the 2015-16 English Premier League?
-A: Leicester City
-- Liverpool
-- Cheslea
-- Manchester United
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: How many players are there in an association football/soccer team?
-A: 11
-- 10
-- 9
-- 8
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?
-A: Mike Tyson
-- Roy Jones Jr.
-- Evander Holyfield
-- Lennox Lewis
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Who won the 1998 Daytona 500?
 A: Dale Earnhardt
@@ -808,33 +544,12 @@ A: Skiing
 - Gymnastics
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who won the 2015 Formula 1 World Championship?
-A: Lewis Hamilton
-- Nico Rosberg
-- Sebastian Vettel
-- Jenson Button
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which of the following pitchers was named National League Rookie of the Year for the 2013 season?
 A: Jose Fernandez
 - Jacob deGrom
 - Shelby Miller
 - Matt Harvey
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Who won the UEFA Champions League in 2016?
-A: Real Madrid C.F.
-- FC Bayern Munich
-- Atletico Madrid
-- Manchester City F.C.
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What national team won the first UEFA Nations League?
-A: Portugal
-- Netherlands
-- England
-- Switzerland
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Who is Manchester United's leading appearance maker?
 A: Ryan Giggs
@@ -843,26 +558,12 @@ A: Ryan Giggs
 - Eric Cantona
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In what sport is a "shuttlecock" used?
-A: Badminton
-- Table Tennis
-- Rugby
-- Cricket
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: In 2016, who won the Formula 1 World Constructor's Championship for the third time in a row?
 A: Mercedes-AMG Petronas
 - Scuderia Ferrari
 - McLaren Honda
 - Red Bull Racing Renault
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: The UEFA Champions League is an annual club football competition featuring clubs from which continent?
-A: Europe
-- South America
-- Africa
-- Asia
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Who has played the most tournaments in the German national soccer team?
 A: Lothar Matthäus
@@ -906,13 +607,6 @@ A: Cafu
 - Roberto Carlos
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which team won 2014 FIFA World Cup in Brazil?
-A: Germany
-- Argentina
-- Brazil
-- Netherlands
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: What is the highest belt you can get in Taekwondo?
 A: Black
 - White
@@ -926,13 +620,6 @@ A: India
 - Turkey
 - Cambodia
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What sport features the terms love, deuce, match and volley?
-A: Tennis
-- Cricket
-- Basketball
-- Curling
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: The F1 season of 1994 is remembered for what tragic event?
 A: Death of Ayrton Senna (San Marino)
@@ -948,26 +635,12 @@ A: Minneapolis
 - San Francisco
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In bowling, what is the term used for getting three consecutive strikes?
-A: Turkey
-- Flamingo
-- Birdie
-- Eagle
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Where was the Games of the XXII Olympiad held?
 A: Moscow
 - Barcelona
 - Tokyo
 - Los Angeles
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the name of the "tool" used to hit the white ball in snooker or billiards?
-A: Cue
-- Racquet
-- Bat
-- Mallet
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: What is the oldest team in Major League Baseball?
 A: Atlanta Braves
@@ -982,13 +655,6 @@ A: Owen Hart
 - Lex Luger
 - Al Snow
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which two teams played in Super Bowl XLII?
-A: The New York Giants & The New England Patriots
-- The Green Bay Packers & The Pittsburgh Steelers
-- The Philadelphia Eagles & The New England Patriots
-- The Seattle Seahawks & The Denver Broncos
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which city features all of their professional sports teams' jersey's with the same color scheme?
 A: Pittsburgh
@@ -1025,13 +691,6 @@ A: Philadelphia Flyers
 - Boston Bruins
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How many points did LeBron James score in his first NBA game?
-A: 25
-- 19
-- 69
-- 41
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Hockey player Wayne Gretzky was born in what Canadian province?
 A: Ontario
 - British Columbia
@@ -1045,20 +704,6 @@ A: European Championships
 - Champions League
 - Confederations Cup
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which year did Jenson Button won his first ever Formula One World Drivers' Championship?
-A: 2009
-- 2010
-- 2007
-- 2006
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which of the following sports is not part of the triathlon?
-A: Horse-Riding
-- Cycling
-- Swimming
-- Running
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which male player won the gold medal of table tennis singles in 2016 Olympics Games?
 A: Ma Long (China)
@@ -1080,6 +725,379 @@ A: Michael Schumacher
 - Gerhard Berger
 - Mika Häkkinen
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country is hosting the 2022 FIFA World Cup?
+A: Qatar
+- Uganda
+- Vietnam
+- Bolivia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the nickname of Northampton town's rugby union club?
+A: Saints
+- Harlequins
+- Saracens
+- Wasps
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: both
+
+Q: Which country hosted the 2018 FIFA World Cup?
+A: Russia
+- Germany
+- United States
+- Saudi Arabia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the 2017 Formula One World Drivers' Championship?
+A: Lewis Hamilton
+- Sebastian Vettel
+- Nico Rosberg
+- Max Verstappen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?
+A: 1-7
+- 1-5
+- 1-6
+- 2-6
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which player holds the NHL record of 2,857 points?
+A: Wayne Gretzky
+- Mario Lemieux
+- Sidney Crosby
+- Gordie Howe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?
+A: 4
+- 1
+- 2
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which city did the former NHL team "The Nordiques" originiate from?
+A: Quebec City
+- Houston
+- Montreal
+- New York
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which African American is in part responsible for integrating Major League baseball?
+A: Jackie Robinson
+- Curt Flood
+- Roy Campanella
+- Satchell Paige
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: "Stadium of Light" is the home stadium for which soccer team?
+A: Sunderland FC
+- Barcelona FC
+- Paris Saints-Germain
+- Manchester United
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country produced football players such as Cafu, Roberto Carlos and Pelé?
+A: Brazil
+- Argentina
+- Portugal
+- Spain
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?
+A: 7 - 1
+- 0 - 1
+- 3 - 4
+- 16 - 0
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which NFL team plays for New England?
+A: Patriots
+- Chiefs
+- Dolphins
+- 49ers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which English football club has the nickname 'The Foxes'?
+A: Leicester City
+- Northampton Town
+- Bradford City
+- West Bromwich Albion
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the premier league title in the 2015-2016 season following a fairy tale run?
+A: Leicester City
+- Tottenham Hotspur
+- Watford
+- Stoke City
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Rio 2016 Summer Olympics held it's closing ceremony on what date?
+A: August 21
+- August 23
+- August 19
+- August 17
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the 2016 Formula 1 World Driver's Championship?
+A: Nico Rosberg
+- Lewis Hamilton
+- Max Verstappen
+- Kimi Raikkonen
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which driver has been the Formula 1 world champion for a record 7 times?
+A: Michael Schumacher
+- Ayrton Senna
+- Fernando Alonso
+- Jim Clark
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country hosted the 2020 Summer Olympics?
+A: Japan
+- China
+- Australia
+- Germany
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country hosted the 2022 FIFA World Cup?
+A: Qatar
+- USA
+- Japan
+- Switzerland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which team has won the most Stanley Cups in the NHL?
+A: Montreal Canadians
+- Chicago Blackhawks
+- Toronto Maple Leafs
+- Detroit Red Wings
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country won the 2018 FIFA World Cup hosted in Russia?
+A: France
+- Croatia
+- Belgium
+- England
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many soccer players should be on the field at the same time?
+A: 22
+- 20
+- 24
+- 26
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which wrestler won the 2019 Men’s Royal Rumble?
+A: Seth Rollins
+- Braun Strowman
+- AJ Styles
+- Andrade
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most common type of pitch thrown by pitchers in baseball?
+A: Fastball
+- Slowball
+- Screwball
+- Palmball
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What year did the New Orleans Saints win the Super Bowl?
+A: 2010
+- 2008
+- 2009
+- 2011
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who is often called "the Maestro" in the men's tennis circuit?
+A: Roger Federer
+- Bill Tilden
+- Boris Becker
+- Pete Sampras
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these teams has Jaromir Jagr not played for?
+A: New York Islanders
+- Calgary Flames
+- New Jersey Devils
+- Dallas Stars
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In baseball, how many fouls are an out?
+A: 0
+- 5
+- 3
+- 2
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In golf, what name is given to a hole score of two under par?
+A: Eagle
+- Birdie
+- Bogey
+- Albatross
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the year of estabilishment of the Bari Italian Football Club?
+A: 1908
+- 1945
+- 2014
+- 1895
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the UEFA Champions League in 2017?
+A: Real Madrid C.F.
+- Atletico Madrid
+- AS Monaco FC
+- Juventus F.C.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these NHL teams originally played in Atlanta?
+A: Calgary Flames
+- St. Louis Blues
+- Minnesota Wild
+- Vancouver Canucks
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Manchester United's home stadium?
+A: Old Trafford
+- Anfield
+- City of Manchester Stadium
+- St James Park
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the FC Schalke 04 founded?
+A: 1904
+- 1909
+- 2008
+- 1999
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who did Steven Gerrard win the Champions League with?
+A: Liverpool
+- Real Madrid
+- Chelsea
+- Man City
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: When was the first official international game played?
+A: 1872
+- 1880
+- 1863
+- 1865
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which team won the 2015-16 English Premier League?
+A: Leicester City
+- Liverpool
+- Cheslea
+- Manchester United
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many players are there in an association football/soccer team?
+A: 11
+- 10
+- 9
+- 8
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?
+A: Mike Tyson
+- Roy Jones Jr.
+- Evander Holyfield
+- Lennox Lewis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the 2015 Formula 1 World Championship?
+A: Lewis Hamilton
+- Nico Rosberg
+- Sebastian Vettel
+- Jenson Button
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who won the UEFA Champions League in 2016?
+A: Real Madrid C.F.
+- FC Bayern Munich
+- Atletico Madrid
+- Manchester City F.C.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What national team won the first UEFA Nations League?
+A: Portugal
+- Netherlands
+- England
+- Switzerland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what sport is a "shuttlecock" used?
+A: Badminton
+- Table Tennis
+- Rugby
+- Cricket
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The UEFA Champions League is an annual club football competition featuring clubs from which continent?
+A: Europe
+- South America
+- Africa
+- Asia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which team won 2014 FIFA World Cup in Brazil?
+A: Germany
+- Argentina
+- Brazil
+- Netherlands
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What sport features the terms love, deuce, match and volley?
+A: Tennis
+- Cricket
+- Basketball
+- Curling
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In bowling, what is the term used for getting three consecutive strikes?
+A: Turkey
+- Flamingo
+- Birdie
+- Eagle
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the "tool" used to hit the white ball in snooker or billiards?
+A: Cue
+- Racquet
+- Bat
+- Mallet
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which two teams played in Super Bowl XLII?
+A: The New York Giants & The New England Patriots
+- The Green Bay Packers & The Pittsburgh Steelers
+- The Philadelphia Eagles & The New England Patriots
+- The Seattle Seahawks & The Denver Broncos
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many points did LeBron James score in his first NBA game?
+A: 25
+- 19
+- 69
+- 41
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which year did Jenson Button won his first ever Formula One World Drivers' Championship?
+A: 2009
+- 2010
+- 2007
+- 2006
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following sports is not part of the triathlon?
+A: Horse-Riding
+- Cycling
+- Swimming
+- Running
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: This Canadian television sportscaster is known for his "Hockey Night in Canada" role, a commentary show during hockey games.
 A: Don Cherry
@@ -1108,17 +1126,3 @@ A: West Germany
 - Portugal
 - Brazil
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country is hosting the 2022 FIFA World Cup?
-A: Qatar
-- Uganda
-- Vietnam
-- Bolivia
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the nickname of Northampton town's rugby union club?
-A: Saints
-- Harlequins
-- Saracens
-- Wasps
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

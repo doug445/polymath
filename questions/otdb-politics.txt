@@ -1,7 +1,9 @@
 # category: Politics (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: The Watergate Scandal occured in what year?
 A: 1972
@@ -303,3 +305,75 @@ A: Andrew Jackson
 - John F. Kennedy
 - Franklin Roosevelt
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: The largest consumer market in 2015 was...
+A: The United States of America
+- Germany
+- Japan
+- United Kingdom
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What candidate won the 2012 US Presidential Election?
+A: Barack Obama
+- Mitt Romney
+- Bob Hope
+- Ross Perot
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was South Africa's first Black President?
+A: Nelson Mandela
+- Mangosuthu Buthelezi
+- Steve Biko
+- Bishop Tutu
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many people are in the U.S. House of Representatives?
+A: 435
+- 260
+- 415
+- 50
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the 45th President of the United States?
+A: Donald Trump
+- Barack Obama
+- Bill Clinton
+- George Bush
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which former US president was nicknamed "Teddy" after he refused to shoot a defenseless black bear?
+A: Theodore Roosevelt
+- Woodrow Wilson
+- James F. Fielder
+- Andrew Jackson
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following Pacific Islander countries is ruled by a constitutional monarchy?
+A: Tonga
+- Palau
+- Fiji
+- Kiribati
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Former United States President Bill Clinton famously played which instrument?
+A: Saxophone
+- Baritone horn
+- Piano
+- Violin
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: According to the United States Constitution, how old must a person be to be elected President of the United States?
+A: 35
+- 30
+- 40
+- 45
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Whose 2016 presidential campaign slogan was "Make America Great Again"?
+A: Donald Trump
+- Ted Cruz
+- Marco Rubio
+- Bernie Sanders
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

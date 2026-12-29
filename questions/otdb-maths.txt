@@ -1,7 +1,9 @@
 # category: Maths (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: What is the area of a circle with a diameter of 20 inches if π= 3.1415?
 A: 314.15 Inches
@@ -261,3 +263,159 @@ A: 2
 - 3
 - 4
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: What is the least number of sides a polygon can have?
+A: 3
+- 1
+- 2
+- 7
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What type of angle is greater than 90°?
+A: Obtuse
+- Acute
+- Right
+- Straight
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many sides does a trapezium have?
+A: 4
+- 3
+- 5
+- 6
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which two men are credited with independently discovering differential calculus?
+A: Newton and Leibnitz
+- Plato and Aristotle
+- Asiimov and Rutherford
+- Dvorak and Smith
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the mathematician Euler's first name?
+A: Leonhard
+- Lionel
+- Andrin
+- Ajan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many degrees make a full circle?
+A: 360
+- 180
+- 90
+- 720
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What prime number comes next after 19?
+A: 23
+- 25
+- 21
+- 27
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who proved Fermat's Last Theorem?
+A: Andrew Wiles
+- Leonhard Euler
+- Carl Friedrich Gauss
+- Srinivasa Ramanujan
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The metric prefix "atto-" makes a measurement how much smaller than the base unit?
+A: One Quintillionth
+- One Billionth
+- One Quadrillionth
+- One Septillionth
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many square faces does a cube have?
+A: 6
+- 4
+- 8
+- 10
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of a nine sided polygon?
+A: Nonagon
+- Hexagon
+- Octagon
+- Heptagon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many sides does a pentagon have?
+A: 5
+- 9
+- 6
+- 4
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What comes after a Million, a Billion, and a Trillion?
+A: Quadrillion
+- Sextillion
+- Quintillion
+- Septillion
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the correct order of operations for solving equations?
+A: Parentheses, Exponents, Multiplication, Division, Addition, Subtraction
+- Addition, Multiplication, Division, Subtraction, Addition, Parentheses
+- Parentheses, Exponents, Addition, Substraction, Multiplication, Division
+- The order in which the operations are written.
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What's the square root of 49?
+A: 7
+- 4
+- 12
+- 9
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not one of the seven Millennium Prize Problems?
+A: Naviér conjecture
+- Birch and Swinnerton-Dyer Conjecture
+- Riemann hypothesis
+- Poincaré conjecture
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is a polygon with eight sides called?
+A: Octagon
+- Hexagon
+- Nanagon
+- Heptagon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many sides does a heptagon have?
+A: 7
+- 8
+- 6
+- 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many sides does a Möbius strip have?
+A: 1
+- 2
+- 3
+- 4
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the equation for the area of a sphere?
+A: (4/3)πr^3
+- 4πr^2
+- (1/3)πhr^2
+- πr^4
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Roman Numerals, what does XL equate to?
+A: 40
+- 60
+- 15
+- 90
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the symbol for Displacement?
+A: Δr
+- dr
+- Dp
+- r
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

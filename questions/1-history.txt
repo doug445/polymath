@@ -1,5 +1,7 @@
 # category: History
 
+# level: hard
+
 Q: The peace treaties signed in Westphalia in 1648 formally recognised the independence of which two states?
 A: The Dutch Republic and Switzerland
 - Portugal and Sweden

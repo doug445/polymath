@@ -30,6 +30,23 @@ type question struct {
 	Text    string
 	Options [4]string // as written: the right answer is first
 	Note    string
+	level   level
+}
+
+// level says for which difficulty a question is. Those without one, such as
+// the player's own, are for both.
+type level int
+
+const (
+	forBoth level = iota
+	forHard
+	forEasy
+)
+
+var levels = map[string]level{"both": forBoth, "hard": forHard, "easy": forEasy}
+
+func (q question) in(easy bool) bool {
+	return q.level == forBoth || (q.level == forEasy) == easy
 }
 
 func (q question) key() string {
@@ -56,6 +73,7 @@ func (q question) check() error {
 func parsePack(src string) (name string, qs []question, err error) {
 	var q question
 	n, line := 0, 0
+	lv := forBoth
 	fail := func(what any) error { return fmt.Errorf("line %d: %v", line, what) }
 	flush := func() error {
 		if q == (question{}) {
@@ -67,6 +85,7 @@ func parsePack(src string) (name string, qs []question, err error) {
 		if err := q.check(); err != nil {
 			return fail(err)
 		}
+		q.level = lv
 		qs = append(qs, q)
 		q, n = question{}, 0
 		return nil
@@ -83,6 +102,12 @@ func parsePack(src string) (name string, qs []question, err error) {
 		}
 		if v, ok := strings.CutPrefix(s, "# category:"); ok && name == "" {
 			name = strings.TrimSpace(v)
+			continue
+		}
+		if v, ok := strings.CutPrefix(s, "# level:"); ok { // for the questions from here on
+			if lv, ok = levels[strings.TrimSpace(v)]; !ok || q != (question{}) {
+				return "", nil, fail("a level is easy, hard or both, and stands between two questions")
+			}
 			continue
 		}
 		if strings.HasPrefix(s, "#") {
@@ -127,6 +152,16 @@ func formatPack(name string, qs []question) string {
 type topic struct {
 	Name string
 	Qs   []question
+}
+
+// count is how many questions there are for one difficulty.
+func (t *topic) count(easy bool) (n int) {
+	for _, q := range t.Qs {
+		if q.in(easy) {
+			n++
+		}
+	}
+	return n
 }
 
 // library is all categories: the built-in packs plus the player's own. Packs
@@ -266,10 +301,15 @@ func (l *library) add(name string, qs []question) (*topic, int, error) {
 	return t, len(added), errors.Join(err, f.Close())
 }
 
-// draw returns an unseen question. When a category is used up, it starts over.
-func (l *library) draw(i int) question {
-	qs := l.topics[i].Qs
-	var fresh []question
+// draw returns an unseen question of the given difficulty. When a category is
+// used up, it starts over.
+func (l *library) draw(i int, easy bool) question {
+	var qs, fresh []question
+	for _, q := range l.topics[i].Qs {
+		if q.in(easy) {
+			qs = append(qs, q)
+		}
+	}
 	for _, q := range qs {
 		if !l.seen[q.key()] {
 			fresh = append(fresh, q)

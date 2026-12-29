@@ -3,6 +3,7 @@ package main
 import (
 	"bufio"
 	"bytes"
+	"cmp"
 	"context"
 	"crypto/aes"
 	"crypto/cipher"
@@ -32,6 +33,7 @@ type me struct {
 
 	Name    string   `json:"name"`
 	Code    string   `json:"code"`    // in all our invites; whoever has it can join
+	Old     []string `json:"old"`     // codes from before adopt, which still work
 	Friends []friend `json:"friends"` // hosts we have joined, latest first
 
 	NoSharing bool `json:"noSharing"` // of added questions
@@ -112,6 +114,31 @@ func (m *me) remember(f friend) {
 	m.save()
 }
 
+// adopt makes this computer answer to the player's own permanent link from
+// another one. The link that this computer had until now keeps working.
+func (m *me) adopt(link string) error {
+	code, name, ok := readLink(link)
+	if !ok {
+		return fmt.Errorf("that is not a permanent link; it should start with %s#", permanentSite)
+	}
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	if code == m.Code {
+		return errors.New("this computer already uses that link")
+	}
+	m.Name = cmp.Or(m.Name, name)
+	for _, f := range m.Friends {
+		if f.Code == code && f.Name != "" && !strings.EqualFold(f.Name, m.Name) {
+			return fmt.Errorf("that is %s's link, for joining their games. Paste your own one here", f.Name)
+		}
+	}
+	m.Friends = slices.DeleteFunc(m.Friends, func(o friend) bool { return o.Code == code })
+	m.Old = append(slices.DeleteFunc(m.Old, func(o string) bool { return o == code }), m.Code)
+	m.Code = code
+	m.save()
+	return nil
+}
+
 func (m *me) forget(code string) {
 	m.mu.Lock()
 	defer m.mu.Unlock()
@@ -129,7 +156,18 @@ const relay = "https://ntfy.sh"
 // Browsers do not send what follows the #, so the site never sees the code.
 const permanentSite = "https://doug445.github.io/polymath/"
 
-var permanentLink = regexp.MustCompile(`^` + regexp.QuoteMeta(permanentSite) + `#([A-Z2-7]{26})$`)
+// A player's own link has their name at the end. It works on any computer.
+var permanentLink = regexp.MustCompile(`^` + regexp.QuoteMeta(permanentSite) + `#([A-Z2-7]{26})(?:/([^/#]*))?$`)
+
+// readLink takes a permanent link apart. The name is "" when it has none.
+func readLink(s string) (code, name string, ok bool) {
+	m := permanentLink.FindStringSubmatch(strings.TrimSpace(s))
+	if m == nil {
+		return "", "", false
+	}
+	name, err := url.PathUnescape(m[2])
+	return m[1], cleanName(name, ""), err == nil
+}
 
 var tunnelBase = regexp.MustCompile(`^https://[a-z0-9-]+\.trycloudflare\.com$`)
 

@@ -1,7 +1,9 @@
 # category: Mythology (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and easy, dated and duplicate questions left out.
+# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+
+# level: hard
 
 Q: Who is the Egyptian god of reproduction and lettuce?
 A: Min
@@ -282,3 +284,131 @@ A: Paris
 - Helen
 - Pericles
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: The greek god Poseidon was the god of what?
+A: The Sea
+- War
+- Sun
+- Fire
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many heads does Cerberus have?
+A: 3
+- 2
+- 1
+- 5
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In most traditions, who was the wife of Zeus?
+A: Hera
+- Aphrodite
+- Athena
+- Hestia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Greek mythology, who is the god of wine?
+A: Dionysus
+- Hephaestus
+- Demeter
+- Apollo
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What mythology did the god "Apollo" come from?
+A: Greek and Roman
+- Roman and Spanish
+- Greek and Chinese
+- Greek, Roman and Norse
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these mythological creatures is said to be half-man and half-horse?
+A: Centaur
+- Minotaur
+- Pegasus
+- Gorgon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which Greek & Roman god was known as the god of music, truth and prophecy, healing, the sun and light, plague, poetry, and more?
+A: Apollo
+- Aphrodite
+- Artemis
+- Athena
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the only god from Greece who did not get a name change in Rome?
+A: Apollo
+- Demeter
+- Zeus
+- Athena
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Nike apparel and footwear brand takes it's name from the Greek goddess of what?
+A: Victory
+- Courage
+- Strength
+- Honor
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which figure from Greek mythology traveled to the underworld to return his wife Eurydice to the land of the living?
+A: Orpheus
+- Hercules
+- Perseus
+- Daedalus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What mytological creatures have women's faces and vultures' bodies?
+A: Harpies
+- Mermaids
+- Nymph
+- Lilith
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who in Greek mythology, who led the Argonauts in search of the Golden Fleece?
+A: Jason
+- Castor
+- Daedalus
+- Odysseus
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What weakpoint of Achilles was expoited by the Trojan prince, Paris?
+A: Heel
+- Neck
+- Back
+- Calf
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following is not true about the life of Tiresias?
+A: Sailed with the Argonauts to find the golden fleece
+- Athena turned him into a woman, and then years later back into a man
+- Hera blinded him after he agreed with Zeus in an argument
+- Revealed to Oedipus that Oedipus had married his own mother
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The ancient Roman god of war was commonly known as which of the following?
+A: Mars
+- Jupiter
+- Juno
+- Ares
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Who was the King of Gods in Ancient Greek mythology?
+A: Zeus
+- Apollo
+- Hermes
+- Poseidon
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: This Greek goddess's name was chosen for the dwarf planet responsible for discord on Pluto's classification amongst astronomers.
+A: Eris
+- Charon
+- Ceres
+- Dysnomia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: An Ankh is the Egyptian Hieroglyph for what?
+A: Life
+- Love
+- Hatred
+- Poison
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

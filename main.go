@@ -1,11 +1,12 @@
-// Polymath is a trivia game for two over the internet. One player hosts; the
-// other joins with an invite link. See README.md.
+// Polymath is a trivia game for up to eight over the internet. One player
+// hosts; the others join with an invite link. See README.md.
 package main
 
 import (
 	"context"
 	"crypto/rand"
 	"encoding/json"
+	"errors"
 	"flag"
 	"fmt"
 	"io"
@@ -23,7 +24,7 @@ import (
 
 var version = "dev"
 
-const usage = `Polymath, a trivia game for two over the internet
+const usage = `Polymath, a trivia game for up to eight over the internet
 
   polymath               open the game: host or join from the window
   polymath host          host right away and print the invite link
@@ -99,8 +100,17 @@ func run(lan, noWindow, inApp bool, args []string) error {
 	if err != nil {
 		return err
 	}
-	if name := a.me.name(); name != "" && len(args) > 0 {
-		open += "#" + url.Values{"name": {name}}.Encode()
+	if len(args) > 0 {
+		who := url.Values{}
+		if _, name, _ := readLink(args[len(args)-1]); name != "" { // a player's own link
+			who.Set("name", name)
+			who.Set("own", "1")
+		} else if name := a.me.name(); name != "" {
+			who.Set("name", name)
+		}
+		if len(who) > 0 {
+			open += "#" + who.Encode()
+		}
 	}
 
 	fmt.Println("Polymath", version)
@@ -200,6 +210,14 @@ func (a *app) launcher() (string, error) {
 		return a.join(r.Context(), permanentSite+"#"+code)
 	})
 	action("forget", func(r *http.Request) (string, error) { a.me.forget(friendCode(r)); return "", nil })
+	action("mine", func(r *http.Request) (string, error) {
+		a.mu.Lock()
+		defer a.mu.Unlock()
+		if a.table != nil {
+			return "", errors.New("quit Polymath and start it again first, because a game is already open")
+		}
+		return "", a.me.adopt(r.FormValue("link"))
+	})
 	action("sharing", func(r *http.Request) (string, error) { a.me.setSharing(r.FormValue("on") == "1"); return "", nil })
 	port, err := listen("127.0.0.1:0", secure(mux))
 	return fmt.Sprintf("http://127.0.0.1:%d/start.html#%s", port, a.token), err
@@ -216,10 +234,10 @@ func (a *app) join(ctx context.Context, link string) (string, error) {
 }
 
 func (a *app) locate(ctx context.Context, link string) (string, error) {
-	if m := permanentLink.FindStringSubmatch(strings.TrimSpace(link)); m != nil {
+	if code, _, ok := readLink(link); ok {
 		fmt.Println("Looking for the game. If your friend is not hosting yet, this waits.")
-		a.me.remember(friend{Code: m[1]}) // even if nobody hosts right now
-		return a.me.find(ctx, relay, m[1], 8*time.Second)
+		a.me.remember(friend{Code: code}) // even if nobody hosts right now
+		return a.me.find(ctx, relay, code, 8*time.Second)
 	}
 	return a.me.accept(ctx, link)
 }
@@ -245,7 +263,7 @@ func (a *app) openTable() error {
 	}
 	t := newTable(a.lib, a.records, a.me)
 	if a.lan {
-		t.code = rand.Text() // plain HTTP, so not the lasting code
+		t.code, t.old = rand.Text(), nil // plain HTTP, so not the lasting code
 	}
 	t.game.write = func(o order) (string, []question, error) { return askClaude(a.ctx, o) }
 	addr := "127.0.0.1:0"
@@ -274,7 +292,7 @@ func (a *app) solo() (string, error) {
 	return a.hostURL, nil
 }
 
-// host opens a table to a friend and returns the host's own address for it.
+// host opens a table to friends and returns the host's own address for it.
 // The invite follows when the tunnel is up.
 func (a *app) host() (string, error) {
 	a.mu.Lock()
@@ -312,6 +330,9 @@ func (a *app) host() (string, error) {
 		if err != nil {
 			invite("", err)
 			return
+		}
+		for _, code := range t.old {
+			go keepAnnouncing(a.ctx, relay, code, base, func(bool) {})
 		}
 		var once sync.Once
 		keepAnnouncing(a.ctx, relay, t.code, base, func(ok bool) {
