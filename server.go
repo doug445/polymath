@@ -11,6 +11,7 @@ import (
 	"net/http"
 	"slices"
 	"strings"
+	"sync/atomic"
 	"time"
 
 	"github.com/coder/websocket"
@@ -28,6 +29,7 @@ type table struct {
 	code    string
 	old     []string // codes that this player had on other computers
 	hostKey string
+	desk    atomic.Pointer[desk] // for guests from the internet, once we host
 
 	// pingEvery is how often a connection is checked, and how long it has to answer.
 	pingEvery time.Duration
@@ -48,7 +50,7 @@ func (t *table) accepts(code string) bool {
 
 func secure(h http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		w.Header().Set("Content-Security-Policy", "default-src 'self'; frame-ancestors 'none'; base-uri 'none'")
+		w.Header().Set("Content-Security-Policy", "default-src 'self'; connect-src 'self' wss: "+siteOrigin+"; frame-ancestors 'none'; base-uri 'none'")
 		w.Header().Set("Referrer-Policy", "no-referrer")
 		w.Header().Set("X-Content-Type-Options", "nosniff")
 		w.Header().Set("Cache-Control", "no-cache")
@@ -74,21 +76,13 @@ func staticFiles() http.Handler {
 	})
 }
 
-// handler is everything the internet can reach: the game page and its socket.
+// handler is for this computer, and for the local network with -lan. Guests
+// from the internet come to the desk instead.
 func (t *table) handler() http.Handler {
 	mux := http.NewServeMux()
 	mux.Handle("GET /", staticFiles())
 	mux.HandleFunc("GET /ws", t.socket)
 	mux.HandleFunc("POST /swap", t.swapHandler)
-	mux.HandleFunc("GET /hello", func(w http.ResponseWriter, r *http.Request) {
-		if !t.accepts(r.URL.Query().Get("code")) {
-			http.Error(w, "wrong code", http.StatusForbidden)
-			return
-		}
-		// The page behind the permanent link asks from another site.
-		w.Header().Set("Access-Control-Allow-Origin", "*")
-		writeJSON(w, map[string]string{"name": t.me.name()})
-	})
 	return secure(mux)
 }
 
@@ -105,6 +99,9 @@ func (t *table) socket(w http.ResponseWriter, r *http.Request) {
 	}
 	if host {
 		t.me.setName(q.Get("name"))
+		if d := t.desk.Load(); d != nil {
+			d.rename(t.me.name())
+		}
 	}
 	// Accept also refuses pages from other origins.
 	c, err := websocket.Accept(w, r, nil)

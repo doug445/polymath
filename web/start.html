@@ -16,16 +16,22 @@
   <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
   <div class="kinds stack" role="radiogroup" aria-label="What to do">
     <label class="kind"><input type="radio" name="what" value="saved"><span><b>Established player</b><small id="who">Join a friend again, without a new link</small></span></label>
-    <label class="kind"><input type="radio" name="what" value="new"><span><b>New player</b><small>Join with a link from your friend, or with your own link from another computer</small></span></label>
+    <label class="kind"><input type="radio" name="what" value="new"><span><b>New player</b><small>Ask a friend to let you in, or join with a link</small></span></label>
     <label class="kind"><input type="radio" name="what" value="solo"><span><b>Play alone</b><small>Just you, against your own best score</small></span></label>
     <label class="kind"><input type="radio" name="what" value="host"><span><b>Host a game</b><small>Your friends join you</small></span></label>
   </div>
   <div id="friends"></div>
-  <p id="nobody" class="muted">Nobody is saved in this app yet. Paste your friend's permanent link this one time. From then on, their name is here.</p>
+  <p id="nobody" class="muted">Nobody is saved in this app yet. Ask your friend, or paste their link, this one time. From then on, their name is here.</p>
+  <form id="ask">
+    <label for="friend">Your friend's player name</label>
+    <input id="friend" maxlength="18" autocomplete="off" spellcheck="false" placeholder="As they typed it in their Polymath">
+    <button class="primary">Ask to join</button>
+    <div id="waiting" class="waits" hidden><p class="busy" role="status"></p><button id="stop" type="button">Stop</button></div>
+  </form>
   <form id="join">
-    <label for="link">Link from your friend</label>
+    <label for="link">Or paste a link from your friend</label>
     <input id="link" autocomplete="off" spellcheck="false" placeholder="https://doug445.github.io/polymath/#…">
-    <button class="primary">Join the game</button>
+    <button>Join with the link</button>
   </form>
   <button id="host" class="primary">Host a game</button>
   <details id="moved">
@@ -41,8 +47,8 @@
   <button id="solo" class="primary">Play alone</button>
   <label class="check"><input id="sharing" type="checkbox"> Swap added questions with friends</label>
   <p id="error" class="error" role="alert"></p>
-  <div id="waiting" class="row" hidden><p class="busy" role="status"></p><button id="stop">Stop</button></div>
 </main>
+<script src="wire.js"></script>
 <script src="start.js"></script>
 </body>
 </html>

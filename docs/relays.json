@@ -1,0 +1,14 @@
+[
+ {
+  "url": "wss://broker.emqx.io:8084/mqtt",
+  "max": 900000
+ },
+ {
+  "url": "wss://broker.hivemq.com:8884/mqtt",
+  "max": 900000
+ },
+ {
+  "url": "wss://public:public@public.cloud.shiftr.io/mqtt",
+  "max": 60000
+ }
+]

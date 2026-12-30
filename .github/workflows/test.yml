@@ -20,6 +20,9 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
+      - uses: actions/setup-node@v4 # runs the guest's page in the tests
+        with:
+          node-version: 24
       - run: go vet ./...
       - run: go test ./...
       - name: install.sh installs the latest release
@@ -59,34 +62,10 @@ jobs:
           $edge | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }
           if (-not $p.WaitForExit(10000)) { throw 'still running after its window closed' }
           'Window opened, page served, quit with the window.'
-      - name: Host over the internet from a clean computer
-        shell: pwsh
-        run: |
-          $env:CGO_ENABLED = 0
-          go build -o hosttest.exe .
-          if ($LASTEXITCODE) { exit 1 }
-          $p = Start-Process ./hosttest.exe -ArgumentList '-no-window', 'host' -PassThru -RedirectStandardOutput host.txt -RedirectStandardError hosterr.txt
-          $link = $null
-          foreach ($i in 1..240) {
-            Start-Sleep -Milliseconds 500
-            $m = Select-String -Path host.txt -Pattern 'Link for this game only:\s+(\S+)'
-            if ($m) { $link = $m.Matches[0].Groups[1].Value; break }
-            if (Select-String -Path host.txt -Pattern 'No invite link') { break }
-          }
-          (Get-Content host.txt, hosterr.txt) -replace 'https?://\S+', '<address>'
-          if (-not $link) { throw 'no invite link' }
-          if (-not (Select-String -Path host.txt -Pattern 'Downloading')) { throw 'the tunnel helper was not downloaded' }
-          $ok = $false
-          foreach ($i in 1..10) {
-            try { $ok = (Invoke-WebRequest $link -UseBasicParsing -TimeoutSec 10).Content -match '<title>Polymath</title>' } catch { "$_" }
-            if ($ok) { break }
-            Start-Sleep -Seconds 3
-          }
-          $permanent = Select-String -Path host.txt -Pattern 'Permanent link, for every game: https://doug445'
-          Stop-Process -Id $p.Id -Force
-          if (-not $permanent) { throw 'no permanent link' }
-          if (-not $ok) { throw 'the invite link does not open' }
-          'Helper downloaded, tunnel opened, invite link works.'
+      - name: Host and join over the internet
+        run: go test -run TestOnline -v .
+        env:
+          POLYMATH_ONLINE: 1
   mac: # an Intel one, because GitHub is often short of the others
     runs-on: macos-15-intel
     timeout-minutes: 20
@@ -97,7 +76,10 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
-      - run: go vet ./... && go test ./...
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: go vet ./... && POLYMATH_ONLINE=1 go test ./...
       - run: mac/build.sh
       - run: mac/test.sh
       - uses: actions/upload-artifact@v4

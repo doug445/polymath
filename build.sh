@@ -10,6 +10,10 @@
 set -eu
 cd "$(dirname "$0")"
 v=${1:-$(git describe --tags --always --dirty 2>/dev/null || echo dev)}
+# The website has the game too, for guests in a browser.
+rm -rf docs/play
+cp -r web docs/play
+rm docs/play/start.*
 rm -rf dist
 mkdir dist
 build() { # os arch file

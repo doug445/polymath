@@ -26,3 +26,6 @@ code { font: .84rem/1.5 "JetBrains Mono", "JetBrainsMono Nerd Font", ui-monospac
 #site footer { margin-top: 4rem; padding: 1.5rem 0 3rem; border-top: 1px solid #34344a; font-size: .95rem; }
 #site footer p + p { margin-top: .6rem; }
 #site footer p:first-child a { margin-right: 1.2rem; }
+#ask { margin: 2rem auto; padding: 1.4rem; text-align: left; border: 1px solid #34344a; border-radius: 10px; background: #16161f; }
+#ask h2 { margin: 0; font-size: 1.3rem; }
+#status { color: #ffd23f; }

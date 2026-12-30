@@ -126,10 +126,14 @@ type game struct {
 	moved    time.Time // when somebody last brought the game forward
 	watching int       // generation of the timer in watch
 
-	invite     string
-	inviteErr  string
-	inviteNews string // what is happening until there is one
-	permanent  string // the link that works for every game, once friends can find this one
+	invite    string // for the local network
+	inviteErr string
+	permanent string // the link that works for every game
+	online    bool   // friends can get through to us
+	offline   bool   // that is taking too long
+	named     string // the name under which friends can ask to join
+	requests  []requestView
+	admit     func(id string, yes bool)
 
 	revealTime time.Duration
 	holdFor    time.Duration // how long the game waits for a lost connection
@@ -141,7 +145,7 @@ var easyBoard = []string{"General (OTDB)", "Film (OTDB)", "Geography (OTDB)", "S
 	"Animals (OTQA)", "Music (OTQA)", "Television (OTQA)", "For Kids (OTQA)"}
 
 func newGame(l *library, r *records) *game {
-	g := &game{inviteNews: "Creating your invite link. This takes about 15 seconds.", lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
+	g := &game{lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
 		revealTime: 60 * time.Second, holdFor: 20 * time.Second, idleFor: 90 * time.Second}
 	for i, t := range l.topics {
 		if len(g.board) < boardSize && t.count(false) >= minQuestions {
@@ -502,6 +506,7 @@ type action struct {
 	Topic  string `json:"topic"`
 	Count  int    `json:"count"`
 	Seat   int    `json:"seat"`
+	ID     string `json:"id"`
 
 	Quiet   bool `json:"quiet"`
 	NoMusic bool `json:"noMusic"`
@@ -570,6 +575,12 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		}
 		g.early = g.round < g.rounds || g.phase != phaseReveal
 		g.finish()
+	case "admit": // or turn away
+		if seat != 0 || g.admit == nil {
+			return false
+		}
+		go g.admit(a.ID, a.On) // it needs our lock
+		return false
 	case "awake": // act has noted it
 		return false
 	case "solo":
@@ -910,11 +921,46 @@ func (g *game) saveRecords() {
 	}
 }
 
-func (g *game) setProgress(s string) {
+// setOnline says whether friends can get through to us, and if not, whether
+// it is time to say so.
+func (g *game) setOnline(on, late bool) {
 	g.mu.Lock()
 	defer g.mu.Unlock()
-	g.inviteNews = s
-	g.broadcast()
+	if g.online != on || g.offline != late {
+		g.online, g.offline = on, late
+		g.broadcast()
+	}
+}
+
+type requestView struct {
+	ID     string `json:"id"`
+	Name   string `json:"name"`
+	Number string `json:"number"`
+}
+
+func (g *game) setRequests(list []requestView) {
+	slices.SortFunc(list, func(a, b requestView) int { return strings.Compare(a.Name+a.ID, b.Name+b.ID) })
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if !slices.Equal(list, g.requests) {
+		g.requests = list
+		g.broadcast()
+	}
+}
+
+func (g *game) setAdmit(admit func(id string, yes bool)) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	g.admit = admit
+}
+
+func (g *game) setNamed(name string) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if g.named != name {
+		g.named = name
+		g.broadcast()
+	}
 }
 
 // setAlone says whether this table is only for playing alone.
@@ -1009,8 +1055,11 @@ type view struct {
 	Question   *questionView  `json:"question"`
 	Invite     string         `json:"invite"`
 	InviteErr  string         `json:"inviteErr"`
-	InviteNews string         `json:"inviteNews"`
 	Permanent  string         `json:"permanent"`
+	Online     bool           `json:"online"`
+	Offline    bool           `json:"offline"`
+	Named      string         `json:"named"`
+	Requests   []requestView  `json:"requests"`
 
 	Players [maxPlayers]*playerView `json:"players"` // nil for a free seat
 }
@@ -1036,7 +1085,8 @@ func (g *game) view(seat int) view {
 		v.IdleMs = max(0, time.Until(t).Milliseconds())
 	}
 	if seat == 0 {
-		v.Invite, v.InviteErr, v.InviteNews = g.invite, g.inviteErr, g.inviteNews
+		v.Invite, v.InviteErr = g.invite, g.inviteErr
+		v.Online, v.Offline, v.Named, v.Requests = g.online, g.offline, g.named, g.requests
 		if g.phase == phaseLobby {
 			v.Writing, v.News, v.NewsBad, v.Sharing = g.writing, g.news, g.newsBad, g.sharing
 			for i, t := range g.lib.topics {

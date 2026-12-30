@@ -1,23 +1,15 @@
 package main
 
 import (
-	"archive/tar"
-	"bytes"
-	"compress/gzip"
 	"context"
-	"crypto/sha256"
-	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
-	"io"
 	"io/fs"
-	"net/http"
 	"net/http/httptest"
 	"net/url"
 	"os"
 	"path/filepath"
-	"runtime"
 	"slices"
 	"strings"
 	"testing"
@@ -565,106 +557,13 @@ func TestIdleConnectionStaysUp(t *testing.T) {
 }
 
 func TestCheckInvite(t *testing.T) {
-	if _, err := checkInvite(" https://a-b.trycloudflare.com/?code=ABC \n"); err != nil {
+	if _, err := checkInvite(" http://192.168.1.5:4000/?code=ABC \n"); err != nil {
 		t.Error(err)
 	}
-	for _, s := range []string{"", "hello", "javascript:alert(1)//?code=1", "https://x.com/", "file:///etc/passwd?code=1"} {
+	for _, s := range []string{"", "hello", "https://a-b.trycloudflare.com/?code=ABC", "javascript:alert(1)//?code=1", "https://x.com/", "file:///etc/passwd?code=1"} {
 		if _, err := checkInvite(s); err == nil {
 			t.Errorf("accepted %q", s)
 		}
-	}
-}
-
-func TestFetchCloudflared(t *testing.T) {
-	const program = "pretend program"
-	body := program
-	if runtime.GOOS == "darwin" {
-		body = tgz(t, "cloudflared", program)
-	}
-	digest := ""
-	var srv *httptest.Server
-	srv = httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		if r.URL.Path == "/file" {
-			fmt.Fprint(w, body)
-			return
-		}
-		name := "cloudflared-" + runtime.GOOS + "-" + runtime.GOARCH
-		switch runtime.GOOS {
-		case "windows":
-			name += ".exe"
-		case "darwin":
-			name += ".tgz"
-		}
-		fmt.Fprintf(w, `{"assets":[{"name":"other","digest":"sha256:00","browser_download_url":"x"},{"name":%q,"digest":"sha256:%s","size":38000000,"browser_download_url":"%s/file"}]}`, name, digest, srv.URL)
-	}))
-	defer srv.Close()
-	dir, said := filepath.Join(t.TempDir(), "bin"), ""
-	fetch := func() (string, error) {
-		return fetchCloudflared(context.Background(), srv.URL, dir, func(s string) { said = s })
-	}
-	digest = strings.Repeat("0", 64)
-	if _, err := fetch(); err == nil {
-		t.Fatal("kept a download with the wrong digest")
-	}
-	if left, _ := os.ReadDir(dir); len(left) != 0 {
-		t.Fatal("left a damaged download behind")
-	}
-	sum := sha256.Sum256([]byte(body))
-	digest = hex.EncodeToString(sum[:])
-	p, err := fetch()
-	if err != nil {
-		t.Fatal(err)
-	}
-	if b, _ := os.ReadFile(p); string(b) != program || !strings.Contains(said, "38 MB") {
-		t.Fatalf("got %q after saying %q", b, said)
-	}
-}
-
-func tgz(t *testing.T, name, body string) string {
-	t.Helper()
-	var b bytes.Buffer
-	z := gzip.NewWriter(&b)
-	w := tar.NewWriter(z)
-	err := w.WriteHeader(&tar.Header{Name: name, Mode: 0o755, Size: int64(len(body))})
-	_, err2 := io.WriteString(w, body)
-	if err := errors.Join(err, err2, w.Close(), z.Close()); err != nil {
-		t.Fatal(err)
-	}
-	return b.String()
-}
-
-func TestUnpack(t *testing.T) {
-	p := filepath.Join(t.TempDir(), "x")
-	for name, ok := range map[string]bool{"cloudflared": true, "other": false} {
-		if err := os.WriteFile(p, []byte(tgz(t, name, "program")), 0o600); err != nil {
-			t.Fatal(err)
-		}
-		err := unpack(p, "cloudflared")
-		if b, _ := os.ReadFile(p); (err == nil) != ok || ok && string(b) != "program" {
-			t.Errorf("%s: %q, %v", name, b, err)
-		}
-	}
-}
-
-func TestTunnelAddress(t *testing.T) {
-	for line, want := range map[string]string{
-		"INF |  https://post-farm-faced-conclude.trycloudflare.com        |":         "https://post-farm-faced-conclude.trycloudflare.com",
-		"INF |  https://higher-cents-attachment-fwd.z1.trycloudflare.com  |":         "https://higher-cents-attachment-fwd.z1.trycloudflare.com",
-		"INF Requesting new quick Tunnel on trycloudflare.com...":                    "",
-		"INF Thank you for trying Cloudflare Tunnel. See https://www.cloudflare.com": "",
-	} {
-		if got := tunnelURL.FindString(line); got != want {
-			t.Errorf("%q from %q", got, line)
-		}
-	}
-}
-
-func TestTunnelProblems(t *testing.T) {
-	if err := stopped("quick tunnel provisioning failed with status 429"); !strings.Contains(err.Error(), "Wait a while") {
-		t.Error(err)
-	}
-	if err := stopped("some other reason"); !strings.Contains(err.Error(), "some other reason") {
-		t.Error(err)
 	}
 }
 

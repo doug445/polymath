@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' wss: https://doug445.github.io; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
 <title>Polymath</title>
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="notice" role="status" hidden></div>
+<div id="requests" role="alert" hidden></div>
 <main id="table">
   <aside class="player" id="p0"></aside>
   <section id="middle">
@@ -22,6 +25,7 @@
   <aside class="player" id="p1"></aside>
 </main>
 <script src="sound.js"></script>
+<script src="wire.js"></script>
 <script src="game.js"></script>
 </body>
 </html>

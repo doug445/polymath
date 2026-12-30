@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' wss: https://doug445.github.io; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Polymath</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="notice" role="status" hidden></div>
+<div id="requests" role="alert" hidden></div>
+<main id="table">
+  <aside class="player" id="p0"></aside>
+  <section id="middle">
+    <div id="audio"><button id="mylink" type="button" title="Opens this host's games with your name and stats, on any computer" hidden>Copy my link</button><button id="finish" type="button" hidden>End the game</button><button id="leave" type="button" hidden>Leave this game</button><button id="music" type="button"></button><button id="mute" type="button" title="Press M to switch."></button></div>
+    <header id="clock" hidden>
+      <div class="clockline"><span id="round"></span><span id="seconds"></span></div>
+      <div class="track" id="track"><div id="bar"></div></div>
+    </header>
+    <div id="stage"></div>
+  </section>
+  <aside class="player" id="p1"></aside>
+</main>
+<script src="sound.js"></script>
+<script src="wire.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

@@ -141,7 +141,7 @@ func askClaude(ctx context.Context, o order, opts ...option.RequestOption) (stri
 	return "", nil, errors.New("Claude did not finish. Try again, or ask for fewer questions.")
 }
 
-// retryPause gives a network or tunnel time to come back.
+// retryPause gives a network time to come back.
 var retryPause = 30 * time.Second
 
 func lostConnection(err error) bool {

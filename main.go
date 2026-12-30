@@ -3,8 +3,10 @@
 package main
 
 import (
+	"cmp"
 	"context"
 	"crypto/rand"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"flag"
@@ -78,7 +80,7 @@ func run(lan, noWindow, inApp bool, args []string) error {
 	if err != nil {
 		return err
 	}
-	a := &app{ctx: ctx, lan: lan, token: rand.Text(),
+	a := &app{ctx: ctx, lan: lan, token: rand.Text(), relays: relays,
 		me:      loadMe(filepath.Join(configDir(), "me.json")),
 		lib:     lib,
 		records: loadRecords(filepath.Join(configDir(), "records.json"))}
@@ -92,7 +94,7 @@ func run(lan, noWindow, inApp bool, args []string) error {
 	case len(args) == 1 && args[0] == "solo":
 		open, err = a.solo()
 	case len(args) == 2 && args[0] == "join":
-		open, err = a.join(ctx, args[1])
+		open, err = a.join(args[1])
 	default:
 		fmt.Fprint(os.Stderr, usage)
 		os.Exit(2)
@@ -109,7 +111,11 @@ func run(lan, noWindow, inApp bool, args []string) error {
 			who.Set("name", name)
 		}
 		if len(who) > 0 {
-			open += "#" + who.Encode()
+			if strings.Contains(open, "#") {
+				open += "&" + who.Encode()
+			} else {
+				open += "#" + who.Encode()
+			}
 		}
 	}
 
@@ -132,7 +138,6 @@ func run(lan, noWindow, inApp bool, args []string) error {
 		}
 	}
 	stop()
-	time.Sleep(200 * time.Millisecond) // let cloudflared go first
 	return nil
 }
 
@@ -144,13 +149,19 @@ type app struct {
 	me    *me
 	lib   *library
 
+	relays []relay
+	site   string // the address of our own pages
+
 	records *records
 
 	mu       sync.Mutex
 	table    *table // for a game on this computer, once there is one
 	port     int
-	hostURL  string // the host's own address for it
-	hosts    bool   // others can join
+	hostURL  string  // the host's own address for it
+	hosts    bool    // others can join
+	lookout  *caller // knows which friends are hosting, for the start screen
+	lookFor  int
+	stopLook func()
 	stopSwap context.CancelFunc
 }
 
@@ -178,14 +189,15 @@ func (a *app) launcher() (string, error) {
 	mux.HandleFunc("GET /"+a.token+"/me", func(w http.ResponseWriter, r *http.Request) {
 		friends := []map[string]string{}
 		for _, f := range a.me.friends() {
-			friends = append(friends, map[string]string{"id": mailbox(f.Code), "name": f.Name})
+			friends = append(friends, map[string]string{"id": friendID(f.Code), "name": f.Name})
 		}
 		writeJSON(w, map[string]any{"name": a.me.name(), "friends": friends, "sharing": a.me.sharing()})
 	})
-	// friendCode finds the friend that the page names by mailbox.
+	mux.HandleFunc("GET /"+a.token+"/online", func(w http.ResponseWriter, r *http.Request) { writeJSON(w, a.whoHosts(r.Context())) })
+	// friendCode finds the friend that the page means.
 	friendCode := func(r *http.Request) string {
 		for _, f := range a.me.friends() {
-			if mailbox(f.Code) == r.FormValue("friend") {
+			if friendID(f.Code) == r.FormValue("friend") {
 				return f.Code
 			}
 		}
@@ -204,10 +216,13 @@ func (a *app) launcher() (string, error) {
 	}
 	action("host", func(*http.Request) (string, error) { return a.host() })
 	action("solo", func(*http.Request) (string, error) { return a.solo() })
-	action("join", func(r *http.Request) (string, error) { return a.join(r.Context(), r.FormValue("link")) })
+	action("join", func(r *http.Request) (string, error) { return a.join(r.FormValue("link")) })
 	action("find", func(r *http.Request) (string, error) {
 		code := friendCode(r)
-		return a.join(r.Context(), permanentSite+"#"+code)
+		if code == "" {
+			return "", errors.New("that friend is no longer saved")
+		}
+		return a.join(permanentSite + "#" + code)
 	})
 	action("forget", func(r *http.Request) (string, error) { a.me.forget(friendCode(r)); return "", nil })
 	action("mine", func(r *http.Request) (string, error) {
@@ -219,27 +234,87 @@ func (a *app) launcher() (string, error) {
 		return "", a.me.adopt(r.FormValue("link"))
 	})
 	action("sharing", func(r *http.Request) (string, error) { a.me.setSharing(r.FormValue("on") == "1"); return "", nil })
-	port, err := listen("127.0.0.1:0", secure(mux))
-	return fmt.Sprintf("http://127.0.0.1:%d/start.html#%s", port, a.token), err
+	if err := a.serve(mux); err != nil {
+		return "", err
+	}
+	return a.site + "start.html#" + a.token, nil
 }
 
-// join takes either kind of link. With the permanent one it waits until the
-// host has a game up.
-func (a *app) join(ctx context.Context, link string) (string, error) {
-	link, err := a.locate(ctx, link)
-	if err == nil {
-		a.swapWith(link)
-	}
-	return link, err
+func (a *app) serve(h http.Handler) error {
+	port, err := listen("127.0.0.1:0", secure(h))
+	a.site = fmt.Sprintf("http://127.0.0.1:%d/", port)
+	return err
 }
 
-func (a *app) locate(ctx context.Context, link string) (string, error) {
-	if code, _, ok := readLink(link); ok {
-		fmt.Println("Looking for the game. If your friend is not hosting yet, this waits.")
-		a.me.remember(friend{Code: code}) // even if nobody hosts right now
-		return a.me.find(ctx, relay, code, 8*time.Second)
+func friendID(code string) string { return hex.EncodeToString(derive(code, "friend")[:16]) }
+
+// whoHosts asks all saved friends at once, and returns who answered.
+func (a *app) whoHosts(ctx context.Context) map[string]string {
+	friends := a.me.friends()
+	a.mu.Lock()
+	if a.lookout == nil || a.lookFor != len(friends) {
+		if a.stopLook != nil {
+			a.stopLook()
+		}
+		var codes []string
+		for _, f := range friends {
+			codes = append(codes, f.Code)
+		}
+		var look context.Context
+		look, a.stopLook = context.WithCancel(a.ctx)
+		a.lookout, a.lookFor = newCaller(look, a.relays, codes...), len(friends)
+		go a.lookout.air.learn(moreRelays)
 	}
-	return a.me.accept(ctx, link)
+	c := a.lookout
+	a.mu.Unlock()
+	ctx, cancel := context.WithTimeout(ctx, 4*time.Second)
+	defer cancel()
+	var mu sync.Mutex
+	var wg sync.WaitGroup
+	here := map[string]string{}
+	for _, f := range friends {
+		wg.Go(func() {
+			if got, err := c.ask(ctx, f.Code, nil); err == nil {
+				mu.Lock()
+				defer mu.Unlock()
+				here[friendID(f.Code)] = cmp.Or(got.Name, f.Name)
+			}
+		})
+	}
+	wg.Wait()
+	return here
+}
+
+// leaveStart ends what only the start screen needs. It expects the lock.
+func (a *app) leaveStart() {
+	if a.stopLook != nil {
+		a.stopLook()
+	}
+	a.lookout, a.stopLook = nil, nil
+}
+
+// join returns the page of a friend's game. With the permanent link, the page
+// waits there until the friend hosts.
+func (a *app) join(link string) (string, error) {
+	code, _, ok := readLink(link)
+	if !ok {
+		link, err := checkInvite(link) // on the local network
+		if err == nil {
+			a.swapWith("", link)
+		}
+		return link, err
+	}
+	a.me.remember(friend{Code: code})
+	a.mu.Lock()
+	a.leaveStart()
+	a.mu.Unlock()
+	if a.site == "" {
+		if err := a.serve(staticFiles()); err != nil {
+			return "", err
+		}
+	}
+	a.swapWith(code, "")
+	return a.site + "#" + url.Values{"code": {code}}.Encode(), nil
 }
 
 func writeJSON(w http.ResponseWriter, v any) {
@@ -252,6 +327,9 @@ func checkInvite(s string) (string, error) {
 	u, err := url.Parse(strings.TrimSpace(s))
 	if err != nil || (u.Scheme != "https" && u.Scheme != "http") || u.Host == "" || u.Query().Get("code") == "" {
 		return "", fmt.Errorf("that is not an invite link; it should start with %s#", permanentSite)
+	}
+	if strings.HasSuffix(u.Hostname(), ".trycloudflare.com") {
+		return "", errors.New("that link was for one game of an older Polymath. Ask for the permanent link, or ask to join by name")
 	}
 	return u.String(), nil
 }
@@ -286,6 +364,7 @@ func (a *app) solo() (string, error) {
 	if err := a.openTable(); err != nil {
 		return "", err
 	}
+	a.leaveStart()
 	if !a.hosts {
 		a.table.game.setAlone(true)
 	}
@@ -293,7 +372,6 @@ func (a *app) solo() (string, error) {
 }
 
 // host opens a table to friends and returns the host's own address for it.
-// The invite follows when the tunnel is up.
 func (a *app) host() (string, error) {
 	a.mu.Lock()
 	defer a.mu.Unlock()
@@ -301,52 +379,37 @@ func (a *app) host() (string, error) {
 		return a.hostURL, err
 	}
 	a.hosts = true
-	t, port := a.table, a.port
+	a.leaveStart()
+	t := a.table
 	t.game.setAlone(false)
 
-	invite := func(base string, err error) {
+	if a.lan {
+		ip, err := lanIP()
 		if err != nil {
 			fmt.Println("No invite link:", err)
 			t.game.setInvite("", err.Error())
-			return
+			return a.hostURL, nil
 		}
-		link := base + "/?code=" + t.code
+		link := fmt.Sprintf("http://%s:%d/?code=%s", ip, a.port, t.code)
 		fmt.Println("Link for this game only:", link)
 		t.game.setInvite(link, "")
-	}
-	if a.lan {
-		ip, err := lanIP()
-		invite(fmt.Sprintf("http://%s:%d", ip, port), err)
 		return a.hostURL, nil
 	}
-	go func() {
-		progress := func(s string) {
-			fmt.Println(s)
-			t.game.setProgress(s)
+	link := permanentSite + "#" + t.code
+	t.game.setPermanent(link)
+	fmt.Println("Permanent link, for every game:", link)
+	var first sync.Once
+	late := time.AfterFunc(15*time.Second, func() { t.game.setOnline(false, true) })
+	d := t.receive(a.ctx, a.relays, func(up int) {
+		late.Stop()
+		t.game.setOnline(up > 0, up == 0)
+		if up > 0 {
+			first.Do(func() { fmt.Println("Friends can join now.") })
 		}
-		base, err := openTunnel(a.ctx, port, progress, func() {
-			invite("", fmt.Errorf("the tunnel stopped; quit and host again"))
-		})
-		if err != nil {
-			invite("", err)
-			return
-		}
-		for _, code := range t.old {
-			go keepAnnouncing(a.ctx, relay, code, base, func(bool) {})
-		}
-		var once sync.Once
-		keepAnnouncing(a.ctx, relay, t.code, base, func(ok bool) {
-			if ok {
-				t.game.setPermanent(permanentSite + "#" + t.code)
-			}
-			once.Do(func() {
-				if ok {
-					fmt.Println("Permanent link, for every game:", permanentSite+"#"+t.code)
-				}
-				invite(base, nil)
-			})
-		})
-	}()
+	})
+	t.desk.Store(d)
+	d.rename(t.me.name()) // it may have changed since
+	go d.air.learn(moreRelays)
 	return a.hostURL, nil
 }
 

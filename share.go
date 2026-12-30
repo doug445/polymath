@@ -7,6 +7,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"io"
 	"maps"
 	"net/http"
 	"net/url"
@@ -31,7 +32,7 @@ type swap struct {
 }
 
 const (
-	maxSwap  = 400    // questions in one message; the rest follow in the next
+	maxSwap  = 100    // questions in one message; the rest follow in the next
 	maxAdded = 20_000 // questions a library takes from friends
 )
 
@@ -151,11 +152,7 @@ func (t *table) swapHandler(w http.ResponseWriter, r *http.Request) {
 
 // swapOnce is the guest's side. It reports whether anything changed hands, in
 // which case there may be more. theirs is what the host knew the last time.
-func swapOnce(ctx context.Context, link, name string, theirs []string, use func(func(*library)) bool) (now []string, more bool, err error) {
-	u, err := url.Parse(link)
-	if err != nil {
-		return nil, false, err
-	}
+func swapOnce(post func(swap) (swap, error), name string, theirs []string, use func(func(*library)) bool) (now []string, more bool, err error) {
 	out := swap{From: name}
 	if !use(func(l *library) {
 		out.Have = l.have()
@@ -165,23 +162,11 @@ func swapOnce(ctx context.Context, link, name string, theirs []string, use func(
 	}) {
 		return theirs, false, nil
 	}
-	body, err := json.Marshal(out)
-	if err != nil {
-		return nil, false, err
-	}
-	b, status, err := fetch(ctx, "POST", u.Scheme+"://"+u.Host+"/swap?"+url.Values{"code": {u.Query().Get("code")}}.Encode(), body)
-	switch {
-	case err != nil:
-		return theirs, false, err
-	case status == http.StatusNotFound || status == http.StatusMethodNotAllowed:
-		return nil, false, errOldHost
-	case status == http.StatusConflict:
+	in, err := post(out)
+	if err == errNotSharing {
 		return nil, false, nil // perhaps later
-	case status != http.StatusOK:
-		return theirs, false, fmt.Errorf("the game's address answered %d", status)
 	}
-	var in swap
-	if err := json.NewDecoder(bytes.NewReader(b)).Decode(&in); err != nil {
+	if err != nil {
 		return theirs, false, err
 	}
 	if in.Have == nil {
@@ -200,8 +185,48 @@ func swapOnce(ctx context.Context, link, name string, theirs []string, use func(
 	return in.Have, more, nil
 }
 
-// swapWith keeps swapping with the host of this game until it is gone.
-func (a *app) swapWith(link string) {
+// post sends our side of a swap to a host on the local network.
+func post(ctx context.Context, link string, out swap) (in swap, err error) {
+	u, err := url.Parse(link)
+	if err != nil {
+		return in, err
+	}
+	body, err := json.Marshal(out)
+	if err != nil {
+		return in, err
+	}
+	b, status, err := fetch(ctx, "POST", u.Scheme+"://"+u.Host+"/swap?"+url.Values{"code": {u.Query().Get("code")}}.Encode(), body)
+	switch {
+	case err != nil:
+		return in, err
+	case status == http.StatusConflict:
+		return in, errNotSharing
+	case status != http.StatusOK:
+		return in, fmt.Errorf("the game's address answered %d", status)
+	}
+	return in, json.Unmarshal(b, &in)
+}
+
+func fetch(ctx context.Context, method, u string, body []byte) ([]byte, int, error) {
+	ctx, cancel := context.WithTimeout(ctx, 10*time.Second)
+	defer cancel()
+	req, err := http.NewRequestWithContext(ctx, method, u, bytes.NewReader(body))
+	if err != nil {
+		return nil, 0, err
+	}
+	req.Header.Set("User-Agent", "polymath")
+	r, err := http.DefaultClient.Do(req)
+	if err != nil {
+		return nil, 0, err
+	}
+	defer r.Body.Close()
+	b, err := io.ReadAll(io.LimitReader(r.Body, 4<<20))
+	return b, r.StatusCode, err
+}
+
+// swapWith keeps swapping with the host of our game while we run. With a code,
+// it goes through the message services, and also learns the host's name.
+func (a *app) swapWith(code, link string) {
 	ctx, stop := context.WithCancel(a.ctx)
 	a.mu.Lock()
 	if a.stopSwap != nil {
@@ -219,21 +244,44 @@ func (a *app) swapWith(link string) {
 		do(a.lib)
 		return true
 	}
+	send := func(s swap) (swap, error) { return post(ctx, link, s) }
+	meet := func() {}
+	if code != "" {
+		c := newCaller(ctx, a.relays, code)
+		go c.air.learn(moreRelays)
+		known := ""
+		call := func(s *swap) (response, error) {
+			got, err := c.ask(ctx, code, s)
+			if err == nil && got.Name != "" && got.Name != known {
+				known = got.Name
+				a.me.remember(friend{known, code})
+			}
+			return got, err
+		}
+		meet = func() {
+			if known == "" {
+				_, _ = call(nil)
+			}
+		}
+		send = func(s swap) (swap, error) {
+			got, err := call(&s)
+			if err == nil && got.Swap == nil {
+				err = errNotSharing
+			}
+			if err != nil {
+				return swap{}, err
+			}
+			return *got.Swap, nil
+		}
+	}
 	go func() {
 		defer stop()
 		sleep(ctx, 3*time.Second) // until our player has taken their seat
 		var theirs []string
-		for failed := 0; ctx.Err() == nil && failed < 10; {
-			now, more, err := swapOnce(ctx, link, a.me.name(), theirs, use)
+		for ctx.Err() == nil {
+			meet()
+			now, more, _ := swapOnce(send, a.me.name(), theirs, use)
 			theirs = now
-			if err == errOldHost {
-				return
-			}
-			if err != nil {
-				failed++
-			} else {
-				failed = 0
-			}
 			if !more {
 				sleep(ctx, 15*time.Second)
 			}

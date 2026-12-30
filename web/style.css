@@ -51,12 +51,22 @@ label { display: block; font-size: .9rem; color: var(--muted); margin-bottom: .3
 
 /* start screen and name entry */
 body.start { display: grid; place-items: center; padding: 1rem; }
+#requests { position: sticky; top: 0; z-index: 3; background: #12402a; border-bottom: 2px solid var(--good); }
+.request { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6rem 1rem; padding: .8rem 1rem; font-size: 1.15rem; }
+.waits { display: flex; align-items: center; gap: 1rem; padding: .8rem 1rem; border: 1px solid var(--accent); border-radius: 8px; }
+.waits p { flex: 1; margin: 0; }
+#invite { margin-bottom: 0; }
+.invite { margin-bottom: .8rem; }
+.ways { margin: .6rem 0 1rem; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: 8px; background: var(--raised); }
+.ways p { margin: 0; }
+.ways .name { color: var(--accent); }
 .card { width: min(27rem, 100%); display: flex; flex-direction: column; gap: .9rem; }
 .card form { display: flex; flex-direction: column; gap: .9rem; }
 .card label { margin-bottom: -.6rem; }
 #friends { display: flex; flex-direction: column; gap: .6rem; }
 #friends:empty { display: none; }
 .friend { display: flex; gap: .6rem; }
+.friend.live .primary { background: var(--good); border-color: var(--good); color: #04240f; }
 .friend .primary { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 #waiting p { flex: 1; }
 .card h1 { margin-top: .2rem; }

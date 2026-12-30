@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://ntfy.sh https://*.trycloudflare.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src wss: https://doug445.github.io; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Polymath: a trivia game for up to eight friends</title>
 <meta name="description" content="A free trivia game for Windows, macOS and Linux. Play with up to eight over the internet, or alone. 40,794 questions, hard or easier. Friends join in a browser with one link, without an account.">
@@ -26,19 +26,12 @@
 </head>
 <body>
 
-<!-- Players' links have a code after the #. For them, join.js shows this part
-     instead of the website. So the website cannot have #links of its own. -->
+<!-- Players' links have a code after the #. For them, join.js goes on to the
+     game in play/. So the website cannot have #links of its own. -->
 <main id="game">
   <h1>Polymath</h1>
-  <p id="about">Trivia for up to eight. This link works for every game with this friend, so bookmark this page.</p>
-  <form id="join">
-    <label for="name">Your name</label>
-    <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
-    <button>Join the game</button>
-  </form>
-  <p id="status" role="status" hidden></p>
+  <p id="about"></p>
 </main>
-<script src="join.js?2"></script>
 
 <div id="site">
 <header>
@@ -49,7 +42,16 @@
     <a class="btn" href="https://github.com/doug445/polymath/releases/latest/download/polymath-macos.dmg">Download for macOS</a>
     <a class="btn" href="https://github.com/doug445/polymath#linux">Install on Linux</a>
   </nav>
-  <p class="note">Did a friend send you a link? Just open it. You do not need to install anything.</p>
+  <form id="ask">
+    <h2>Join a friend right here</h2>
+    <label for="name">Your name</label>
+    <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
+    <label for="friend">Your friend's player name</label>
+    <input id="friend" maxlength="18" autocomplete="off" spellcheck="false" placeholder="As they typed it in their Polymath">
+    <button>Ask to join</button>
+    <p id="status" role="status" hidden></p>
+  </form>
+  <p class="note">You do not need to install anything, nor to send links around. Your friend hosts and lets you in.</p>
 </header>
 
 <main>
@@ -61,14 +63,14 @@
 <h2>How it works</h2>
 <ol>
   <li><strong>One of you hosts.</strong> Start Polymath and choose <b>Host a game</b>. No open port, no firewall change.</li>
-  <li><strong>Send your friends the link.</strong> They join in a browser on any computer or phone, or in the app.</li>
+  <li><strong>Your friends ask to join.</strong> They type your player name, and you let them in. Or send them your link. They play in a browser on any computer or phone, or in the app.</li>
   <li><strong>Start when you like.</strong> Latecomers can still join in the middle of the game.</li>
 </ol>
 
 <h2>What you get</h2>
 <ul>
   <li><strong>40,794 questions in 52 categories.</strong> The host chooses hard trivia or easier trivia.</li>
-  <li><strong>A link for life.</strong> The host's link stays the same for every game, and each player can have one of their own that keeps their name and stats on any computer.</li>
+  <li><strong>Connected for life.</strong> After the first time, the app shows when a friend is hosting, and one click joins them. The host's link stays the same for every game, and each player can have one of their own that keeps their name and stats on any computer.</li>
   <li><strong>Stats for all time:</strong> wins and losses, accuracy, streaks, and strong and weak areas.</li>
   <li><strong>No waiting for people who leave.</strong> The game goes on without them, and they can come back and keep their score.</li>
   <li><strong>Your own questions.</strong> Write them in a text file, or have Claude write a category on any topic. That uses your own Claude Console account, which bills you for it.</li>
@@ -76,7 +78,7 @@
 </ul>
 
 <figure>
-  <a href="lobby.png"><img src="lobby.png" width="1280" height="860" loading="lazy" alt="The host's lobby: the players who have joined, the link to send, the choice between hard and easier trivia, and the categories."></a>
+  <a href="lobby.png"><img src="lobby.png" width="1280" height="860" loading="lazy" alt="The host's lobby: a friend asks to join, with the button to let them in, the link to send instead, and the choice between hard and easier trivia."></a>
   <figcaption>The lobby, where the host chooses the kind of game and the eight categories.</figcaption>
 </figure>
 
@@ -96,5 +98,7 @@
   <p>Many of the questions come from <a href="https://opentdb.com">Open Trivia DB</a> and <a href="https://github.com/uberspot/OpenTriviaQA">OpenTriviaQA</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 </footer>
 </div>
+<script src="play/wire.js"></script>
+<script src="join.js?3"></script>
 </body>
 </html>

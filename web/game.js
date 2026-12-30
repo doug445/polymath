@@ -1,6 +1,8 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
 const params = new URLSearchParams(location.search);
+const hash = new URLSearchParams(location.hash.slice(1));
+const invited = hash.get("code"); // to a game somewhere on the internet
 
 // el builds an element. Text always goes in as text, never as HTML, because
 // names come from the other players.
@@ -19,7 +21,7 @@ function el(tag, props = {}, ...kids) {
 // ---- connection ----
 
 let sock = null, state = null, clockEnd = 0, clockLen = 1, over = false, tries = 0;
-let myName = "", drawn = "", copied = "", newLink = false;
+let myName = "", drawn = "", copied = "";
 let lostAt = 0, cut = false; // the connection, and whether we gave up waiting for it
 
 let id = sessionStorage.getItem("id");
@@ -38,13 +40,14 @@ function connect() {
   u.protocol = u.protocol === "https:" ? "wss:" : "ws:";
   u.hash = "";
   u.search = new URLSearchParams({ code: params.get("code") || "", host: params.get("host") || "", id, name: myName, own });
-  const s = sock = new WebSocket(u);
+  const s = sock = invited ? wire.connect(invited, { id, name: myName, own: !!own }) : new WebSocket(u);
+  s.onwait = (online, ms) => { if (s === sock && !state) waitForHost(online, ms); };
   s.onmessage = (e) => {
     tries = lostAt = 0;
     cut = false;
     notice("");
     const before = state;
-    state = JSON.parse(e.data);
+    state = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
     idleEnd = performance.now() + state.idleMs;
     clockEnd = state.remainMs < 0 ? 0 : performance.now() + state.remainMs;
     clockLen = (state.phase === "question" ? state.secs * 1000 : 60000);
@@ -58,6 +61,7 @@ function connect() {
   };
   s.onclose = (e) => {
     if (s !== sock || over) return;
+    if (!state) { $("stage").replaceChildren(); notice(""); }
     if (e.code === 4001) { over = true; return notice("This game is open in another window. Close this one."); }
     if (e.code === 4002) { over = true; return notice("Eight people are already playing here, and that is the limit."); }
     if (e.code === 4003) {
@@ -73,10 +77,25 @@ function connect() {
     }
     notice(cut ? "The host has left, or lost the connection. If they come back, the game goes on here."
       : !state && tries > 2
-        ? "Cannot reach the game. Check that the host is still running it and that you have the newest link. Still trying…"
+        ? "Cannot reach the game. Check that the host is still running it. Still trying…"
         : "Connection lost. Reconnecting…");
     setTimeout(connect, Math.min(500 * tries, 4000));
   };
+}
+
+// waitForHost is what a guest sees until the host is there.
+function waitForHost(online, ms) {
+  const who = hash.get("host") || "your friend";
+  const back = location.hostname === "127.0.0.1" && history.length > 1;
+  $("table").className = "solo";
+  if (!$("waitnews")) $("stage").replaceChildren(el("div", { class: "card" },
+    el("h1", {}, `Waiting for ${who}`),
+    el("p", { id: "waitnews", class: "busy", role: "status" }),
+    el("p", { id: "waithint", class: "muted" }),
+    back && el("div", { class: "row" }, el("button", { onclick: () => history.back() }, "Back"))));
+  const news = online ? "The game opens here by itself as soon as they host." : ms < 6000 ? "Connecting…" : "This device cannot get through to the internet right now. Still trying.";
+  if ($("waitnews").textContent !== news) $("waitnews").textContent = news;
+  $("waithint").textContent = online && ms > 25000 ? "Are they hosting already? Then they need the newest Polymath, 2.0 or later." : "";
 }
 
 const act = (t, more = {}) => {
@@ -93,7 +112,7 @@ function playFor(a, b) {
   if (!a) return;
   const my = b.players[b.you], rest = b.players.filter((p, i) => p && i !== b.you);
   const best = Math.max(...rest.filter(played).map((p) => p.score));
-  if (!a.knock && b.knock) sound.play("joined");
+  if ((!a.knock && b.knock) || (b.requests || []).length > (a.requests || []).length) sound.play("joined");
   if (a.phase !== b.phase) {
     lastTick = 0;
     if (b.phase === "pick") sound.play(a.phase === "lobby" || a.phase === "over" ? "start" : b.picker === b.you ? "yourPick" : "theirPick");
@@ -343,27 +362,22 @@ const stages = {
       el("label", { for: key }, label),
       el("select", { id: key, disabled: !host, onchange: () => act("config", { rounds: +$("rounds").value, secs: +$("secs").value }) },
         choices.map(([v, t]) => el("option", { value: v, selected: v === state[key] }, t))));
-    const lasting = state.permanent && !newLink;
-    const link = () => !lasting ? state.invite : whose.trim() ? ownLink(whose.trim()) : state.permanent;
-    const kind = (id, on, title, text) => el("label", { class: "kind" },
-      el("input", { id, type: "radio", name: "kind", checked: on, disabled: !state.permanent, onchange: () => { newLink = id === "newlink"; render(); } }),
-      el("span", {}, el("b", {}, title), el("small", {}, text)));
+    const link = () => !state.permanent ? state.invite : whose.trim() ? ownLink(whose.trim()) : state.permanent;
     const level = (id, easy, title, text) => el("label", { class: "kind" },
       el("input", { id, type: "radio", name: "level", checked: state.easy === easy, disabled: !host, onchange: () => act("level", { on: easy }) }),
       el("span", {}, el("b", {}, title), el("small", {}, text)));
-    const invite = host && !state.alone && (state.inviteErr ? el("p", { class: "error" }, state.inviteErr)
-      : !state.invite ? el("p", { class: "busy", role: "status" }, state.inviteNews)
-      : el("div", {},
-          el("div", { class: "kinds", role: "radiogroup", ariaLabel: "Which link to send" },
-            kind("established", lasting, "Permanent link", state.permanent ? "Works for every game you host" : "Not available right now. Still trying."),
-            kind("newlink", !lasting, "New link", "For this game only, changes every time")),
-          lasting && el("label", { for: "whose" }, "Who is it for? With a name, it becomes that player's own link for life: on any computer, it opens your game with their name and stats."),
-          lasting && el("input", { id: "whose", value: whose, maxLength: 18, autocomplete: "off", spellcheck: false, placeholder: "Name, or leave this empty for everybody",
-            oninput: (e) => { whose = e.target.value; $("invite").value = link(); } }),
-          el("label", { for: "invite" }, lasting ? "Send this link. Nobody needs a new one after that." : "Send this link to your friends."),
-          el("div", { class: "invite" },
-            el("input", { id: "invite", readOnly: true, value: link(), onfocus: (e) => e.target.select() }),
-            el("button", { id: "copy", onclick: () => copy("copy", $("invite").value) }, copied === "copy" ? "Copied" : "Copy"))));
+    const invite = host && !state.alone && (state.inviteErr ? el("p", { class: "error" }, state.inviteErr) : el("div", {},
+      state.permanent && el("p", { class: state.online ? "good" : state.offline ? "error" : "busy", role: "status" },
+        state.online ? "Ready. Friends can join now." : state.offline ? "No connection to the internet. Friends can join as soon as it is back." : "Connecting…"),
+      state.named && el("div", { class: "ways" },
+        el("p", {}, el("b", {}, "Without a link: "), "your friend opens Polymath, or doug445.github.io/polymath, and asks to join ", el("b", { class: "name" }, state.named), ". You let them in here.")),
+      el("label", { for: "invite" }, state.permanent ? "Or send your link. It is the same for every game, forever." : "Send this link to your friends."),
+      el("div", { class: "invite" },
+        el("input", { id: "invite", readOnly: true, value: link(), onfocus: (e) => e.target.select() }),
+        el("button", { id: "copy", onclick: () => copy("copy", $("invite").value) }, copied === "copy" ? "Copied" : "Copy")),
+      state.permanent && el("label", { for: "whose" }, "For one player only? With a name, it opens your game with their name and stats on any computer."),
+      state.permanent && el("input", { id: "whose", value: whose, maxLength: 18, autocomplete: "off", spellcheck: false, placeholder: "Their name, or leave this empty for everybody",
+        oninput: (e) => { whose = e.target.value; $("invite").value = link(); } })));
     const others = rest().map(nameOf), ready = state.categories.length === 8;
     return [
       el("h2", {}, others.length ? `${list(others)} ${others.length > 1 ? "are" : "is"} here` : state.alone ? "Play alone" : host ? "Invite your friends" : "Joining the game"),
@@ -545,6 +559,16 @@ async function copy(button, text) {
   setTimeout(() => { copied = ""; say(); }, 2000);
 }
 
+// drawRequests shows the host who wants to join without having a link.
+function drawRequests() {
+  const list = state.requests || [];
+  $("requests").hidden = !list.length;
+  $("requests").replaceChildren(...list.map((r) => el("div", { class: "request" },
+    el("span", {}, el("b", {}, r.name), " asks to join. Their number is ", el("b", {}, r.number), "."),
+    el("button", { id: "yes" + r.id, class: "primary", onclick: () => act("admit", { id: r.id, on: true }) }, "Let them in"),
+    el("button", { id: "no" + r.id, onclick: () => act("admit", { id: r.id, on: false }) }, "No"))));
+}
+
 function drawButtons() {
   $("leave").hidden = !state.solo || state.phase === "over";
   $("finish").hidden = cut || state.solo || !playing() || (state.you !== 0 && !deserted());
@@ -578,6 +602,7 @@ function render() {
   $("clock").hidden = cut || !playing();
   $("round").textContent = `Round ${state.round} of ${state.rounds}`;
   drawButtons();
+  keepFocus(drawRequests);
   say();
   tick();
 }
@@ -666,11 +691,10 @@ function enter(name) {
   connect();
 }
 
-const hash = new URLSearchParams(location.hash.slice(1));
 const own = hash.get("own") || ""; // came by their own link, which says who they are
 const given = hash.get("name") ||
   (sessionStorage.getItem("in") && localStorage.getItem("name"));
-if (!params.get("code")) {
+if (!params.get("code") && !invited) {
   notice("This link is incomplete. Ask the host to copy it again.");
 } else if (given) {
   $("table").className = "solo";
@@ -678,3 +702,4 @@ if (!params.get("code")) {
 } else {
   askName();
 }
+addEventListener("hashchange", () => location.reload());

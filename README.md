@@ -63,19 +63,21 @@ To uninstall, delete `~/.local/bin/polymath`, `~/.local/share/applications/polym
 Start Polymath from the menu, or on Linux type `polymath`. Then choose one of these:
 
 - **Play alone:** no internet needed. `polymath solo` goes straight there.
-- **Host a game:** gives you a permanent link to send to your friends.
-- **New player:** paste a link that a friend sent you.
-- **Established player:** join a friend again, without a new link.
+- **Host a game:** your friends ask to join, and you let them in.
+- **New player:** ask a friend to let you in, or paste their link.
+- **Established player:** join a friend again. You see who is hosting right now.
 
-**To join,** open the link your friend sent you, or start the program, choose **New player**, and paste the link. Next time, choose **Established player** and click their name. You need nothing else: no account, no open port, no firewall change.
+**To host,** choose **Host a game**. That is all: a second later, friends can join. Keep Polymath running while you play.
 
-**To host,** start it, choose **Host a game**, and send your friends your permanent link. The first time, Polymath downloads `cloudflared`, Cloudflare's free tunnel helper, from Cloudflare's own release page and checks it. That needs no account either. Keep the program running while you play.
+**To join, you need no link.** Choose **New player**, type your friend's player name, and click **Ask to join**. They see your request in their game and click **Let them in**. The number next to it is the same on both screens, so you can check with each other that it is you. It helps if the host's player name is not too common. Without the app, do the same at [doug445.github.io/polymath](https://doug445.github.io/polymath/).
 
-Up to eight can play. You can start whenever you like, even if somebody is late: they can still join in the middle of the game.
+**You ask only once.** After that, the app has your friend under **Established player**, and the button turns green when they are hosting. If they are not, you can wait there, and the game opens by itself.
 
-**The link is permanent.** It is the same for every game you host, so your friends need it only once. They can bookmark it, or click **Join** with your name on it in the app, which remembers you. If you are not hosting yet, both wait for you. In the lobby, **New link** gives you one for the current game only, in case the permanent one does not work.
+**There is a link too,** if you prefer. It is in the host's lobby, it is the same for every game, forever, and it works in the app and in any browser.
 
-**Every player can have a link of their own, for life.** It is your permanent link with their name at the end, such as `…/polymath/#YOURCODE/Ann`. It opens your game as Ann, with Ann's stats, on any computer and in any browser, and it can be pasted into the app too. If the game is still open on another computer, Ann's seat moves over, even in the middle of a round. To make one, type the name above the link in the lobby. Guests can also copy it themselves: they see their own link in the lobby, and the button **Copy my link** during a game.
+You need no account, no open port and no firewall change.
+
+**Every player can have a link of their own, for life.** It is your permanent link with their name at the end, such as `…/polymath/#YOURCODE/Ann`. It opens your game as Ann, with Ann's stats, on any computer and in any browser, and it can be pasted into the app too. If the game is still open on another computer, Ann's seat moves over, even in the middle of a round. To make one, type the name below the link in the lobby. Guests can also copy it themselves: they see their own link in the lobby, and the button **Copy my link** during a game.
 
 **If you host from another computer,** choose **Host a game** there, open **I have hosted on another computer**, and paste your own permanent link. From then on, your friends' links find you on both. Stats and added questions stay on the computer that you host from, unless you [copy the folder](#updating).
 
@@ -83,7 +85,7 @@ Up to eight can play. You can start whenever you like, even if somebody is late:
 
 **To quit** on Windows and Linux, close the console window that stays open next to the game, or press Ctrl+C in it. That is the program itself. While you host, closing only the game window leaves it running. On a Mac, there is just the game window: close it, or press Cmd+Q.
 
-On the same network, `polymath -lan host` needs no tunnel. See `polymath -help` for the rest.
+Without internet, `polymath -lan host` gives you a link for your own network. See `polymath -help` for the rest.
 
 ## Updating
 
@@ -170,11 +172,13 @@ Found a wrong answer in the built-in questions, (OTDB) and (OTQA) ones included?
 
 ## How it works
 
-It is one Go program with the interface built in. On a Mac, [a small app](mac/main.swift) around it provides the window. The host's copy runs the game and is the only one that knows the answers; the guests' windows get them at the reveal. The game listens only on the host's own computer (unless you use `-lan`), and `cloudflared` opens an outgoing tunnel that gives it a temporary public address. Traffic passes through Cloudflare. There is room for seven guests.
+It is one Go program with the interface built in. On a Mac, [a small app](mac/main.swift) around it provides the window. The host's copy runs the game and is the only one that knows the answers; the guests' windows get them at the reveal. 
+
+Host and guests meet at public message services: [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker), [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/) and [shiftr.io](https://www.shiftr.io), all at the same time. Any one of them is enough, so the game goes on when one fails. Each side only makes outgoing connections, and there is no address that could change. All messages are encrypted with a key made from the code in the host's link. The services see that computers exchange messages, but not the code, the names, or what is said. They are free, and nobody guarantees them; if one closes, a [list on the website](docs/relays.json) can name a new one to every Polymath. The code comes after the `#` in the link, so it is not sent to GitHub, which serves the page.
+
+A request to join goes to a place that is named after the host's player name, so anybody who knows that name can ask. Only the host can say yes, and the code goes back encrypted for the one who asked.
 
 The link carries a random code, which stays the same between games. Whoever has it can join you, under any name, so treat the link like a key. A name at the end only says who is coming. To stop old links from working, quit Polymath and delete `me.json` from [Polymath's folder](#updating). This also forgets your name and the friends you joined.
-
-The tunnel's address is new each time. So that friends can find it, the host's copy leaves it at [ntfy.sh](https://ntfy.sh), a free public message service, and the guest's copy looks there. So does [the page](docs/join.js) that the permanent link opens, which GitHub serves; the code comes after the `#`, so it is not sent to GitHub. The address is encrypted with a key made from the code. The service sees that several computers use the same random mailbox, but not the address, the code, or your names. With `-lan`, nothing is sent there.
 
 ```sh
 go test ./...   # tests

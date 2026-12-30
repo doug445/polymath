@@ -58,7 +58,7 @@ func TestSwap(t *testing.T) {
 		var theirs []string
 		for more := true; more; n++ {
 			var err error
-			if theirs, more, err = swapOnce(ctx, link, "Bob", theirs, use); err != nil || n > 9 {
+			if theirs, more, err = swapOnce(func(s swap) (swap, error) { return post(ctx, link, s) }, "Bob", theirs, use); err != nil || n > 9 {
 				t.Fatal(n, err)
 			}
 		}
