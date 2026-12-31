@@ -466,7 +466,7 @@ func TestMusic(t *testing.T) {
 		t.Fatal(err)
 	}
 	files, err := webFS.ReadDir("web/music")
-	if err != nil || len(files) != 12 {
+	if err != nil || len(files) != 18 {
 		t.Fatal(len(files), "tracks", err)
 	}
 	for _, f := range files {

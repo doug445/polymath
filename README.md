@@ -255,6 +255,15 @@ The sound effects are made by the game itself. The music is by these composers, 
 - **johndekale:** [Forgotten Path](https://opengameart.org/content/forgotten-path)
 - **HydroGene:** [Truth](https://opengameart.org/content/8-bit-truth)
 
+Mixed in between are chiptune versions of old pieces that you may know from classic video games, or from rock and metal bands. Their composers died long ago, so the pieces belong to everybody. We made these versions for Polymath, from public domain scores of the [Mutopia Project](https://www.mutopiaproject.org), and they are CC0 too:
+
+- **In the Hall of the Mountain King** by Edvard Grieg, as in *Manic Miner* (1983)
+- **Toccata in D minor** by Johann Sebastian Bach, as in *Gyruss* (1983)
+- **Für Elise** by Ludwig van Beethoven, as in *Phoenix* (1980) and in "Metal Heart" by Accept
+- **Rondo alla Turca** by Wolfgang Amadeus Mozart, as in *Lemmings* (1991)
+- **Bourrée in E minor** by Johann Sebastian Bach, as played by Jethro Tull
+- **Fifth Symphony,** the beginning, by Ludwig van Beethoven, as in "Roll Over Beethoven" by the Electric Light Orchestra
+
 ## License
 
 The program is under the MIT license. See [LICENSE](LICENSE).

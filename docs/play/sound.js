@@ -193,10 +193,14 @@ const sound = (() => {
   // ---- music ----
 
   const tracks = {
-    upbeat: [["upbeat-1", "Stage 1", "Juhani Junkala"], ["upbeat-2", "Stage 2", "Juhani Junkala"], ["upbeat-3", "Shanty", "Skrjablin"]],
-    slow: [["slow-1", "Epics", "Skrjablin"], ["slow-2", "Slow Chiptune Theme", "nihilocrat"], ["slow-3", "Freddie the Spider Swamp Theme", "Skrjablin"]],
-    fast: [["fast-1", "Level 1", "Juhani Junkala"], ["fast-2", "Level 3", "Juhani Junkala"], ["fast-3", "Uptempo Chiptune", "Skrjablin"]],
-    sober: [["sober-1", "Slow Melancholic Theme", "Skrjablin"], ["sober-2", "Forgotten Path", "johndekale"], ["sober-3", "Truth", "HydroGene"]],
+    upbeat: [["upbeat-1", "Stage 1", "Juhani Junkala"], ["upbeat-2", "Stage 2", "Juhani Junkala"], ["upbeat-3", "Shanty", "Skrjablin"],
+      ["upbeat-4", "Rondo alla Turca", "Wolfgang Amadeus Mozart"], ["upbeat-5", "Bourrée in E minor", "Johann Sebastian Bach"]],
+    slow: [["slow-1", "Epics", "Skrjablin"], ["slow-2", "Slow Chiptune Theme", "nihilocrat"], ["slow-3", "Freddie the Spider Swamp Theme", "Skrjablin"],
+      ["slow-4", "Für Elise", "Ludwig van Beethoven"]],
+    fast: [["fast-1", "Level 1", "Juhani Junkala"], ["fast-2", "Level 3", "Juhani Junkala"], ["fast-3", "Uptempo Chiptune", "Skrjablin"],
+      ["fast-4", "In the Hall of the Mountain King", "Edvard Grieg"], ["fast-5", "Fifth Symphony", "Ludwig van Beethoven"]],
+    sober: [["sober-1", "Slow Melancholic Theme", "Skrjablin"], ["sober-2", "Forgotten Path", "johndekale"], ["sober-3", "Truth", "HydroGene"],
+      ["sober-4", "Toccata in D minor", "Johann Sebastian Bach"]],
   };
   const moods = Object.keys(tracks);
   const shuffled = (a) => a.map((v) => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map((x) => x[1]);
@@ -205,7 +209,7 @@ const sound = (() => {
   // The queue goes through every track once, with a new mood each time.
   function fill() {
     const deck = moods.map((m) => shuffled(tracks[m]));
-    for (let i = 0; i < 3; i++) for (const d of deck) queue.push(d[i]);
+    while (deck.some((d) => d.length)) for (const d of deck) if (d.length) queue.push(d.pop());
   }
 
   function nextTrack() {
