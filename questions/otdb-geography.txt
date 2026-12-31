@@ -1,7 +1,7 @@
 # category: Geography (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -397,7 +397,7 @@ A: Port of Rotterdam
 - Port of Amsterdam
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of these cities has a 4° East longitude.
+Q: Which of these cities has a 4° East longitude?
 A: Amsterdam
 - Rio de Janero
 - Toronto
@@ -747,7 +747,7 @@ A: Greece
 - Turkey
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: With which country does France share its largest land border
+Q: With which country does France share its largest land border?
 A: Brazil
 - Germany
 - Spain
@@ -1055,7 +1055,7 @@ A: Pyrenees
 - Urals
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the name of the only remaining Grand Duchy in the world ?
+Q: What is the name of the only remaining Grand Duchy in the world?
 A: Luxembourg
 - Montenegro
 - Liechtenstein
@@ -1338,8 +1338,8 @@ N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 Q: What city has the busiest airport in the world?
 A: Atlanta, Georgia USA
 - London, England
-- Chicago,Illinois ISA
-- Tokyo,Japan
+- Chicago, Illinois ISA
+- Tokyo, Japan
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: What is the most populous Muslim-majority nation in 2010?
@@ -1447,7 +1447,7 @@ A: Sudbury, Ontario
 - Victoria, British Columbia
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How many counties in the Republic of Ireland.
+Q: How many counties in the Republic of Ireland?
 A: 26
 - 32
 - 28
@@ -2016,7 +2016,7 @@ A: Alberta
 - Queensland
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the largest country in the world ?
+Q: What is the largest country in the world?
 A: Russian Federation
 - China
 - Canada

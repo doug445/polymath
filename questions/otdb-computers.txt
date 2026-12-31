@@ -1,7 +1,7 @@
 # category: Computers (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -763,7 +763,7 @@ A: .tv
 - .tl
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The numbering system with a radix of 16 is more commonly referred to as
+Q: The numbering system with a radix of 16 is more commonly referred to as...
 A: Hexidecimal
 - Binary
 - Duodecimal

@@ -1,7 +1,7 @@
 # category: Hobbies (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -14,12 +14,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: If the girl next to you orders baled hay, life preserver and java for breakfast, what has she ordered?
 A: Shredded wheat, donut and coffee
-- Cream of wheat , donut and coffee
+- Cream of wheat, donut and coffee
 - Hash browns, omelet, and coffee
 - Buckwheat pancakes, danish, and coffee
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Your friends favorite breakfast is a shingle with shimmy and shake, squeeze one. What does he like to eat for breakfast?
+Q: Your friend's favorite breakfast is a shingle with shimmy and shake, squeeze one. What does he like to eat for breakfast?
 A: Buttered toast with jam and orange juice
 - French toast and apple juice
 - Link sausage, toast and juice
@@ -96,14 +96,14 @@ A: Strawberries
 - Peaches
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This drink is a widely known stimulant, but if you have too much, it becomes a depressant. Its active ingredient - caffeine - is known as the worlds most popular drug.
+Q: This drink is a widely known stimulant, but if you have too much, it becomes a depressant. Its active ingredient - caffeine - is known as the world's most popular drug.
 A: Coffee
 - Water
 - Orange juice
 - Tea
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Whisky is traditional for this country. The beverages color can give you a hint about its age.
+Q: Whisky is traditional for this country. The beverage's color can give you a hint about its age.
 A: Scotland
 - Wales
 - USA
@@ -174,9 +174,9 @@ A: Greece
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This was the original title of a song, produced by Billy Davis and sung by The New Seekers, and featured in a 1971 TV commercial of Coca Cola.
-A: Id Like to Teach the World to Sing
+A: I'd Like to Teach the World to Sing
 - In Perfect Harmony
-- Id Like to Buy the World a Coke
+- I'd Like to Buy the World a Coke
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -236,7 +236,7 @@ A: Potato
 - Peas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This low-carb vegetable was first seen along Atlantic coasts of Europe. Its in the same group as cauliflower, broccoli, kale, collards, kohlrabi, and Brussels sprouts.
+Q: This low-carb vegetable was first seen along Atlantic coasts of Europe. It's in the same group as cauliflower, broccoli, kale, collards, kohlrabi, and Brussels sprouts.
 A: Cabbage
 - Lettuce
 - Dill
@@ -250,7 +250,7 @@ A: Onions
 - Parsley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Ploughmans Lunch is traditional for this country. It consists of cheese, a bit of pickle and pickled onion, and a slice of bread.
+Q: Ploughman's Lunch is traditional for this country. It consists of cheese, a bit of pickle and pickled onion, and a slice of bread.
 A: England
 - Wales
 - Scotland
@@ -334,14 +334,14 @@ A: Soccer
 - Baseball
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Simon says, generally a childrens game of concentration and quick reactions, appears in which of these action-packed movies?
+Q: Simon says, generally a children's game of concentration and quick reactions, appears in which of these action-packed movies?
 A: The Die Hard series
 - The James Bond series
 - Cobra
 - Speed
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of the most popular casino games in the world, its precursor , vingt-et-un originated in French casinos around 1700.
+Q: One of the most popular casino games in the world, its precursor, vingt-et-un originated in French casinos around 1700.
 A: Blackjack
 - Bingo
 - Roulette
@@ -446,7 +446,7 @@ A: Eggs
 - Sugar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The title of Kurt Vonneguts book Breakfast of Champions is also the slogan of what famous American breakfast cereal?
+Q: The title of Kurt Vonnegut's book "Breakfast of Champions" is also the slogan of what famous American breakfast cereal?
 A: Wheaties
 - Honey Bunches of Oats
 - Krispies
@@ -495,7 +495,7 @@ A: Peppermint Pattie
 - Grape Crush
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This cocktails ingredients are as follows: 1 1/4 oz. Southern Comfort, grapefruit juice, pineapple juice, soda. They are all mixed and shaken with ice.
+Q: This cocktail's ingredients are as follows: 1 1/4 oz. Southern Comfort, grapefruit juice, pineapple juice, soda. They are all mixed and shaken with ice.
 A: Southern Sparkler
 - Lobotomy
 - Kir
@@ -572,9 +572,9 @@ A: bacon
 - small pepper
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who built the first restaurant from the McDonalds chain, one of the worlds largest chains of fast-food restaurants?
+Q: Who built the first restaurant from the McDonald's chain, one of the world's largest chains of fast-food restaurants?
 A: The MacDonald brothers
-- The U. S. meatpackers conglomerate
+- The U.S. meatpackers conglomerate
 - Ray Kroc
 - Dave Thomas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -628,7 +628,7 @@ A: African Violet
 - Mexican Coffee
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: For this refreshing cocktail you need 2 oz tequila, juice of 1/2 lime and Coca-Cola. Mix tequila and lime juice over ice cubes in a the glass. Add cola, stir, and its ready.
+Q: For this refreshing cocktail you need 2 oz tequila, juice of 1/2 lime and Coca-Cola. Mix tequila and lime juice over ice cubes in a the glass. Add cola, stir, and it's ready.
 A: Mexicola
 - Mojito
 - Mimosa
@@ -698,7 +698,7 @@ A: Solitaire
 - Poker
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the card game Texas hold em, the last community card to hit the table is referred to as what?
+Q: In the card game Texas hold 'em, the last community card to hit the table is referred to as what?
 A: The river
 - Fourth street
 - The turn
@@ -733,14 +733,14 @@ A: Anise
 - Allspice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This herb, regarded as the king of herbs in many cooking books, is also known as Albahaca and St. Josephs Wort.
+Q: This herb, regarded as the king of herbs in many cooking books, is also known as Albahaca and St. Joseph's Wort.
 A: Basil
 - Bergamot
 - Annato
 - Calamus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which popular substance, derived from orchids, is widely used in the making of desserts.
+Q: Which popular substance, derived from orchids, is widely used in the making of desserts?
 A: Vanilla
 - Oregano
 - Nigella
@@ -789,7 +789,7 @@ A: Thyme
 - Paprika
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Sesame is an annual plant , whose closest relatives originated in which continent?
+Q: Sesame is an annual plant, whose closest relatives originated in which continent?
 A: Africa
 - South America
 - Europe
@@ -824,7 +824,7 @@ A: Kahlua
 - Frangelico
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is a traditional Scottish dish, boiled in a sheep’s stomach. Some of the main ingredients are sheep’s pluck, onion, salt and spices.
+Q: This is a traditional Scottish dish, boiled in a sheep's stomach. Some of the main ingredients are sheep's pluck, onion, salt and spices.
 A: Haggis
 - Ratatouille
 - Marmite
@@ -859,7 +859,7 @@ A: Mămăligă
 - Pilaf
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This delicacy, typical for ‘The Country of the Rising Sun’, usually only consists of thinly sliced raw seafood, dipping sauce and garnish.
+Q: This delicacy, typical for 'The Country of the Rising Sun', usually only consists of thinly sliced raw seafood, dipping sauce and garnish.
 A: Sashimi
 - Moussaka
 - Tsatsiki
@@ -880,7 +880,7 @@ A: Blanquette de veau
 - Coq au Vin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This German dish, whose name means sow’s stomach is popular in Palatinate, a region in south-western Germany.
+Q: This German dish, whose name means sow's stomach is popular in Palatinate, a region in south-western "Germany".
 A: Saumagen
 - Eisbein
 - Bistec
@@ -930,7 +930,7 @@ A: Alkalizing the chocolate
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these is not a Swiss chocolate manufacturer?
-A: Hersheys
+A: Hershey's
 - Suchard
 - Nestle
 - Lindt
@@ -950,14 +950,14 @@ A: Xocoatl
 - Carraque
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This undergarment was originally introduced in 1968 by Gossard, with the byline “makes 34 look 36, makes 36 look pow…”.
+Q: This undergarment was originally introduced in 1968 by Gossard, with the byline "makes 34 look 36, makes 36 look pow...".
 A: Wonderbra
 - Lingerie
 - Briefs
 - Camisole
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: BVD is a brand of mens underwear, commonly referred to as BVDs. What does BVD stand for?
+Q: BVD is a brand of men's underwear, commonly referred to as BVDs. What does BVD stand for?
 A: Bradley, Voorhees and Day
 - Black, Victor and Dorn
 - Basic Value Dressing
@@ -1069,14 +1069,14 @@ A: Bourbon
 - Canadian whisky
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these words refers to secret and illegal production of whiskey, commonly carried out at night.
+Q: Which of these words refers to secret and illegal production of whiskey, commonly carried out at night?
 A: Moonshining
 - Moonscape
 - Moonbeam
 - Moonstone
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The ‘Scotch Whisky Act 1988’ legally defines Scotch whisky. Which of these is the standard that whisky must meet in order to be called, Scotch Whisky?
+Q: The 'Scotch Whisky Act 1988' legally defines Scotch whisky. Which of these is the standard that whisky must meet in order to be called, Scotch Whisky?
 A: All of these
 - It must be distilled at a Scottish distillery.
 - It must have an alcoholic strength of less than 94.8% by volume.
@@ -1132,14 +1132,14 @@ A: Italy
 - Sweden
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This model is famous for her provocative series of Calvin Klein jeans ads in the 1990s and for posing nude in an advertisement for Calvin Kleins perfume brand.
+Q: This model is famous for her provocative series of Calvin Klein jeans ads in the 1990s and for posing nude in an advertisement for Calvin Klein's perfume brand.
 A: Kate Moss
 - Naomi Campbell
 - Tyra Banks
 - Heidi Klum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why were Levis original blue jeans sewn with orange thread?
+Q: Why were Levi's original blue jeans sewn with orange thread?
 A: Because it matched the color of the copper rivets
 - Because the orange thread was cheaper
 - Because of the trademark color
@@ -1217,17 +1217,17 @@ A: Mango
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Name the 1994 movie, directed by Robert Zemeckis, in which the main character compared life to a box of chocolates.
-A: ‘Forrest Gump’
+A: 'Forrest Gump'
 - What Lies Beneath
 - Charlie and the Chocolate Factory
 - Cast Away
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The scientific name of the evergreen tree cacao, the source of cocoa and chocolate, is Theobroma Cacao. What does ‘Theobroma’ mean in Greek?
-A: ‘food of the gods’
-- ‘curse of the gods’
-- ‘made by the gods’
-- ‘forbidden by the gods’
+Q: The scientific name of the evergreen tree cacao, the source of cocoa and chocolate, is Theobroma Cacao. What does 'Theobroma' mean in Greek?
+A: 'food of the gods'
+- 'curse of the gods'
+- 'made by the gods'
+- 'forbidden by the gods'
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Before raw, unprocessed chocolate becomes suitable for eating, It has to be stirred and kneaded using equipment with rollers, in a process called what?
@@ -1237,7 +1237,7 @@ A: Conching
 - Sparging
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this slogan which advertises a candy bar: A _______ a day helps you work, rest and play
+Q: Complete this slogan which advertises a candy bar: "A _______ a day helps you work, rest and play"
 A: Mars
 - Kit Kat
 - Snickers
@@ -1272,10 +1272,10 @@ A: a gourmet with extensive knowledge of food and wine
 - a person who works in the wine industry
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of Wolfgang Pucks food handlers tested positive for Hepatitis A. What was the event Puck was catering that possibly exposed hundreds of people to Hepatitis.
+Q: One of Wolfgang Puck's food handlers tested positive for Hepatitis A. What was the event Puck was catering that possibly exposed hundreds of people to Hepatitis?
 A: Sports Illustrated annual swimsuit issue party
 - Academy Awards
-- Playboys Playmate of the Year celebration
+- Playboy's Playmate of the Year celebration
 - The Tony Awards
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1370,14 +1370,14 @@ A: a wizard
 - an animated cookie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete the advertising slogan of a peanut butter brand: “Choosy mothers choose ______
+Q: Complete the advertising slogan of a peanut butter brand: "Choosy mothers choose ______"
 A: Jif
 - Peter Pan
 - Planters
 - Skippy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the creator of the “Peanuts” cartoon, that featured characters like Lucy, Linus, Snoopy and Charlie Brown?
+Q: Who was the creator of the "Peanuts" cartoon, that featured characters like Lucy, Linus, Snoopy and Charlie Brown?
 A: Charles Schulz
 - Charles Addams
 - Dr. Suess
@@ -1489,7 +1489,7 @@ A: Gucci
 - Shiseido
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is Barbies full name.
+Q: This is Barbie's full name.
 A: Barbie Millicent Roberts
 - Barbie Millicent Dollar
 - Barbie Rogers Sanders
@@ -1553,7 +1553,7 @@ A: Pink
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Gypsophila flowers are sometimes referred to as this.
-A: Babys breath
+A: Baby's breath
 - Arum
 - Lady Banks
 - Gypsy rose
@@ -1566,14 +1566,14 @@ A: Tulipomania
 - Tulipancy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The common name of the flower, Lilium lancifolium, is the name of a character in which childrens classic?
+Q: The common name of the flower, Lilium lancifolium, is the name of a character in which children's classic?
 A: The Adventures of Peter Pan
 - The Adventures of Huckleberry Finn
 - Winnie the Pooh
 - Anne of Green Gables
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: To define someones personality, the Chinese consider this.
+Q: To define someone's personality, the Chinese consider this.
 A: The year of birth
 - The month of birth
 - The time of birth
@@ -1860,14 +1860,14 @@ A: Mexico
 - Columbia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which company created the worlds largest doughnut in 1998?
-A: Winchells House of Doughnuts
+Q: Which company created the world's largest doughnut in 1998?
+A: Winchell's House of Doughnuts
 - Dunkin Doughnuts
-- Grannys Doughnuts
+- Granny's Doughnuts
 - Krispy Kreme
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What candy bar was used in the 1985 movie The Goonies?
+Q: What candy bar was used in the 1985 movie "The Goonies"?
 A: babyruth
 - twix
 - milkyway
@@ -1895,7 +1895,7 @@ A: Borscht
 - Lapsha
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Greek cheese is made of 70% ewes and 30% goats milk?
+Q: What Greek cheese is made of 70% ewes and 30% goat's milk?
 A: Feta
 - Kasseri
 - Metsovone
@@ -1958,7 +1958,7 @@ A: A fear of an empty glass
 - A fear of breaking a glass
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The national epic poem of which country includes an early ode to beer in Verse XX: Sing the songs of beer immortal!?
+Q: The national epic poem of which country includes an early ode to beer in Verse XX: "Sing the songs of beer immortal!"?
 A: Finland
 - Denmark
 - Sweden
@@ -2014,7 +2014,7 @@ A: Sweden
 - Belgium
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The worlds first mobile popcorn machine was introduced in Chicago, Illinois in 1885 by this man.
+Q: The world's first mobile popcorn machine was introduced in Chicago, Illinois in 1885 by this man.
 A: Charles Cretors
 - Cloid Smith
 - Felix de Azara
@@ -2042,7 +2042,7 @@ A: Bild Lilli
 - Midge Hadley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Peter Rabbit, the first patented soft toy, initially appeared in a childrens story written by this author.
+Q: Peter Rabbit, the first patented soft toy, initially appeared in a children's story written by this author.
 A: Beatrix Potter
 - Lewis Carroll
 - Paulette Bourgeois
@@ -2056,7 +2056,7 @@ A: Denmark
 - The Netherlands
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What toy is a must-have gift in the comedy movie Jingle All the Way, starring Arnold Schwarzenegger?
+Q: What toy is a must-have gift in the comedy movie "Jingle All the Way", starring Arnold Schwarzenegger?
 A: Turbo-Man
 - Action-Man
 - Sinbad
@@ -2080,18 +2080,18 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What toy did Apollo 8 astronauts carry into space in 1968?
 A: Silly Putty
 - Yo-Yo
-- Rubiks Cube
+- Rubik's Cube
 - Lincoln Logs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these toys is seen in Chandler and Joeys apartment on the TV show Friends?
+Q: Which of these toys is seen in Chandler and Joey's apartment on the TV show "Friends"?
 A: Magna Doodle
 - Silly Puty
 - LEGO Building Blocks
 - Draughts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the nationality of Erno Rubik, the inventor of the 3-D mechanical puzzle, known as the Rubiks Cube?
+Q: What was the nationality of Erno Rubik, the inventor of the 3-D mechanical puzzle, known as the Rubik's Cube?
 A: Hungarian
 - American
 - Polish
@@ -2189,7 +2189,7 @@ A: Nanosomes
 - THC
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: After 10 years of research LOreal found this molecule, which effectively stops hair loss.
+Q: After 10 years of research L'Oreal found this molecule, which effectively stops hair loss.
 A: Aminexil
 - Ceramide
 - THC
@@ -2210,7 +2210,7 @@ A: Humectants
 - Antioxidants
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This component produces adenosinetriphosphate, which increases the cells vitality and enables the body to release quick burst of energy.
+Q: This component produces adenosinetriphosphate, which increases the cell's vitality and enables the body to release quick burst of energy.
 A: Creatine
 - Estrogen
 - Glutamine
@@ -2280,7 +2280,7 @@ A: Kumiss
 - Sylta
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these descriptions best describes the Scottish product Irn -Bru?
+Q: Which of these descriptions best describes the Scottish product Irn - Bru?
 A: An orange colored soft drink that contains ammonium ferric citrate and quinnine
 - A lamb dish that contains raisins, barley, hops, and cherries
 - A very strong breakfast tea that is brewed from tea leaves, barley, and seaweed
@@ -2319,7 +2319,7 @@ Q: Which of the following is an example of underpromotion in chess?
 A: Converting your pawn into a knight
 - Giving your opponent knight odds
 - Telling your opponent you are a duffer when you are really an expert
-- Taking your opponents pawn with your knight instead of your queen
+- Taking your opponent's pawn with your knight instead of your queen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the chess term zugzwang mean?
@@ -2399,14 +2399,14 @@ A: Marilyn Monroe
 - Vivien Leigh
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who directed the movie Champagne, which tells the story of a young woman forced to get a job after her father tells her he has lost all his money?
+Q: Who directed the movie "Champagne", which tells the story of a young woman forced to get a job after her father tells her he has lost all his money?
 A: Alfred Hitchcock
 - Ingmar Bergman
 - Martin Scorsese
 - Woody Allen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which British band performed the song Champagne Supernova that was included in the album (What's the Story) Morning Glory?
+Q: Which British band performed the song "Champagne Supernova" that was included in the album (What's the Story) Morning Glory?
 A: Oasis
 - The Who
 - Blur
@@ -2442,13 +2442,13 @@ A: WW II
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the first major North American root beer to contain caffeine?
-A: Barqs
+A: Barq's
 - Triple XXX
 - A-Treat
 - Frostie Root Beer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the author of the childrens book Charlie and the Chocolate Factory that revolves around a boy named Charlie Bucket?
+Q: Who is the author of the children's book "Charlie and the Chocolate Factory" that revolves around a boy named Charlie Bucket?
 A: Roald Dahl
 - A. A. Milne
 - J. M. Barrie
@@ -2525,7 +2525,7 @@ A: Miguel de Cervantes
 - Victor Hugo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What card combination is called “Soft 17” in Blackjack?
+Q: What card combination is called "Soft 17" in Blackjack?
 A: An ace valued 11 plus 6 more points from other cards
 - Two aces
 - An ace plus a jack
@@ -2539,7 +2539,7 @@ A: By sliding the cards under the bet
 - By placing additional chips next to the bet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When the player “surrenders” in Blackjack, what part of his/her bet does he/she lose?
+Q: When the player "surrenders" in Blackjack, what part of his/her bet does he/she lose?
 A: One half
 - One fifth
 - The whole bet
@@ -2553,14 +2553,14 @@ A: Basic strategy
 - Push strategy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you see the characters “S17” printed on a Blackjack table what valuable information do you get about the rules of the game in this casino?
+Q: If you see the character's "S17" printed on a Blackjack table what valuable information do you get about the rules of the game in this casino?
 A: The dealer stands on soft 17s
 - Soft 17s are considered eights by the dealer
 - The dealer surrenders on soft 17s
 - The dealer doubles on soft 17s
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the casino version of Blackjack, what is a “shoe”?
+Q: In the casino version of Blackjack, what is a "shoe"?
 A: The container from which cards are dealt
 - The edge of the playing table
 - The container where the player puts the cards he/she receives
@@ -2581,7 +2581,7 @@ A: An ace and a card with value 10
 - Two aces
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you play Blackjack with handheld cards in a casino, with which one of these non-verbal signs can you tell the dealer you want to “hit” (have one more card)?
+Q: If you play Blackjack with handheld cards in a casino, with which one of these non-verbal signs can you tell the dealer you want to "hit" (have one more card)?
 A: Scrape the cards against the table
 - Slide the cards under the bet
 - Place additional chips on the top of the original bet
@@ -2589,9 +2589,9 @@ A: Scrape the cards against the table
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When is the so-called insurance offered to the player in Blackjack?
-A: When the dealers exposed card is an ace
+A: When the dealer's exposed card is an ace
 - When the player has reached 20
-- When the dealers exposed card is 10-valued
+- When the dealer's exposed card is 10-valued
 - When the player has reached 18
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2616,7 +2616,7 @@ A: Three Card Blackjack
 - Multiple Action Blackjack
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Blackjack, what does a “natural” hand consist of?
+Q: In Blackjack, what does a "natural" hand consist of?
 A: Ace and a ten-valued card
 - Two equal cards
 - Two even-numbered card
@@ -2647,7 +2647,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In December 2002, Calvin Klein sold his company to which fashion corporation?
 A: Phillips Van Heusen Corp.
 - Holding di Partecipazioni
-- Abercrombie Fitch
+- Abercrombie & Fitch
 - Tommy Hilfiger Corp.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2744,7 +2744,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which dress sizes are for those 5 2 - 5 3 tall, with an average bust but a shorter back?
 A: Miss Petite sizes
-- Womens sizes
+- Women's sizes
 - Half sizes
 - Misses sizes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2791,7 +2791,7 @@ A: Istanbul, Turkey
 - Moscow, Russia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Berjaya Times Square Mall has 45 restaurants, its own theme park , and hip-hop town. Where is it located?
+Q: The Berjaya Times Square Mall has 45 restaurants, its own theme park, and hip-hop town. Where is it located?
 A: Kuala Lumpur
 - Delhi
 - Riyadh
@@ -2828,9 +2828,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the meaning of the name of the Suea Rong Hai dish that is popular in Thailand?
 A: Crying tiger
-- Spiders web
+- Spider's web
 - Angry octopus
-- Mothers heart
+- Mother's heart
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of meat is used in the preparation of the Indian dish called Bombay duck?
@@ -2840,10 +2840,10 @@ A: Fish
 - Beef
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the main ingredient in the Chinese meal called Lions head ?
+Q: What is the main ingredient in the Chinese meal called Lion's head?
 A: Pork meatballs
 - Cabbage
-- Lions testicles
+- Lion's testicles
 - Shrimp
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3064,7 +3064,7 @@ A: Crew cut
 - Semi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Chonmage is a mans hairstyle traditional for this country.
+Q: The Chonmage is a man's hairstyle traditional for this country.
 A: Japan
 - China
 - Korea
@@ -3085,7 +3085,7 @@ A: A hairstyle for balding men
 - A tight bun
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This female artists signature beehive hairdo is widely spoofed and copied.
+Q: This female artist's signature beehive hairdo is widely spoofed and copied.
 A: Amy Winehouse
 - Beyonce
 - Janet Jackson
@@ -3771,7 +3771,7 @@ A: None of these
 - Platypus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these countries is the largest producer and consumer of cows milk in the world?
+Q: Which of these countries is the largest producer and consumer of cow's milk in the world?
 A: India
 - United States
 - South Africa
@@ -3813,7 +3813,7 @@ A: All of these
 - The pasteurized milk still needs to be refrigerated.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these animals produces the milk with the highest fat content in the world
+Q: Which of these animals produces the milk with the highest fat content in the world?
 A: All of these
 - Seal
 - Whale
@@ -3991,7 +3991,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Potatoes are used in millions of cooking recipes around the globe. Which of these dishes contains potatoes?
 A: All of these
 - Chochoca
-- Milcaos
+- Milcao's
 - Champ
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4065,7 +4065,7 @@ A: Cabbage
 - Eggplant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Vivienne Westwoods profession until 1971 when she started working as a designer?
+Q: What was Vivienne Westwood's profession until 1971 when she started working as a designer?
 A: Teacher
 - Beautician
 - Attorney
@@ -4079,10 +4079,10 @@ A: God Save the Queen
 - Too Fast to Live, Too Young to Die
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of designer Vivienne Westwoods fashion label?
+Q: What is the name of designer Vivienne Westwood's fashion label?
 A: Anglomania
 - Westwooden
-- Worlds End
+- World's End
 - Vivere
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4107,7 +4107,7 @@ A: Officer of the Order of the British Empire
 - Dame Commander of the British Empire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these men has not been Vivienne Westwoods husband?
+Q: Which of these men has not been Vivienne Westwood's husband?
 A: Sid Vicious
 - Andreas Kronthaler
 - Malcolm McLaren
@@ -4269,10 +4269,10 @@ A: Buddha Jumps Over the Wall
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of milk is Brussels cheese made of?
-A: Cows milk
+A: Cows' milk
 - Buffalo milk
-- Sheeps milk
-- Goats milk
+- Sheep's milk
+- Goat's milk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of cheese is the Roquefort, also called Rochefort?
@@ -4311,9 +4311,9 @@ A: Swiss cheese
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of milk is Brie cheese traditionally made of?
-A: Cows milk
+A: Cows' milk
 - Sheep milk
-- Goats milk
+- Goat's milk
 - Buffalo milk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4332,10 +4332,10 @@ A: Hard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these is the name of a popular Canadian blue cheese variety?
-A: Dragons Breath
-- Devils Breath
-- Maidens Breath
-- Angels Breath
+A: Dragon's Breath
+- Devil's Breath
+- Maiden's Breath
+- Angel's Breath
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The term Espresso refers to which of these facts?
@@ -4416,10 +4416,10 @@ A: Lactose
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of milk is used for the preparation of the Manchego cheese?
-A: Sheeps milk
-- Cows milk
-- Goats milk
-- Buffalos milk
+A: Sheep's milk
+- Cows' milk
+- Goat's milk
+- Buffalo's milk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what country was the Chihuahua cheese created?
@@ -4444,17 +4444,17 @@ A: Tear-drop
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of milk is the Grana Padano cheese made from?
-A: Cows milk
-- Sheeps milk
-- Goats milk
-- Buffalos milk
+A: Cows' milk
+- Sheep's milk
+- Goat's milk
+- Buffalo's milk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the name of the herb Chamomile literally mean in Greek?
 A: Earth apple
 - Small wonder
 - Cure for everything
-- Angels face
+- Angel's face
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: For centuries, the herbs from the genus Mentha, commonly known as mint, have been used to treat this medical problem.
@@ -4486,34 +4486,34 @@ A: Vitamin K
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the name of the herb dandelion mean in French?
-A: Lions tooth
+A: Lion's tooth
 - Lions head
-- Lions mane
-- Lions heart
+- Lion's mane
+- Lion's heart
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This herb, with the scientific name Veronica officinalis, is native to Europe and Asia, and is very rich in vitamins and antioxidants.
 A: All of these
-- Pauls Betony
+- Paul's Betony
 - Heath Speedwell
 - Common Gypsyweed
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Common sage, also known as Garden sage, was found to be beneficial in mild to moderate cases of this dangerous disease.
-A: Alzheimers disease
+A: Alzheimer's disease
 - Malaria
 - Hepatitis
 - AIDS
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the treatment of what medical condition is the herb St Johns wort considered beneficial?
+Q: In the treatment of what medical condition is the herb St John's wort considered beneficial?
 A: All of these
 - Depression
 - Alcoholism
-- Parkinsons disease
+- Parkinson's disease
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The genus to which yarrow belongs is named after this mythological Greek hero, who allegedly used yarrow to treat soldiers wounds.
+Q: The genus to which yarrow belongs is named after this mythological Greek hero, who allegedly used yarrow to treat soldiers' wounds.
 A: Achilles
 - Hercules
 - Paris
@@ -4895,7 +4895,7 @@ Q: Where was a depiction of a domino tile included in 2008?
 A: In Unicode
 - In the flag of Nicaragua
 - In the Chinese alphabet
-- In Microsofts logo
+- In Microsoft's logo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: 42 is a domino game popular in which part of the world?
@@ -5017,7 +5017,7 @@ A: Dou Shou Qi
 - makruk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Capturing the opponents flag is the means of winning in this version of chess.
+Q: Capturing the opponent's flag is the means of winning in this version of chess.
 A: Luzhanqi
 - Dou shou qi
 - ajedrez
@@ -5431,16 +5431,16 @@ A: Skewered meat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the name of the traditional South African meal Boerewors mean in Afrikaans?
-A: Farmers sausage
-- Bulls horns
+A: Farmer's sausage
+- Bull's horns
 - Fish scales
-- Sows intestines
+- Sow's intestines
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the very unusual dish Balut, popular in Vietnam, consist of?
 A: Fertilized egg
 - Rat meat
-- Pigs brain
+- Pig's brain
 - Fish heads
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -5486,14 +5486,14 @@ A: Cow
 - Elephant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This childrens pursuit board game, sold by toy and game manufacturer, Parker Brothers, is based on the ancient Indian game, Pachisi.
+Q: This children's pursuit board game, sold by toy and game manufacturer, Parker Brothers, is based on the ancient Indian game, Pachisi.
 A: Sorry!
 - Snakes and ladders
 - Candy Land
 - Mouse Trap
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The term for the conclusive position in one of the worlds most popular board games - chess, comes from the Persian phrase Shah Mat, which means what?
+Q: The term for the conclusive position in one of the world's most popular board games - chess, comes from the Persian phrase Shah Mat, which means what?
 A: The king is dead.
 - The king is captured.
 - The king is conquered.
@@ -5528,7 +5528,7 @@ A: Witchetty grubs
 - Baalut
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is a special Eskimo dish. They gut this animal and stuff it with dead seagulls. Its left underground to mature for a while and then they would have a dinner feasts.
+Q: This is a special Eskimo dish. They gut this animal and stuff it with dead seagulls. It's left underground to mature for a while and then they would have a dinner feasts.
 A: Gull-stuffed walrus
 - Retsina
 - Gull-stuffed dog
@@ -5556,7 +5556,7 @@ A: Lutefisk
 - Yule brod
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is the dictionarys meaning of this meal: stuffed derma; roasted fowl intestines with a seasoned filling of matzo meal and suet.
+Q: This is the dictionary's meaning of this meal: stuffed derma; roasted fowl intestines with a seasoned filling of matzo meal and suet.
 A: Kishke
 - Criadillas
 - Limburger
@@ -5605,7 +5605,7 @@ A: Hearts
 - Spades
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In this board game, neither player can see the value of the other players men.
+Q: In this board game, neither player can see the value of the other player's men.
 A: Stratego
 - Bridge
 - Mille Bournes
@@ -5815,7 +5815,7 @@ A: Outdoor
 - Writing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The American Philatelic Society is the U.S. organization of the fans of one of the worlds most popular hobbies. Which is it?
+Q: The American Philatelic Society is the U.S. organization of the fans of one of the world's most popular hobbies. Which is it?
 A: Stamp collecting
 - Coin collecting
 - Knitting
@@ -5885,7 +5885,7 @@ A: Goat
 - Rat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The sign comes second. Its personality is descibed as steady and supportive..
+Q: The sign comes second. Its personality is descibed as steady and supportive...
 A: Ox
 - Horse
 - Snake
@@ -5941,7 +5941,7 @@ A: The Czech Republic
 - Germany
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The worlds largest brewer is based in:
+Q: The world's largest brewer is based in:
 A: Belgium
 - Germany
 - The Netherlands
@@ -5959,7 +5959,7 @@ Q: Michael Jackson---
 A: wrote the book - The World of Beer.
 - developed the moonwalk immediately after consuming 2 six packs of Michelob.
 - All of these.
-- is President of Denmarks Tuborg brewery.
+- is President of Denmark's Tuborg brewery.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This country consumes the most beer.
@@ -6006,7 +6006,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following cards in the game Magic: the Gathering is from the Onslaught Block?
 A: Visara, the Dreadful
-- Orims Chant
+- Orim's Chant
 - Hypnotic Specter
 - Savra, Queen of the Golgari
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -6049,7 +6049,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: At what time of the year is the Tom and Jerry cocktail served traditionally in the United States?
 A: Christmas
 - Easter
-- New Years Eve
+- New Year's Eve
 - Thanksgiving
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6103,7 +6103,7 @@ A: Whiskey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This plant can be used as a herbal medicine to treat gastric and intestinal problems, migraine, asthma, anemia, depression, anxiety and nervous ailments, among others.
-A: Saint Johns Wort
+A: Saint John's Wort
 - Tobacco
 - Asafetida
 - Cowhage
@@ -6200,7 +6200,7 @@ A: All of these
 - St. Helena
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The world’s most expensive coffee, Kopi Luwak, goes through a unique harvesting process. In Indonesian, “kopi” means coffee and “luwak” means what?
+Q: The world's most expensive coffee, Kopi Luwak, goes through a unique harvesting process. In Indonesian, "kopi" means coffee and "luwak" means what?
 A: Civet
 - Mountain
 - Lunar
@@ -6532,7 +6532,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: On what major holiday is the sweet bread Tsoureki eaten in Greece?
 A: All of these
 - Easter
-- New Years Eve
+- New Year's Eve
 - Christmas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6652,7 +6652,7 @@ Q: On what holiday is the Spanish dessert called turron traditionally eaten?
 A: Christmas
 - Easter
 - All of these
-- New Years Eve
+- New Year's Eve
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of pasta is used for the making of the popular Spanish dish Fideua?
@@ -6753,7 +6753,7 @@ A: Window cake
 - Door cake
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is added to the ingredients of the Devils food cake to raise the pH level of the batter and deepen its color?
+Q: Which of these is added to the ingredients of the Devil's food cake to raise the pH level of the batter and deepen its color?
 A: Baking soda
 - Coffee powder
 - Baking powder

@@ -1,7 +1,7 @@
 # category: Film (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -152,7 +152,7 @@ A: To replace Picard as a Romulan Agent
 - To steal the Enterprise
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What was Marilyn Monroe`s character's first name in the film "Some Like It Hot"?
+Q: What was Marilyn Monroe's character's first name in the film "Some Like It Hot"?
 A: Sugar
 - Honey
 - Caramel
@@ -281,7 +281,7 @@ N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 Q: Which of the following is NOT a quote from the 1942 film Casablanca?
 A: "Frankly, my dear, I don't give a damn."
 - "Here's lookin' at you, kid."
-- “Of all the gin joints, in all the towns, in all the world, she walks into mine…”
+- "Of all the gin joints, in all the towns, in all the world, she walks into mine..."
 - "Round up the usual suspects."
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
@@ -733,7 +733,7 @@ A: 2004
 - 2005
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the movie “The Iron Giant,” this character is the protagonist.
+Q: In the movie "The Iron Giant," this character is the protagonist.
 A: Hogarth Hughes
 - Kent Mansley
 - Dean McCoppin
@@ -887,7 +887,7 @@ A: Shambala
 - Chakra
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which 1994 film did Roger Ebert famously despise, saying "I hated hated hated hated hated this movie".
+Q: Which 1994 film did Roger Ebert famously despise, saying "I hated hated hated hated hated this movie"?
 A: North
 - 3 Ninjas Kick Back
 - The Santa Clause
@@ -1358,7 +1358,7 @@ A: Ming Tea
 - Mister E
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What historical time period was the center of the Assassin’s Creed movie (2016)?
+Q: What historical time period was the center of the Assassin's Creed movie (2016)?
 A: Spanish Inquisition
 - Victorian England
 - French Revolution
@@ -1533,7 +1533,7 @@ A: Ewan McGregor
 - Liam Neeson
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the movie "Blade Runner", what is the term used for human-like androids ?
+Q: In the movie "Blade Runner", what is the term used for human-like androids?
 A: Replicants
 - Cylons
 - Synthetics
@@ -1617,7 +1617,7 @@ A: Michael Cera
 - Tom Holland
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the movie "Cast Away" the main protagonist's best friend while on the island is named
+Q: In the movie "Cast Away" the main protagonist's best friend while on the island is named...
 A: Wilson
 - Carson
 - Jackson
@@ -1722,7 +1722,7 @@ A: Gordon Shumway
 - Gordon von Gam
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The Queen song `A Kind Of Magic` is featured in which 1986 film?
+Q: The Queen song 'A Kind Of Magic' is featured in which 1986 film?
 A: Highlander
 - Flash Gordon
 - Labyrinth
@@ -1799,7 +1799,7 @@ A: RoboCop
 - Predator 2
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?
+Q: What name did Tom Hanks give to his volleyball companion in the film 'Cast Away'?
 A: Wilson
 - Friday
 - Jones

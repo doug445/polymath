@@ -1,7 +1,7 @@
 # category: Cartoons (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -218,7 +218,7 @@ N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 Q: In the TV show "Rick and Morty", Rick uses the catchphrase "Wubba Lubba Dub Dub", which means what in Birdperson?
 A: I am in great pain, please help me.
 - I pray that my life ends soon.
-- Lets get this party started!
+- Let's get this party started!
 - I am suffering, please help me.
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
@@ -462,7 +462,7 @@ A: Robin Williams
 - Jim Carrey
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who was the villain of ''The Lion King''?
+Q: Who was the villain of "The Lion King"?
 A: Scar
 - Fred
 - Jafar
@@ -672,7 +672,7 @@ A: The Simpsons
 - The Griffins
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of these characters live in a pineapple under the sea in the cartoon "SpongeBob SquarePants".
+Q: Which of these characters live in a pineapple under the sea in the cartoon "SpongeBob SquarePants"?
 A: SpongeBob SquarePants
 - Patrick Star
 - Squidward Tentacles

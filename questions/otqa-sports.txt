@@ -1,7 +1,7 @@
 # category: Sports (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from. Some that were wrong or not about sport are left out too, and the rest is sorted by how hard the questions are.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from. Some that were wrong or not about sport are left out too, and the rest is sorted by how hard the questions are.
 
 # level: hard
 
@@ -110,7 +110,7 @@ A: Utah Jazz
 - LA Lakers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He is the NBAs All-Time scorer.
+Q: He is the NBA's All-Time scorer.
 A: Kareem Abdul-Jabbar
 - Ken Johnson
 - Clyde Lovelette
@@ -138,7 +138,7 @@ A: George Halas
 - Pete Rozelle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This college and pro great had a very strange nickname -Crazy Legs. His last name was Hirsch. What was his real first name ?
+Q: This college and pro great had a very strange nickname - Crazy Legs. His last name was Hirsch. What was his real first name?
 A: Elroy
 - Lester
 - Arnie
@@ -187,7 +187,7 @@ A: Ollie Matson
 - Marcus Allen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This great football player is known for catching the immaculate reception .
+Q: This great football player is known for catching the immaculate reception.
 A: Franco Harris
 - O.J. Simpson
 - Lynn Swann
@@ -201,7 +201,7 @@ A: Philadephia 76ers
 - Denver Nuggets
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Mark Price, Larry Nance, Brad Daugerty, Shawn Kemp and Austin Carr have been chosen to be this teams all-time starting five.
+Q: Mark Price, Larry Nance, Brad Daugerty, Shawn Kemp and Austin Carr have been chosen to be this team's all-time starting five.
 A: Cleveland Cavaliers
 - Philadelphia 76ers
 - Denver Nuggets
@@ -264,7 +264,7 @@ A: Oklahoma
 - Texas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these players won the Super Bowl MVP despite his teams loss?
+Q: Which of these players won the Super Bowl MVP despite his team's loss?
 A: Chuck Howley
 - Roger Staubach
 - Harvey Martin
@@ -285,7 +285,7 @@ A: Steve Nash
 - Kobe Bryant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He was drafted in 2002 by Phoenix Suns, right after Nikoloz Tskitishvili , Dajuan Wagner, Nene, and Chris Wilcox.
+Q: He was drafted in 2002 by Phoenix Suns, right after Nikoloz Tskitishvili, Dajuan Wagner, Nene, and Chris Wilcox.
 A: Amare Stoudemire
 - Shawn Kemp
 - LeBron James
@@ -342,7 +342,7 @@ A: Minneapolis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where were the NBA Hawks located, before moving to Atlanta?
-A: St. Louis,MO
+A: St. Louis, MO
 - Rochester, NY
 - Syracuse, NY
 - Cincinnati, OH
@@ -383,7 +383,7 @@ A: Rochester, NY
 - Louisville, KY
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This team won the 1994 NCAA Division I-A national football championship. The motto of the team is: Not the victory but the action. Not the goal but the game. In the deed the glory.
+Q: This team won the 1994 NCAA Division I-A national football championship. The motto of the team is: "Not the victory but the action. Not the goal but the game. In the deed the glory."
 A: Nebraska
 - Oklahoma
 - Ohio State
@@ -628,7 +628,7 @@ A: Arizona State
 - Texas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which college used to have the nickname The Ramblin Wrecks?
+Q: Which college used to have the nickname The Ramblin' Wrecks?
 A: Georgia Tech
 - Purdue
 - Texas Tech
@@ -691,7 +691,7 @@ A: Al Downing
 - Sandy Koufax
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Chipper Jones actual first name?
+Q: What is Chipper Jones' actual first name?
 A: Larry
 - Peter
 - Paul
@@ -705,7 +705,7 @@ A: The Launching Pad
 - The Homer Dome
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This pitcher ended Pete Roses 44 game hit streak in 1978 with a strikeout.
+Q: This pitcher ended Pete Rose's 44 game hit streak in 1978 with a strikeout.
 A: Gene Garber
 - John Smoltz
 - Bruce Sutter
@@ -733,7 +733,7 @@ A: John L. Sullivan
 - James J. Corbett
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which boxing heavyweight champ was the subject of the movie The Great White Hope?
+Q: Which boxing heavyweight champ was the subject of the movie "The Great White Hope"?
 A: Jack Johnson
 - Marvin Hart
 - Jersey Joe Walcott
@@ -761,7 +761,7 @@ A: George Foreman
 - Ken Norton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which boxers shared the boxing heavyweight crown in 1978 ?
+Q: Which boxers shared the boxing heavyweight crown in 1978?
 A: Ali, Norton, Spinks, Holmes and Ali
 - Ali, Spinks and Holmes
 - Norton, Spinks, Holmes and Dokes
@@ -923,13 +923,13 @@ A: Waldi, the dachshund
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This advertising slogan of Nike triggered harsh criticism during the 1996 Olympic Games in Atlanta, because it was in contradiction with the Olympic principles.
-A: ‘You don’t win silver – you lose gold’.
-- ‘Exceed. Why compromise?’.
-- ‘Nobody is perfect. My name is nobody’.
-- ‘Common sense. Uncommon results’
+A: 'You don't win silver – you lose gold'.
+- 'Exceed. Why compromise?'.
+- 'Nobody is perfect. My name is nobody'.
+- 'Common sense. Uncommon results'
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The first official Winter Olympic games, initially called ‘The International Winter Sports Week, were held in 1924 in this Alpine town.
+Q: The first official Winter Olympic games, initially called 'The International Winter Sports Week, were held in 1924 in this Alpine town.
 A: Chamonix
 - Bormio
 - Davos
@@ -1125,7 +1125,7 @@ A: Central Arkansas
 - Southern Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Wally Szczerbiak , who spent much of his childhood in Europe, played basketball at what college?
+Q: Wally Szczerbiak, who spent much of his childhood in Europe, played basketball at what college?
 A: Miami (Ohio)
 - Indiana State
 - Ball State
@@ -1188,7 +1188,7 @@ A: Junk Yard Dog
 - Mr. Wonderful
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Big John Studd wrestled for Fritz Von Erichs World Class promotion under which identity?
+Q: Big John Studd wrestled for Fritz Von Erich's World Class promotion under which identity?
 A: Captain USA
 - The Assassin
 - John Bolder
@@ -1209,21 +1209,21 @@ A: Bob Backlund
 - Ric Flair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Hulk Hogan had two title defences on Saturday Nights Main Event in 1985. Which of the listed wrestlers was one of his opponents?
+Q: Hulk Hogan had two title defences on Saturday Night's Main Event in 1985. Which of the listed wrestlers was one of his opponents?
 A: Cowboy Bob Orton
 - Roddy Piper
 - Big John Studd
 - Mr. Wonderful
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the minor league baseball team, featured in the 1987 movie Long Gone starring William L. Peterson?
+Q: What was the name of the minor league baseball team, featured in the 1987 movie "Long Gone" starring William L. Peterson?
 A: Tampico Stogies
 - St. Pete. Cardinals
 - Tampa Cigars
 - St. Peter.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the film Mr. Baseball, Tom Selleck portrays an aging New York Yankees player who is traded to what Japanese baseball team?
+Q: In the film "Mr. Baseball", Tom Selleck portrays an aging New York Yankees player who is traded to what Japanese baseball team?
 A: Nagoya Chunichi Dragons
 - Seibu Lions
 - Yomiuri Giants
@@ -1288,7 +1288,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first catcher in the history of baseball to wear a mask?
 A: Fred Thayer, 1877
-- Muddy Ruel , 1924
+- Muddy Ruel, 1924
 - Bill Lennon, 1871
 - Hank Gowdy, 1917
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1307,7 +1307,7 @@ A: Yogi Berra, Elston Howard, Johnny Blanchard
 - Yogi Berra, Elston Howard, Hank Bauer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which company was the first to start producing catchers mitts?
+Q: Which company was the first to start producing catcher's mitts?
 A: Draper and Maynard
 - Bresnahan
 - Wilson
@@ -1316,7 +1316,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1914, this catcher broke the record for throwing out base runners in an inning.
 A: Les Nunamaker
-- Steve ONeil
+- Steve O'Neil
 - Muddy Reul
 - Bill Dickey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1384,7 +1384,7 @@ A: Switzerland
 - United Kingdom
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these distinguished American presidents home concealed a secret billiards room?
+Q: Which of these distinguished American presidents' home concealed a secret billiards room?
 A: Thomas Jefferson
 - George Washington
 - Theodore Roosevelt
@@ -1426,14 +1426,14 @@ A: Florida
 - Arizona
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This tennis players nickname is Mr Boom Boom.
+Q: This tennis player's nickname is Mr Boom Boom.
 A: Boris Becker
 - Pete Sampras
 - Ivan Lendl
 - Michael Cheng
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The other name of Queens Club Championship is this.
+Q: The other name of Queen's Club Championship is this.
 A: Stella Artois Championship
 - Sony Championship
 - Vodafone Championship
@@ -1525,7 +1525,7 @@ A: Quakers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What did the football teams of Syracuse, Alabama, and Penn State have in common in 1965?
-A: All three had the players number on their helmets
+A: All three had the player's number on their helmets
 - They were the only unbeaten teams in Div I football
 - All three averaged more than 500 yds offense per game
 - All three had assistant coaches elevated to head coaches before midseason
@@ -1580,7 +1580,7 @@ A: Hulk Hogan
 - Eric Bischoff
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was The Rocks tag team partner when he battled Evolution at Wrestlemania XX?
+Q: Who was The Rock's tag team partner when he battled Evolution at Wrestlemania XX?
 A: Mick Foley
 - Stone Cold Steve Austin
 - Ric Flair
@@ -1594,7 +1594,7 @@ A: Jamal of 3 minute warning
 - Rosey of 3 minute warning
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which two wrestlers helped Yokozuna retain the WWE Championship in the first ever casket match.
+Q: Which two wrestlers helped Yokozuna retain the WWE Championship in the first ever casket match?
 A: Jeff Jarrett and Diesel
 - Vince and Shane McMahon
 - Matt and Jeff Hardy
@@ -1612,10 +1612,10 @@ Q: What was the nickname of Walter Johnson, one of the top pitchers of his era?
 A: Big Train
 - Wonderful Walter
 - Wicked Walter
-- Shut em Down Time
+- Shut 'em Down Time
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Mordecai Browns nickname?
+Q: What was Mordecai Brown's nickname?
 A: Three Fingers
 - Black and Blue Brown
 - Music Mordecai
@@ -1631,7 +1631,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Guess the nickname of Henry Louis Gehrig.
 A: The Iron Horse
-- Joltin Joe
+- Joltin' Joe
 - Swish
 - Hank
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1639,7 +1639,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Reginald Martinez Jackson, who started his career with the As, earned what nickname?
 A: Mr. October
 - Cool Reggie
-- Billys Headache
+- Billy's Headache
 - Mr. Mouth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1706,7 +1706,7 @@ A: Right Field
 - Center Field
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Hammerin Hank Aaron primarily played which of these positions?
+Q: Hammerin' Hank Aaron primarily played which of these positions?
 A: Right Field
 - Shortstop
 - Second Base
@@ -1741,7 +1741,7 @@ A: Harmon Killebrew
 - Jeff Bagwell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Hall of Famer played first base with the Cincinnati Reds?.
+Q: Which Hall of Famer played first base with the Cincinnati Reds??
 A: Tony Perez
 - Bill Madlock
 - John Roseboro
@@ -1874,7 +1874,7 @@ A: Paul Newman
 - Tom Cruise
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Before he won the world welterweight boxing championship, and long before he had any acting experience, Brooklyns Mark Breland was tapped to debut in this military-school drama.
+Q: Before he won the world welterweight boxing championship, and long before he had any acting experience, Brooklyn's Mark Breland was tapped to debut in this military-school drama.
 A: The Lords of Discipline
 - The Lords of Flatbush
 - Taps
@@ -1895,14 +1895,14 @@ A: Spartacus
 - Ben Hur
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Among Hollywoods athletic box-office stars, this Florida boy probably boasts the most accomplished college-football career of any major movie star.
+Q: Among Hollywood's athletic box-office stars, this Florida boy probably boasts the most accomplished college-football career of any major movie star.
 A: Burt Reynolds
 - PeeWee Herman
 - Kevin Costner
 - Tom Selleck
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these real-life jockeys, chosen as one of People Magazines 50 Most Beautiful People in 2003, played another real-life jockey in Seabiscuit?
+Q: Which of these real-life jockeys, chosen as one of People Magazine's 50 Most Beautiful People in 2003, played another real-life jockey in Seabiscuit?
 A: Gary Stevens
 - Julie Krone
 - Edgar Prado
@@ -2036,7 +2036,7 @@ A: Antwerp
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what city did the same skier win all three Olympic alpine events for the first time in history, in 1956?
-A: Cortina DAmpezzo
+A: Cortina D'Ampezzo
 - Torino
 - Oslo
 - Grenoble
@@ -2077,7 +2077,7 @@ A: Nelson
 - Mable
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where is WWEs headquarters?
+Q: Where is WWE's headquarters?
 A: Stamford, Connecticut
 - L.A., California
 - Hartford, Connecticut
@@ -2140,7 +2140,7 @@ A: Billy White Wolf
 - Wahoo Mcdaneil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Abe was the originator, owner, and player for the Harlem Globetrotters. What was Abes last name?
+Q: Abe was the originator, owner, and player for the Harlem Globetrotters. What was Abe's last name?
 A: Saperstein
 - Davis
 - Mikan
@@ -2259,14 +2259,14 @@ A: Rod Osterland
 - Richard Childress
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these was not one of Dale Earnhardts nicknames?
+Q: Which of these was not one of Dale Earnhardt's nicknames?
 A: Ironheart
 - The Man in Black
 - The Intimidator
 - Ironhead
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Dale Earnhardts death led to more safety features added to race cars to improve a drivers chance to escape harm. Which one was not a safety feature added as a result of his death?
+Q: Dale Earnhardt's death led to more safety features added to race cars to improve a driver's chance to escape harm. Which one was not a safety feature added as a result of his death?
 A: Restrictor Plates
 - Roof and Hatch Escape
 - Head and Neck Restraints HANS
@@ -2455,14 +2455,14 @@ A: Blackjack Mulligan
 - Samoan Afa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who did professional wrestler Roddy Piper not face on Saturday Nights Main Event in 1985 and 1986?
+Q: Who did professional wrestler Roddy Piper not face on Saturday Night's Main Event in 1985 and 1986?
 A: Mr. T
 - The Iron Shiek
 - Mr. Wonderful
 - Bob Orton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Saturday Nights Main Event aired on what network during the 80s and early 90s?
+Q: Saturday Night's Main Event aired on what network during the 80s and early 90s?
 A: NBC
 - TNT
 - CBS
@@ -2492,7 +2492,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Each year the NFL gives an award for kickers which is named after this former NFL great.
 A: Lou Groza
-- Tommy OBrien
+- Tommy O'Brien
 - Elbert Dubinion
 - Sammy Baugh
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2644,7 +2644,7 @@ A: Babe Ruth
 - Hank Aaron
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was impressive about Reggie Jacksons homers in Game 6 of the 1977 Series?
+Q: What was impressive about Reggie Jackson's homers in Game 6 of the 1977 Series?
 A: He hit each of his homers on the first pitch.
 - He ignored all the bunt signs.
 - He hit 2 of them as a switch-hitting right-hander.
@@ -2749,7 +2749,7 @@ A: Derek Lowe
 - Mike Timlin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Pete Roses middle name?
+Q: What is Pete Rose's middle name?
 A: Edward
 - John
 - James
@@ -2760,7 +2760,7 @@ Q: Which of these nicknames was given to Pete Rose?
 A: Charlie Hustle
 - Thorny
 - Pistol Pete
-- Ramblin Rose
+- Ramblin' Rose
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the catcher Pete Rose collided into in the 1970 All-star game?
@@ -2805,7 +2805,7 @@ A: JoJo White
 - Nate Archibald
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This backcourt wonder and Basketball Hall of Famer was often billed as the worlds greatest dribbler. He was born in Oklahoma and attended Langston University.
+Q: This backcourt wonder and Basketball Hall of Famer was often billed as the world's greatest dribbler. He was born in Oklahoma and attended Langston University.
 A: Marques Haynes
 - John Stockton
 - Frank McGuire
@@ -2833,7 +2833,7 @@ A: Uga
 - Sue E Pig
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of college footballs greatest traditions is the Rose Bowl played on New Years Day. What university hosted the only Rose Bowl not played in Pasadena?
+Q: One of college football's greatest traditions is the Rose Bowl played on New Year's Day. What university hosted the only Rose Bowl not played in Pasadena?
 A: Duke
 - University of Washington
 - University of Oklahoma
@@ -2947,7 +2947,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What nickname was applied to the St. Louis Cardinals team of the 1934?
 A: Gashouse Gang
-- Flyin Birds
+- Flyin' Birds
 - Whiz Kids
 - Cardiac Kids
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3008,7 +3008,7 @@ A: New England Patriots
 - Indianapolis Colts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which former San Diego Charger scored a touchdown against his former team in the Chargers 2006 playoff loss?
+Q: Which former San Diego Charger scored a touchdown against his former team in the Chargers' 2006 playoff loss?
 A: Reche Caldwell
 - Derek Farmer
 - Drew Brees
@@ -3057,7 +3057,7 @@ A: The Chief
 - The Playmaker
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Dale Earnhardt Juniors full name?
+Q: What is Dale Earnhardt Junior's full name?
 A: Ralph Dale Earnhardt, Jr.
 - Dale Ralph Earnhardt, Jr.
 - Randall Dale Earnhardt, Jr.
@@ -3071,14 +3071,14 @@ A: October 10, 1974
 - May 29, 1970
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Dale Earnhardt Juniors favourite football team?
+Q: What is Dale Earnhardt Junior's favourite football team?
 A: Washington Redskins
 - Dallas Cowboys
 - Oakland Raiders
 - Carolina Panthers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Dale Earnhardt Juniors mother?
+Q: What is the name of Dale Earnhardt Junior's mother?
 A: Brenda
 - Barbara
 - Kathy
@@ -3176,7 +3176,7 @@ A: Kiln, Mississippi
 - Memphis, Tennessee
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Bret Favres first pass as a Packer was caught by this player.
+Q: Bret Favre's first pass as a Packer was caught by this player.
 A: Himself
 - Antonio Freeman
 - Bubba Franks
@@ -3246,7 +3246,7 @@ A: Big East
 - SEC
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What school won the 2006 ACC Mens Basketball Tournament Championship?
+Q: What school won the 2006 ACC Men's Basketball Tournament Championship?
 A: Duke
 - NC State
 - Wake Forest
@@ -3365,7 +3365,7 @@ A: Chicago Blackhawks vs. Montreal Canadians
 - Vancouver Canucks vs. Detroit Red Wings
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these womens names was not engraved on the Stanley Cup in the period from 2001-2006?
+Q: Which of these women's names was not engraved on the Stanley Cup in the period from 2001-2006?
 A: Karen Hughes
 - Charlotte Grahame
 - Kelly Kirwin
@@ -3421,7 +3421,7 @@ A: Gene Sarazen
 - Jack Nicklaus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: A natural right-hander, this golfer plays left-handed, probably because he copied his fathers swing. He was the second left-handed golfer to win the Masters.
+Q: A natural right-hander, this golfer plays left-handed, probably because he copied his father's swing. He was the second left-handed golfer to win the Masters.
 A: Phil Mickelson
 - Jim Furyk
 - Corey Pavin
@@ -3484,7 +3484,7 @@ A: Mike Piazza
 - Yogi Berra
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following players had NOT hit over 50 home runs in a single Major League Baseball season by the conclusion of the 2007 season?
+Q: Which of the following players had NOT hit over 50 home runs in a single "Major League Baseball" season by the conclusion of the 2007 season?
 A: Carlos Delgado
 - Jimmy Foxx
 - Ryan Howard
@@ -3526,7 +3526,7 @@ A: Sammy Sosa
 - Frank Robinson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following players did not hit 4 home runs in one game?
+Q: Which of the following players did not hit "4" home runs in one game?
 A: Babe Ruth
 - Mickey Mantle
 - Carlos Delgado
@@ -3701,7 +3701,7 @@ A: January 18, 1896
 - January 18, 1885
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When was the first intercollegiate womens basketball game played?
+Q: When was the first intercollegiate women's basketball game played?
 A: April 4, 1896
 - April 4, 1906
 - April 4, 1916
@@ -3724,8 +3724,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When was the first goal in a NHL game scored?
 A: December 19,1917
-- December 19 , 1942
-- December 19 , 1936
+- December 19, 1942
+- December 19, 1936
 - December 19,1924
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3738,7 +3738,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When did the first game played under NFL rules take place?
 A: February 25, 1933
-- February 24 , 1939
+- February 24, 1939
 - February 25, 1943
 - February 25, 1946
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3862,7 +3862,7 @@ A: Budweiser
 - Coca-Cola
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: African national football teams usually have a nickname. Which countrys footballers are known as Bafana, Bafana (The Boys)?
+Q: African national football teams usually have a nickname. Which country's footballers are known as Bafana, Bafana (The Boys)?
 A: South Africa
 - Cameroon
 - Ghana
@@ -4044,7 +4044,7 @@ A: Mike Glavine
 - Tony Piazza
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not one of Ted Williams nicknames?
+Q: Which of these is not one of Ted Williams' nicknames?
 A: The Boston Bomber
 - Teddy Ballgame
 - The Kid
@@ -4072,7 +4072,7 @@ A: Mark Fidrych
 - Howard Earl Averill
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Ted Williams nickname?
+Q: What was Ted Williams' nickname?
 A: The Splendid Splinter
 - Mr. 400
 - The Georgia Peach
@@ -4149,7 +4149,7 @@ A: Houston Astros
 - Atlanta Braves
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who served as the Mets pitching coach in 1986?
+Q: Who served as the Mets' pitching coach in 1986?
 A: Mel Stottlemeyer
 - Bill Robinson
 - Sid Fernandez
@@ -4194,7 +4194,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: According to volleyball official rules, touching the net during play is not considered a fault in which case?
 A: Touching the net with hair
 - Touching the net with foot
-- Touching the net with a part of ones clothing
+- Touching the net with a part of one's clothing
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4219,14 +4219,14 @@ A: Casey Stengel
 - Bud Selig
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What NFL safety made this witty remark: Most football teams are tempermental. That's 90% temper and 10 % mental.?
+Q: What NFL safety made this witty remark: "Most football teams are tempermental. That's 90% temper and 10 % mental."?
 A: Doug Plank
 - Ron Jaworski
 - Phil Simms
 - Shannon Sharpe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What sportswriter specializing in golf remarked: The bell that tolls for all in boxing is the cash register.?
+Q: What sportswriter specializing in golf remarked: "The bell that tolls for all in boxing is the cash register."?
 A: Bob Verdi
 - Susan Waldman
 - Don King
@@ -4240,7 +4240,7 @@ A: Bo Jackson
 - O.J. Simpson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who said: You win some, you lose some, you crash some.?
+Q: Who said: "You win some, you lose some, you crash some."?
 A: Dale Earnhardt
 - Mike Ditka
 - Evander Hollyfield
@@ -4275,7 +4275,7 @@ A: China
 - USA
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the nickname of the American mens basketball team at the Olympic Games held in Beijing?
+Q: What was the nickname of the American men's basketball team at the Olympic Games held in Beijing?
 A: Redeem Team
 - Ming Team
 - Dream Team V
@@ -4324,14 +4324,14 @@ A: Shooting
 - Judo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Mens Gymnastics at Beijing Olympic Games was dominated by Chinese athletes. Who was the only gold medalist from a different country?
+Q: Men's Gymnastics at Beijing Olympic Games was dominated by Chinese athletes. Who was the only gold medalist from a different country?
 A: Leszek Blanik (Poland, vault)
 - Shawn Johnson (USA, Beam)
 - Gervasio Deferr (Spain, floor)
 - USA (team all-around)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who won the mens tennis competition at the Olympic Games in 2008?
+Q: Who won the men's tennis competition at the Olympic Games in 2008?
 A: Rafael Nadal (Spain)
 - Novak Djokovic (Serbia)
 - Roger Federer (Switzerland)
@@ -4347,7 +4347,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which volleyball finals did USA participate, in the 2008 Olympics?
 A: Both
-- Womens
+- Women's
 - Mens
 - None
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -4373,14 +4373,14 @@ A: John Cena
 - Shawn Michaels
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At the 2006 Unforgiven PPV, there was a Womens Championship Match between Lita and Trish Stratus. What was the stipulation?
+Q: At the 2006 Unforgiven PPV, there was a Women's Championship Match between Lita and Trish Stratus. What was the stipulation?
 A: There was no stipulation
 - Bra and Panty
 - Winner takes the Title
 - Loser barks like a dog
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At New Years Revolution 2007, the WWE Womens Champion was Mickie James. Who did she face?
+Q: At New Years Revolution 2007, the WWE Women's Champion was Mickie James. Who did she face?
 A: Victoria
 - Ashley
 - Candice Michelle
@@ -4389,7 +4389,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: At what PPV was the first ever Punjabi Prison Match?
 A: No Mercy
-- New Years Revolution
+- New Year's Revolution
 - SummerSlam
 - Unforgiven
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -4401,7 +4401,7 @@ A: Diva LumberJack
 - Pillow Fight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Vengeance 2007 was called Night of .............?
+Q: Vengeance 2007 was called Night of ...?
 A: Champions
 - Divas
 - History
@@ -4563,7 +4563,7 @@ A: Felipe, Matty, Jesus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: World Heavyweight Champion Mike Tyson said that he wore black trunks to symbolize the death of this person.
-A: His trainer, Cus DAmato
+A: His trainer, Cus D'Amato
 - His trainer, Angelo Dundee
 - His step mother
 - His father
@@ -4597,7 +4597,7 @@ A: Aleksandr Medved
 - Chris Taylor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This great Ultimate Fighting champion played Gaft in the pilot episode of Blade: The Series.
+Q: This great Ultimate Fighting champion played Gaft in the pilot episode of "Blade: The Series".
 A: Chuck Lidell
 - Matt Hughes
 - Rich Franklin
@@ -4615,7 +4615,7 @@ Q: What is the nickname of Ryan Newman, the winner of the 50th annual Daytona 50
 A: Rocket Man
 - Rayne Man
 - June Bug
-- Flyin Ryan
+- Flyin' Ryan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the nickname of H.A. Wheeler, the former track promoter at Lowes?
@@ -4765,7 +4765,7 @@ A: Mike Scott
 - Matt Clark
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Tony Hawks son, who was born in 1992?
+Q: What is the name of Tony Hawk's son, who was born in 1992?
 A: Riley Hawk
 - Tony Hawk Jr.
 - Chad Hawk
@@ -4779,7 +4779,7 @@ A: Vertical skating
 - Street skating
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Tony Hawks father?
+Q: What is the name of Tony Hawk's father?
 A: Frank Hawk
 - Steve Hawk
 - Spencer Hawk
@@ -4877,7 +4877,7 @@ A: The Star Spangled Banner was sung for the first time at a sporting event.
 - It was the first World Series that was a best 4 out of 7 series of games.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the first team to put players names on their uniforms?
+Q: What was the first team to put players' names on their uniforms?
 A: White Sox
 - Dodgers
 - Indians
@@ -4891,7 +4891,7 @@ A: David Wells
 - Roger Clemens
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1945 catcher Harry ONeill was killed on Iwo Jima. In 1979 catcher Thurmond Munson died in a plane crash. How did catcher Bo Diaz die in 1990?
+Q: In 1945 catcher Harry O'Neill was killed on Iwo Jima. In 1979 catcher Thurmond Munson died in a plane crash. How did catcher Bo Diaz die in 1990?
 A: Crushed by a cable TV dish
 - Fishing boat accident
 - Drowned in his bath tub
@@ -4934,7 +4934,7 @@ A: It is not set
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: To win the Triple Crown a batter must lead his league in these categories.
-A: Home runs, rbis, batting average
+A: Home runs, rbi's, batting average
 - Home runs, batting average, slugging percentage
 - Home runs, hits, rbis
 - Home runs, slugging percentage, rbis
@@ -4996,7 +4996,7 @@ A: Exeter, New Hampshire
 - Omaha, Nebraska
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: That's a winner! is a quote by what famous announcer of the St. Louis Cardinals?
+Q: "That's a winner!" is a quote by what famous announcer of the St. Louis Cardinals?
 A: Jack Buck
 - Joe Morgan
 - Joe Buck
@@ -5115,7 +5115,7 @@ A: Cleveland Indians
 - Kansas City Royals
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was John Oleruds batting average when he won the batting title in 1993?
+Q: What was John Olerud's batting average when he won the batting title in 1993?
 A: .363
 - .375
 - .380
@@ -5136,7 +5136,7 @@ A: Mitch Williams
 - David Cone
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which team did the Toronto Blue Jays beat on October 5, 1985 to win their first division crown.
+Q: Which team did the Toronto Blue Jays beat on October 5, 1985 to win their first division crown?
 A: The Yankees
 - The Red Sox
 - The Orioles
@@ -5157,7 +5157,7 @@ A: The White Sox
 - The Devil Rays
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Golf is “a game in which you shout Fore! shoot six, and write down five” according to which popular ABC radio personality?
+Q: Golf is "a game in which you shout Fore! shoot six, and write down five" according to which popular ABC radio personality?
 A: Paul Harvey
 - Vic Raschi
 - John Dailey
@@ -5199,7 +5199,7 @@ A: University of Nevada
 - Utah State University
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which team won the NCAA Womens National Championship in 1985 as a member of the Sun Belt Conference?
+Q: Which team won the NCAA Women's National Championship in 1985 as a member of the Sun Belt Conference?
 A: Old Dominion University
 - Western Kentucky University
 - Louisiana Tech University
@@ -5213,7 +5213,7 @@ A: University of Alabama at Birmingham
 - Jacksonville University
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What MLB All-Star and University of South Alabama alumnus was voted the leagues all-time greatest baseball player during the leagues 30th Anniversary celebration in 2006?
+Q: What MLB All-Star and University of South Alabama alumnus was voted the league's all-time greatest baseball player during the league's 30th Anniversary celebration in 2006?
 A: Luis Gonzalez
 - Juan Pierre
 - Lance Johnson
@@ -5227,7 +5227,7 @@ A: Arkansas State - Red Wolves
 - New Orleans - Privateers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which quarterback led the New York Jets to the super bowl in the 1968- 1969 season?
+Q: Which quarterback led the New York Jets to the super bowl in the 1968-1969 season?
 A: Joe Namath
 - Joe Montana
 - Terry Bredshaw
@@ -5241,7 +5241,7 @@ A: New Jersey
 - Georgia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This football player, known as the Jets all-time leading rusher, announced his retirement in July 2007.
+Q: This football player, known as the Jets' all-time leading rusher, announced his retirement in July 2007.
 A: Curtis Martin
 - Phillip Jackson
 - Don Maynard
@@ -5255,14 +5255,14 @@ A: Weeb Ewbank
 - Joe Klecko
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In January 2006, this person became the youngest head coach in the Jets history.
+Q: In January 2006, this person became the youngest head coach in the Jets' history.
 A: Eric Mangini
 - Al Groh
 - Herman Edwards
 - Pete Carrol
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This early Auburn coach said Gentlemen, it is better to have died a small boy than to fumble this football.
+Q: This early Auburn coach said "Gentlemen, it is better to have died a small boy than to fumble this football."
 A: John Heisman
 - Otis Armstrong
 - Pop Warner
@@ -5276,63 +5276,63 @@ A: Duffy Daugherty
 - Wayne Hardin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: After USC lost 51-0 to Notre Dame, his postgame message to his team was: All those who need showers, take them.
+Q: After USC lost 51-0 to Notre Dame, his postgame message to his team was: "All those who need showers, take them."
 A: John McKay
 - John Wooden
 - Pete Carroll
 - Howard Jones
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Notre Dame coach said, The only qualifications for a lineman are to be big and dumb. To be a back, you only have to be dumb.?
+Q: Which Notre Dame coach said, "The only qualifications for a lineman are to be big and dumb. To be a back, you only have to be dumb."?
 A: Knute Rockne
 - Ty Willingham
 - Lou Holtz
 - Charlie Weis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Notre Dame coach said, Show me a good and gracious loser, and Ill show you a failure.?
+Q: What Notre Dame coach said, "Show me a good and gracious loser, and I'll show you a failure."?
 A: Knute Rockne
 - Ara Parsegian
 - Lou Holtz
 - Charlie Weis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: To which Notre Dame legend is the following quote attributed? Ive found that prayers work best when you have big players.
+Q: To which Notre Dame legend is the following quote attributed? I've found that prayers work best when you have big players.
 A: Knute Rockne
 - Frank Leahy
 - Ara Parseghian
 - Jessie Harper
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The importance of practice was emphasized in the following statement made by this Notre Dame head coach: Lads, you're not to miss practice unless your parents died or you died.
+Q: The importance of practice was emphasized in the following statement made by this Notre Dame head coach: "Lads, you're not to miss practice unless your parents died or you died."
 A: Frank Leahy
 - Lou Holtz
 - Ara Parseghian
 - Knute Rockne
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Arkansas Razorback coach said, The man who complains about the way the ball bounces is likely to be the one who dropped it.?
+Q: What Arkansas Razorback coach said, "The man who complains about the way the ball bounces is likely to be the one who dropped it."?
 A: Lou Holtz
 - Tommy Nobles
 - Frank Broyles
 - Houston Nutt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which University of Alabama coach said, I make my practices real hard because if a player is a quitter, I want him to quit in practice, not in a game.?
+Q: Which University of Alabama coach said, "I make my practices real hard because if a player is a quitter, I want him to quit in practice, not in a game."?
 A: Bear Bryant
 - Gene Stallings
 - Mike Shula
 - Ray Perkins
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Bear Bryant quarterback said When you win, nothing hurts.?
+Q: Which Bear Bryant quarterback said "When you win, nothing hurts."?
 A: Joe Namath
 - Jerry Rome
 - Kenny Stabler
 - Mike Ditka
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This country scored one of soccer World Cups biggest upsets when it defeated Brazil at the 1950 World Cup in Brazil
+Q: This country scored one of soccer World Cup's biggest upsets when it defeated Brazil at the 1950 World Cup in Brazil
 A: Uruguay
 - West Germany
 - Chile
@@ -5346,7 +5346,7 @@ A: Holland
 - Brazil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At the World Cup in 1982, this player was involved in a controversial incident in his countrys semi-final victory.
+Q: At the World Cup in 1982, this player was involved in a controversial incident in his country's semi-final victory.
 A: Harald Schumacher
 - Marco Materazzi
 - Paolo Rossi
@@ -5360,14 +5360,14 @@ A: Argentina
 - Holland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which player scored the winning penalty to secure Italys 4th World Cup victory in 2006?
+Q: Which player scored the winning penalty to secure Italy's 4th World Cup victory in 2006?
 A: Fabio Grosso
 - Franseco Totti
 - Luca Toni
 - Gennarro Gattusso
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 2002, this nation stunned some of soccers big names to reach the semi finals of the World Cup.
+Q: In 2002, this nation stunned some of soccer's big names to reach the semi finals of the World Cup.
 A: South Korea
 - Cameroon
 - Australia
@@ -5500,7 +5500,7 @@ A: Kenny Rogers
 - Nolan Ryan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What country did the first skater to land a single Salchow skate for?
+Q: What country did the first skater to land a single "Salchow" skate for?
 A: Sweden
 - United States
 - Ukraine
@@ -5605,7 +5605,7 @@ A: Arthur Blank
 - Jim Nash
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He founded „Little Caesars Pizza” in 1959. He is the owner of the Detroit Red Wings of the NHL and the Detroit Tigers of Major League Baseball. Who i sthies person?
+Q: He founded "Little Caesars Pizza" in 1959. He is the owner of the Detroit Red Wings of the NHL and the Detroit Tigers of Major League Baseball. Who i sthies person?
 A: Mike Ilitch
 - William Clay Ford, Jr.
 - Kenneth Richards
@@ -5623,7 +5623,7 @@ Q: Whhich is the official bank of the NFL and Major League Baseball?
 A: Bank of America
 - Chase Manhattan Bank
 - CitiCorp
-- Grand Caymans National Bank
+- Grand Cayman's National Bank
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which athletic conference do the Southern California Trojans teams participate?
@@ -5661,7 +5661,7 @@ A: Cardinal and gold
 - Red and blue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which colleges have been among Southern California Trojans’ bitter rivals?
+Q: Which colleges have been among Southern California Trojans' bitter rivals?
 A: UCLA and Notre Dame
 - BYU and Army
 - Southern Methodist and Penn State
@@ -5679,7 +5679,7 @@ Q: This former player from the University of Southern California Trojans was vot
 A: Frank Gifford
 - Willie Wood
 - Sammy Baugh
-- Ed OBrien
+- Ed O'Brien
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This former University of Southern California Trojans player became an All-Star offensive tackle in the old AFL.
@@ -5773,7 +5773,7 @@ A: The best professional athlete of the year
 - The best defensive player in baseball
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Phil Rizzutos forte?
+Q: What was Phil Rizzuto's forte?
 A: Bunting and defense
 - Hitting home runs
 - Knocking in runners from second and third
@@ -5796,7 +5796,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 2006, it was announced that Phil Rizzuto had what medical problems?
 A: muscle atrophy andesophageal problems
-- Lou Gehrigs Disease
+- Lou Gehrig's Disease
 - skin cancer
 - cerebral palsy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5808,7 +5808,7 @@ A: The Golden State Warriors
 - The Indianapolis Jets
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is not one of Gilbert Arenas nicknames?
+Q: Which of the following is not one of Gilbert Arenas' nicknames?
 A: Gilly-Willy
 - The Assassin
 - Agent Zero
@@ -5908,7 +5908,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Honky Tonk Man used a version of the swinging neckbreaker as a finishing move. What did he call this move?
 A: Shake, Rattle, and Roll
-- The Rockin Roller
+- The Rockin' Roller
 - The one way ticket
 - The Rock-a-bye
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5955,7 +5955,7 @@ A: Hollie Vise and Chellesie Memmel
 - Annia Hatch and Carlinia Ponor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the 2005 Womens Sr. National Gymnastics Champion in the all-around?
+Q: Who is the 2005 Women's Sr. National Gymnastics Champion in the all-around?
 A: Nastia Liukin
 - Mary Lou Retton
 - Shannon Miller
@@ -6004,35 +6004,35 @@ A: Jamie Moyer
 - Brad Lidge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Shawn Michaels real name?
+Q: What is Shawn Michaels' real name?
 A: Michael Shawn Hickenbottom
 - Michael Shawn
 - Michael Shawn Hicks
 - Michael Shawn Hills
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Shawn Michaels second wife whom he married in 1999?
+Q: What is the name of Shawn Michaels' second wife whom he married in 1999?
 A: Rebecca
 - Victorta
 - Rachel
 - Vikki
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What statement concerning Shawn Michaels children is true?
+Q: What statement concerning Shawn Michaels' children is true?
 A: His son was born in 2000 and his daughter was born in 2004.
 - His daughter was born in 2000 and his daughter was born in 2004.
 - His son was born in 1998 and his daughter was born in 2008.
 - His son was born in 2005 and his daughter was born in 2003.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Shawn Michaels finishing move?
+Q: What is Shawn Michaels' finishing move?
 A: Sweet Chin Music
 - Sharpshooter
 - Pedigree
 - Frog Splash
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What song, written by Jimmy Hart, is Shawn Michaels entrance music?
+Q: What song, written by Jimmy Hart, is Shawn Michaels' entrance music?
 A: Sexy Boy
 - Hello Ladies
 - LovePassionFuryEnergy
@@ -6043,7 +6043,7 @@ Q: Where did Shawn Michaels grow up?
 A: San Antonio, TX.
 - Dallas, TX
 - Austin, TX
-- Houston,TX
+- Houston, TX
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where did the Yankees play immediately before Yankee Stadium was built?
@@ -6054,7 +6054,7 @@ A: The Polo Grounds-the home of the New York Giants
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who owned the Yankees when Yankee Stadium was built?
-A: Jacob Ruppert and Tullinghast LHommedieu
+A: Jacob Ruppert and Tullinghast L'Hommedieu
 - Jacob Ruppert and Dave Ferrell
 - Jacob Ruppert and Dave Devrey
 - George Steinbrenner and George Costanza
@@ -6158,7 +6158,7 @@ A: Sandy Koufax, L.A. Dodgers
 - Don Drysdale, Brooklyn Dodgers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1968, Catfish Hunter pitched a perfect game for the Oakland Athletics, beating the Minnesota Twins 4 to 0. What is Catfishs real name?
+Q: In 1968, Catfish Hunter pitched a perfect game for the Oakland Athletics, beating the Minnesota Twins 4 to 0. What is Catfish's real name?
 A: James Augustus Hunter
 - Julian Catfish Hunter
 - Catfish Hunter is his real name
@@ -6228,7 +6228,7 @@ A: Peach bowl
 - Outback bowl
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the final score of LSUs 2005 bowl game?
+Q: What was the final score of LSU's 2005 bowl game?
 A: LSU 40 - Miami 3
 - LSU 41 - Miami 17
 - LSU 10 - Miami 45
@@ -6242,7 +6242,7 @@ A: Dwayne Bowe
 - Ryan Perrilloux
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who became LSUs head coach before the start of the 2005 season?
+Q: Who became LSU's head coach before the start of the 2005 season?
 A: Les Miles
 - Paul Bryant
 - Nick Saben
@@ -6270,7 +6270,7 @@ A: Seahawks
 - Eagles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What stadium became the Pittsburgh Steelers home field in 2001?
+Q: What stadium became the Pittsburgh Steelers' home field in 2001?
 A: Heinz Field
 - Pitt Stadium
 - Qwest Field
@@ -6333,7 +6333,7 @@ A: Alfredo Di Stefano
 - Diego Maradona
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Bulgarian soccer star played for FC Barcelona in the years when they were famous as “Dream Team”?
+Q: Which Bulgarian soccer star played for FC Barcelona in the years when they were famous as "Dream Team"?
 A: Hristo Stoichkov
 - Trifon Ivanov
 - Hristo Ivanov
@@ -6347,7 +6347,7 @@ A: Franz Beckenbauer
 - Michael Balack
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great soccer goalkeeper was nicknamed „The black spider”?
+Q: Which great soccer goalkeeper was nicknamed "The black spider"?
 A: Lev Yashin
 - Maradona
 - Zinedine Zidane
@@ -6361,21 +6361,21 @@ A: Sir Bobby Charlton
 - George Best
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which European soccer star was nicknamed “The black pearl”?
+Q: Which European soccer star was nicknamed "The black pearl"?
 A: Eusebio da Silva Ferriera
 - George Weah
 - Ronaldinho
 - Ferenc Puskas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which brilliant top goal scorer is a product of Atletico Madrids youth system but legend of the rival team Real Madrid?
+Q: Which brilliant top goal scorer is a product of Atletico Madrid's youth system but legend of the rival team Real Madrid?
 A: Raul Blanco
 - Mendieta
 - Victor Valdes
 - Michel Platini
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Hungarian soccer player was known throughout his career as The Galloping Major and later with Real Madrid as “Little Cannon?
+Q: Which Hungarian soccer player was known throughout his career as "The Galloping Major" and later with Real Madrid as "Little Cannon"?
 A: Ferenc Puskas
 - Trifon Ivanov
 - Lukas Podolski
@@ -6396,14 +6396,14 @@ A: Paolo Maldini
 - Franco Baresi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Milan’s defender won six scudetti (Serie A league titles) and three European Cups and his #6 jersey was retired by the club?
+Q: Which Milan's defender won six scudetti (Serie A league titles) and three European Cups and his #6 jersey was retired by the club?
 A: Franco Baresi
 - George Best
 - Mauro Tassotti
 - Alessandro Costacurta
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Brazilian soccer player was part of Barcelona’s ”Dream Team” (1993-1994 season) and scored 30 goals in 33 matches?
+Q: Which Brazilian soccer player was part of Barcelona's "Dream Team" (1993-1994 season) and scored 30 goals in 33 matches?
 A: Romario
 - Rivaldo
 - Ronaldo
@@ -6424,7 +6424,7 @@ A: Volleyball (Men) and Handball (Men)
 - Football (Women) and Handball (Women)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these teams won the most titles in mens volleyvball in the beginning of the 21st century?
+Q: Which of these teams won the most titles in men's volleyvball in the beginning of the 21st century?
 A: Brazil
 - Italy
 - Russia
@@ -6438,7 +6438,7 @@ A: Handball
 - Football
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the top European club competition in mens basketball?
+Q: What is the top European club competition in men's basketball?
 A: Euroleague
 - ULEB Cup
 - Champions League
@@ -6461,13 +6461,13 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the Super Bowl MVP in 1972?
 A: S Jake Scott
-- RB Larry Csonka
+- R&B Larry Csonka
 - WR Paul Warfield
-- RB Mercury Morris
+- R&B Mercury Morris
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which member of the 1972 Miami Dolphins once said, Perfection ends a lot of arguments.?
-A: RB Larry Csonka
+Q: Which member of the 1972 Miami Dolphins once said, "Perfection ends a lot of arguments."?
+A: R&B Larry Csonka
 - WR Paul Warfield
 - TE Jim Mandich
 - QB Bob Griese
@@ -6753,14 +6753,14 @@ A: Araneta Coliseum
 - Ynares Gym
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which athlete was described by Time Magazine as the Philippines sole bona fide international sports superstar?
+Q: Which athlete was described by Time Magazine as the Philippines' sole bona fide international sports superstar?
 A: Efren Bata Reyes
 - Manny Pacman Pacquiao
 - Paeng Nepomoceno
 - Sam Milby
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At the 2008 Olympic Games, the gold and silver medalists in womens all round competition in gymnastics represented this country.
+Q: At the 2008 Olympic Games, the gold and silver medalists in women's all round competition in gymnastics represented this country.
 A: USA
 - China
 - Russia
@@ -6802,14 +6802,14 @@ A: purple and green
 - green and blue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1985, this tennis player, only 17-years-old at the time, became the first unseeded contestant to win the Mens singles title at Wimbledon.
+Q: In 1985, this tennis player, only 17-years-old at the time, became the first unseeded contestant to win the Men's singles title at Wimbledon.
 A: Boris Becker
 - Michael Stich
 - Goran Ivanišević
 - Stefan Edberg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Grand Slam winner won her first out of a total of seven Ladies singles Wimbledon titles in 1988.
+Q: This Grand Slam winner won her first out of a total of seven Ladies' singles Wimbledon titles in 1988.
 A: Steffi Graf
 - Chris Evert
 - Jana Novotna
@@ -6823,7 +6823,7 @@ A: French Open and US Open
 - US Open and Australian Open
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first lady to win 6 consecutive Ladies singles titles at Wimbledon?
+Q: Who was the first lady to win 6 consecutive Ladies' singles titles at Wimbledon?
 A: Martina Navratilova
 - Arantxa Sanchez Vicario
 - Steffi Graf
@@ -6837,7 +6837,7 @@ A: Goran Ivanišević
 - Boris Becker
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: With whom of these tennis players has Martina Navratilova not won a Wimbledon Ladies doubles title?
+Q: With whom of these tennis players has Martina Navratilova not won a Wimbledon Ladies' doubles title?
 A: Gigi Fernandez
 - Chris Evert
 - Pam Shriver
@@ -6845,13 +6845,13 @@ A: Gigi Fernandez
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In its very first year, 1877, Wimbledon began with 22 contestants, competing for this title.
-A: Mens singles title
-- Ladies singles title
-- Mens doubles title
+A: Men's singles title
+- Ladies' singles title
+- Men's doubles title
 - Ladies doubles title
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The winner of the Ladies singles title at Wimbledon is awarded a silver plate with beautiful motifs. What is its nickname?
+Q: The winner of the Ladies' singles title at Wimbledon is awarded a silver plate with beautiful motifs. What is its nickname?
 A: Rosewater Dish
 - Silverstone Dish
 - Satellite Dish
@@ -7007,8 +7007,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This movie tells the story of a woman who becomes the coach of the New York Knicks.
 A: Eddie
-- White Men Cant Jump
-- Drive , She Said
+- White Men Can't Jump
+- Drive, She Said
 - Rebound
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -7019,7 +7019,7 @@ A: K.C. Jones
 - Sam Jones
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what state was the first womens college basketball game played?
+Q: In what state was the first women's college basketball game played?
 A: California
 - New York
 - Missouri
@@ -7054,7 +7054,7 @@ A: John Cappelletti
 - Tony Hunt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1992, 1984, and 2005, who was Penn State Nittany Lions football teams head coach?
+Q: In 1992, 1984, and 2005, who was Penn State Nittany Lions football team's head coach?
 A: Joe Paterno
 - Galen Hall
 - Rip Engle
@@ -7082,7 +7082,7 @@ A: Second
 - Fifth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Penn State Nittany Lions football teams annual scrimmage game called?
+Q: What is Penn State Nittany Lions football team's annual scrimmage game called?
 A: Blue and White Game
 - Lions vs. Lions Game
 - Scrimmage At the Beaver
@@ -7103,7 +7103,7 @@ A: University of Michigan in Ann Arbor
 - Iowa State
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: A street in Michael Phelps hometown was renamed this to honor him.
+Q: A street in Michael Phelps' hometown was renamed this to honor him.
 A: Michael Phelps Way
 - Michael Phelps Drive
 - Phelps Street
@@ -7166,7 +7166,7 @@ A: He invented the statistic Saves by a relief pitcher.
 - He was President of the Baseball Hall of Fame from 1999 to his death in 2008.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He was the first person to hold the worlds record for running 50 yards, 75 yards and 100 yards backwards.
+Q: He was the first person to hold the world's record for running 50 yards, 75 yards and 100 yards backwards.
 A: Bill Robinson
 - Bob Hayes
 - Jim Thorpe
@@ -7187,7 +7187,7 @@ A: Emeka Okafor
 - Dwight Howard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the Charlotte Bobcats first head coach?
+Q: Who was the Charlotte Bobcats' first head coach?
 A: Bernie Bickerstaff
 - Dan Scwartzer
 - Lou Hollins
@@ -7243,14 +7243,14 @@ A: Mixed martial arts
 - Surfing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Six brothers from one family played during the NHL 1982-1983 season. What was the familys last name?
+Q: Six brothers from one family played during the NHL 1982-1983 season. What was the family's last name?
 A: Sutter
 - Howe
 - Lemieux
 - Hall
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This was the first U.S. college to win the NCAA basketball championship in both the mens and womens divisions in the same season.
+Q: This was the first U.S. college to win the NCAA basketball championship in both the mens and women's divisions in the same season.
 A: Connecticut
 - Rutgers
 - Tennessee
@@ -7264,7 +7264,7 @@ A: They are in the same Hall of Fame.
 - They were both in the movie The Longest day.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This was basketball player Kareem Abdul-Jabbar’s name at birth.
+Q: This was basketball player Kareem Abdul-Jabbar's name at birth.
 A: Ferdinand Lewis Alcondor, Jr.
 - Kareem Abdul-Jabbar
 - Dennis Kucinich
@@ -7299,7 +7299,7 @@ A: Pack
 - Earl
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which sportsmans nickname was The Bayonne Bleeder?
+Q: Which sportsman's nickname was The Bayonne Bleeder?
 A: Chuck Wepner
 - Ray Mancini
 - Gerry Cooney
@@ -7369,7 +7369,7 @@ A: Ron Francis
 - Chris Pronger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you ever get drafted by the Detroit Red Wings and you want to wear #19 you are out of luck. # 19 was retired to honor this former Red Wings captain on January 2, 2007.
+Q: If you ever get drafted by the Detroit Red Wings and you want to wear #19 you are out of luck. #19 was retired to honor this former Red Wings captain on January 2, 2007.
 A: Steve Yzerman
 - Ted Lindsay
 - Chris Chelios
@@ -7390,7 +7390,7 @@ A: Willie Keeler
 - Pete Rose
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is a line in Lou Gehrigs famous farewell speach?
+Q: Which of the following is a line in Lou Gehrig's famous farewell speach?
 A: But today I consider myself the luckiest man on the face of the Earth.
 - Today I am the luckiest man on Earth.
 - I consider myself the luckiest man in the whole world.
@@ -7418,7 +7418,7 @@ A: July 30, 1934
 - December 16, 1932
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: John Patrick McEnroe was born on February the 16th 1959 in which European country ?
+Q: John Patrick McEnroe was born on February the 16th 1959 in which European country?
 A: West Germany
 - France
 - East Germany
@@ -7432,21 +7432,21 @@ A: Jimmy Connors
 - Vitas Gerulatis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1983 John McEnroe won Wimbledon for the 2nd time. Who was McEnroes opponent on that occasion ?
+Q: In 1983 John McEnroe won Wimbledon for the 2nd time. Who was McEnroe's opponent on that occasion?
 A: Chris Lewis
 - Pat Cash
 - Chris Curren
 - Jimmy Connors
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1978 John McEnroe won both singles rubbers in the Davis Cup final to help the U.S.A cleam the Davis Cup for the 1st time since 1972. Which country did the U.S.A defeat?
+Q: In 1978 John McEnroe won both singles rubbers in the Davis Cup final to help the U.S.A. cleam the Davis Cup for the 1st time since 1972. Which country did the U.S.A. defeat?
 A: United Kingdom
 - Argentina
 - West Germany
 - Australia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what month and year did John McEnroe become the worlds number 1 player according to the association of tennis professionals?
+Q: In what month and year did John McEnroe become the world's number 1 player according to the association of tennis professionals?
 A: March 1980
 - February 1979
 - March 1982
@@ -7530,7 +7530,7 @@ A: Val Venus
 - Brian Kendrick
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This wrestlers father is a former National Hockey League forward.
+Q: This wrestler's father is a former National Hockey League forward.
 A: Chris Jericho
 - Rick Martel
 - Edge
@@ -7551,10 +7551,10 @@ A: Edge
 - Chris Jericho
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This well known tag team wrestlers son was drafted by the St. Louis Rams in the 2nd Round as the 35th overall pick in the 2009 NFL draft.
+Q: This well known tag team wrestler's son was drafted by the St. Louis Rams in the 2nd Round as the 35th overall pick in the 2009 NFL draft.
 A: Road Warrior Animal
 - Demolitions Smash
-- Harlem Heats Stevie Ray
+- Harlem Heat's Stevie Ray
 - Jim The Anvil Neidhart
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -7572,14 +7572,14 @@ A: John Bradshaw Layfield
 - Bill Goldberg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This former pro wrestler made news headlines in 2004 for causing an anthrax scare at Bostons Downtown Crossing MBTA station.
+Q: This former pro wrestler made news headlines in 2004 for causing an anthrax scare at Boston's Downtown Crossing MBTA station.
 A: Brutus The Barber Beefcake
 - Ken Patera
 - Macho Man Randy Savage
 - Jake The Snake Roberts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What former football player co-starred in the 80s TV series Webster?
+Q: What former football player co-starred in the 80s TV series "Webster"?
 A: Alex Karras
 - Lyle Alzado
 - Mike Golic
@@ -7600,7 +7600,7 @@ A: Notre Dame
 - Penn State
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When did Mean Joe Greenes Coke commercial first air on TV?
+Q: When did Mean Joe Greene's Coke commercial first air on TV?
 A: October 1979
 - September 1979
 - October 1980
@@ -7614,7 +7614,7 @@ A: September 7, 1963
 - August 30, 1964
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the Greenbay Packers first round draft pick in 1961?
+Q: Who was the Greenbay Packers' first round draft pick in 1961?
 A: Herb Adderly
 - Paul Dudley
 - Phil Nugent
@@ -7656,18 +7656,18 @@ A: Bill Dickey
 - Roy Campanella
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which statement is true about Yogi Berras military service?
+Q: Which statement is true about Yogi Berra's military service?
 A: Yogi served in the US Navy.
 - Yogi never served in the military.
 - Yogi served in the Us Air Force.
 - Yogi served in the US Army.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The great manager Paul Richards once said that Yogi Berra was the best bad pitch hitter. What was Yogis response?
-A: If I can hit it, its a good pitch.
+Q: The great manager Paul Richards once said that Yogi Berra was the best bad pitch hitter. What was Yogi's response?
+A: If I can hit it, it's a good pitch.
 - They just don't throw it good-I hit it good.
-- They don't call it good, but its a good pitch.
-- If its a bad pitch, why did they throw it?
+- They don't call it good, but it's a good pitch.
+- If it's a bad pitch, why did they throw it?
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: After Elston Howard took over most of the catching duties with the Yankees, what position did Yogi Berra learn to play?
@@ -7706,13 +7706,13 @@ A: The Boy Scouts of America
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Yogi Berra is famous for his Yogisms. Which of the following is NOT a Yogi quote?
-A: Man this is a long game... were two hours into the sixth inning.
-- Its tough making predictions especially about the future.
+A: Man this is a long game... we're two hours into the sixth inning.
+- It's tough making predictions especially about the future.
 - Ninety percent of this game is half mental.
-- When you come to a fork in the road , take it.
+- When you come to a fork in the road, take it.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Olympic great was one of Robert F. Kennedys personal bodyguards.
+Q: This Olympic great was one of Robert F. Kennedy's personal bodyguards.
 A: Rafer Johnson
 - Rosey Grier
 - Al Oerter
@@ -7740,7 +7740,7 @@ A: Ray Ewry
 - Michael Johnson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first Olympian to win gold in the same event in four straight Olympics.
+Q: Who was the first Olympian to win gold in the same event in four straight Olympics?
 A: Al Oerter
 - Michael Johnson
 - Jim Thorpe
@@ -7803,14 +7803,14 @@ A: Santos/SP
 - Vasco/RJ
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Brazilian team made a 10-year agreement in 2004 with the international fund of investors Media Sports Investment (MSI)?
+Q: Which Brazilian team made a 10-year agreement in 2004 with the international fund of investor's Media Sports Investment (MSI)?
 A: Corinthians/SP
 - Fortaleza/CE
 - CFA/RO
 - Ceara/CE
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which team had Manuel Francisco dos Santos, the legendary Garrincha, playing for them for 45 minutes in a game against the Fluminense/RJ in the 1960s.
+Q: Which team had Manuel Francisco dos Santos, the legendary Garrincha, playing for them for 45 minutes in a game against the Fluminense/RJ in the 1960s?
 A: Fortaleza/CE
 - Mirassol/SP
 - Princesa Solimoes/AM
@@ -7936,7 +7936,7 @@ A: Esposito
 - Howe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Patty Berg was quite a fine golfer. She won the first US Womans Open in 1946. What significant accomplishment did she make in 1959?
+Q: Patty Berg was quite a fine golfer. She won the first US Woman's Open in 1946. What significant accomplishment did she make in 1959?
 A: She scored a hole-in-one.
 - She wore a very revealing outfit.
 - She won the event and the tennis Grand Slam.
@@ -8027,7 +8027,7 @@ A: Floyd Rayford
 - Boots Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This player collected his 3000th hit in 1985. Who was this California Angels player ?
+Q: This player collected his 3000th hit in 1985. Who was this California Angels player?
 A: Rod Carew
 - Reggie Jackson
 - Bert Campaneris
@@ -8041,14 +8041,14 @@ A: As vs. Giants
 - As vs. Reds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who won the 1984 World Series MVP award ?
+Q: Who won the 1984 World Series MVP award?
 A: Alan Trammell
 - Howard Johnson
 - Willie Hernandez
 - Kirk Gibson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This teenager was the Mets starting shortstop in 1983.
+Q: This teenager was the Mets' starting shortstop in 1983.
 A: Jose Oquendo
 - Kelvin Chapman
 - Wally Backman
@@ -8104,7 +8104,7 @@ A: Wuxia
 - Bushidō
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the main character in the American series Kung Fu (1972-1975)?
+Q: What is the name of the main character in the American series "Kung Fu" (1972-1975)?
 A: Kwai Chang Caine
 - David Carradine
 - Master Po
@@ -8216,7 +8216,7 @@ A: Don Clendenon
 - Al Weis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which pitcher was not on the Mets staff in 1969?
+Q: Which pitcher was not on the Mets' staff in 1969?
 A: Jon Matlack
 - Gery Gentry
 - Jerry Koosman
@@ -8279,7 +8279,7 @@ A: Missouri
 - Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where is the PRCA Wrangler National Finals Rodeo held ?
+Q: Where is the PRCA Wrangler National Finals Rodeo held?
 A: Nevada
 - Texas
 - Missouri
@@ -8391,7 +8391,7 @@ A: Robin Ventura
 - Ken Griffey Jr.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following sluggers never hit 50 home runs in a single season?
+Q: Which of the following sluggers never hit "50" home runs in a single season?
 A: Hank Aaron
 - Cecil Fielder
 - Willie Mays
@@ -8475,8 +8475,8 @@ A: Dallas Cowboys
 - Pittsburgh Steelers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This kickers 32-yard field goal won Super Bowl V with five seconds left in the game.
-A: Jim OBrien
+Q: This kicker's 32-yard field goal won Super Bowl V with five seconds left in the game.
+A: Jim O'Brien
 - Jim Turner
 - Tom Matte
 - Tom Dempsey
@@ -8524,7 +8524,7 @@ A: Algerian
 - South African
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What type of injury put the end of Marco van Bastens career in 1995?
+Q: What type of injury put the end of Marco van Basten's career in 1995?
 A: Ankle injury
 - Back injury
 - Knee injury
@@ -8643,7 +8643,7 @@ A: Donte Stallworth
 - Braylon Edwards
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What NCAA Mens Basketball team has won the most National Titles from 1939-2009?
+Q: What NCAA Men's Basketball team has won the most National Titles from 1939-2009?
 A: UCLA
 - Kentucky
 - Kansas
@@ -8657,21 +8657,21 @@ A: Ivy
 - Sunbelt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The NCAA started seeding mens basketball teams in 1979 and 2008 marked the first time when all #1 seeds made it to the Final Four. Name the teams that made it.
+Q: The NCAA started seeding men's basketball teams in 1979 and 2008 marked the first time when all #1 seeds made it to the Final Four. Name the teams that made it.
 A: Kansas, North Carolina, UCLA, Memphis
 - Kansas, North Carolina, UCLA, UNLV
 - Kansas, North Carolina, Duke, Memphis
 - Kentucky, North Carolina, UCLA, Memphis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Since the beginning of the NCAA Mens Basketball tournament until 2009, what team had the most tournament appearances without ever having gone to the Championship game?
+Q: Since the beginning of the NCAA Men's Basketball tournament until 2009, what team had the most tournament appearances without ever having gone to the Championship game?
 A: BYU
 - Missouri
 - Texas Tech
 - Yale
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1941 this NCAA Mens basketball team set the record for lowest points scored in a Championship appearance.
+Q: In 1941 this NCAA Men's basketball team set the record for lowest points scored in a Championship appearance.
 A: North Carolina
 - Mississippi Valley St.
 - North Texas University
@@ -8734,11 +8734,11 @@ A: Rod Woodson
 - Jack Youngblood
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This defensive back played for San Francisco from 1961-1976. He was All-Pro four times. His brother was a great decathlon athlete and one of Robert Kennedys bodyguards.
+Q: This defensive back played for San Francisco from 1961-1976. He was All-Pro four times. His brother was a great decathlon athlete and one of Robert Kennedy's bodyguards.
 A: Jimmy Johnson
 - Rod Woodson
 - Dallas Thompson
-- Elroy OBrien
+- Elroy O'Brien
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This great defensive back played from 1964-1977 for the Dallas Cowboys after a great career at Oregon. He was selected to the Pro Bowl 10 times.
@@ -8748,14 +8748,14 @@ A: Mel Renfro
 - Herb Adderley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This defensive back played for Detroit from 1952-1953 and 1956-1964. Not only was he a starting defensive back but he was also the teams punter.
+Q: This defensive back played for Detroit from 1952-1953 and 1956-1964. Not only was he a starting defensive back but he was also the team's punter.
 A: Yale Larry
 - Dick Lane
 - Dick Lebeau
 - Ray Guy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who said Driving a race car is like dancing with a chain saw.?
+Q: Who said "Driving a race car is like dancing with a chain saw."?
 A: Cale Yarborough
 - Brian Vickers
 - Richard Petty
@@ -8800,7 +8800,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which NASCAR race was formerly called The World 600?
 A: Coca Cola 600
 - Food Yard 600
-- Aarons 600
+- Aaron's 600
 - Southern 600
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -8888,7 +8888,7 @@ A: Brazil
 - the USA
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When did the tragic fire that killed Kane and the Undertakers parents occur according to a WrestleMania storyline?
+Q: When did the tragic fire that killed Kane and the Undertaker's parents occur according to a WrestleMania storyline?
 A: November 7 1977
 - November 8 1977
 - November 6 1977
@@ -8902,7 +8902,7 @@ A: The Brothers of Destruction
 - The Brothers of Damage
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The tattoo around the Undertakers neck reads Sara. Who is Sara?
+Q: The tattoo around the Undertaker's neck reads Sara. Who is Sara?
 A: His wife
 - His niece
 - His cousin
@@ -8986,14 +8986,14 @@ A: 1981
 - 1982
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Frances Marina Anissina and Gwendal Peizerat are famous for what incredible move?
+Q: France's Marina Anissina and Gwendal Peizerat are famous for what incredible move?
 A: A lift in which Marina lifts Gwendal
 - Dance spin
 - Hydroblade
 - Twizzles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What bull was commonly referred to as “The World’s Most Dangerous Bull”?
+Q: What bull was commonly referred to as "The World's Most Dangerous Bull"?
 A: Bodacious
 - Yellow Jacket
 - Grasshopper
@@ -9014,7 +9014,7 @@ A: Jerk line
 - Spare rope
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which word refers to the bull doggers partner in the rodeo discipline known as steer wrestling?
+Q: Which word refers to the bull dogger's partner in the rodeo discipline known as steer wrestling?
 A: Hazer
 - Header
 - Flanker
@@ -9056,7 +9056,7 @@ A: Keith Hernandez
 - Ray Knight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: in Game 6 of the 1986 World Series, which hitter was on deck when Mookie Wilson hit that infamous groundball?
+Q: In Game 6 of the 1986 World Series, which hitter was on deck when Mookie Wilson hit that infamous groundball?
 A: Howard Johnson
 - Darryl Strawberry
 - Kevin Elster
@@ -9078,10 +9078,10 @@ A: Elizabeth Beisel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what 2012 Summer Olympics athletics competition did the gold, silver and bronze medals go to Jamaica?
-A: Mens 200 metres
-- Womens 400 metres
-- Mens 100 metres
-- Womens 100 metres
+A: Men's 200 metres
+- Women's 400 metres
+- Men's 100 metres
+- Women's 100 metres
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What track and field athlete became double Olympic champion at the 2012 Olympic Games in London, taking gold in both the 5000 and 10,000 metres?
@@ -9098,7 +9098,7 @@ A: trampolining
 - They all became Olympic disciplines in the same year.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which mens national team is NOT correctly matched with the sport in which they won a gold medal in the 2012 Summer Olympics?
+Q: Which men's national team is NOT correctly matched with the sport in which they won a gold medal in the 2012 Summer Olympics?
 A: Brazil - indoor volleyball
 - France - Handball
 - The USA - basketball
@@ -9126,21 +9126,21 @@ A: the Packers
 - the Cowboys
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the New England Patriots first round pick in 2006?
+Q: Who was the New England Patriots' first round pick in 2006?
 A: Laurence Maroney
 - Sammy Morris
 - Richard Seymour
 - Tom Brady
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the the New England Patriots first round draft pick in 2007?
+Q: Who was the the New England Patriots' first round draft pick in 2007?
 A: Brandon Meriweather
 - Ellis Hobbs
 - Jerod Mayo
 - Randy Moss
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the New England Patriots first round pick in 2008?
+Q: Who was the New England Patriots' first round pick in 2008?
 A: Jerod Mayo
 - Daniel Graham
 - Jason Webster
@@ -9161,7 +9161,7 @@ A: Hornets
 - Suns
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Kobe Bryants dads nickname?
+Q: What was Kobe Bryant's dad's nickname?
 A: Jellybean
 - Highflyer
 - Hot Hands
@@ -9203,7 +9203,7 @@ A: Eclipse by Pink Floyd
 - Rolling in the Deep by Adele
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Jeff Hardys favorite sport besides wrestling?
+Q: What is Jeff Hardy's favorite sport besides wrestling?
 A: Motocross
 - Basketball
 - Snowboarding
@@ -9266,7 +9266,7 @@ A: NCAA March Madness 2002
 - NBA Live 2006
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Tinku sounds like the noise my old car made but its not. What phrase would you connect with this art?
+Q: Tinku sounds like the noise my old car made but it's not. What phrase would you connect with this art?
 A: Potosi region of Bolivia
 - Mexican professional wrestling
 - Founded in 1980 by Robert Puch
@@ -9528,7 +9528,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Bobby Fischer was a member of this church/denomination.
 A: Worldwide Church of God
 - Unitarian Universalist
-- Jehovahs Witnesses
+- Jehovah's Witnesses
 - First United Methodist
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -9557,7 +9557,7 @@ Q: In 1984, Bobby Fischer wrote to the editors of this publication to have his n
 A: Encyclopedia Judaica
 - Encyclopedia Britannica
 - Encyclopedia Americana
-- Colliers encyclopedia
+- Collier's encyclopedia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When did Bobby Fischer win the United States Junior Chess Championship?
@@ -9630,7 +9630,7 @@ A: Buddhism
 - Islam
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Tiger Woods first-born child, who was born on June 18, 2007?
+Q: What is the name of Tiger Woods' first-born child, who was born on June 18, 2007?
 A: Sam
 - Elin
 - Michaela
@@ -9644,7 +9644,7 @@ A: Two
 - Four
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How is Tiger Woods playing style often described?
+Q: How is Tiger Woods' playing style often described?
 A: Cautious
 - Aggressive
 - Energetic
@@ -9707,7 +9707,7 @@ A: Washington University
 - Kansas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is Mizzous arch rival in all sports?
+Q: Who is Mizzou's arch rival in all sports?
 A: Kansas Jayhawks
 - Illinois
 - Nebraska
@@ -9749,7 +9749,7 @@ A: Corby Jones
 - Brad Perry
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the color of A.C. Milans home jersey?
+Q: What is the color of A.C. Milan's home jersey?
 A: red and black stripes
 - all white
 - green and yellow
@@ -9777,7 +9777,7 @@ A: Laura Pausini and Cristina Scabbia
 - Verdi and Rafaelo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which company became A.C. Milans main sponsor during the 2010/2011 season?
+Q: Which company became A.C. Milan's main sponsor during the 2010/2011 season?
 A: Fly Emirates
 - Bwin
 - Opel
@@ -9798,7 +9798,7 @@ A: All of these
 - United Arabian Emirates
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the first womens title change at SummerSlam?
+Q: What was the first women's title change at SummerSlam?
 A: Alundra Blayze Vs Bertha Faye
 - Melina Vs Mickie James
 - Fabulous Moohlah Vs Wendi Richter
@@ -9868,7 +9868,7 @@ A: The Rock Vs Booker T
 - Triple H Vs Shawn Michaels
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Premier teams home ground is nearest to Twickenham Stadium?
+Q: Which Premier team's home ground is nearest to Twickenham Stadium?
 A: Harlequins
 - Wasps
 - Saracens
@@ -9889,14 +9889,14 @@ A: The Army
 - Royal Navy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The team that became Gloucester RFC played their first game on this site in 1873, which was later developed as the clubs home.
+Q: The team that became Gloucester RFC played their first game on this site in 1873, which was later developed as the club's home.
 A: Kingsholm
-- Franklins Gardens
+- Franklin's Gardens
 - Queensholm
 - The Shed
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which English Premier rugby teams ground is furthest north?
+Q: Which English Premier rugby team's ground is furthest north?
 A: Newcastle
 - Leeds
 - Glasgow
@@ -9931,7 +9931,7 @@ A: Annapolis, Maryland
 - Branson, Missouri
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What nationality is Travis Pastranas father?
+Q: What nationality is Travis Pastrana's father?
 A: Puerto Rican
 - Italian
 - Cuban
@@ -10099,7 +10099,7 @@ A: Mike Tice
 - Norv Turner
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which football tight end said Im a f*****g soldier. in a an interview, after a game against the University of Tennessee?
+Q: Which football tight end said "I'm a f*****g soldier." in a an interview, after a game against the University of Tennessee?
 A: Kellen WInslow Jr
 - Terrell Owens
 - Randy Moss
@@ -10110,7 +10110,7 @@ Q: Which one of these college-nickname pairs from 2006 is wrong?
 A: University of Denver - Rams
 - University of Southern Illinois - Salukis
 - Sacramento State - Hornets
-- Syracuse - Orange(men)
+- Syracuse - Orange (men)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the nickname of San Diego State University during 2006?
@@ -10120,7 +10120,7 @@ A: Aztecs
 - Colonials
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Georgetown Universitys mascot is a bulldog. What is its nickname?
+Q: Georgetown University's mascot is a bulldog. What is its nickname?
 A: Hoyas
 - Wildcats
 - Panthers
@@ -10141,7 +10141,7 @@ A: Bearcats
 - Bearpack
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is UNC Wilmingtons nickname?
+Q: What is UNC Wilmington's nickname?
 A: Seahawks
 - Tribe
 - Rams
@@ -10253,7 +10253,7 @@ A: Cy Young
 - Sandy Koufax
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which team won “Treble” in 1999?
+Q: Which team won "Treble" in 1999?
 A: Manchester United
 - Arsenal
 - Chelsea
@@ -10281,7 +10281,7 @@ A: Blackburn
 - Arsenal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During the 2004-2005 season, which team ended Arsenals streak of 49 matches without defeat?
+Q: During the 2004-2005 season, which team ended Arsenal's streak of 49 matches without defeat?
 A: Manchester United
 - Fulham
 - Liverpool
@@ -10379,7 +10379,7 @@ A: Ryne Sandberg
 - Frank Grant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This second baseman was part of the New York Yankees murderers row.
+Q: This second baseman was part of the New York Yankees' murderer's row.
 A: Tony Lazzeri
 - Rod Carew
 - Jackie Robinson
@@ -10442,8 +10442,8 @@ A: Maury Wills
 - Dick Groat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Joe Tinker was the shortstop in the famous combination Tinkers to Evers to Chance.“ What was the name of the famous poem that immortalized these three players?
-A: Baseballs Sad Lexicon
+Q: Joe Tinker was the shortstop in the famous combination "Tinkers to Evers to Chance." What was the name of the famous poem that immortalized these three players?
+A: Baseball's Sad Lexicon
 - Casey at the Bat
 - The Deadly Trio
 - Bad Days in Chi-town
@@ -10519,7 +10519,7 @@ A: Ted Hendricks
 - Larry Little
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Babe Ruths second wife?
+Q: What was the name of Babe Ruth's second wife?
 A: Claire
 - Cindy
 - Cloris
@@ -10533,7 +10533,7 @@ A: Boston Braves
 - None Of These
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The actor who played Oddjob in the Bond movie Goldfinger won an Olympic Medal. Which statement is true about him?
+Q: The actor who played Oddjob in the Bond movie "Goldfinger" won an Olympic Medal. Which statement is true about him?
 A: His name was Toshiyuki Harold Sakata.
 - He won an Olympic Gold Medal in karate in the 1960 Olympics.
 - He won an Olympic Gold Medal in weightlifting in the 1956 Olympics.
@@ -10652,7 +10652,7 @@ A: Chicago
 - Dallas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Muhammad Alis first professional fight and victory against?
+Q: Who was Muhammad Ali's first professional fight and victory against?
 A: Tunney Hunsacker
 - Archie Moore
 - Joe Louis
@@ -10680,7 +10680,7 @@ A: Ernie Terrell
 - Clevland Williams
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Muhammad Alis last opponent before his boxing license was suspended in 1967?
+Q: Who was Muhammad Ali's last opponent before his boxing license was suspended in 1967?
 A: Zora Folley
 - Ernie Terell
 - Cleveland Williams
@@ -10827,7 +10827,7 @@ A: Football / Soccer
 - Swimming
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which country took all medals in the 100m womens sprint race at the Beijing Olympic Games?
+Q: Which country took all medals in the 100m women's sprint race at the Beijing Olympic Games?
 A: Jamaica
 - China
 - UK
@@ -10855,14 +10855,14 @@ A: None
 - 3
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During the mens 200m sprint at the Beijing Olympic Games, the second and third athletes were disqualified. What for?
+Q: During the men's 200m sprint at the Beijing Olympic Games, the second and third athletes were disqualified. What for?
 A: For running outside of their tracks
 - For false-start
 - For doping
 - For their public support of Tibet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What two teams competed in the finals of the mens football (soccer) tournament at the Beijing Olympics?
+Q: What two teams competed in the finals of the men's football (soccer) tournament at the Beijing Olympics?
 A: Argentina-Nigeria
 - USA-China
 - Brazil-Argentina
@@ -10883,7 +10883,7 @@ A: Blackpool
 - Blackburn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This side defeated Herbert Chapmans great Arsenal side 2-0 in 1933.
+Q: This side defeated Herbert Chapman's great Arsenal side 2-0 in 1933.
 A: Walsall
 - Swansea
 - Yeovil
@@ -11002,7 +11002,7 @@ A: Dana White
 - Dan Goldberg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This agent has represented Yao Ming, Tracy McGrady, T.J. Ford, Ben Wallace, Jordan Farmar and Jermaine ONeal.
+Q: This agent has represented Yao Ming, Tracy McGrady, T.J. Ford, Ben Wallace, Jordan Farmar and Jermaine O'Neal.
 A: Arn Tellum
 - Tom Condon
 - Leigh Steinberg
@@ -11023,14 +11023,14 @@ A: Leigh Steinberg
 - Tom Phelan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the video, Searching for Animal Chin of successful skate team Bones Brigade, who was Animal Chin?
+Q: In the video, "Searching for Animal Chin" of successful skate team Bones Brigade, who was Animal Chin?
 A: The master of skateboarding
 - Stacy Peralta
 - Lance Mountain
 - Tony Hawk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the 1980s Tony Hawks father, Frank Hawk was head of what organization?
+Q: In the 1980s Tony Hawk's father, Frank Hawk was head of what organization?
 A: The National Skateboard Association
 - Coca Cola of North America
 - The National Rifle Association
@@ -11156,7 +11156,7 @@ A: JoJo White
 - Rick Barry
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This player, nicknamed “Big Red-Head”, was the NBA Finals MVP in 1977?
+Q: This player, nicknamed "Big Red-Head", was the NBA Finals MVP in 1977?
 A: Bill Walton
 - Wes Unseld
 - Dennis Johnson
@@ -11212,7 +11212,7 @@ A: Jack Nicklaus
 - Walter Hagen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What mens basketball team won their 11th NCAA Championship in 1996?
+Q: What men's basketball team won their 11th NCAA Championship in 1996?
 A: UCLA
 - Duke
 - Kentucky
@@ -11318,7 +11318,7 @@ A: Dennis Martinez
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first player to play in three perfect games?
-A: Paul ONeil
+A: Paul O'Neil
 - Don Zimmer
 - Pedro Martinez
 - Don Baylor
@@ -11352,7 +11352,7 @@ A: The Scout
 - For Love of the Game
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Pittsburgh Pirates were a great team in baseballs early years. Unfortunately they lost the first modern World Series in 1903 to this team.
+Q: The Pittsburgh Pirates were a great team in baseball's early years. Unfortunately they lost the first modern World Series in 1903 to this team.
 A: Boston Red Sox
 - Chicago Cubs
 - New York Yankees
@@ -11415,7 +11415,7 @@ A: Garry Maddox
 - Greg Gross
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What shortstop for the 1983 Phillies wore uniform # 11?
+Q: What shortstop for the 1983 Phillies wore uniform #11?
 A: Ivan DeJesus
 - Purfi Altamirano
 - Tony Ghelfi
@@ -11485,7 +11485,7 @@ A: New Jersey Devils
 - Colorado Avalanche
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who won the NHLs holy grail for the 2000-2001 season?
+Q: Who won the NHL's holy grail for the 2000-2001 season?
 A: Colorado Avalanche
 - New Jersey Devils
 - Carolina Hurricanes
@@ -11612,13 +11612,13 @@ A: Eagle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The US Open Tennis Championships were first contested in 1881 as the US National Championships. What events did the players compete in?
-A: mens singles
-- mens singles and mens doubles
-- mens singles and womens singles
-- mens singles and womens doubles
+A: men's singles
+- men's singles and men's doubles
+- men's singles and women's singles
+- men's singles and women's doubles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What tennis player won the US Open in 1990, becoming the youngest ever US Open champion in mens singles?
+Q: What tennis player won the US Open in 1990, becoming the youngest ever US Open champion in men's singles?
 A: Pete Sampras
 - John McEnroe
 - Bill Tilden
@@ -11660,14 +11660,14 @@ A: Alekhine
 - Pirc
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This chess opening involves the move P-KB4 (f4) by white, and often the fianchetto of the queens bishop.
+Q: This chess opening involves the move P-KB4 (f4) by white, and often the fianchetto of the queen's bishop.
 A: Birds Opening
-- Queens Gambit
+- Queen's Gambit
 - Benko Gambit
 - Wing Gambit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Fischer Defense to the Kings Gambit involves which of the following moves by black?
+Q: The Fischer Defense to the King's Gambit involves which of the following moves by black?
 A: P-Q3, P-KN4, P-KR3, B-KN2
 - P-Q4, N-KB3, and in some cases QxP
 - B-QB4, N-KB3, N-QB3
@@ -11684,22 +11684,22 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: This chess opening was named after a mythical creature.
 A: The Dragon Variation of the Sicilian Defense
 - The Phoenix Variation of the Trompowsky Attack
-- The Unicorn Variation of the Kings Gambit
-- The Centaur Variation of the Queens Gambit
+- The Unicorn Variation of the King's Gambit
+- The Centaur Variation of the Queen's Gambit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following is a Hypermodern opening?
 A: English Opening
 - Benko Gambit
 - Sicilian Defense
-- Queens Gambit
+- Queen's Gambit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The first move by white 1 N-KB3 could result in all of the following openings except which one?
-A: Kings Gambit
+A: King's Gambit
 - English Opening
 - Spanish Opening
-- Kings Indian Attack
+- King's Indian Attack
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This chess opening involves no pawn moves beyond the third rank.
@@ -11725,9 +11725,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: There are open, semi-open and closed openings. Which of the following openings would be considered an open game?
 A: The Two Knights Defense
-- The Queens Indian Defense
-- The Kings Indian Defense
-- The Queens Gambit
+- The Queen's Indian Defense
+- The King's Indian Defense
+- The Queen's Gambit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Andy Corno is known as the starting face off midfielder for this lacrosse team.
@@ -11816,10 +11816,10 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 # level: easy
 
-Q: He retired with the NBAs highest scoring average (30.1 points per game).
+Q: He retired with the NBA's highest scoring average (30.1 points per game).
 A: Michael Jordan
-- Jarmaine ONeal
-- Shaquille ONeal
+- Jarmaine O'Neal
+- Shaquille O'Neal
 - Dwyane Wade
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -11839,7 +11839,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Chicago Bulls drafted this player in 1984, who is probably the best in the NBA ever. He played his final game on April 16, 2003.
 A: Michael Jordan
-- Shaquille ONeal
+- Shaquille O'Neal
 - Magic Johnson
 - Kevin Garnett
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -11872,7 +11872,7 @@ A: Tar Heels
 - Bruins
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the nickname of the University of Tennessees teams?
+Q: What is the nickname of the University of Tennessee's teams?
 A: Volunteers
 - Hokies
 - Terrapins
@@ -11882,7 +11882,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In the 1967 NFL Championship Game Green Bay beat Dallas 21-17. Which nickname is attached to this game?
 A: The Ice Bowl
 - The Long Fourth-Quarter Game
-- The One -Quarter Game
+- The One - Quarter Game
 - The First Super Bowl
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -11893,7 +11893,7 @@ A: Oklahoma
 - Florida
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which three teams are eligible to win The Commanders Trophy ?
+Q: Which three teams are eligible to win The Commander's Trophy?
 A: Army, Navy and Air Force
 - Indiana, Purdue and Ball state.
 - UCLA, USC and Stanford
@@ -11907,7 +11907,7 @@ A: Jim Thorpe
 - Jim Brown
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This legendary Green Bay Packers head coach, inducted into the Pro Football Hall of Fame in 1971, had the following maxim: Winning isn't everything; its the only thing.
+Q: This legendary Green Bay Packers head coach, inducted into the Pro Football Hall of Fame in 1971, had the following maxim: "Winning isn't everything; it's the only thing."
 A: Vince Lombardi
 - Chuck Noll
 - Tom Landry
@@ -11967,7 +11967,7 @@ Q: Which of the following is the nickname of The Atlanta Braves?
 A: The Bravos
 - The Georgians
 - The Peaches
-- Teds Boys
+- Ted's Boys
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This football player turned actor appeared in four Rocky movies playing boxer Apollo Creed.
@@ -11995,7 +11995,7 @@ Q: In most variations of the game of billiards, chalk is applied on what?
 A: The cue tip
 - The table
 - None of these
-- The players hands
+- The player's hands
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Eight ball, a popular type of pool in United States and United Kingdom, is played with this number of balls (excluding the cue ball).
@@ -12005,7 +12005,7 @@ A: Fifteen
 - Eight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is George Herman Ruths nickname?
+Q: What is George Herman Ruth's nickname?
 A: Babe
 - Magic
 - Oh Yeah
@@ -12013,9 +12013,9 @@ A: Babe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Guess the nickname of Henry Aaron, who played with the Braves and Brewers.
-A: Hammerin Hank
+A: Hammerin' Hank
 - Bustem Hank
-- Hit em Where They Aint Hank
+- Hit 'em Where They Ain't Hank
 - Sluggen Hank
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -12036,7 +12036,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Carl Michael Yastrzemski, who played his entire career with the Boston Red Sox, was best known for what nickname?
 A: Yaz
 - King
-- Rovin Carl
+- Rovin' Carl
 - Mr. April
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -12072,7 +12072,7 @@ Q: The Kentucky Derby takes place yearly in Louisville, on which day?
 A: First Saturday in May
 - Fourth of July
 - Any day chosen by the owners
-- Midsummers Eve
+- Midsummer's Eve
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The thoroughbred horses that run at the Kentucky Derby must be at what age?
@@ -12166,7 +12166,7 @@ A: London
 - Los Angeles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What city hosted the first womens Olympic marathon in 1984?
+Q: What city hosted the first women's Olympic marathon in 1984?
 A: Los Angeles
 - Rome
 - Barcelona
@@ -12180,7 +12180,7 @@ A: Salt Lake City
 - Innsbruck
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which citys retractable dome stadium wasn't completed in time for the 1976 Olympics due to a construction strike?
+Q: Which city's retractable dome stadium wasn't completed in time for the 1976 Olympics due to a construction strike?
 A: Montreal
 - Munich
 - Seoul
@@ -12194,7 +12194,7 @@ A: Atlanta
 - Moscow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What 1968 Olympic citys altitude was responsible for many track and field records being broken because of the rarefied air?
+Q: What 1968 Olympic city's altitude was responsible for many track and field records being broken because of the rarefied air?
 A: Mexico City
 - Helsinki
 - Rome
@@ -12285,14 +12285,14 @@ A: University of Oklahoma
 - Texas A M
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What university are you visiting when, at the end of the game, the fans begin to sing Take Me Home, Country Roads
+Q: What university are you visiting when, at the end of the game, the fans begin to sing Take Me Home, Country Roads?
 A: West Virginia University
 - University of North Carolina
 - Virginia Tech
 - University of Virginia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first man to win 8 gold medals at a single Olympics?
+Q: Who was the first man to win 8 gold medals at a single "Olympics"?
 A: Michael Phelps (USA, swimming)
 - Carl Lewis (USA, track and field)
 - Alexander Dityatin (USSR, gymnastics)
@@ -12387,7 +12387,7 @@ Q: The Philadelphia 76ers are a basketball team. What does 76 represent?
 A: 1776, the year the Declaration of Independence was signed
 - The age of Danny Biasone when he founded the team
 - 1976, the year in which the club was established
-- The amount of money (in thousands) the teams founders had
+- The amount of money (in thousands) the team's founders had
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Many Spanish sport clubs are named Real. What does it mean in Spanish?
@@ -12519,7 +12519,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Why do NASCAR cars turn left?
 A: For safety reasons
 - It brings good luck.
-- people think its better going left than right
+- people think it's better going left than right
 - Richard Petty wanted it that way.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -12552,10 +12552,10 @@ A: An iron ball attached to a wire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In butterfly swimming, how must the athlete finish the race to have a valid result?
-A: By touching the pools ending wall with both hands simultaneously
+A: By touching the pool's ending wall with both hands simultaneously
 - By stepping out of the pool
-- By touching the pools ending wall with his/her feet
-- By touching the pools ending wall with with one hand only
+- By touching the pool's ending wall with his/her feet
+- By touching the pool's ending wall with with one hand only
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The St. Louis Cardinals play at what stadium?
@@ -12677,7 +12677,7 @@ A: Nadia Comaneci
 - Shannon Miller
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of LSUs mascot?
+Q: What is the name of LSU's mascot?
 A: Mike the Tiger
 - Mike the Rabbit
 - Michael the Lion
@@ -12705,7 +12705,7 @@ A: Muhammad Ali
 - Sugar Ray Leonard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great soccer player is famous for his “Hand of God goal against England in 1986 FIFA World Cup quarter-final?
+Q: Which great soccer player is famous for his "Hand of God" goal against England in 1986 FIFA World Cup quarter-final?
 A: Maradona
 - Pele
 - Zidane
@@ -12742,7 +12742,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The sport of noodling has become very popular in the USA. What does it involve?
 A: Catching catfish barehanded
-- Pushing an enormous plastic ball into your opponents goal
+- Pushing an enormous plastic ball into your opponent's goal
 - Outdoor bowling on ice
 - A form of mixed martial arts with no rules
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -12789,7 +12789,7 @@ A: Umpire
 - Line Judge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What slang term is applied to a batsmans score of 0 in cricket?
+Q: What slang term is applied to a batsman's score of 0 in cricket?
 A: Duck
 - Turkey
 - Quail
@@ -12800,7 +12800,7 @@ Q: What is the name of the bi-annual Cricket Series played between England and A
 A: The Ashes
 - Churchill Trophy
 - The Bradman Series
-- Admirals Cup
+- Admiral's Cup
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first player to score over 1000 goals in soccer?
@@ -12979,10 +12979,10 @@ A: USA
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these disciplines was included for the first time in the Olympic program at the 2012 Summer Olympics?
-A: womens boxing
-- womens weightlifting
-- mens rhythmic gymnastics
-- womens judo
+A: women's boxing
+- women's weightlifting
+- men's rhythmic gymnastics
+- women's judo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the 2012 Summer Olympics, this athlete won four gold and two silver medals, making him the most decorated Olympic athlete for the third Olympics in a row.
@@ -13006,21 +13006,21 @@ A: Tom Brady
 - Deion Branch
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is Kobe Bryants nickname?
+Q: Which of these is Kobe Bryant's nickname?
 A: Black Mamba
 - Beef
 - The Kid
 - Jellybean
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Danny Boyle, the artistic director of 2012 Summer Olympics Opening Ceremony, won an Academy Award for which of the following movies?
+Q: Danny Boyle, the artistic director of "2012 Summer Olympics Opening Ceremony", won an Academy Award for which of the following movies?
 A: Slumdog Millionaire
 - Shallow Grave
 - 28 Days Later
 - Trainspotting
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who played James Bond in the BBC short film, Happy and Glorious, which stars Queen Elizabeth II as herself?
+Q: Who played James Bond in the BBC short film, "Happy and Glorious", which stars Queen Elizabeth II as herself?
 A: Daniel Craig
 - Timothy Dalton
 - Pierce Brosnan
@@ -13092,7 +13092,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Pilates coordinates your movements with which of the following?
 A: your breathing
-- your partners movements
+- your partner's movements
 - your balance
 - your strength
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -13132,7 +13132,7 @@ A: Argentina
 - Brazil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the reason for Diego Maradonas fading health after the end of his professional football career?
+Q: What was the reason for Diego Maradona's fading health after the end of his professional football career?
 A: Drug addiction
 - All of these
 - Hereditary ailments
@@ -13307,14 +13307,14 @@ A: Green
 - Red
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these became the Red Soxs home ballpark in 1912?
+Q: Which of these became the Red Sox's home ballpark in 1912?
 A: Fenway Park
 - Wrigley Fields
 - PNC Park
 - National Park
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who broke Hank Aarons career home run record?
+Q: Who broke Hank Aaron's career home run record?
 A: Barry Bonds
 - Larry Bonds
 - Binny Jane
@@ -13356,7 +13356,7 @@ A: Drop handlebar
 - Fallen handlebar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the mechanism at the bottom of pro-cyclists shoes?
+Q: What is the name of the mechanism at the bottom of pro-cyclists' shoes?
 A: Cleats
 - Beat
 - Sleet

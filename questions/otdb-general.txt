@@ -1,7 +1,7 @@
 # category: General (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -68,7 +68,7 @@ A: 1955
 - 1947
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What nation produces roughly 40% of the world’s vanilla?
+Q: What nation produces roughly 40% of the world's vanilla?
 A: Madagascar
 - Indonesia
 - China
@@ -474,7 +474,7 @@ A: 1926
 - 1930
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: This field is sometimes known as “The Dismal Science.”
+Q: This field is sometimes known as "The Dismal Science."
 A: Economics
 - Philosophy
 - Politics
@@ -544,7 +544,7 @@ A: Idiom
 - Analogy
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Only 9% of US Households owned a television in
+Q: Only 9% of US Households owned a television in...
 A: 1950
 - 1965
 - 1913
@@ -957,7 +957,7 @@ A: Tandoori
 - Tiki masala
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the fictional SCP universe what “Object Class” is given to SCP’s that cannot be contained.
+Q: In the fictional SCP universe what "Object Class" is given to SCP's that cannot be contained.
 A: Apollyon
 - Thaumiel
 - Keter-Thaumiel
@@ -1373,7 +1373,7 @@ N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 Q: Which church's interior in Vatican City was designed in 1503 by renaissance architects including Bramante, Michelangelo and Bernini?
 A: St. Peter's Basilica
 - Catania Cathedral
-- St. Mark’s Basilica
+- St. Mark's Basilica
 - The Duomo of Florence
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
@@ -1589,7 +1589,7 @@ A: Wales
 - Denmark
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: When was the website reddit founded ?
+Q: When was the website reddit founded?
 A: 2005
 - 2008
 - 2004
@@ -1701,7 +1701,7 @@ A: Four
 - Eight
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The New York Times slogan is, “All the News That’s Fit to…”
+Q: The New York Times slogan is, "All the News That's Fit to..."
 A: Print
 - Digest
 - Look
@@ -2338,7 +2338,7 @@ A: Greenwich Mean Time
 - Glasgow Man Time
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the name of NASA’s most famous space telescope?
+Q: What is the name of NASA's most famous space telescope?
 A: Hubble Space Telescope
 - Big Eye
 - Death Star
@@ -2534,7 +2534,7 @@ A: Warriors of Hope
 - The Ultimate Despair
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: A criminal who has “cooked the books” has engaged in what kind of illegal behavior?
+Q: A criminal who has "cooked the books" has engaged in what kind of illegal behavior?
 A: Accounting Fraud
 - Money Laundering
 - Extortion
@@ -2562,7 +2562,7 @@ A: Rhesus Monkeys
 - Rhizomes
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Trypophobia is the fear of
+Q: Trypophobia is the fear of...
 A: groups of holes
 - swimming in deep water
 - public speaking
@@ -2643,5 +2643,5 @@ Q: Which best selling toy of 1983 caused hysteria, resulting in riots breaking o
 A: Cabbage Patch Kids
 - Transformers
 - Care Bears
-- Rubik’s Cube
+- Rubik's Cube
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

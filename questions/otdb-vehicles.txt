@@ -1,7 +1,7 @@
 # category: Vehicles (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -194,7 +194,7 @@ A: Camry
 - F-150
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Complete the following analogy: Audi is to Volkswagen as Infiniti is to ?
+Q: Complete the following analogy: Audi is to Volkswagen as Infiniti is to?
 A: Nissan
 - Honda
 - Hyundai

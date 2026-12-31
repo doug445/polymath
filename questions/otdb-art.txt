@@ -1,7 +1,7 @@
 # category: Art (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -96,14 +96,14 @@ A: Spanish
 - Portuguese
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which artist painted “The Treachery of Images,” a painting of a pipe with the description "this is not a pipe"?
+Q: Which artist painted "The Treachery of Images," a painting of a pipe with the description "this is not a pipe"?
 A: Magritte
 - Matisse
 - Modigliani
 - Munch
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which time signature is commonly known as “Cut Time?”
+Q: Which time signature is commonly known as "Cut Time?"
 A: 2/2
 - 4/4
 - 6/8
@@ -180,7 +180,7 @@ A: Green
 - Red
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which artist’s studio was known as 'The Factory'?
+Q: Which artist's studio was known as 'The Factory'?
 A: Andy Warhol
 - Roy Lichtenstein
 - David Hockney

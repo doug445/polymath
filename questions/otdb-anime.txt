@@ -1,7 +1,7 @@
 # category: Anime (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -482,10 +482,10 @@ A: Junji Ito
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: In the anime Initial D, how does Takumi Fujiwara describe a drift?
-A: '. . . the front tires slide so the car won't face the inside'
-- '. . . the wheels lose traction, making the car slide sideways'
-- '. . . the car oversteers through a curve, causing it to turn faster'
-- '. . . you turn a lot'
+A: '... the front tires slide so the car won't face the inside'
+- '... the wheels lose traction, making the car slide sideways'
+- '... the car oversteers through a curve, causing it to turn faster'
+- '... you turn a lot'
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: In "Love Live: School Idol Project" what pseudonym does Kotori Minami use in her job as a maid?
@@ -530,7 +530,7 @@ A: Pearl Jam
 - Nut King Call
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which one of these characters is from "Legendz : Tale of the Dragon Kings"?
+Q: Which one of these characters is from "Legendz: Tale of the Dragon Kings"?
 A: Shiron
 - Jack
 - Axia
@@ -684,7 +684,7 @@ A: 2015
 - 2013
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who is One Punch Man voiced by in the Japanese version.
+Q: Who is One Punch Man voiced by in the Japanese version?
 A: Makoto Furukawa
 - Zach Aguilar
 - Kaito Ishikawa
@@ -917,7 +917,7 @@ A: Akira
 - Gurren Lagann
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the last name of Edward and Alphonse in the Fullmetal Alchemist series.
+Q: What is the last name of Edward and Alphonse in the Fullmetal Alchemist series?
 A: Elric
 - Ellis
 - Eliek

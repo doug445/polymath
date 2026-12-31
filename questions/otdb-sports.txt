@@ -1,7 +1,7 @@
 # category: Sports (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, dated, wrong and duplicate questions left out, and sorted by how hard the questions are.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, dated, wrong and duplicate questions left out, and sorted by how hard the questions are.
 
 # level: hard
 
@@ -236,7 +236,7 @@ A: Manchester City
 - Blackpool
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League
+Q: How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League?
 A: 38
 - 51
 - 49
@@ -348,7 +348,7 @@ A: 82
 - 102
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which soccer team won the Copa América 2015 Championship ?
+Q: Which soccer team won the Copa América 2015 Championship?
 A: Chile
 - Argentina
 - Brazil
@@ -726,7 +726,7 @@ A: France
 - England
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which wrestler won the 2019 Men’s Royal Rumble?
+Q: Which wrestler won the 2019 Men's Royal Rumble?
 A: Seth Rollins
 - Braun Strowman
 - AJ Styles
@@ -882,7 +882,7 @@ N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 # level: easy
 
-Q: What is “The Sport of Kings”?
+Q: What is "The Sport of Kings"?
 A: Horse Racing
 - Chess
 - Jousting

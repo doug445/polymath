@@ -1,11 +1,11 @@
 # category: Video Games (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
-Q: In what fictional city is the TV show Futurama set?
+Q: In what fictional city is the TV show "Futurama" set?
 A: New New York
 - New Chicago
 - New San Francisco
@@ -173,7 +173,7 @@ A: Jumpman
 - Luigi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who or what turned Warios treasure into monsters in the game, Wario World?
+Q: Who or what turned Wario's treasure into monsters in the game, Wario World?
 A: The black jewel
 - Kemmy Koopa
 - Lemmy Koopa
@@ -196,12 +196,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the Mario video games, Bowser is the king of what?
 A: Koopas
-- Bowsers
+- Bowser's
 - The Jungle
 - Mushroom Kingdom
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the last boss in video game Paper Mario 2?
+Q: Who is the last boss in video game "Paper Mario 2"?
 A: Shadow Queen
 - Gloom Tail
 - Bowser
@@ -215,7 +215,7 @@ A: The Mushroom Kingdom
 - Yoshi Island
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Marios nationality according to Nintendo video games?
+Q: What is Mario's nationality according to Nintendo video games?
 A: Italian
 - American
 - Mexican
@@ -232,7 +232,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Why does Mario wear a red cap in the Mario series of games?
 A: The creators didn't have the technology to animate his hair.
 - He is bald.
-- He cant make his hair neat.
+- He can't make his hair neat.
 - He likes his cap.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -250,7 +250,7 @@ A: It makes him bigger.
 - It makes him smaller.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Marios occupation in the Mario series of games?
+Q: What is Mario's occupation in the Mario series of games?
 A: plumber
 - engineer
 - doctor
@@ -264,7 +264,7 @@ A: Hyrule
 - Termania
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which monster made its first appearance in the game The Legend of Zelda: Majoras Mask?
+Q: Which monster made its first appearance in the game The Legend of Zelda: Majora's Mask?
 A: Chu-Chu
 - Armos
 - Keese
@@ -274,8 +274,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which one of the Legend of Zelda games does not feature the same Link as the others?
 A: Wind Waker
 - Ocarina of Time
-- Links Awakening
-- Majoras Mask
+- Link's Awakening
+- Majora's Mask
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following is not an item that Link uses in the Legend of Zelda series of games?
@@ -292,11 +292,11 @@ A: yellow
 - green
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which games were included in the 2003 Legend of Zelda Collectors edition that became available on the Nintendo GameCube?
-A: The Legend of Zelda, The Adventure of Link, Ocarina of Time, Majoras Mask
+Q: Which games were included in the 2003 Legend of Zelda Collector's edition that became available on the Nintendo GameCube?
+A: The Legend of Zelda, The Adventure of Link, Ocarina of Time, Majora's Mask
 - The Legenda of Zelda, The Adventure of Link, A Link to the Past, Ocarina of TIme
-- Orcale of Seasons, Orcale of Ages, Links Awakening, and Minish Cap
-- A Link to the Past, Majoras Mask, Ocarina of Time, Wind Waker
+- Orcale of Seasons, Orcale of Ages, Link's Awakening, and Minish Cap
+- A Link to the Past, Majora's Mask, Ocarina of Time, Wind Waker
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which Final Fantasy 3 character is known for blitzes such as Bum Rush, Pummel, and Suplex?
@@ -373,7 +373,7 @@ Q: What are the expansion packs available for The Sims 2 game?
 A: University, Night Life, Family Fun, Open for Business
 - Odd Jobs, Pets
 - All of these
-- Makin Magic, Holiday, Party
+- Makin' Magic, Holiday, Party
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: On the cover of the Sims 2 University expansion pack there is a picture of two Sims, one male and one female. What is the male Sim wearing?
@@ -467,11 +467,11 @@ A: Young Link
 - Yoshi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the game Luigis Mansion, which of these in not one of Marios lost items?
-A: Marios belt
-- Marios shoe
-- Marios hat
-- Marios star
+Q: In the game Luigi's Mansion, which of these in not one of Mario's lost items?
+A: Mario's belt
+- Mario's shoe
+- Mario's hat
+- Mario's star
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who is the boss at the end of world 5 in the game Super Mario 2?
@@ -482,13 +482,13 @@ A: Clawgrip
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Super Mario World, you start the game on which island?
-A: Yoshis Island
-- Toads Island
-- Peachs Island
-- Bowsers Island
+A: Yoshi's Island
+- Toad's Island
+- Peach's Island
+- Bowser's Island
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not a playable character in the video game Mario Party 4?
+Q: Which of these is not a playable character in the video game "Mario Party 4"?
 A: Toad
 - Peach
 - Donkey Kong
@@ -537,7 +537,7 @@ A: Gengar
 - Haunter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Pokemon abducted Professor Spencer Haled in the movie Pokemon 3?
+Q: What Pokemon abducted Professor Spencer Haled in the movie "Pokemon 3"?
 A: Unknown
 - Aipom
 - Gengar
@@ -558,7 +558,7 @@ A: Dark Templar
 - Zealot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Alexei Stukovs rank?
+Q: What is Alexei Stukov's rank?
 A: Vice Admiral
 - General
 - Admiral
@@ -607,7 +607,7 @@ A: The War Chiefs
 - Asian Dynasty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Donkey Kongs tiny sidekick?
+Q: What is the name of Donkey Kong's tiny sidekick?
 A: Diddy Kong
 - Tiny Kong
 - Donkey Kong Jr.
@@ -656,7 +656,7 @@ A: Wooden sword
 - Master sword
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In The Legend of Zelda: Majoras Mask, how many days do you have until the moon crashes down on Temina?
+Q: In The Legend of Zelda: Majora's Mask, how many days do you have until the moon crashes down on Temina?
 A: three
 - one
 - nine
@@ -691,7 +691,7 @@ A: Hylians
 - Goron
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Links fathers name according to the Zelda series of games?
+Q: What is Link's father's name according to the Zelda series of games?
 A: It has never been revealed.
 - Gerald
 - Sam
@@ -702,7 +702,7 @@ Q: In which Zelda game does Link turn into a bunny when he goes into the dark wo
 A: Link to the Past
 - Twilight Princess
 - Ocarina of Time
-- Links Awakening
+- Link's Awakening
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which computer game is this soundtrack from?
@@ -714,7 +714,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What island do you start on in the online role-playing game RuneScape?
 A: Tutorial Island
-- Beginners Island
+- Beginner's Island
 - Noobonia Island
 - Startagonia Island
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -775,7 +775,7 @@ A: Killer7
 - Infinite Launcher
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the merchants real name in the video game Resident Evil 4?
+Q: What is the merchant's real name in the video game "Resident Evil 4"?
 A: It is not mentioned
 - Jeremy
 - Krauser
@@ -835,7 +835,7 @@ Q: What is the official version for the death of Alexei Stukov?
 A: He dies during the final assault on planet Char
 - He commits suicide after his fleet is destroyed
 - He is killed by Samir Duran, because he was a traitor
-- His spaceship is blown up by Prottos forces
+- His spaceship is blown up by Protto's forces
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This sound clip is from what classic Nintendo game?
@@ -846,7 +846,7 @@ A: Super Mario Bros
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This sound clip is from what NES game featuring a creature that could eat anything?
-A: Kirbys Adventure
+A: Kirby's Adventure
 - Metroid
 - Legend of Zelda
 - Super Mario Bros.
@@ -950,7 +950,7 @@ A: Black Dragon
 - Green Dragon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What unit or hero does the phrase Speak up fool belong to?
+Q: What unit or hero does the phrase "Speak up fool" belong to?
 A: Prince Arthas as Dead Knight
 - Ghoul
 - Druid of the Claw
@@ -978,7 +978,7 @@ A: Ancient of Lore
 - Ancient of War
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who rides “Nightsabre Panthers”?
+Q: Who rides "Nightsabre Panthers"?
 A: Huntresses
 - Wind Druids
 - Head Hunters
@@ -1020,7 +1020,7 @@ A: Razor, JV, Kaze, Sonny
 - Webster, Vic, Izzy, Bull
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following refers to the ability to win a Blacklist opponents car in the game Need for Speed: Most Wanted?
+Q: Which of the following refers to the ability to win a Blacklist opponent's car in the game Need for Speed: Most Wanted?
 A: pink slip
 - gold bars
 - orange tye
@@ -1076,7 +1076,7 @@ A: Disguise 8 ranks
 - Alignment: Any evil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the game Dungeons and Dragons, Aamonks Ki Strike ability evolves in what order?
+Q: In the game Dungeons and Dragons, Aamonk's Ki Strike ability evolves in what order?
 A: Magic, Lawful, Adamantine
 - Magic, Adamantine, Lawful
 - Lawful, Magic, Adamantine
@@ -1090,10 +1090,10 @@ A: Barbarian
 - Ranger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the video game The Legend of Zelda: Ocarina of Time, what are the two places where you can get the hylian shield?
+Q: In the video game "The Legend of Zelda: Ocarina of Time", what are the two places where you can get the hylian shield?
 A: Kakariko Graveyard and Hyrule town market.
 - lake Hylia and Hyrule castle.
-- Haunted Wasteland and Zoras domain.
+- Haunted Wasteland and Zora's domain.
 - Goron city and Kokiri forest.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1132,14 +1132,14 @@ A: The Number of the Beast
 - One
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who sings Slow Ride, one of the songs included in Guitar Hero 3?
+Q: Who sings "Slow Ride", one of the songs included in Guitar Hero 3?
 A: Foghat
 - Metallica
 - ZZ Top
 - Sonic Youth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What song by Tenacious D appeared in the video game Guitar Hero 3?
+Q: What song by Tenacious D appeared in the video game "Guitar Hero 3"?
 A: The Metal
 - Lou
 - Bulls On Parade
@@ -1150,7 +1150,7 @@ Q: What is the first place you get a gig at on Guitar Hero 3?
 A: Backyard Bash
 - Fenway Park
 - Yankee Stadium
-- Mitchs Moose Lounge
+- Mitch's Moose Lounge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the way to evolve the pokemon Tangela to tangrowth in the Diamond and Pearl Pokemon series?
@@ -1206,11 +1206,11 @@ Q: In what way can you evolve the pokemon Snorunt into a Frosslass in the Diamon
 A: Use a dawn stone on a female Snorunt.
 - Use a dawn stone on a male Snorunt.
 - Use a shiny stone on a male Snorunt.
-- Use a shiny stone on a females Snorunt.
+- Use a shiny stone on a female's Snorunt.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: How do you evolve a Dusclops into a Duskinoir in Pokemon Diamond and Pearl?
-A: Trade a Dusclops that is holding a reapers cloth.
+A: Trade a Dusclops that is holding a reaper's cloth.
 - Trade a Dusclops.
 - Train Dusclops at night.
 - None of these
@@ -1258,21 +1258,21 @@ A: In the Sea of Sorrows inside Sin
 - Outside Besaid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to Final Fantasy X, what does this sentence in the Al Bhed language translate to: Xna ehi ayo degurk e wouj?
+Q: According to Final Fantasy X, what does this sentence in the Al Bhed language translate to: "Xna ehi ayo degurk e wouj"?
 A: Why are you taking a quiz?
 - How can you ignore a call?
 - Did you see Tidus swim?
 - Why not see snakes a rule!
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Yunas speech at the end of Final Fantasy X, what phrase is an almost direct reference to Tidus?
+Q: In Yuna's speech at the end of Final Fantasy X, what phrase is an almost direct reference to Tidus?
 A: The dreams that have faded
 - The friends who have gone
 - Stand by your friends
 - Life is a game of blitzball
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does Sarias Song do in Legend of Zelda Ocarina of Time?
+Q: What does Saria's Song do in Legend of Zelda Ocarina of Time?
 A: Enables you to talk to Saria
 - Enables you to fly
 - Teleports you to the Hyrule Castle
@@ -1280,13 +1280,13 @@ A: Enables you to talk to Saria
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where can you find the Spiritual Gem of Water in Legend of Zelda and the Ocarina of Time?
-A: Zoras Domain
+A: Zora's Domain
 - Deku Tree
 - Death Moutain
 - Sky World
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What game console is the strategy video game Thrillville available on?
+Q: What game console is the strategy video game "Thrillville" available on?
 A: Xbox/PSP/PS2
 - DS/Gamecube/PS3
 - PSP/PS3/PS2
@@ -1335,7 +1335,7 @@ A: Ice Breath
 - Water attack
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who made the following statement in the game Chrono Cross: I love you so much... That is why I sometimes desire to smash you to bits!!!?
+Q: Who made the following statement in the game Chrono Cross: "I love you so much... That is why I sometimes desire to smash you to bits!!!"?
 A: Fate
 - Kid
 - Lynx
@@ -1349,7 +1349,7 @@ A: Radical Dreamers
 - Dream of the Shore Near Another World
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Chrono Cross character delivered the following words: In your eyes, I perceive both the look of a beauty and the look of a beast.?
+Q: Which Chrono Cross character delivered the following words: "In your eyes, I perceive both the look of a beauty and the look of a beast."?
 A: Fortune Teller
 - Harle
 - Kid
@@ -1398,8 +1398,8 @@ A: Diablos
 - Potions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Final Fantasy VIII, what is Seifers romantic dream?
-A: To be Edeas knight
+Q: In Final Fantasy VIII, what is Seifer's romantic dream?
+A: To be Edea's knight
 - To marry Selphie
 - To date Rinoa
 - To go on holiday with Ade
@@ -1427,8 +1427,8 @@ A: Griever
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these is not included in the game Animal Crossing?
-A: A barbers shop.
-- A tailors shop
+A: A barber's shop.
+- A tailor's shop
 - A dump
 - A museum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1463,7 +1463,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What item do you obtain from the 2006 Runescape Christmas Special?
 A: a reindeer hat
-- a pair of Santas magical boots
+- a pair of Santa's magical boots
 - a Santa hat
 - a polar bear suit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1476,13 +1476,13 @@ A: Naruto
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What did anime character Sasuke say when he received the cursed seal?
-A: Im an avenger.
-- Ill destroy your whole clan.
-- With this power Ill brake every bone in your body.
+A: I'm an avenger.
+- I'll destroy your whole clan.
+- With this power I'll brake every bone in your body.
 - You are dead.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Narutos favorite food?
+Q: What is Naruto's favorite food?
 A: ramen
 - tomatoes
 - pizza
@@ -1519,14 +1519,14 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these is not a stage in the first game of Banjo and Kazooie for Nintendo 64?
 A: Cloud Cuckooland
-- Gobis Valley
-- Mumbos Mountain
+- Gobi's Valley
+- Mumbo's Mountain
 - Freezeezy Peak
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Mad Monster Mansion from the Banjo-Kazooie video game, what is the time shown on the clock above the church?
 A: None of these
-- 13 oclock
+- 13 o'clock
 - The hands are moving
 - Midnight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1574,20 +1574,20 @@ A: Deckard Cain
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the title of the last quest in Act IV of the computer game Diablo II?
-A: Terrors End
+A: Terror's End
 - Diablo: Lord of Terror
 - Revenge
 - Restoration of Goodness
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which one of these songs is NOT in the final section of Guitar Hero III, Lous Inferno?
+Q: Which one of these songs is NOT in the final section of Guitar Hero III, Lou's Inferno?
 A: Stricken
 - Raining Blood
 - One
 - The Number of the Beast
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What song is unlocked after beating Tom Morello in a guitar battle in the video game Guitar Hero III?
+Q: What song is unlocked after beating Tom Morello in a guitar battle in the video game "Guitar Hero III"?
 A: Bulls on Parade
 - She Bangs the Drums
 - Schools out
@@ -1678,7 +1678,7 @@ A: Tyrael
 - Halbu
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Master Chiefs partners in the video game Halo 1.
+Q: Name Master Chief's partners in the video game "Halo 1".
 A: Green Horns
 - Alienators
 - Alien Hunters
@@ -1699,21 +1699,21 @@ A: Hunters
 - Jackals
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the smallest aliens you face in the video game Halo 1?
+Q: What are the smallest aliens you face in the video game "Halo 1"?
 A: Grunts
 - Jackals
 - Hunters
 - Elites
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: These aliens are the protectors of halo in the video game Halo 1.
+Q: These aliens are the protectors of halo in the video game "Halo 1".
 A: Elites
 - Jackals
 - Hunters
 - Grunts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Samus enemies common to nearly every Metroid video game
+Q: What is the name of Samus' enemies common to nearly every Metroid video game?
 A: Space Pirates
 - The Federation
 - The Chozo
@@ -1727,7 +1727,7 @@ A: Varia Suit
 - Phazon Suit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What word is always attached to the names of the shots that come from Samus arm-mounted gun in the Metroid video game?
+Q: What word is always attached to the names of the shots that come from Samus' arm-mounted gun in the Metroid video game?
 A: Beam
 - Rocket
 - Gun
@@ -1741,14 +1741,14 @@ A: Human Female
 - Luminoth Female
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Metroid video game, what is Samus profession?
+Q: In the Metroid video game, what is Samus' profession?
 A: Bounty Hunter
 - Professional Collector
 - Soldier
 - Pirate
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What special abilities are unique to Metroids in the video game series Metroid?
+Q: What special abilities are unique to Metroids in the video game series "Metroid"?
 A: They can suck out your life energy.
 - They can kill by physical contact.
 - They can create lifelike illusions.
@@ -1871,13 +1871,13 @@ Q: Which of these horror movie based games isn't a PC game?
 A: Blade
 - The Mist
 - Alien Trilogy
-- Clive Barkers Undying
+- Clive Barker's Undying
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these games was not developed by New World Computing?
 A: X-COM: UFO Defense
 - Heroes of Might and Magic
-- Planets Edge
+- Planet's Edge
 - Might and Magic
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1923,7 +1923,7 @@ A: Builds a small house around himself
 - Builds a bridge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the reward in RuneScapes 2008 Easter Seasonal Event?
+Q: What was the reward in RuneScape's 2008 Easter Seasonal Event?
 A: a chocatrice cape that turns you into a wrapped egg
 - a chocolate sword that you can eat off of 3 times a day healing 10hp
 - Easter bunny ears that make your speed increase
@@ -1946,7 +1946,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the game Super Mario Kart, what does the mushroom item do to the racer?
 A: gives the racer a short burst of speed
-- poisons the racer so they cant steer correctly
+- poisons the racer so they can't steer correctly
 - makes the racer large to run over other racers
 - slows the racer so they don't go as fast
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1996,7 +1996,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of these games is rogue-like?
 A: Ancient Domains of Mystery
 - Neverwinter Nights
-- Baldurs Gate
+- Baldur's Gate
 - The Elder Scrolls 4 Obvilion
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2009,7 +2009,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these games isn't an action/adventure hybrid?
 A: Grand Theft Auto
-- Kings Quest: Mask of Eternity
+- King's Quest: Mask of Eternity
 - The Nine Lives of the Secret Agent Katt
 - The Adventures of Maddog Williams
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2022,8 +2022,8 @@ A: Caleb
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these isn't a game from the Hugo series?
-A: Hugos Castle of Death
-- Hugos House of Horror
+A: Hugo's Castle of Death
+- Hugo's House of Horror
 - Nightmare 3D
 - Whodunit?
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2043,7 +2043,7 @@ A: Hammer of the Gods
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these games was developed by New World Computing?
-A: Planets Edge
+A: Planet's Edge
 - Pizza Tycoon
 - Blackthrone
 - One Must Fall 2097
@@ -2053,10 +2053,10 @@ Q: Which of these isn't a Sega collection for PC?
 A: Sega Genesis Collection
 - Sonic 3 and Knuckles
 - Sega Smash Pack
-- Sonic Adventure DX: Directors Cut
+- Sonic Adventure DX: Director's Cut
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Nancy Drew conputer games, Nancy Drews trusty sidekicks are cousins George Fayne and this slightly plump blonde.
+Q: In the Nancy Drew conputer games, Nancy Drew's trusty sidekicks are cousins George Fayne and this slightly plump blonde.
 A: Bess
 - Jenny
 - Beth
@@ -2098,9 +2098,9 @@ A: Molly McOwens
 - Sally McDonald
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the computer game Warnings at Waverly Academy, what was pictured on Nancy Drews cabin door?
+Q: In the computer game Warnings at Waverly Academy, what was pictured on Nancy Drew's cabin door?
 A: Mr. Mingles, the cat
-- A butterfly with you and your roommates names in it
+- A butterfly with you and your roommate's names in it
 - it was blank
 - The Waverly Academy crow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2112,7 +2112,7 @@ A: In a briefcase
 - In a bedside picture frame
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Nancy Drew computer game Ghost Dogs of Moon Lake, what is the rangers last name?
+Q: In the Nancy Drew computer game Ghost Dogs of Moon Lake, what is the ranger's last name?
 A: Smith
 - Wilkinson
 - Madison
@@ -2128,7 +2128,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When your raft gets washed up, what is the place it lands (for the first time) in the game Wonderland Online?
 A: Starter Beach
-- Beginners Island
+- Beginner's Island
 - Tutorial Ridge
 - Newbie Point
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2189,7 +2189,7 @@ A: Generator Shaft
 - Garbage Disposal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why is Phatoons eye his weak point in the Metroid series?
+Q: Why is Phatoon's eye his weak point in the Metroid series?
 A: His eye is the only thing that connects him to the material world.
 - He will run away if blinded.
 - His eye is his only weapon.
@@ -2203,7 +2203,7 @@ A: Omega Pirate
 - Elite Pirate
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Nightmares main weapon in the Metroid series?
+Q: What is Nightmare's main weapon in the Metroid series?
 A: Multi-laser system
 - Gravity Manipultain Device
 - Phazon Cannons
@@ -2238,7 +2238,7 @@ A: Paris
 - Hawaii
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the Typhoons Rate of Fire in the Crysis games?
+Q: What is the Typhoon's Rate of Fire in the Crysis games?
 A: 500 Rounds Per second
 - 500 Rounds per minute
 - 720 Rounds per second
@@ -2323,7 +2323,7 @@ A: The Kalphite Queen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these RuneScape weapons is the most powerful?
-A: Ahrims staff
+A: Ahrim's staff
 - Ancient staff
 - Sardomin staff
 - Iban staff
@@ -2387,7 +2387,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What pestilence or disease caused people to turn into zombies and deformed some of them into super mutants in LFD?
 A: The green flu
-- Swines disease
+- Swine's disease
 - The mutant virus
 - Nuclear malaria
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2434,7 +2434,7 @@ A: Hobbit
 - Rito
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these items is always in Links arsenal in the Legend of Zelda games?
+Q: Which of these items is always in Link's arsenal in the Legend of Zelda games?
 A: Boomerang
 - Wand of Gamelon
 - Hookshot
@@ -2455,14 +2455,14 @@ A: Paratroopa
 - Hammer bros.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Mario Superstar Baseball what do you have to you use to unleash your characters super pitch?
+Q: In Mario Superstar Baseball what do you have to you use to unleash your character's super pitch?
 A: A star
 - A heart
 - A fire flower
 - A credit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Luigis power shot in Mario Power Tennis?
+Q: What is Luigi's power shot in Mario Power Tennis?
 A: A hammer
 - He sucks the ball with a vacuum.
 - He jumps really high and slams the ball.
@@ -2484,7 +2484,7 @@ A: snes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these games was not released by Nintendo?
-A: Assassins Creed
+A: Assassin's Creed
 - Warioware
 - Mario Galaxy
 - Star Fox
@@ -2567,7 +2567,7 @@ A: Marcus Fenix
 - Baird
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In video game Gears of War, these creatures let loose loud piercing shrieks when they attack but are generally easy to kill.
+Q: In video game "Gears of War", these creatures let loose loud piercing shrieks when they attack but are generally easy to kill.
 A: Wretches
 - Drones
 - Corpsers
@@ -2619,7 +2619,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What is the name of the city in Runescape that you unlock after the Lost City Quest?
 A: Zanaris
 - Falador
-- Catherbys
+- Catherby's
 - Camalot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2644,7 +2644,7 @@ A: Kaede
 - Dan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Killer7, what is the character Con Smiths’ age?
+Q: In Killer7, what is the character Con Smiths' age?
 A: 14
 - 17
 - It is not stated.
@@ -2658,14 +2658,14 @@ A: Tara Strong
 - E.G Daily
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of character Iwazarus ex-wife in the action/adventure game Killer7?
+Q: What is the name of character Iwazaru's ex-wife in the action/adventure game Killer7?
 A: Mizaru
 - None of the above
 - Mizaro
 - Mizari
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the game Killer7, what is the name of Harmans maid?
+Q: In the game Killer7, what is the name of Harman's maid?
 A: Samantha
 - Susan
 - Suzie
@@ -2679,7 +2679,7 @@ A: Maid uniform
 - Evening gown
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Mask De Smith’s profession before coming apart of the killers’ team in Killer7?
+Q: What was Mask De Smith's profession before coming apart of the killers' team in Killer7?
 A: Professional wrestler
 - Costume artist
 - Professional boxer
@@ -2693,35 +2693,35 @@ A: Christopher Mills
 - Travis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Besides your Avatar, what other characters can you get at the beginning of the game Baldurs Gate II: Shadows of Amn?
+Q: Besides your Avatar, what other characters can you get at the beginning of the game Baldur's Gate II: Shadows of Amn?
 A: Imoen, Jahiera, Minsc
 - Aerie, Jahiera, Jan
 - Khalid, Jahiera, Minsc
 - Valygar, Jahiera, Minsc
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where can you get the gauntlets of ogre power in the game Baldurs Gate II: Shadows of Amn?
+Q: Where can you get the gauntlets of ogre power in the game Baldur's Gate II: Shadows of Amn?
 A: The Planar Sphere
-- The Shadow thieves cellar
+- The Shadow thieves' cellar
 - The Temple ruins
 - The Planar prison
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What ranger can you save in the game Baldurs Gate II: Shadows of Amn by defeating the Shadow lord in the ruin temple?
+Q: What ranger can you save in the game Baldur's Gate II: Shadows of Amn by defeating the Shadow lord in the ruin temple?
 A: Merella
 - Valygar
 - Minsc
 - Drizzt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What organization takes Imoen from you, after you escape the first level in the game Baldurs Gate II: Shadows of Amn?
+Q: What organization takes Imoen from you, after you escape the first level in the game Baldur's Gate II: Shadows of Amn?
 A: The Cowled Wizards
 - The Athkatla Guard
 - The Emerald warriors
 - The Shadow Thieves
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who kidnaps Nalia in the game Baldurs Gate II: Shadows of Amn?
+Q: Who kidnaps Nalia in the game Baldur's Gate II: Shadows of Amn?
 A: Isaea Roenal
 - Jon Irenicus
 - Corieg Axehand
@@ -2749,105 +2749,105 @@ A: wolf
 - penguin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the dog the main character is trying to save in the Dogs Life video game?
+Q: What is the name of the dog the main character is trying to save in the Dog's Life video game?
 A: Daisy
 - Butter
 - Jesse
 - Katie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What changes on the dog every time you go to a different Poodle Parlour in the video game Dogs Life?
+Q: What changes on the dog every time you go to a different Poodle Parlour in the video game "Dog's Life"?
 A: his collar
 - his attitude
 - the markings on his coat
 - his leash
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At what location do you first have to run away from the dog catcher in the Dogs Life video game?
+Q: At what location do you first have to run away from the dog catcher in the Dog's Life video game?
 A: Village center
 - Boom City Park
 - Lake Minniwahwah Cafe
 - Farmhouse
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When you pick up scents in the game Dogs Life, which of the following is not part of a competition with another dog?
+Q: When you pick up scents in the game Dog's Life, which of the following is not part of a competition with another dog?
 A: Barking competition
 - Marking territory
 - Digging holes
 - Doing tricks
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the names of Miss Peaches henchmen in the Dogs Life game?
+Q: What are the names of Miss Peaches' henchmen in the Dog's Life game?
 A: Wayne and Dwayne
 - Bob and Rob
 - Ryan and Bryan
 - John and Ron
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Dogs Life video game, what challenge do the purple scents start?
+Q: In the Dog's Life video game, what challenge do the purple scents start?
 A: Collect them all before time runs out
 - Obtain more territory than the other dog
 - Dig holes faster than the other dog
 - Get all the food before the other dog does
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What improves your speed, stamina, and health in the game Dogs Life?
+Q: What improves your speed, stamina, and health in the game Dog's Life?
 A: bones
 - washing
 - people
 - collars
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is NOT found at the grooming parlour in the video game Dogs Life?
+Q: Which of the following is NOT found at the grooming parlour in the video game "Dog's Life"?
 A: shaver
 - scissors
 - shower head
 - a sponge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the radio show in the game Dogs Life?
+Q: What is the name of the radio show in the game Dog's Life?
 A: The Loud Brothers Live
 - Lake Minniwahah Chat
 - Miss Peaches Radio Show
 - Blues, Smooths, and Clues Live
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What button do you press to dig in Dogs Life (PS2)?
+Q: What button do you press to dig in Dog's Life (PS2)?
 A: Circle
 - Cross
 - Square
 - Triangle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What color is Miss Peaches hair in the video game Dogs Life?
+Q: What color is Miss Peaches' hair in the video game "Dog's Life"?
 A: Orange
 - Brown
 - Blonde
 - Black
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where is the Lucky 7s Machine located in the game Dogs Life?
+Q: Where is the Lucky 7s Machine located in the game Dog's Life?
 A: Lake Minniwahwah Cafe
 - Lake Minniwahwah Slopes
 - Lake Minniwahwah Hotel
 - Lake Minniwahwah Mountain Top
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Dogs Life video game, what is the name of the group of bandits at Boom City?
+Q: In the Dog's Life video game, what is the name of the group of bandits at Boom City?
 A: The Sleeping Bandits
 - The Danger Bandits
 - The Ruthless Bandits
 - The Masked Bandits
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What color is the jacket the girl wants you to get from the ski slopes in the video game Dogs Life?
+Q: What color is the jacket the girl wants you to get from the ski slopes in the video game "Dog's Life"?
 A: yellow
 - black
 - white
 - red
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Dogs Life video game, what does the girl NOT ask you to bring to make her snowman?
+Q: In the Dog's Life video game, what does the girl NOT ask you to bring to make her snowman?
 A: a scarf
 - a hat
 - twigs

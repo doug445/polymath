@@ -1,11 +1,11 @@
 # category: Religion (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
-Q: What Hollywood actor portrayed Casanova in the 2005 movie entitled Casanova, based on the life of the popular adventurer?
+Q: What Hollywood actor portrayed Casanova in the 2005 movie entitled "Casanova", based on the life of the popular adventurer?
 A: Heath Ledger
 - Johnny Depp
 - Antonio Banderas
@@ -55,7 +55,7 @@ A: The Parable of the Old Men and the Young
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the Horsemen of the Apocalypse is the first to be called out?
-A: White Horse (Conquest )
+A: White Horse (Conquest)
 - Black Horse (Famine)
 - Red Horse (War)
 - Pale/Green Horse (Death)
@@ -89,7 +89,7 @@ A: John
 - James
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the New Testament, who obtained permission to take Jesus Christs body down from the cross and place it in the tomb?
+Q: According to the New Testament, who obtained permission to take Jesus Christ's body down from the cross and place it in the tomb?
 A: Joseph of Arimathea
 - Joseph of Antioch
 - Mary Magdalene
@@ -110,7 +110,7 @@ A: Cain
 - Abel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Gods son according to the Bible?
+Q: Who was God's son according to the Bible?
 A: Jesus
 - John
 - Peter
@@ -124,7 +124,7 @@ A: Gabriel
 - Peter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Jesus earthly father according to the Bible?
+Q: Who was Jesus' earthly father according to the Bible?
 A: Joseph
 - Solomon
 - no one
@@ -173,7 +173,7 @@ A: Aeromancy
 - Bibliomancy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This method uses books for predicting ones future. The person should take a book, open to a random page and read a passage. Then he should interpret it.
+Q: This method uses books for predicting one's future. The person should take a book, open to a random page and read a passage. Then he should interpret it.
 A: Bibliomancy
 - Geomancy
 - Hydromancy
@@ -271,7 +271,7 @@ A: purgatory
 - apocrypha
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This part of the Catholic mass, in which the priest asks God to change the bread and wine into Jesus body and blood, is called what?
+Q: This part of the Catholic mass, in which the priest asks God to change the bread and wine into Jesus' body and blood, is called what?
 A: consecration
 - invocation
 - offertory
@@ -299,14 +299,14 @@ A: saint
 - angel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the Catholic church teach about Mary, Jesus mother?
+Q: What does the Catholic church teach about Mary, Jesus' mother?
 A: She was a virgin until her death.
 - She was a virgin when Jesus was born, but not necessarily after.
 - Joseph divorced her quietly after Jesus was born.
 - She was a virgin when Jesus was conceived, but not necessarily after.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Bibles description of the creation of the world, on what day of the week were the sun, moon, and stars formed?
+Q: According to the Bible's description of the creation of the world, on what day of the week were the sun, moon, and stars formed?
 A: Fourth
 - Second
 - Third
@@ -327,14 +327,14 @@ A: Luke, Chapter 2
 - Matthew, Chapter 2
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the biblical texts, whom do these words belong to: Thou shalt have no other gods before me!?
+Q: According to the biblical texts, whom do these words belong to: "Thou shalt have no other gods before me!"?
 A: God
 - Moses
 - Aaron
 - Miriam
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Ruths mother-in-law according to biblical texts?
+Q: Who was Ruth's mother-in-law according to biblical texts?
 A: Naomi
 - Mara
 - Orpah
@@ -355,7 +355,7 @@ A: Disobedience
 - Blasphemy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Bibles interpretation of Moses life, who ran along the bank to make sure that Moses was alright in his basket after he was set adrift on the Nile river?
+Q: According to the Bible's interpretation of Moses' life, who ran along the bank to make sure that Moses was alright in his basket after he was set adrift on the Nile river?
 A: His sister
 - His brother
 - His mother
@@ -369,7 +369,7 @@ A: Drawn out
 - Conceived by a Hebrew
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Mosess brother according to the Bible?
+Q: What was the name of Moses's brother according to the Bible?
 A: Aaron
 - Clive
 - Peter
@@ -390,7 +390,7 @@ A: He killed an Egyptian
 - He killed the Pharaoh
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the last chapters of Exodus, what was the Tabernacle, which was built after the Israelites passed safely the Red Sea with Gods help?
+Q: According to the last chapters of Exodus, what was the Tabernacle, which was built after the Israelites passed safely the Red Sea with God's help?
 A: A portable place of worship
 - A vehicle with a prayer altar
 - A portable prayer altar
@@ -411,7 +411,7 @@ A: Michael
 - Gabriel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was emperor of Rome at the time of Jesus death?
+Q: Who was emperor of Rome at the time of Jesus' death?
 A: Tiberius
 - Augustus
 - Caligula
@@ -481,7 +481,7 @@ A: The spirits
 - The demons
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Voodoos equivalent in Cuba is Santeria. Do you know which the equivalent of Voodoo in Brazil is?
+Q: Voodoo's equivalent in Cuba is Santeria. Do you know which the equivalent of Voodoo in Brazil is?
 A: Macumba
 - Maabaa
 - Mooboo
@@ -516,7 +516,7 @@ A: Abraham, Issac, Jacob
 - David, Joshua, Solomon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Judaism, who was Joshuas father?
+Q: In Judaism, who was Joshua's father?
 A: Nun
 - Abraham
 - Solomon
@@ -537,14 +537,14 @@ A: Mazel Tov
 - Oy Vey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the Baal Shem Tov ?
+Q: Who was the Baal Shem Tov?
 A: The founder of Chassidism
 - The founder of the Bnai Brith
 - The first Premier of Israel
 - The first President of Israel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the second half of the Acts of the Apostles, what was Pauls name before God changed it?
+Q: According to the second half of the Acts of the Apostles, what was Paul's name before God changed it?
 A: Saul
 - Peter
 - Luke
@@ -579,7 +579,7 @@ A: A tallit
 - A mezzuzah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Even when Jewish men are not reading Torah, they wear a garment with fringes with knots. It is worn under the shirt with the fringes exposed. What is this garment called ?
+Q: Even when Jewish men are not reading Torah, they wear a garment with fringes with knots. It is worn under the shirt with the fringes exposed. What is this garment called?
 A: Tallit katan
 - Yarmulka
 - Tephilin
@@ -727,16 +727,16 @@ A: Billiard table business
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Isachar Zacharie, an English born Jew, who was related to important American politicians, worked as what?
-A: Lincolns podiatrist
-- Al Gores press secretary
+A: Lincoln's podiatrist
+- Al Gore's press secretary
 - The first Jewish Prime Minister
-- Washingtons lawyer in Virginia
+- Washington's lawyer in Virginia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Why was Rabbi David Einhorn, a German rabbi and later leader of the Jewish reform movement in the United States, forced to leave Baltimore in 1861, during the Civil War?
 A: He preached against slavery
 - He expressed too radical views
-- He insulted the Governor of Maryland,Thomas Hicks
+- He insulted the Governor of Maryland, Thomas Hicks
 - He insulted the Mayor of Baltimore, George Williams
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -908,7 +908,7 @@ A: Bathsheba
 - Michal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Biblical woman couldn't have children, but finally God granted her a son, who was to be named Samuel and become one of the Bibles most prolific prophets of all time.
+Q: This Biblical woman couldn't have children, but finally God granted her a son, who was to be named Samuel and become one of the Bible's most prolific prophets of all time.
 A: Hannah
 - Abigail
 - Peninnah
@@ -936,14 +936,14 @@ A: Rehab
 - Rachel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Bible, this woman gave birth to male twins and as she was in labor the twins jostled each other, one babys hand grasping the heel of the other infants foot.
+Q: In the Bible, this woman gave birth to male twins and as she was in labor the twins jostled each other, one baby's hand grasping the heel of the other infant's foot.
 A: Rebekah
 - Rachel
 - Leah
 - Hagar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Biblical woman poured perfume on Jesus feet and wiped them with her hair.
+Q: This Biblical woman poured perfume on Jesus' feet and wiped them with her hair.
 A: Mary
 - Keturah
 - Samaritan woman
@@ -957,7 +957,7 @@ A: Ruth
 - Esther
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these architects designed St. Peters Basilica in Rome?
+Q: Which of these architects designed St. Peter's Basilica in Rome?
 A: Carlo Marchionni
 - Donato di Niccolò di Betto Bardi
 - Michelangelo di Lodovico Buonarroti Simoni
@@ -985,7 +985,7 @@ A: Hank Greenberg
 - King Kong Keller
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On Columbus first trip to the new world, many Jews were employed by Columbus. What was the highest job held by a Jew?
+Q: On Columbus' first trip to the new world, many Jews were employed by Columbus. What was the highest job held by a Jew?
 A: Translator
 - Weatherman
 - Treasurer
@@ -1027,7 +1027,7 @@ A: taken from the water
 - sour
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the subject of the first Book of the Talmud ?
+Q: What is the subject of the first Book of the Talmud?
 A: Blessings
 - There is no first book
 - Civil Torts
@@ -1051,7 +1051,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: On the holy day, Simchat Torah, Jews finish reading the five books of the Torah and do what immediately after?
 A: Start again
 - Throw a party
-- Discuss the days events
+- Discuss the day's events
 - Have a meal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1111,14 +1111,14 @@ A: Matthew
 - Luke
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Abrahams wife according to the book of Genesis?
+Q: What was the name of Abraham's wife according to the book of Genesis?
 A: Sarah
 - Rebekah
 - Rachel
 - Leah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Isaacs wife according to the book of Genesis?
+Q: What was the name of Isaac's wife according to the book of Genesis?
 A: Rebekah
 - Leah
 - Rachel
@@ -1126,10 +1126,10 @@ A: Rebekah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The book of Genesis tells that when Esau and Jacob were born, Jacob grabbed hold of what?
-A: Esaus heel
-- Esaus hand
-- Esaus hair
-- Esaus food
+A: Esau's heel
+- Esau's hand
+- Esau's hair
+- Esau's food
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: According to the Torah, what did Esau trade his birthright with Jacob for?
@@ -1139,7 +1139,7 @@ A: Bread and lentil stew
 - Manna
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Jacobs first wife in the book of Genesis?
+Q: Who was Jacob's first wife in the book of Genesis?
 A: Leah
 - Sarah
 - Rebekah
@@ -1167,7 +1167,7 @@ A: Nancy Cartwright
 - Harry Shearer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Scientologist played the wife of “The King of Queens?
+Q: Which Scientologist played the wife of "The King of Queens"?
 A: Leah Remini
 - Juliette Lewis
 - Mimi Rogers
@@ -1328,7 +1328,7 @@ A: In 638
 - In 1040
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Jesus birthplace according to the Bible?
+Q: What is Jesus' birthplace according to the Bible?
 A: Bethlehem
 - Jerusalem
 - Constantinople
@@ -1377,21 +1377,21 @@ A: Moab
 - Judah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Book of Ruth, who was Ruths mother-in-law that she would not abandon?
+Q: In the Book of Ruth, who was Ruth's mother-in-law that she would not abandon?
 A: Naomi
 - Mary
 - Orpah
 - Rahab
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Ruths sister-in-law according to the Book of Ruth?
+Q: Who was Ruth's sister-in-law according to the Book of Ruth?
 A: Orpah
 - Oprah
 - Rahab
 - Naomi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Book of Ruth, after the deaths of Naomis husband and her two sons, Naomi wanted to leave Moab. Where did she go?
+Q: In the Book of Ruth, after the deaths of Naomi's husband and her two sons, Naomi wanted to leave Moab. Where did she go?
 A: Bethlehem
 - Joppa
 - Jerusalem
@@ -1412,7 +1412,7 @@ A: His sandal
 - His cloak
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Ruth and Boazs son in the Book of Ruth?
+Q: What was the name of Ruth and Boaz's son in the Book of Ruth?
 A: Obed
 - Jesse
 - David
@@ -1512,12 +1512,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first President of Israel?
 A: Chaim Weizmann
-- David ben -Gurion
+- David ben - Gurion
 - Golda Meir
 - Mosahe Dayan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was famous for saying We will fight the War [WWII] as if there were no White Paper and the White paper as if there were no war.?
+Q: Who was famous for saying "We will fight the War [WWII] as if there were no White Paper and the White paper as if there were no war."?
 A: David Ben-Gurion
 - Menachem Begin
 - Moshe Dayan
@@ -1533,8 +1533,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the term Chabad, as in Chabad Hasidism, mean?
 A: It stands for wisdaom, understanding and knowledge.
-- Its the name of the place where this form of Hasidism began
-- Its the name of the first Chabad Rabbi.
+- It's the name of the place where this form of Hasidism began
+- It's the name of the first Chabad Rabbi.
 - It stands for healing the World.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1545,7 +1545,7 @@ A: Nebuchadnezzar
 - Belshazzar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Book of Daniel, upon his arrival in Babylon, what was Daniels name changed to?
+Q: According to the Book of Daniel, upon his arrival in Babylon, what was Daniel's name changed to?
 A: Belteshazzar
 - Meshach
 - Belshazzar
@@ -1566,14 +1566,14 @@ A: A statue
 - A temple
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In King Nebuchadnezzars dream from the second chapter of the Book of Daniel, what kingdom does the head of gold represent?
+Q: In King Nebuchadnezzar's dream from the second chapter of the Book of Daniel, what kingdom does the head of gold represent?
 A: Babylonian Empire
 - Roman Empire
 - Medo-Persia Empire
 - Greek Empire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kingdom do the legs of iron represent in King Nebuchadnezzars dream in the second chapter of the Book of Daniel?
+Q: What kingdom do the legs of iron represent in King Nebuchadnezzar's dream in the second chapter of the Book of Daniel?
 A: Roman Empire
 - Medo-Persian Empire
 - Greek Empire
@@ -1602,7 +1602,7 @@ A: Belshazzar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the Book of Daniel, what did King Darius decree would happen if anyone prayed to any god or person, except for him for a period of 30 days?
-A: They would be thrown into the lions den.
+A: They would be thrown into the lions' den.
 - They would be beheaded.
 - They would be stoned.
 - They would be thrown into a fiery furnace.
@@ -1630,9 +1630,9 @@ A: He produced the first Yiddish play in then USA.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the name of the first union for actors in the US?
-A: The Hebrew Actors Union
+A: The Hebrew Actor's Union
 - The Screen Actors Guild
-- The Yiddish Actors Union
+- The Yiddish Actor's Union
 - The Jewish Actors Guild
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1709,7 +1709,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Who is Gal Friedman?
 A: He was the first Israeli to win an Olympic gold medal.
 - He was the first Israeli UN Ambassador.
-- She was Israels first Ambassador to the USA.
+- She was Israel's first Ambassador to the USA.
 - She was the first Israeli to win a Nobel Prize.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1734,7 +1734,7 @@ A: Chagal
 - Picasso
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This great proponent for peace and understanding, who was Mayor of Jerusalem for 28 years, died in January , 2007.
+Q: This great proponent for peace and understanding, who was Mayor of Jerusalem for 28 years, died in January, 2007.
 A: Teddy Kollek
 - Moshe Tellek
 - Ariel Sharon
@@ -1764,7 +1764,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Jewish traditions, what is the ceremony for the naming of a female baby on the evening of her fifth day?
 A: The Eve of the Sixth
-- Sarahs Ceremony
+- Sarah's Ceremony
 - The Confirmation
 - Pinyin Ha-ben
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1846,14 +1846,14 @@ A: Samuel
 - Saul
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Bible, David played this instrument to Israels first king, Saul.
+Q: According to the Bible, David played this instrument to Israel's first king, Saul.
 A: Harp
 - Bongos
 - Flute
 - Guitar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Davids father according to the Bible?
+Q: Who was David's father according to the Bible?
 A: Jesse
 - Samuel
 - Solomon
@@ -1930,14 +1930,14 @@ A: Gez
 - Hausau
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Israels number one agricultural export?
+Q: What is Israel's number one agricultural export?
 A: flowers
 - bananas
 - seedless watermelon
 - oranges
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What term is used to describe a persons return to live in Israel?
+Q: What term is used to describe a person's return to live in Israel?
 A: aliyah
 - midinayah
 - shiddoch
@@ -2028,7 +2028,7 @@ A: My Shepherd
 - My Hope
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The following lines are from which psalm? For You formed my inward parts; You wove me in my mothers womb. I will give thanks to You, for I am fearfully and wonderfully made.
+Q: The following lines are from which psalm? For You formed my inward parts; You wove me in my mother's womb. I will give thanks to You, for I am fearfully and wonderfully made.
 A: Psalm 139
 - Psalm 23
 - Psalm 150
@@ -2294,7 +2294,7 @@ A: in the groin
 - in the arm
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Percival was the first knight in Arthurian legend to see the Holy Grail in the castle of the Fisher King. He could not heal the King’s wound, though. Why?
+Q: Percival was the first knight in Arthurian legend to see the Holy Grail in the castle of the Fisher King. He could not heal the King's wound, though. Why?
 A: He did not ask the right question.
 - He was not well-intentioned.
 - He was not the chosen one.
@@ -2308,7 +2308,7 @@ A: Galahad
 - Lancelot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the mystery novel The Da Vinci Code by Dan Brown the secrets of the Holy Grail are kept by this secret society.
+Q: In the mystery novel "The Da Vinci Code" by Dan Brown the secrets of the Holy Grail are kept by this secret society.
 A: The priory of Sion
 - The order of the Phoenix
 - The Illuminati
@@ -2322,7 +2322,7 @@ A: Alfred, Lord Tennyson
 - Walter Scott
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The search for The Holy Grail is one of the central themes in the opera Persifal by this German composer.
+Q: The search for The Holy Grail is one of the central themes in the opera "Persifal" by this German composer.
 A: Richard Wagner
 - Karl Maria von Webber
 - Robert Schumann
@@ -2374,7 +2374,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In 1656 the first Jewish cemetery in the USA was founded in this city.
 A: New York City, NY
 - Philadelphia, PA
-- Newport , RI
+- Newport, RI
 - Charleston, SC
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2420,7 +2420,7 @@ A: Uriah Phillip Levy
 - Asser Lev
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Bnai Brit , a well known social welfare organization, was formed to help people who suffered in this American tragedy.
+Q: The Bnai Brit, a well known social welfare organization, was formed to help people who suffered in this American tragedy.
 A: The great Chicago fire.
 - The sinking of the Chalmers
 - The Civil War
@@ -2639,13 +2639,13 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these churches was designed by Isidore of Miletus and Anthemius of Tralles, who were professors of geometry at the University of Constantinople?
 A: Hagia Sophia
-- Saint Catherine’s Monastery
+- Saint Catherine's Monastery
 - None of these
 - The Church of Our Lady Mary of Zion
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which monastery lies at the foot of Mount Sinai, where, according to the Hebrew Bible, Moses received the Ten Commandments from God?
-A: Saint Catherine’s Monastery
+A: Saint Catherine's Monastery
 - St. Anthony Monastery
 - St. Simeon Monastery
 - St. Paul Monastery
@@ -2679,7 +2679,7 @@ A: All of these
 - Arcana Coelestia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What happened in April 1745, when Emanuel Swedenborg was having dinner in a private room at a London tavern.
+Q: What happened in April 1745, when Emanuel Swedenborg was having dinner in a private room at a London tavern?
 A: All of these
 - Darkness fell upon his eyes.
 - He hurried home.
@@ -2693,14 +2693,14 @@ A: The Torah
 - The Bible
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Judaism, who is considered to be the first Jew ?
+Q: In Judaism, who is considered to be the first Jew?
 A: Abraham
 - Moses
 - Noah
 - Adam
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the context of Judaism, who was Abrahams wife ?
+Q: In the context of Judaism, who was Abraham's wife?
 A: Sarah
 - Leah
 - Rachel
@@ -2784,28 +2784,28 @@ A: Adam
 - The birds of prey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Abrahams first wife?
+Q: What was the name of Abraham's first wife?
 A: Sarah
 - Haggar
 - Haggai
 - Ruth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Issacs wife according to Genesis?
+Q: Who was Issac's wife according to Genesis?
 A: Rebecca
 - Leah
 - Rachel
 - Ruth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Judaism has three Patriarchs -Abraham, Issac, and Jacob. Who are the four Matriarchs?
+Q: Judaism has three Patriarchs - Abraham, Issac, and Jacob. Who are the four Matriarchs?
 A: Sarah, Rebecca, Leah, Rachel
 - Sarah, Rebecca, Ruth, Naomi
-- Sarah , Rebecca , Rachel, Ruth
-- Sarah , Rebecca , Leah, Ruth
+- Sarah, Rebecca, Rachel, Ruth
+- Sarah, Rebecca, Leah, Ruth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not one of Jacobs twelve sons?
+Q: Which of these is not one of Jacob's twelve sons?
 A: Ephraim
 - Naphtali
 - Gad
@@ -2861,7 +2861,7 @@ A: King Herod
 - King Darius
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Bible after Sarahs death, Abraham married another woman. What was her name?
+Q: According to the Bible after Sarah's death, Abraham married another woman. What was her name?
 A: Keturah
 - Jessica
 - Naomi
@@ -2875,7 +2875,7 @@ A: Dan
 - Levi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Biblical character is Jacobs father-in-law as well as father of Rachel and Leah.
+Q: This Biblical character is Jacob's father-in-law as well as father of Rachel and Leah.
 A: Laban
 - Terah
 - Noah
@@ -2939,13 +2939,13 @@ A: Someone who believes only what he sees
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following can be described as a prodigal son?
-A: A young man who wastes his parents money on parties
+A: A young man who wastes his parents' money on parties
 - The youngest son in the family
 - A son that is very obedient and does dutifully everything his parents tell him
 - The firstborn son
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the sentence Ann was the apple of Marks eye tell us about the relation between those two?
+Q: What does the sentence Ann was the apple of Mark's eye tell us about the relation between those two?
 A: Mark is deeply in love with Ann.
 - Mark hates Ann.
 - Ann is deeply in love with Mark.
@@ -2959,7 +2959,7 @@ A: Wisdom
 - Hunger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What message am I conveying, if I say I don't know him from Adam?
+Q: What message am I conveying, if I say "I don't know him from Adam"?
 A: The person is completely unknown to me.
 - I know very little about the person.
 - In spite of the negative form, the idiom means that you know someone very well.
@@ -2975,7 +2975,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: If John knows Mary in the biblical sense, what can we say about the pair?
 A: They have had sex.
-- Mary is Johns sister.
+- Mary is John's sister.
 - Their parents decided about their marriage.
 - They are in a Platonic relationship (ie. love, but no sex).
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2994,7 +2994,7 @@ A: Jesus
 - Paul
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What character from the Bible said the following? Get rid of that slave woman and her son, for that slave womans son will never share in the inheritance with my son Isaac.
+Q: What character from the Bible said the following? Get rid of that slave woman and her son, for that slave woman's son will never share in the inheritance with my son Isaac.
 A: Sarah
 - Ruth
 - Leah

@@ -1,7 +1,7 @@
 # category: History (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -33,7 +33,7 @@ A: Bill Clinton
 - Richard Nixon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On August 17, 1999 this disaster took the lives of 15 000 and injured 23 000 people in western Turkey.
+Q: On August 17, 1999 this disaster took the lives of 15 000 and injured 23 000 people in western "Turkey".
 A: Earthquake
 - Tsunami
 - Avalanche
@@ -61,7 +61,7 @@ A: Secretary of State
 - National Security Advisor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of these cities has been Japans capital in the past.
+Q: One of these cities has been Japan's capital in the past.
 A: Kyoto
 - Yokohama
 - Hiroshima
@@ -77,7 +77,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Philip II of France, Richard I of England and Frederick I led this campaign.
 A: Third Crusade
-- Childrens Crusade
+- Children's Crusade
 - Albigensian Crusade
 - Fourth Crusade
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -110,7 +110,7 @@ A: Me-262
 - MIG-3
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which member of the Nazi Party was known as Adolph Hitlers first architect of the Third Reich?
+Q: Which member of the Nazi Party was known as Adolph Hitler's first architect of the Third Reich?
 A: Albert Speer
 - Rudolph Hess
 - Hermann Goring
@@ -124,21 +124,21 @@ A: Dunkirk
 - Toulon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which American politician said the following about liberty: They that can give up essential liberty to obtain a little temporary safety deserve neither liberty nor safety.”?
+Q: Which American politician said the following about liberty: "They that can give up essential liberty to obtain a little temporary safety deserve neither liberty nor safety."?
 A: Benjamin Franklin
 - Thomas Jefferson
 - Abraham Lincoln
 - George Washington
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which US President delivered the following words: Ask not what your country can do for you, ask what you can do for your country.?
+Q: Which US President delivered the following words: "Ask not what your country can do for you, ask what you can do for your country."?
 A: John F. Kennedy
 - William J. Clinton
 - Franklin D. Roosevelt
 - Abraham Lincoln
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which US President said these words: A democracy is nothing more than mob rule, where fifty-one percent of the people may take away the rights of the other forty-nine.?
+Q: Which US President said these words: "A democracy is nothing more than mob rule, where fifty-one percent of the people may take away the rights of the other forty-nine."?
 A: Thomas Jefferson
 - Abraham Lincoln
 - Benjamen Franklin
@@ -173,7 +173,7 @@ A: Georgi Zhukov
 - Nicholas Nikolaevich
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This island was Englands first overseas colony.
+Q: This island was England's first overseas colony.
 A: Newfoundland
 - Rhodes
 - Iceland
@@ -194,14 +194,14 @@ A: New York
 - New Orleans
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On July 1, 1997, the former British colony of Hong Kong reunified with the Peoples Republic of China. This man was the last governor of Hong Kong.
+Q: On July 1, 1997, the former British colony of Hong Kong reunified with the People's Republic of China. This man was the last governor of Hong Kong.
 A: Chris Patten
 - Henry Tang
 - Tung Chee Hwa
 - Donald Tsang
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the nickname of Tom Cruises character in Top Gun?
+Q: What was the nickname of Tom Cruise's character in Top Gun?
 A: Maverick
 - Goose
 - Iceman
@@ -215,10 +215,10 @@ A: Boston Celtics
 - Chicago Bulls
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these songs was not on Bon Jovis chart-topping 1986 album Slippery When Wet?
-A: Ill Be There for You
+Q: Which of these songs was not on Bon Jovi's chart-topping 1986 album Slippery When Wet?
+A: I'll Be There for You
 - Never Say Goodbye
-- Livin on a Prayer
+- Livin' on a Prayer
 - Wanted Dead Or Alive
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -229,14 +229,14 @@ A: Space Shuttle Challenger explodes
 - Pope John Paul II officially visits the Synagogue of Rome
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which one of these actors was not in the Academy Award winning Oliver Stone film Platoon?
+Q: Which one of these actors was not in the Academy Award winning Oliver Stone film "Platoon"?
 A: Tom Cruise
 - Tom Berenger
 - Charlie Sheen
 - Johnny Depp
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On what album released in 1986 would I find the following lyrics: When I was 17 I did what people told me, Did what my father said and let my mother mold me
+Q: On what album released in 1986 would I find the following lyrics: "When I was 17 I did what people told me, Did what my father said and let my mother mold me"
 A: Control - Janet Jackson
 - True Stories - Talking Heads
 - Raising Hell - Run DMC
@@ -245,8 +245,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What southern sitcom, which debuted in 1986, are the following characters from: Julia, Suzanne, Mary Jo, Charlene, Anthony and Bernice?
 A: Designing Women
-- Mamas Family
-- Its A Living
+- Mama's Family
+- It's A Living
 - The Golden Girls
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -369,7 +369,7 @@ A: Billy Joel
 - Elton John
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This group is known for their 1984 song Were Not Gonna Take It.
+Q: This group is known for their 1984 song "We're Not Gonna Take It".
 A: Twisted Sister
 - Quiet Riot
 - Ratt
@@ -390,7 +390,7 @@ A: Bob Dylan
 - Janis Joplin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In this 1979 movie, Claude Bukowski, a boy from Oklahoma, visits New York City and befriends a group of hippies before being sent to an Army training camp.
+Q: In this 1979 movie, "Claude Bukowski", a boy from Oklahoma, visits New York City and befriends a group of hippies before being sent to an Army training camp.
 A: Hair
 - The Misfits
 - The Strawberry Statement
@@ -411,7 +411,7 @@ A: University of California, Berkeley
 - Florida International University
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which British band released the hit single Hippy Hippy Shake in 1963?
+Q: Which British band released the hit single "Hippy Hippy Shake" in 1963?
 A: The Swinging Blue Jeans
 - The Kinks
 - The Rolling Stones
@@ -453,7 +453,7 @@ A: Operation Rolling Thunder
 - Operation Arc Light
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This US President introduced his policy of ‘vietnamization’- enabling the South Vietnamese to take more responsibility for fighting the war on their own.
+Q: This US President introduced his policy of 'vietnamization'- enabling the South Vietnamese to take more responsibility for fighting the war on their own.
 A: Richard Nixon
 - Lyndon Johnson
 - Harry Truman
@@ -498,11 +498,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Ulysses S. Grant and Robert E. Lee served together in which military conflict, regarded as a prelude to the American Civil War?
 A: Mexican War
 - Indian War
-- Harpers Ferry
+- Harper's Ferry
 - Bleeding Kansas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What play was President Lincoln watching at Fords Theatre, when he was assassinated by a Southern sympathizer from Maryland?
+Q: What play was President Lincoln watching at Ford's Theatre, when he was assassinated by a Southern sympathizer from Maryland?
 A: Our American Cousin
 - Othello
 - Our Fair Lady
@@ -517,7 +517,7 @@ A: English Civil War
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Battle of Grunwald, the Battle of Chojnice, and the Battle of Swiecin are three battles fought during this war.
-A: Thirteen Years War
+A: Thirteen Years' War
 - Breton War of Succession
 - Onin War
 - War of Scottish Independence
@@ -526,7 +526,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: The Battle of Ludford Bridge, the First Battle of St Albans, and the Battle of Blore Heath are three battles fought during this war.
 A: Wars of the Roses
 - Norman Conquest
-- Hundred Years War
+- Hundred Years' War
 - Swabian War
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -691,14 +691,14 @@ A: Thomas Becket, Archbishop of Canterbury, was slain in his church
 - Black Plague began in Genoa, Italy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: With what nations military did the US conduct desert exercises in 1981?
+Q: With what nation's military did the US conduct desert exercises in 1981?
 A: Egypt
 - Iraq
 - Saudi Arabia
 - Iran
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The US mining of what nations harbors created a congressional frenzy in April of 1984 and was a case heard by the International Court of Justice?
+Q: The US mining of what nation's harbors created a congressional frenzy in April of 1984 and was a case heard by the International Court of Justice?
 A: Nicaragua
 - Japan
 - Qatar
@@ -748,9 +748,9 @@ A: George Meade
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these landmarks could not be found on the Gettysburg battlefield?
-A: Hells Half Acre
+A: Hell's Half Acre
 - Little Round Top
-- Devils Den
+- Devil's Den
 - Seminary Ridge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -761,7 +761,7 @@ A: Jennie Wade
 - Wesley Culp
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: General Lees three corps commanders at Gettysburg were Longstreet, A.P. Hill and who else?
+Q: General Lee's three corps commanders at Gettysburg were Longstreet, A.P. Hill and who else?
 A: Richard Ewell
 - Richard Garnett
 - Issac Trimble
@@ -831,7 +831,7 @@ A: To attack the morale of enemy soldiers
 - To bombard important bunkers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The 1990s introduced us all to grunge music. Which popular grunge band are known for their 1994 song Black Hole Sun?
+Q: The 1990s introduced us all to grunge music. Which popular grunge band are known for their 1994 song "Black Hole Sun"?
 A: Soundgarden
 - Alice in Chains
 - Nirvana
@@ -842,7 +842,7 @@ Q: On what cartoon from the 90s did we meet the characters Tommy, Angelica, and 
 A: Rugrats
 - Animaniacs
 - Hey Arnold!
-- Rockos Modern Life
+- Rocko's Modern Life
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This independent horror film tells the story of 3 student filmmakers who get lost in the woods and are tormented by a legend witch.
@@ -873,7 +873,7 @@ A: The Boys in Company C
 - Hamburger Hill
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This actor, who starred in the movie Good Morning, Vietnam, also acted in the TV series Walker: Texas Ranger.
+Q: This actor, who starred in the movie "Good Morning, Vietnam", also acted in the TV series "Walker: Texas Ranger".
 A: Noble Willingham
 - Chuck Norris
 - R. Lee Ermey
@@ -887,21 +887,21 @@ A: Born on the Fourth of July
 - Hamburger Hill
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who directed the 1986 movie Platoon?
+Q: Who directed the 1986 movie "Platoon"?
 A: Oliver Stone
 - Willem Dafoe
 - Brian DePalma
 - Tom Berenger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who directed the 1989 movie Casualties of War?
+Q: Who directed the 1989 movie "Casualties of War"?
 A: Brian DePalma
 - Oliver Stone
 - Stanley Kubrick
 - Ray Kellogg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who directed the 1987 film Full Metal Jacket?
+Q: Who directed the 1987 film "Full Metal Jacket"?
 A: Stanley Kubrick
 - Oliver Stone
 - Roy Kovic
@@ -992,7 +992,7 @@ A: England
 - The US
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Charlie Chaplins movie The Gold Rush, which took in more than $4,250,000 at the box office in 1925, was set in his city.
+Q: Charlie Chaplin's movie "The Gold Rush", which took in more than $4,250,000 at the box office in 1925, was set in his city.
 A: Klondike
 - Denver
 - Otago
@@ -1048,7 +1048,7 @@ A: The Step Pyramid
 - The Bent Pyramid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Cleopatras ethnic background?
+Q: What was Cleopatra's ethnic background?
 A: Macedonian
 - Roman
 - Upper Egyptian
@@ -1111,7 +1111,7 @@ A: September 4
 - September 8
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This bagged vegetable was recalled on September 16, 2006 after E. coli affected people in 19 U. S. states.
+Q: This bagged vegetable was recalled on September 16, 2006 after E. coli affected people in 19 U.S. states.
 A: Spinach
 - Celery
 - Carrots
@@ -1132,7 +1132,7 @@ A: in the ignition key
 - in the seatbelts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was chosen to be the 2006 Time Magazines Person of the Year?
+Q: Who was chosen to be the 2006 Time Magazine's Person of the Year?
 A: You
 - Me
 - The Democrats
@@ -1146,7 +1146,7 @@ A: Nicholas II
 - Peter I
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these refers to the lower house of the Russian Parliament ?
+Q: Which of these refers to the lower house of the Russian Parliament?
 A: Duma
 - Red House
 - Reichstag
@@ -1160,7 +1160,7 @@ A: Pavel Axelrod
 - Matvei Muranov
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the title of Karl Marxs influential treatise on political economy, first published in 1867?
+Q: What was the title of Karl Marx's influential treatise on political economy, first published in 1867?
 A: Capital
 - Crime and Punishment
 - War and Peace
@@ -1209,7 +1209,7 @@ A: Crash
 - March of the Penguins
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The 2006 film See No Evil, released on May 19, stars what famous WWE wrestler?
+Q: The 2006 film "See No Evil", released on May 19, stars what famous WWE wrestler?
 A: Kane
 - Goldberg
 - Undertaker
@@ -1268,7 +1268,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What event sparked the beginning of the United States War on Terror?
 A: The terrorist attacks of September 11
 - World Trade Center bombing of 1993
-- George W. Bushs victory in the 2000 election
+- George W. Bush's victory in the 2000 election
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1293,7 +1293,7 @@ A: Neville Chamberlain
 - Kurt Student
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Operation Torch was planned to bring Morocco and Algiers under the Allies’ domination. Who was the general in charge of the operation?
+Q: Operation Torch was planned to bring Morocco and Algiers under the Allies' domination. Who was the general in charge of the operation?
 A: Dwight Eisenhower
 - Paul Tibbets
 - Chuichi Nagumo
@@ -1307,7 +1307,7 @@ A: Franklin D. Roosevelt
 - William McKinley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following leaders was not present at The Yalta Conference that took place in February 1945.
+Q: Which of the following leaders was not present at The Yalta Conference that took place in February 1945?
 A: Mao Zedong
 - Winston Churchill
 - Franklin Roosevelt
@@ -1328,7 +1328,7 @@ A: Leclerc
 - Patton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This major Nazi leader, called by his supporters “Fuhrer” (leader), committed suicide in his bunker on April 30, 1945 in order not to be caught by the Allied forces.
+Q: This major Nazi leader, called by his supporters "Fuhrer" (leader), committed suicide in his bunker on April 30, 1945 in order not to be caught by the Allied forces.
 A: Adolf Hitler
 - Friedrich Paulus
 - Reinhard Heydrich
@@ -1364,7 +1364,7 @@ A: The Communist Manifesto
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In February 1997 the first movie without commercial interruption was shown on US TV. This is the movie.
-A: Schindlers List
+A: Schindler's List
 - Saving Private Ryan
 - Back to the Future
 - The Civil War
@@ -1384,14 +1384,14 @@ A: New York City
 - Los Angeles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Yalta Conference ended in February 1945 . Do you know when it started?
+Q: The Yalta Conference ended in February 1945. Do you know when it started?
 A: February 1945
 - December 1944
 - January 1945
 - November 1944
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The English director Alfred Hitchcocks first suspense film was released in February 1927. This was the name of the movie.
+Q: The English director Alfred Hitchcock's first suspense film was released in February 1927. This was the name of the movie.
 A: The Lodger
 - The Manxman
 - Murder!
@@ -1405,14 +1405,14 @@ A: Nancy Marchand
 - Nancy Walker
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What star of Willow” who passed away in 2000, founded the organization Little People of America in 1957?
+Q: What star of "Willow" who passed away in 2000, founded the organization Little People of America in 1957?
 A: Billy Barty
 - Jerald Laverne
 - Jerry Lavish
 - Billy Marty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This actor, who died in 2000, played the role of Major Frank Burns on the TV series M.A.S.H.
+Q: This actor, who died in 2000, played the role of Major Frank Burns on the TV series "M.A.S.H."
 A: Larry Linville
 - Harry Morgan
 - Larry Gelbert
@@ -1465,7 +1465,7 @@ Q: Which of these events did not happen in 1950?
 A: General Dwight D. Eisenhower is elected President.
 - CBS got an FCC license to broadcast in color nation-wide.
 - Both Pillsbury and general Mills begin selling cake mixes.
-- Charles Schultz introduces Peanuts .
+- Charles Schultz introduces Peanuts.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: One of the most famous cases of poisoning is that of the Bulgarian Georgi Markov, who was poisoned by ricin. The latter was inserted into his body through this.
@@ -1475,7 +1475,7 @@ A: Stabbing with an umbrella
 - Inhaling ricin vapours
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of the most popular fictional cases of poisoning occurs in the movie Arsenic and Old Lace, based on a play by this playwright.
+Q: One of the most popular fictional cases of poisoning occurs in the movie "Arsenic and Old Lace", based on a play by this playwright.
 A: Joseph Kesselring
 - David Mamet
 - David Auburn
@@ -1510,11 +1510,11 @@ A: Guillotine
 - Hanging cage
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This instrument of torture was thrust into the victims’ chin and sternum rendering them motionless.
-A: The Heretics Fork
-- The Princes Prod
-- The Sorcerers Staff
-- The Kings Spear
+Q: This instrument of torture was thrust into the victims' chin and sternum rendering them motionless.
+A: The Heretic's Fork
+- The Prince's Prod
+- The Sorcerer's Staff
+- The King's Spear
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This pyramid-shaped seat was used to extract confessions from the victims who were placed on top of it.
@@ -1531,7 +1531,7 @@ A: The hanging cage
 - The death chamber
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This device was commonly used on witches who were believed to be carrying the Satan’s child.
+Q: This device was commonly used on witches who were believed to be carrying the Satan's child.
 A: The saw
 - The pear
 - The sword
@@ -1566,7 +1566,7 @@ A: Leonidas
 - Philip I
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Alexander the Greats favorite horse.
+Q: Name Alexander the Great's favorite horse.
 A: Bucephalus
 - Xerxes
 - Sargon
@@ -1622,7 +1622,7 @@ A: Edward Oxford
 - William trounce
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Issued during the Victorian period, it is the name of the worlds first official adhesive postage stamp.
+Q: Issued during the Victorian period, it is the name of the world's first official adhesive postage stamp.
 A: Penny Black
 - Penny Red
 - Penny Gold
@@ -1650,7 +1650,7 @@ A: Fabian Society
 - The Fellowship of the New Life
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On February 28, 1983 a record 105.9 million viewers tuned in to watch the last show of this programs eleven-year run.
+Q: On February 28, 1983 a record 105.9 million viewers tuned in to watch the last show of this program's eleven-year run.
 A: MASH
 - Roots
 - Dallas
@@ -1685,7 +1685,7 @@ A: John Proctor
 - George Burroughs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The son of this famous singer was kidnapped on December 8, 1963 at Harrahs Lake Tahoe.
+Q: The son of this famous singer was kidnapped on December 8, 1963 at Harrah's Lake Tahoe.
 A: Frank Sinatra
 - Joey Bishop
 - Dean Martin
@@ -1699,7 +1699,7 @@ A: General Belgrano
 - Lusitania
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On July 30, 1865 along the beaches of California, off Crescent City, a summer storm developed and this ship came across a submerged pinnacle known as The Dragons Teeth.
+Q: On July 30, 1865 along the beaches of California, off Crescent City, a summer storm developed and this ship came across a submerged pinnacle known as The Dragon's Teeth.
 A: Brother Jonathan
 - Titanic
 - Saratoga
@@ -1707,7 +1707,7 @@ A: Brother Jonathan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This vessel sunk in lake Michigan in 1919, after a fire on board got out of control.
-A: Frank OConnor
+A: Frank O'Connor
 - Louisiana
 - Carrington
 - Fleetwing
@@ -1730,8 +1730,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Said unsinkable, this ship started her maiden voyage with 2,220 passengers aboard in 1912. Unfortunately this was her first and her last voyage - she hit an iceberg and sank.
 A: Titanic
 - The Empress of Ireland
-- Queen Annes Revenge
-- Blackbeards Ship
+- Queen Anne's Revenge
+- Blackbeard's Ship
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The First Triumvirate is the name historians give to the unofficial political alliance between what three man?
@@ -1755,7 +1755,7 @@ A: Queen Victoria
 - Sarah Bernhard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Having been forgotten on the Treaty of Versailles and remaining legally at war, this country signed an official treaty with Germany, thus officially ending WW I .
+Q: Having been forgotten on the Treaty of Versailles and remaining legally at war, this country signed an official treaty with Germany, thus officially ending WW I.
 A: Andorra
 - Spain
 - Portugal
@@ -1863,18 +1863,18 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Stonewall Jackson was wounded by his own men at which battle?
 A: Chancellorsville
 - Gettysburg
-- Wilsons Creek
+- Wilson's Creek
 - New Market
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Stonewall Jacksons mortal wound necessitated the amputation of which limb?
+Q: Stonewall Jackson's mortal wound necessitated the amputation of which limb?
 A: left arm
 - right leg
 - right arm
 - left leg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where was Stonewall Jacksons body buried?
+Q: Where was Stonewall Jackson's body buried?
 A: Lexington, VA
 - West Point cemetery
 - The Chancellorsville battlefield
@@ -1940,8 +1940,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In the early 1950s, which of the following became the third country to have an atomic bomb?
 A: England
 - France
-- Russia(the USSR)
-- The Peoples Republic of China
+- Russia (the USSR)
+- The People's Republic of China
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which event did not occur in the same year as the other three?
@@ -1972,7 +1972,7 @@ A: Explorer I
 - Apollo I
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Elvis Presleys first motion picture?
+Q: What was Elvis Presley's first motion picture?
 A: Love Me Tender
 - Giant
 - Viva Las Vegas
@@ -1988,7 +1988,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: On which show did Elvis Presley make his first TV appearance?
 A: The Dorsey Brothers Stage Show
-- Milton Berles Texaco Star Theater
+- Milton Berle's Texaco Star Theater
 - The Ed Sullivan Show
 - The Steve Allen Tonight Show
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2035,7 +2035,7 @@ A: Inca
 - Zapotec
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This civilization arose in Central Mexico and its members spoke the Nahuatl language .
+Q: This civilization arose in Central Mexico and its members spoke the Nahuatl language.
 A: Aztec
 - Olmec
 - Norte Chico
@@ -2136,7 +2136,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: One of these events did not take place on March 19.
 A: Indira Gandhi led India
 - Nevada legalized gambling
-- Americas first recorded bank robbery took place
+- America's first recorded bank robbery took place
 - General Fromm was executed for plot against Hitler
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2155,7 +2155,7 @@ A: Napoleon died in exile
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: One of these events did not take place on a summer day.
-A: Admiral Nelson was buried at St. Pauls Cathedral
+A: Admiral Nelson was buried at St. Paul's Cathedral
 - President Adams settled in a new capital
 - Donald Duck debuted
 - The 1936 Summer Olympics
@@ -2196,7 +2196,7 @@ A: A soccer game
 - Control over the oil reserves in the Gulf of Fonseca
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Battle of Gaugamela, 331 B.C. , Alexander the Great of Macedonia defeated which king?
+Q: In the Battle of Gaugamela, 331 B.C., Alexander the Great of Macedonia defeated which king?
 A: Darius III
 - Cyrus the Great
 - Leonidas of Sparta
@@ -2277,10 +2277,10 @@ Q: Elkhorn Tavern is located on which battlefield?
 A: Pea Ridge
 - Chickamauga
 - Franklin
-- Wilsons Creek
+- Wilson's Creek
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Hornets Nest is associated with which battlefield?
+Q: Hornet's Nest is associated with which battlefield?
 A: Shiloh
 - Corinth
 - Chattanooga
@@ -2413,7 +2413,7 @@ A: The Silent
 - The Bold
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This was Napoleons perfect battle.
+Q: This was Napoleon's perfect battle.
 A: Austerlitz
 - Friedland
 - Jena
@@ -2427,7 +2427,7 @@ A: Colonel
 - Marshal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Mameluke was Napoleons constant attendant.
+Q: This Mameluke was Napoleon's constant attendant.
 A: Roustam
 - Tommy
 - Karageorgio
@@ -2483,7 +2483,7 @@ A: All of these countries
 - Poland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The following words belong to which famous World War II general: Crete was the grave of the German parachutists.”?
+Q: The following words belong to which famous World War II general: "Crete was the grave of the German parachutists."?
 A: General Kurt Student
 - General Henri Giraud
 - General Friedrich Paulus
@@ -2655,7 +2655,7 @@ Q: Men were first to wear jewels. They considered them to be this.
 A: Amulets
 - A part of their uniform
 - Barometers
-- Objects of womens desire
+- Objects of women's desire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The tradition of engagement rings was started by Maximilian of Austria. He gave one such ring to her.
@@ -2665,7 +2665,7 @@ A: Mary of Burgundy
 - Marie-Antoinette
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This type of pattern is common in traditional Chinese womens clothing.
+Q: This type of pattern is common in traditional Chinese women's clothing.
 A: Peony
 - Horse
 - Rose
@@ -2707,7 +2707,7 @@ A: Ernest Beaux
 - Jean Patou
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The first traces of womens underwear were found on this island.
+Q: The first traces of women's underwear were found on this island.
 A: Crete
 - Australia
 - Wales
@@ -2760,7 +2760,7 @@ Q: The first cloned mammal, Dolly, was named after country singer Dolly Parton. 
 A: Dolly Parton is famously busty
 - Dolly Parton had just released a single named Dolly
 - Dolly Parton was an outspoken supporter of stem cell research
-- Dolly Parton was the embryologists favorite singer
+- Dolly Parton was the embryologist's favorite singer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what movie does the protagonist call the police about the Watergate break-in, invent the smiley, and make millions on Apple Computer stock thinking he has invested in produce?
@@ -2833,7 +2833,7 @@ A: Guillaume Dufay
 - Jan Joest
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following Renaissance artists wrote I Commentari,a document regarded as the first autobiography of an artist?
+Q: Which of the following Renaissance artists wrote I Commentari, a document regarded as the first autobiography of an artist?
 A: Lorenzo Ghiberti
 - Masolino da Panicole
 - Michelozzo di Bartolommeo
@@ -2948,11 +2948,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What did rich Egyptian women place on top of their heads and kept it there all day?
 A: A cone of scented grease
 - A small mirror
-- A jewel made of serpents skin
+- A jewel made of serpent's skin
 - A golden pendant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Roman women were jealous of the captive-women from the German tribes that their men captured. That is why they used to cut off the captives long blond braids and used them as this.
+Q: Roman women were jealous of the captive-women from the German tribes that their men captured. That is why they used to cut off the captive's long blond braids and used them as this.
 A: Part of their own hair
 - Home decoration
 - Dress ornamentation
@@ -2994,7 +2994,7 @@ A: Coco Channel
 - Gian Franco Ferre
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who were first to wear something like mens underwear?
+Q: Who were first to wear something like men's underwear?
 A: Egyptians
 - American Indians
 - Romans
@@ -3003,7 +3003,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This chocolate flavored milk drink, test-marketed by Nestle in 2002, was an utter failure.
 A: Choglit
-- Elmers Favorite
+- Elmer's Favorite
 - MIlkochoc
 - Chocolilk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3016,10 +3016,10 @@ A: Pontiac Aztek
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Edsel was a terrible dud for Ford Motor Co. How was the name derived?
-A: It was the name of one of Henry Fords sons
-- It was the name of Henry Fords first grandchild.
-- It was the maiden name of Henry Fords first wife.
-- It was the maiden name of Henry Fords second wife.
+A: It was the name of one of Henry Ford's sons
+- It was the name of Henry Ford's first grandchild.
+- It was the maiden name of Henry Ford's first wife.
+- It was the maiden name of Henry Ford's second wife.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Funky Fries was a brand name of frozen French Fries developed by the Ore-Ida subsidy of Heinz Foods. Which of the following was not a flavor of Funky Fries?
@@ -3051,7 +3051,7 @@ A: Central America
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Classic Maya kings carried this title, meaning supreme and sacred ruler.
-A: K’ul ahau
+A: K'ul ahau
 - Ahu hai
 - Ahau hai
 - Kul ahu
@@ -3101,7 +3101,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following was NOT a result of the failed attempt to rescue American hostages during the Iran hostage crisis of 1980?
 A: The relocation of the US Embassy in Iran
-- The formation of U.S. Army’s 160th Special Operations Aviation Regiment
+- The formation of U.S. Army's 160th Special Operations Aviation Regiment
 - The creation of US Special Operations Command (USSOCOM)
 - The plan for a second rescue mission, Operation Credible Sport
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3120,7 +3120,7 @@ A: Benigno Aquino, Jr.
 - Jimmy Carter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What countrys civilian airliner was shot down by a Russian fighter jet in 1983?
+Q: What country's civilian airliner was shot down by a Russian fighter jet in 1983?
 A: South Korea
 - USA
 - Japan
@@ -3162,7 +3162,7 @@ A: Tylenol
 - Zantac
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: “Sitzkrieg” is a term referring to the first period of WW II that lasted until May 1940. This period is also known as what?
+Q: "Sitzkrieg" is a term referring to the first period of WW II that lasted until May 1940. This period is also known as what?
 A: Phony War
 - Outer War
 - Weird War
@@ -3211,7 +3211,7 @@ A: Czechoslovakia
 - Hungary
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which nations catholic bishops issued the famous letter to their German counterparts, in which they forgave and asked for forgiveness?
+Q: Which nation's catholic bishops issued the famous letter to their German counterparts, in which they forgave and asked for forgiveness?
 A: Poland
 - Hungary
 - Romania
@@ -3222,7 +3222,7 @@ Q: What was the name of the organization of Central and Eastern European communi
 A: Warsaw Pact
 - Paris Treaties
 - Council of Mutual Economic Assistance
-- National Peoples Army
+- National People's Army
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which country did the Solidarność (Solidarity) movement start?
@@ -3253,7 +3253,7 @@ A: Francisco Franco
 - Adolph Hitler
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What prominent figure in Nazi Germany was Adolf Hitlers deputy in the Nazi Party?
+Q: What prominent figure in Nazi Germany was Adolf Hitler's deputy in the Nazi Party?
 A: Rudolph Hess
 - Heinrich Himmler
 - None of these
@@ -3337,7 +3337,7 @@ A: The residence of the imperial family south of St. Petersburg
 - The true last name of the members of the Romanov dynasty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What American product from the 50s was advertised with roadside signs reading slogans such as: The place to pass On curves You know Is only at A beauty show?
+Q: What American product from the 50s was advertised with roadside signs reading slogans such as: "The place to pass On curves You know Is only at A beauty show"?
 A: Burma Shave
 - Old Spice
 - Colgate Shave Gel
@@ -3355,7 +3355,7 @@ Q: Which of these was NOT a Broadway flop?
 A: The Medusa (1981)
 - Teaneck Tanzi: The Venus Fly Trap (1983)
 - Frankenstein (1981)
-- Moose Murders( 1983)
+- Moose Murders (1983)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1991 Pfizer came out with the medicine Sildenafil, designed to stop angina pectoris. It was a flop as it had little effect on angina. What was good about this medicine?
@@ -3373,7 +3373,7 @@ A: one
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This great 1949 movie was remade into a 2006 movie flop starring Sean Penn, James Gandolfini, Kate Winslet, Jude Law, and Anthony Hopkins.
-A: All the Kings Men
+A: All the King's Men
 - The Interpreter
 - Crossing Over
 - 21 Grams
@@ -3442,7 +3442,7 @@ A: In the Indian Ocean
 - On Cyprus and other islands of the Mediterranean
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: After the 80 Years War (XVI-XVII century) a new colonial power was born in Europe. Which one?
+Q: After the 80 Years' War (XVI-XVII century) a new colonial power was born in Europe. Which one?
 A: The Netherlands
 - Spain
 - Portugal
@@ -3456,7 +3456,7 @@ A: Frankie Laine
 - Frankie Avalon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the author of Slaughterhouse-Five who died April 11th 2007 at the age of 84.
+Q: Name the author of "Slaughterhouse-Five" who died April 11th 2007 at the age of 84.
 A: Kurt Vonnegut
 - Mickey Rourke
 - Art Buchwald
@@ -3477,7 +3477,7 @@ A: Alice Ghostley
 - Angela Channing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He was 69 at the time of his death in April 2007. He sang Monster Mash. You remember, it was a graveyard smash.
+Q: He was 69 at the time of his death in April 2007. He sang "Monster Mash". You remember, it was a graveyard smash.
 A: Boris Pickett
 - Bobby Pickens
 - Bobby Picks
@@ -3540,7 +3540,7 @@ A: Nikita Khrushchev
 - Leonid Brezhnev
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these countries was not part of the Warsaw Pact of 1955 ?
+Q: Which of these countries was not part of the Warsaw Pact of 1955?
 A: Yugoslavia
 - Romania
 - Czechoslovakia
@@ -3617,7 +3617,7 @@ A: Alexander the Great
 - Both
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This man is famous for the quote, I came, I saw, I conquered.
+Q: This man is famous for the quote, "I came, I saw, I conquered."
 A: Julius Caesar
 - Neither
 - Alexander the Great
@@ -3645,21 +3645,21 @@ A: Julius Caesar
 - Both
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This mans name is linked to a common medical procedure.
+Q: This man's name is linked to a common medical procedure.
 A: Julius Caesar
 - Neither
 - Both
 - Alexander the Great
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This mans biological son became famous after his death.
+Q: This man's biological son became famous after his death.
 A: Neither
 - Both
 - Julius Caesar
 - Alexander the Great
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This man visited the other mans tomb.
+Q: This man visited the other man's tomb.
 A: Julius Caesar
 - Alexander the Great
 - Neither
@@ -3673,7 +3673,7 @@ A: Julius Caesar
 - Neither
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What warrior king and his 300 Spartans held back the Persian army for two days in one of historys most heroic last stands?
+Q: What warrior king and his 300 Spartans held back the Persian army for two days in one of history's most heroic last stands?
 A: Leonidas
 - Odysseus
 - Achilles
@@ -3694,14 +3694,14 @@ A: Marshal Georgy Zhukov
 - Walther Model
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He was the bravest and strongest Greek warrior in the Trojan War. He died when Apollo helped guide Pariss arrow to this warrior only vulnerable spot?
+Q: He was the bravest and strongest Greek warrior in the Trojan War. He died when Apollo helped guide Paris's arrow to this warrior only vulnerable spot?
 A: Achilles
 - Patroclus
 - Agamemnon
 - Hector
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Perhaps the greatest warrior-king in Roman history, what warrior summed up his victory in these three words, Veni, Vidi, Vici. ?
+Q: Perhaps the greatest warrior-king in Roman history, what warrior summed up his victory in these three words, Veni, Vidi, Vici.?
 A: Julius Caesar
 - Mark Anthony
 - Marcus Aurelius
@@ -3722,7 +3722,7 @@ A: Virginia
 - Maryland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: From 1847 to 1923, there were eight U. S. Presidents hailing from this state.
+Q: From 1847 to 1923, there were eight U.S. Presidents hailing from this state.
 A: Ohio
 - Virginia
 - New York
@@ -3736,7 +3736,7 @@ A: Albert Einstein
 - William Gilbert
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What U.S. President gave a speech beginning with the phrase Four score and seven years ago?
+Q: What U.S. President gave a speech beginning with the phrase "Four score and seven years ago"?
 A: Abraham Lincoln
 - Ronald Reagan
 - Theodore Roosevelt
@@ -3757,7 +3757,7 @@ A: Lyndon Johnson
 - Gerald Ford
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The name of the first capital of the Empire, near which the tomb of the first Chinese emperor- Qin Shi Huang had been built.
+Q: The name of the first capital of the Empire, near which the tomb of the first Chinese emperor - Qin Shi Huang had been built.
 A: Xianyang
 - Changan
 - Sui
@@ -3792,14 +3792,14 @@ A: bright
 - builder
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Ulysses S. Grants wife, Julia Dent Grant, had a cousin who was a CSA General. What was his name?
+Q: Ulysses S. Grant's wife, Julia Dent Grant, had a cousin who was a CSA General. What was his name?
 A: James Longstreet
 - Braxton Bragg
 - Nathan Bedford Forrest
 - P.G.T. Beauregard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who gave the sermon at President Lincolns funeral?
+Q: Who gave the sermon at President Lincoln's funeral?
 A: Dr. Phineas D. Gurley
 - Rev. J.C. Harrison
 - Bishop Cavenaugh
@@ -3817,7 +3817,7 @@ Q: Steve Bochco had many successes on TV. However, this 1990 ABC police drama, t
 A: Cop Rock
 - City Cop
 - Cop Song
-- A Policemans Day
+- A Policeman's Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1985 New Coke was introduced. For many reasons it was a great flop and the company went back to regular coke. How was New Coke different from regular coke?
@@ -3841,7 +3841,7 @@ A: Winchester
 - Hampton Roads
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where did General Shermans March to the Sea begin and end?
+Q: Where did General Sherman's March to the Sea begin and end?
 A: Atlanta to Savannah
 - Richmond to Savannah
 - Richmond to New Orleans
@@ -3925,7 +3925,7 @@ A: Normandy
 - Warsaw
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what month of 1941 did Nazi Germanys invasion of the Soviet Union start?
+Q: In what month of 1941 did Nazi Germany's invasion of the Soviet Union start?
 A: June
 - August
 - March
@@ -3974,7 +3974,7 @@ A: Yuri Gagarin
 - John Glen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the first president of the U. S. in the 21st century?
+Q: Who is the first president of the U.S. in the 21st century?
 A: Bill Clinton
 - Al Gore
 - Barrack Obama
@@ -4004,7 +4004,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The kamikaze, Japanese suicide planes that crashed into Allied ships, first made a systematic appearance in 1944 during the fighting near this location.
 A: the Philippines
-- Makin Atol
+- Makin' Atol
 - Tarawa
 - Palau
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -4023,7 +4023,7 @@ A: Coral Sea
 - Gulf of Papua
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Adolf Hitlers father, Alois, changed his last name to Hitler. What was his original last name?
+Q: Adolf Hitler's father, Alois, changed his last name to Hitler. What was his original last name?
 A: Schicklgruber
 - Von Poppen
 - Hindenburg
@@ -4045,14 +4045,14 @@ A: Greece
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was Geli Raubel?
-A: One of Hitlers nieces
-- One of Hitlers secretaries
-- One of Hitlers secret agents
-- One of Hitlers sisters
+A: One of Hitler's nieces
+- One of Hitler's secretaries
+- One of Hitler's secret agents
+- One of Hitler's sisters
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the name of the airplane that dropped the a-bomb over Nagasaki on August 9, 1945?
-A: Bocks Car
+A: Bock's Car
 - Little Boy
 - Angela Heart
 - Enola Gay
@@ -4061,7 +4061,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Who led the Vichy regime in France during WWII?
 A: Marshall Petain
 - General Jean Martine Dubois
-- General Lemoines
+- General Lemoine's
 - Henri Desqueres
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4170,42 +4170,42 @@ A: Ptolemaic
 - Flavian
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How did Cleopatra present herself to Julius Caesar when he seized the Egyptian capital in 48 BC ?
+Q: How did Cleopatra present herself to Julius Caesar when he seized the Egyptian capital in 48 BC?
 A: rolled into a Persian carpet
 - riding a camel
 - dressed as the goddess Aphrodite
 - with a snake around her neck
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During Cleopatras reign it was believed that she was the re-incarnation and embodiment of this goddess of wisdom.
+Q: During Cleopatra's reign it was believed that she was the re-incarnation and embodiment of this goddess of wisdom.
 A: Isis
 - Athena
 - Artemis
 - Anuket
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Cleopatras son by Julius Caesar, who reigned, as a child, jointly with his mother, was nicknamed Caesarion. What does Caesarion mean?
+Q: Cleopatra's son by Julius Caesar, who reigned, as a child, jointly with his mother, was nicknamed Caesarion. What does Caesarion mean?
 A: Little Caesar
 - Future Caesar
 - Second Caesar
 - Son of Caesar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What future emperor of the Roman Empire had Cleopatra and Julius Caesars son, Caesarion, executed?
+Q: What future emperor of the Roman Empire had Cleopatra and Julius Caesar's son, Caesarion, executed?
 A: Octavian
 - Mark Antony
 - Marcus Aurelius
 - Theodosius I
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Cleopatra formed an alliance with Mark Anthony, one of the triumvirs who ruled Rome following Caesars death. How many children did Mark Anthony and Cleopatra have?
+Q: Cleopatra formed an alliance with Mark Anthony, one of the triumvirs who ruled Rome following Caesar's death. How many children did Mark Anthony and Cleopatra have?
 A: 3
 - 2
 - none
 - 1
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the tragedy Antony and Cleopatra, which centers on Cleopatra and Mark Antonys relationship from the time of the Parthian War until Cleopatras suicide?
+Q: Who wrote the tragedy Antony and Cleopatra, which centers on Cleopatra and Mark Antony's relationship from the time of the Parthian War until Cleopatra's suicide?
 A: William Shakespeare
 - Christopher Marlowe
 - Ben Jonson
@@ -4219,10 +4219,10 @@ A: Octavian
 - Titus Andronicus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: After Cleopatra and Anthonys death, who became guardian of their children?
-A: Octavia Minor, Anthonys fourth wife
+Q: After Cleopatra and Anthony's death, who became guardian of their children?
+A: Octavia Minor, Anthony's fourth wife
 - Octavian
-- Cleopatras oldest son, Caesarion
+- Cleopatra's oldest son, Caesarion
 - The children were executed.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4310,7 +4310,7 @@ A: Marblehead
 - Salem
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were Washingtons passwords for the crossing of the Delaware River and the attack on Trenton?
+Q: What were Washington's passwords for the crossing of the Delaware River and the attack on Trenton?
 A: Victory or Death
 - Victory and Liberty
 - Liberty or Death
@@ -4355,12 +4355,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which great journey was funded by an English king?
 A: Giovanni Cabotos to Newfoundland (1497)
 - Giovanni da Verrazzanos to Manhattan (1524)
-- Ferdinand Magellans round trip around the world (1519-1521)
+- Ferdinand Magellan's round trip around the world (1519-1521)
 - Christopher Columbuss to the West Indies (1492)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the connection between Mary Stuart (Queen of Scots) and Bloody Mary (Queen of England)?
-A: Mary Stuarts grandmother, Margaret Tudor, was an aunt of the English Mary.
+A: Mary Stuart's grandmother, Margaret Tudor, was an aunt of the English Mary.
 - They were the same person.
 - Bloody Mary had the Scottish Mary beheaded
 - They were both daughters of Henry VIII (but had different mothers).
@@ -4369,11 +4369,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Who or what destroyed the Great Spanish Armada in 1588?
 A: A hurricane off the coast of Ireland
 - Admiral Nelson at Trafalgar
-- Francis Drakes attack in the English Channel
+- Francis Drake's attack in the English Channel
 - Dutch warships
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Shakespeares theater, The Globe, was destroyed by fire in 1613. Which Queen saw its reopening?
+Q: Shakespeare's theater, The Globe, was destroyed by fire in 1613. Which Queen saw its reopening?
 A: Elisabeth II
 - Elisabeth I
 - Anne
@@ -4436,14 +4436,14 @@ A: Pope Leo I
 - Pope Nicholas II
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: To form an alliance against Attilas Huns, in 451 the Romans combined armies with which Visigoth leader?
+Q: To form an alliance against Attila's Huns, in 451 the Romans combined armies with which Visigoth leader?
 A: Theodoric I
 - Sigfrid II
 - Athelred
 - Harald
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Attila the Huns palace and headquarters in Europe were situated on the territory of which modern country?
+Q: Attila the Hun's palace and headquarters in Europe were situated on the territory of which modern country?
 A: Hungary
 - Greece
 - Spain
@@ -4478,7 +4478,7 @@ A: Ildico
 - Gudrun
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: He said: If you want to make a lot of money, invent something that will enable Europeans to cut each others throats.
+Q: He said: "If you want to make a lot of money, invent something that will enable Europeans to cut each other's throats."
 A: Hiram Maxim
 - Thomas Alva Edison
 - James Puckle
@@ -4486,10 +4486,10 @@ A: Hiram Maxim
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In World War I, the machine gun combined with this invention was responsible for most of the battle casualties.
-A: James Gliddens invention
-- Samuel Colts invention
-- James Puckles invention
-- Alfred Nobels invention
+A: James Glidden's invention
+- Samuel Colt's invention
+- James Puckle's invention
+- Alfred Nobel's invention
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where was the assault rifle invented?
@@ -4597,7 +4597,7 @@ A: the thaw
 - the good years
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these were known as Stalins Organs?
+Q: Which of these were known as Stalin's Organs?
 A: Katyusha Rocket Launchers
 - DPM
 - The MIG-3 fighter
@@ -4632,7 +4632,7 @@ A: General Simon Buckner, Jr.
 - General Walter Krueger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where did Joseph Goebbels, one of Hitlers closest associates, earned his PH.D.?
+Q: Where did Joseph Goebbels, one of Hitler's closest associates, earned his PH.D.?
 A: Heidelberg University
 - University of Basel
 - Berlin University
@@ -4732,8 +4732,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The US became convinced that Soviet nuclear missiles were in Cuba by which of the following?
 A: photos taken by a U-2 spy plane
-- a Cuban defectors report and pictures of missiles sites
-- a CIA spys report
+- a Cuban defector's report and pictures of missiles sites
+- a CIA spy's report
 - Soviet announcement of the instillation of nuclear missiles in Cuba
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4759,7 +4759,7 @@ A: World War II
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This war, which took place in Europe in the first half of the 17th century, is one of the deadliest conflicts in history.
-A: Thirty Years War
+A: Thirty Years' War
 - Franco-Prussian War
 - Mexican–American War
 - Napoleonic Wars
@@ -4776,7 +4776,7 @@ Q: These wars were fought in France between French Catholics and Protestants in 
 A: Huguenot Wars
 - Franco-Prussian Wars
 - Napoleonic Wars
-- Thirty Years Wars
+- Thirty Years' Wars
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This war started on June 25, 1950 as a civil war and grew into a proxy war between the participants in the Cold War.
@@ -4860,7 +4860,7 @@ Q: During WWII, besides money, what else did you need in order to buy a scarce p
 A: A ration coupon for the product
 - A certificate from the national rationing bureau
 - A sworn statement that the product was essential to you
-- A US citizens ID card
+- A US citizen's ID card
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: During WWII, the booming defense industries and the shortage of labor opened substantial new job opportunities in the US for this group of people.
@@ -4873,7 +4873,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: This Christmas song, first sung by Bing Crosby, became number one on the hit parade and a favorite of troops abroad in the Christmas seasons of 1942 through 1944.
 A: White Christmas
 - Jingle Bells
-- Ill be home for Christmas
+- I'll be home for Christmas
 - Sleigh Ride
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4954,7 +4954,7 @@ A: Cassius Chaerea
 - Julius Nerva
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Caligulas pet horse?
+Q: What was the name of Caligula's pet horse?
 A: Incitatus
 - Succubus
 - Alemmani
@@ -5040,7 +5040,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following was introduced by the Western Union Compnay in 1933?
 A: The singing telegam
-- Travellers checks
+- Travellers' checks
 - International telegraphy
 - Sending money across the country by wire.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5178,7 +5178,7 @@ A: St. Louis
 - Lake Placid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Yankee legends consecutive game streak of 2,130 came to an end on May 2, 1939.
+Q: This Yankee legend's consecutive game streak of 2,130 came to an end on May 2, 1939.
 A: Lou Gehrig
 - Joe Dimaggio
 - Babe Ruth
@@ -5210,7 +5210,7 @@ Q: Three of these events took place at the beginning of the year in which they o
 A: Cary Grant died (1986)
 - Apollo 14 departed for the moon (1971)
 - King George III died (1820)
-- First McDonalds opened in Soviet Union (1990)
+- First McDonald's opened in Soviet Union (1990)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The first volume of this novel was published on September 30, 1868.
@@ -5227,7 +5227,7 @@ A: King George II of Greece
 - Method Man
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what month are the World Health Day and Buddhas Birthday celebrated?
+Q: In what month are the World Health Day and Buddha's Birthday celebrated?
 A: April
 - June
 - February
@@ -5255,7 +5255,7 @@ A: October
 - February
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In this month, Julius Caesar was killed, and International Womens Day and Saint Patricks Day are celebrated.
+Q: In this month, Julius Caesar was killed, and International Women's Day and Saint Patrick's Day are celebrated.
 A: March
 - August
 - April
@@ -5276,7 +5276,7 @@ A: August
 - May
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Valentines Day is celebrated in this month, which is also Black History Month in Canada and the United States.
+Q: Valentine's Day is celebrated in this month, which is also Black History Month in Canada and the United States.
 A: February
 - March
 - July
@@ -5311,7 +5311,7 @@ A: A greek traitor
 - A persian traitor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When was this headline breaking news: Two people found murdered outside a condominium on South Bundy Drive in the Brentwood area of Los Angeles.?
+Q: When was this headline breaking news: "Two people found murdered outside a condominium on South Bundy Drive in the Brentwood area of Los Angeles."?
 A: June 13, 1994
 - May 10, 1994
 - May 13, 1994
@@ -5360,7 +5360,7 @@ A: in the 7th century
 - in the 10th century
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the term “Paleozoic” mean?
+Q: What does the term "Paleozoic" mean?
 A: Ancient life
 - Recent life
 - Middle life
@@ -5451,7 +5451,7 @@ A: Italy
 - England
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Never in the field of human conflict has so much been owed by so many to so few.’ In this famous quote by Winston Churchill who were the few he was referring to?
+Q: Never in the field of human conflict has so much been owed by so many to so few.' In this famous quote by Winston Churchill who were the few he was referring to?
 A: British fighter pilots
 - British military leaders
 - British scientists
@@ -5542,7 +5542,7 @@ A: Douglas MacArthur
 - George Patton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What song hit # 1 on the Billboard Charts on July 9, 1955?
+Q: What song hit #1 on the Billboard Charts on July 9, 1955?
 A: Rock around the Clock
 - The Twist
 - Johnny B Good
@@ -5563,7 +5563,7 @@ A: Alexander Hamilton
 - James Madison
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What city opened the first Worlds Fair in the United States on July 14, 1853?
+Q: What city opened the first World's Fair in the United States on July 14, 1853?
 A: New York City
 - St. Louis
 - Chicago
@@ -5574,7 +5574,7 @@ Q: What famous department chain closed it last stores on July 17, 1997?
 A: Woolworths
 - Burdines
 - Montgomery Ward
-- Eckerds
+- Eckerd's
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was shot and killed by federal agents on July 22, 1934?
@@ -5629,7 +5629,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Who would arrange the marriage of the Japanese samurai by tradition?
 A: Someone with the same or higher rank
 - His parents
-- The brides parents
+- The bride's parents
 - He would do it himself
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -5654,7 +5654,7 @@ A: William Adams
 - John Franklin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what century is James Clavells samurai novel Shogun set?
+Q: In what century is James Clavell's samurai novel Shogun set?
 A: Seventeenth century
 - Tenth century
 - Fifteenth century
@@ -5675,7 +5675,7 @@ A: George McClellan
 - George Thomas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Union general, wounded in the foot at Antietam, would, within six months time, be the commander of the Army of the Potomac?
+Q: Which Union general, wounded in the foot at Antietam, would, within six months' time, be the commander of the Army of the Potomac?
 A: Joe Hooker
 - John Sedgwick
 - Ambrose Burnside
@@ -5686,7 +5686,7 @@ Q: Which of these landmarks would NOT be found on the Antietam battlefield?
 A: Sherfys Peach Orchard
 - West Woods
 - East Woods
-- Millers Cornfield
+- Miller's Cornfield
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the Confederate commander at the Battle of Antietam?
@@ -5854,7 +5854,7 @@ Q: What did Benjamin Franklin do in 1752?
 A: Proved lightning is electricity
 - Fell and broke his hip
 - Invented exercise / dance
-- Stopped publishing Poor Richards Almanac
+- Stopped publishing Poor Richard's Almanac
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one happened to the U.S. in 1791?
@@ -5997,14 +5997,14 @@ A: International Business Machines (IBM)
 - Commodore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What US presidents centennial birthday was celebrated in 1984?
+Q: What US president's centennial birthday was celebrated in 1984?
 A: Harry S Truman (1945-1953)
 - Herbert Hoover (1929-1933)
 - Franklin D. Roosevelt (1933-1945)
 - Dwight D. Eisenhower (1953-1961)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What countrys elections pit Jose Napoleon Duarte against Roberto DAubuisson in the first freely elected presidency of more than 50 years.
+Q: What country's elections pit Jose Napoleon Duarte against Roberto D'Aubuisson in the first freely elected presidency of more than 50 years?
 A: El Salvador
 - Panama
 - Guatemala
@@ -6018,7 +6018,7 @@ A: John Young
 - John Glen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Whose visit to South Korea in May of 1984 promoted the tightest security in that nations history?
+Q: Whose visit to South Korea in May of 1984 promoted the tightest security in that nation's history?
 A: Pope John Paul II
 - Ronald Reagan
 - Mikhail Gorbachev
@@ -6040,10 +6040,10 @@ A: Greece
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Adolf Hitler was the leader of Nazi Germany and the head of which German party?
-A: National Socialist German Workers party
+A: National Socialist German Workers' party
 - National Christian-Democratic party
 - National German Communist party
-- Conservative Peoples party
+- Conservative People's party
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the aim of The Molotov-Ribbentrop pact, signed on 23 August 1939 between Germany and the Soviet Union?
@@ -6102,7 +6102,7 @@ A: The United Nations
 - The North-Atlantic Treaty Organisation (NATO)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who are the two ancient Greek architects who designed the Parthenon, a temple regarded as one of the worlds greatest cultural monuments.
+Q: Who are the two ancient Greek architects who designed the Parthenon, a temple regarded as one of the world's greatest cultural monuments?
 A: Iktinos and Kallikrates
 - Eugenius and Arcadius
 - Theodosius and Delos
@@ -6172,7 +6172,7 @@ A: agora
 - agoranomos
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The 1998 film, There's Something About Mary, helped make this model turned actress one of the highest paid actresses in Hollywood. Who said Is that ...is that hair gel?
+Q: The 1998 film, "There's Something About Mary", helped make this model turned actress one of the highest paid actresses in Hollywood. Who said "Is that ...is that hair gel"?
 A: Cameron Diaz
 - Hilary Swank
 - Drew Barrymore
@@ -6197,7 +6197,7 @@ Q: Which of these movies won all five of the top categories: Best Picture, Best 
 A: Silence of the Lambs
 - The English Patient
 - Forrest Gump
-- Schindlers List
+- Schindler's List
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This invention by Karl Benz in 1886 revolutionized the world of transportation and soon became the main means of transport globally.
@@ -6249,7 +6249,7 @@ A: Rod Roddy
 - Gene Olson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This sassy matronly housekeeper on Give Me A Break! was 54 when she died in 2003.
+Q: "This sassy matronly housekeeper on Give Me A Break!" was 54 when she died in 2003.
 A: Nell Carter
 - Bev Carter
 - Barb Streisand
@@ -6293,12 +6293,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following is not associated with the Battle of Gettysburg, the bloodiest battle of the American Civil War?
 A: Bloody Lane
-- Picketts Charge
+- Pickett's Charge
 - Cemetery Ridge
 - Little Round Top
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which countries were Israels enemies during the 1967 Arab-Israeli War, also known as the Six-Day War?
+Q: Which countries were Israel's enemies during the 1967 Arab-Israeli War, also known as the Six-Day War?
 A: Egypt, Syria, Jordan
 - Turkey, Jordan, Oman
 - Syria, Jordan, Iraq
@@ -6354,14 +6354,14 @@ A: World War I
 - Spanish-American war
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Time Magazines Person of the Year for 2007?
+Q: Who was Time Magazine's Person of the Year for 2007?
 A: Vladimir Putin
 - Al Gore
 - J. K. Rowling
 - Hu Jintao
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What gentleman made the cover of Details Magazine and was ranked # 7 as a Good Father in Details Magazines 50 Most Influential Men Under 45?
+Q: What gentleman made the cover of Details Magazine and was ranked #7 as a Good Father in Details Magazine's 50 Most Influential Men Under 45?
 A: Kevin Federline
 - Sean Combs
 - Barack Obama
@@ -6375,7 +6375,7 @@ A: J. K. Rowling
 - C. S. Lewis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you cant do the time, don't commit the crime. Which of the following celebrities spent the LEAST amount of time in jail in 2007?
+Q: If you can't do the time, don't commit the crime. Which of the following celebrities spent the LEAST amount of time in jail in 2007?
 A: Nicole Richie
 - Michelle Rodrigues
 - Paris Hilton
@@ -6403,7 +6403,7 @@ A: Harold II
 - Richard III
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Lawrence Wright, author of The Looming Tower, a new account of Al Qaedas attack on the U.S., reveals that the Afghans fighting alongside bin Laden in the 1980s considered him what?
+Q: Lawrence Wright, author of "The Looming Tower", a new account of Al Qaeda's attack on the U.S., reveals that the Afghans fighting alongside bin Laden in the 1980s considered him what?
 A: useless
 - a religious zealot
 - a strategic genius
@@ -6431,7 +6431,7 @@ A: Shuttle Crawler Transporter
 - Tracked Shuttle Transporter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On Columbias first mission, the crew noticed something very disturbing after opening the 60 ft. long payload bay doors.
+Q: On Columbia's first mission, the crew noticed something very disturbing after opening the 60 ft. long payload bay doors.
 A: Thermal tiles were missing
 - One of the radiators attached to the doors was loose
 - The doors would not close back
@@ -6452,7 +6452,7 @@ A: Pvt. Daniel Hough
 - Pvt. Harry Cruble
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Ulysses S. Grants first battle, fought against Confederate General Gideon J. Pillow?
+Q: What was Ulysses S. Grant's first battle, fought against Confederate General Gideon J. Pillow?
 A: Belmont
 - Fort Henry
 - Shiloh
@@ -6476,7 +6476,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: At what battle of the American Civil War did Native American forces first participate in military action?
 A: Pea Ridge
 - Poison Spring
-- Wilsons Creek
+- Wilson's Creek
 - Westport
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6494,7 +6494,7 @@ A: Sudanese informer
 - released American hostage
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The first major act of terrorism attributed to bin Ladens al-Qaeda group was in 1998 when it blew up which of these?
+Q: The first major act of terrorism attributed to bin Laden's al-Qaeda group was in 1998 when it blew up which of these?
 A: U.S. embassies in Tanzania and Kenya
 - USS Cole destroyer in Yemen
 - Khobar Towers housing complex in Dhahran, Saudi Arabia
@@ -6508,7 +6508,7 @@ A: Sudan
 - Iraq
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following proved to be the greatest obstacle to saving lives in New York Citys 9/11 rescue efforts at the World Trade Center towers?
+Q: Which of the following proved to be the greatest obstacle to saving lives in New York City's 9/11 rescue efforts at the World Trade Center towers?
 A: outdated fire department radios
 - poor building design
 - lack of disaster training
@@ -6519,7 +6519,7 @@ Q: In 1942 there was a terrible ammonium nitrate explosion that killed 20 people
 A: Cleveland, Ohio
 - Tesserendo, Belgium
 - in the Atlantic Ocean on a cargo ship
-- Ludwig ,Germany
+- Ludwig, Germany
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What did Walter Morrison invent in 1948?
@@ -6572,7 +6572,7 @@ A: General George Washington was wounded while directing the American troops.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The American victory in this battle is often called the turning point of the Revolutionary War in the South.
-A: Battle of Kings Mountain
+A: Battle of King's Mountain
 - Battle of Charleston
 - Battle of Princeton
 - Battle of Camden
@@ -6602,14 +6602,14 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Where would you be if you heard Tattoo yell out, Ze plane! Ze plane!
 A: Fantasy Island
 - Hawaii Five O
-- Gilligans Island
+- Gilligan's Island
 - Love Boat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following is NOT a quote from Saturday Night Live?
 A: Nanoo nanoo!
 - We are two wild and crazy guys!
-- Im Chevy Chase and you're not.
+- I'm Chevy Chase and you're not.
 - Jane, you ignorant slut!
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6620,7 +6620,7 @@ A: Koniggratz
 - Paris
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This 1899 -1902 war marked the beginning of the decline of the British Empire
+Q: This 1899-1902 war marked the beginning of the decline of the British Empire
 A: The Boer War - South Africa
 - Rebellion in India
 - The War of independence - Ireland
@@ -6651,7 +6651,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: On April 24th 1916 an uprising took place in this country in an attempt to gain independence from the UK. Where did this uprising take place?
 A: Ireland; The Easter Uprising
 - India; The Sepoy Mutiny
-- The Palestine Mandate ; Zionist Uprising
+- The Palestine Mandate; Zionist Uprising
 - Egypt; The Urabi revolt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6699,8 +6699,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the War of Laws?
 A: The implementation of National legislation laws vs. Soviet Union laws
-- The Iraqis democratic government attempt to get an acceptable constitution
-- ANCs attempt to change the discrimination laws in South Africas Apartheid regime
+- The Iraqis' democratic government attempt to get an acceptable constitution
+- ANC's attempt to change the discrimination laws in South Africa's Apartheid regime
 - The EU attempt to override local Member State law
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6726,7 +6726,7 @@ A: Truman
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: During the Korean War, why was General MacArthur fired as commander of the anti-communist forces in Korea by the President (who is also commander-in-chief of US armed forces)?
-A: MacArthur publicly disagreed with the Presidents policy of limited war in Korea.
+A: MacArthur publicly disagreed with the President's policy of limited war in Korea.
 - MacArthur refused to attack Chinese bases in China.
 - The American public demanded a more effective commander.
 - MacArthur refused to cooperate with NATO forces.
@@ -6789,9 +6789,9 @@ A: IBM
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What holiday was first celebrated on June 19, 1910?
-A: Fathers Day
+A: Father's Day
 - Memorial Day
-- Mothers Day
+- Mother's Day
 - Flag Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6886,14 +6886,14 @@ A: Charles Fleischer
 - Hank Azari
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This person worked in a patent office while in graduate school and is the co-holder of patent # 1781541 for a refrigerator.
+Q: This person worked in a patent office while in graduate school and is the co-holder of patent #1781541 for a refrigerator.
 A: Albert Einstein
 - Franz Kafka
 - Vince McMahn
 - Herbert Hoover
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Few people know that this person holds a patent for a type of disposable child’s diaper.
+Q: Few people know that this person holds a patent for a type of disposable child's diaper.
 A: Jamie Lee Curtis
 - Gary Burghoff
 - Elizabeth Taylor
@@ -6914,7 +6914,7 @@ A: Mark Twain
 - Charles Dickens
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of one these people holds patent #1370316 for a divers suit?
+Q: Which of one these people holds patent #1370316 for a diver's suit?
 A: Harry Houdini
 - Herbert Hoover
 - Abraham Lincoln
@@ -6935,7 +6935,7 @@ A: Penn Jillette
 - Marcel Marceau
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these people was issued patent # 6469 for a new method of buoying vessels over shoals?
+Q: Which of these people was issued patent #6469 for a new method of buoying vessels over shoals?
 A: Abraham Lincoln
 - Andrew Jackson
 - Stephen Decateur
@@ -6981,14 +6981,14 @@ Q: Which one of the Pyramids of Giza has visibly retained its polished limestone
 A: The Pyramid of Khafre
 - The Great Pyramid of Giza
 - The Pyramid of Djedefre
-- One of the Queens Pyramids
+- One of the Queen's Pyramids
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which peculiarity of the Great Pyramid interior distinguishes it from the other pyramids?
 A: The ascending passages and upper chambers
 - The larger number of its chambers
 - The underground chamber
-- Its wider and longer passages
+- It's wider and longer passages
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What common feature do all of the entrances of the Pyramids in Giza share?
@@ -7033,14 +7033,14 @@ A: He was dressed as a peasant.
 - He switched uniforms with someone else.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who portrayed Davy Crockett in the 1960 movie The Alamo?
+Q: Who portrayed Davy Crockett in the 1960 movie "The Alamo"?
 A: John Wayne
 - Clark Gable
 - Jimmy Stewart
 - Richard Widmark
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Dukes of Hazzard star played Thumblerig the Gambler in the 1960 movie The Alamo?
+Q: What Dukes of Hazzard star played Thumblerig the Gambler in the 1960 movie "The Alamo"?
 A: Denver Pyle
 - Andy Griffith
 - James Best
@@ -7145,7 +7145,7 @@ A: Haikouichthys
 - Cephalaspis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What ocean separated Laurentia from Baltica and Siberia during the Cambrian.
+Q: What ocean separated Laurentia from Baltica and Siberia during the Cambrian?
 A: Iapetus ocean
 - Paleo-Tethys ocean
 - Panthalassic ocean

@@ -1,7 +1,7 @@
 # category: Entertainment (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -33,7 +33,7 @@ A: Teenage Mutant Ninja Turtles
 - Miami Mice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This superhero, who first appeared in the comic book Tales of Suspense, used his own invention to keep his heart pumping.
+Q: This superhero, who first appeared in the comic book "Tales of Suspense", used his own invention to keep his heart pumping.
 A: Iron Man
 - Mr. Fantastic
 - Ant Man
@@ -54,14 +54,14 @@ A: The Tick
 - Darkman
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: These comic book superheroes were trained in Professor Xaviers School for Gifted Youngsters.
+Q: These comic book superheroes were trained in Professor Xavier's School for Gifted Youngsters.
 A: The X-Men
 - The Fantastic Four
 - Power Pack
 - The Avengers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Marvel Comics character became a ruthless vigilante, after witnessing his familys violent murder?
+Q: Which Marvel Comics character became a ruthless vigilante, after witnessing his family's violent murder?
 A: The Punisher
 - The Crow
 - Judge Dredd
@@ -75,7 +75,7 @@ A: Batman
 - Spawn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which fictional member ot the Teen Titans started out as Batmans sidekick?
+Q: Which fictional member ot the Teen Titans started out as Batman's sidekick?
 A: Nightwing
 - Beast Boy
 - Cyborg
@@ -96,7 +96,7 @@ A: Captain America
 - Thor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the real name of Gambit who first appeared in the comic book The Uncanny X-Men?
+Q: What is the real name of Gambit who first appeared in the comic book "The Uncanny X-Men"?
 A: Remy LeBeau
 - Bobby LeBeau
 - Scott Summers
@@ -159,7 +159,7 @@ A: James Howlett
 - Logan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This member of the Hellfire Clubs inner circle, known as the White Queen, once fought against the X-Men.
+Q: This member of the Hellfire Club's inner circle, known as the White Queen, once fought against the X-Men.
 A: Emma Frost
 - Jean Grey
 - Calypso
@@ -194,21 +194,21 @@ A: Heather Whitestone
 - Cheryl Prewitt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Until 2004 ABC aired the Miss America pageant , it then switched to what station?
+Q: Until 2004 ABC aired the Miss America pageant, it then switched to what station?
 A: CMT
 - NBC
 - CBS
 - USA
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What name was Charles Schulz originally going to give to Charlie Browns dog Snoopy?
+Q: What name was Charles Schulz originally going to give to Charlie Brown's dog Snoopy?
 A: Sniffy
 - Sneaky
 - Snookums
 - Sneakers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What position did cartoon character Snoopy play in Charlie Browns Little League baseball team?
+Q: What position did cartoon character Snoopy play in Charlie Brown's Little League baseball team?
 A: Short Stop
 - Pitcher
 - Catcher
@@ -216,10 +216,10 @@ A: Short Stop
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one of these pairs roller coaster- theme park is wrong?
-A: Avalanche- Holiday World
-- Megafobia- Oakwood Leisure Park
-- Superman - Ride of Steel- Six Flags Darien Lake
-- Dania Beach Hurricane- Boomers
+A: Avalanche - Holiday World
+- Megafobia - Oakwood Leisure Park
+- Superman - Ride of Steel - Six Flags Darien Lake
+- Dania Beach Hurricane - Boomers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one of these pairs roller coaster- year of opening is wrong?
@@ -243,7 +243,7 @@ A: He is blind.
 - He is deaf.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does Calvins dad like to spend his vacation in the comic strip Calvin and Hobbes
+Q: How does Calvin's dad like to spend his vacation in the comic strip Calvin and Hobbes?
 A: Going Camping
 - Going Sightseeing
 - Going to the Beach
@@ -264,7 +264,7 @@ A: The Conclusive Calvin and Hobbes
 - The Essential Calvin and Hobbes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following words is not part of the title of Calvins favorite book in the Calvin and Hobbes comic strip?
+Q: Which of the following words is not part of the title of Calvin's favorite book in the Calvin and Hobbes comic strip?
 A: Louis
 - Hamster
 - Kablooie
@@ -273,7 +273,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: SeaWorld has an official airline and one of its Boeing 737 jetliners is painted to look like a flying Killer Whale. Name this airline.
 A: Southwest
-- U.S Air
+- U.S. Air
 - Delta
 - Jetblue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -307,8 +307,8 @@ A: Magic Kingdom, Epcot, Animal Kingdom, Disney Hollywood Studios
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the main icon of the Magic Kingdom park?
-A: Cinderellas Castle
-- Cinderellas Stagecoach
+A: Cinderella's Castle
+- Cinderella's Stagecoach
 - Spaceship Earth
 - The Tree of Life
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -355,7 +355,7 @@ A: Electrical
 - Mechanical
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is not one of the characters that live in Dilberts house in the comic strip Dilbert?
+Q: Which of the following is not one of the characters that live in Dilbert's house in the comic strip Dilbert?
 A: Catbert
 - Ratbert
 - Dogbert
@@ -376,14 +376,14 @@ A: Phil, Prince of Insufficient Light
 - Techno Bill
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Dilberts coworker in the comic strip Dilbert, who believes he has psychic powers?
+Q: What is the name of Dilbert's coworker in the comic strip Dilbert, who believes he has psychic powers?
 A: Asok
 - Wally
 - Carol
 - Alice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Dilberts sometimes girlfriend in the comic strip Dilbert?
+Q: What is the name of Dilbert's sometimes girlfriend in the comic strip Dilbert?
 A: Liz
 - Tina
 - Alice
@@ -397,7 +397,7 @@ A: Triple H
 - Randy Orton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The FU is the signature move of this wrestler, who also performs a pre-ending move called U Cant See Me.
+Q: The FU is the signature move of this wrestler, who also performs a pre-ending move called U Can't See Me.
 A: John Cena
 - The Undertaker
 - Jeff Hardy
@@ -432,7 +432,7 @@ A: RKO
 - TKO
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is The Undertakers signature finishing move?
+Q: What is The Undertaker's signature finishing move?
 A: Tombstone Pile Driver
 - Graveyard Smash
 - Death Wish
@@ -446,7 +446,7 @@ A: Chris Jericho
 - Santino Morales
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the music video game Guitar Hero 3, what is the encore song you play in the first set of songs?
+Q: In the music video game "Guitar Hero 3", what is the encore song you play in the first set of songs?
 A: Rock All Night
 - Cult of Your Personality
 - Rage Against the Machine
@@ -454,13 +454,13 @@ A: Rock All Night
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Slash, a character in the Guitar Hero 3 music video game, is also a real life musician that became popular with which of these bands?
-A: Guns N Roses
+A: Guns N' Roses
 - AFI
 - Dragonforce
 - Korn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the last boss in the music video game Guitar Hero 3?
+Q: Who is the last boss in the music video game "Guitar Hero 3"?
 A: Lou
 - Slash
 - Billy
@@ -474,7 +474,7 @@ A: Gamma
 - Alpha
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the 1989 TV movie The Trial of he Incredible Hulk, the Hulk co-stars with what fellow superhero?
+Q: In the 1989 TV movie "The Trial" of he Incredible Hulk, the Hulk co-stars with what fellow superhero?
 A: Daredevil
 - Spider-man
 - Thor
@@ -495,14 +495,14 @@ A: DC Comics
 - Action Comics
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Aquamans girlfriend and eventual wife?
+Q: What was the name of Aquaman's girlfriend and eventual wife?
 A: Mera
 - Sea Queen
 - Aquatica
 - Madeline
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these was not one of Aquamans amazing powers?
+Q: Which of these was not one of Aquaman's amazing powers?
 A: Having complete control over water
 - Communicating with all forms of sea life.
 - Breathing under water
@@ -523,14 +523,14 @@ A: Paige
 - Page
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Peters girlfriend in the comics FoxTrot?
+Q: What is the name of Peter's girlfriend in the comics FoxTrot?
 A: Denise
 - Ashley
 - Sarah
 - Abbey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following best describes Andy and Roger’s youngest child in the comics FoxTrot?
+Q: Which of the following best describes Andy and Roger's youngest child in the comics FoxTrot?
 A: A nerd
 - A jock
 - A sports addict
@@ -544,11 +544,11 @@ A: ManBat
 - Killer Croc
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What super villain once broke Batmans back, leaving him crippled and wheelchair-bound?
+Q: What super villain once broke Batman's back, leaving him crippled and wheelchair-bound?
 A: Bane
 - Clayface
 - Killer Croc
-- Ras Al Ghul
+- Ra's Al Ghul
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who is credited with creating Batman?
@@ -565,14 +565,14 @@ A: Bat-Mite
 - Martian Manhunter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Bat-hounds name?
+Q: What was Bat-hound's name?
 A: Ace
 - Lucky
 - Champ
 - Burt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were the names of Bruce Waynes parents?
+Q: What were the names of Bruce Wayne's parents?
 A: Thomas Martha
 - James Elizabeth
 - Wayne Alice
@@ -593,14 +593,14 @@ A: Catwoman
 - The Penguin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Alfred the butlers original family name?
+Q: What was Alfred the butler's original family name?
 A: Beagle
 - Chatsworth
 - Chapman
 - Windham
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What hero does the phrase Moonlight shines upon the guilty and the innocent alike belong to?
+Q: What hero does the phrase "Moonlight shines upon the guilty and the innocent alike" belong to?
 A: Naisha
 - Maiev Shadowsong
 - Jeana Proudmoore
@@ -642,7 +642,7 @@ A: Kiljaeden
 - Archimond
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the creator of Bloom County?
+Q: What is the name of the creator of "Bloom County"?
 A: Berkely Brethed
 - Simon Pimon
 - Chris Claremont
@@ -684,14 +684,14 @@ A: Fundamentally Oral Bill
 - Bill Roberts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is NOT one of Andy Capps hobbies?
+Q: Which of these is NOT one of Andy Capps' hobbies?
 A: Hunting
 - Pigeon Racing
 - Gambling
 - Drinking
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who are Andy Capps best friends and neighbors?
+Q: Who are Andy Capp's best friends and neighbors?
 A: The Whites
 - The Smiths
 - The Ritsons
@@ -712,7 +712,7 @@ A: Gnorm Gnat
 - Garfield
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is Garfields on and off girlfriend?
+Q: Who is Garfield's on and off girlfriend?
 A: Arlene
 - Nermal
 - Liz
@@ -726,7 +726,7 @@ A: Odie
 - Irma
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the Garfields owner on the popular comic strip?
+Q: Who is the Garfield's owner on the popular comic strip?
 A: Jon Arbuckle
 - Dr. Liz Wilson
 - Clive
@@ -740,7 +740,7 @@ A: waitress
 - She is unemployed.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Garfields veterinarian on the self-titled comic strip?
+Q: What is the name of Garfield's veterinarian on the self-titled comic strip?
 A: Liz Wilson
 - Liz Arbuckle
 - Liz Davis
@@ -796,7 +796,7 @@ A: Jules Leotard
 - Daniel Gauthier
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which traveling circus of the early 20th century, based in Peru, Indiana, was the inspiration for Cathy Days novel The Circus in Winter?
+Q: Which traveling circus of the early 20th century, based in Peru, Indiana, was the inspiration for Cathy Day's novel "The Circus in Winter"?
 A: The Hagenbeck-Wallace Circus
 - Shrine Circus
 - Cirque dhiver
@@ -812,9 +812,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What circus was founded in 1995 by a duo named Fireplay?
 A: The Bindlestiff Family Cirkus
-- Silvers Circus
-- Albert Friends Instant Circus
-- Chipperfields Circus
+- Silver's Circus
+- Albert Friend's Instant Circus
+- Chipperfield's Circus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who sidelined WWE wrestler John Cena for 4 months, because of a torn pectoral muscle?
@@ -838,7 +838,7 @@ A: Edge
 - Batista
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When did WWE wrestler Ric Flairs career end?
+Q: When did WWE wrestler Ric Flair's career end?
 A: March 31 2008
 - March 17 2008
 - February 27, 2008
@@ -877,19 +877,19 @@ Q: What is the first tubular steel track roller coaster?
 A: Matterhorn Bobsleds, Disneyland
 - Revolution Six Flags Magic Mountain
 - Storm Runner Hershey Park
-- Corkscrew Knotts Berry Farm
+- Corkscrew Knott's Berry Farm
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the first amusement park with four roller coasters that are taller than 200 feet (61 m)?
 A: Cedar Point Sandusky, Ohio, USA
 - Kings Dominion Doswell, Virginia, USA
-- Canadas Wonderland Vaughan, Ontario, Canada
+- Canada's Wonderland Vaughan, Ontario, Canada
 - Six Flags Magic Mountain Valencia, California, USA
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the first looping roller coaster?
 A: Centrifugal Railway, Frascati Garden, Paris
-- Corkscrew, Knotts Berry Farm, Buena Park, California.
+- Corkscrew, Knott's Berry Farm, Buena Park, California.
 - Carolina Cyclone, Carowinds, North Carolina
 - Revolution, Six Flags Magic Mountain, Valencia, California
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -905,7 +905,7 @@ Q: What is the first modern roller coaster to have a vertical loop?
 A: Revolution, Six Flags Magic Mountain, Valencia, California
 - Shockwave, Six Flags Great America, Gurnee, Illinois, United states
 - Dragon Khan, Port Aventura, Salou, Spain
-- Corkscrew, Knotts Berry Farm, Buena Park, California
+- Corkscrew, Knott's Berry Farm, Buena Park, California
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who is the mascot for Indiana Beach?
@@ -915,7 +915,7 @@ A: IB Crow
 - Hoosier Hawk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which roller coaster was Indiana Beachs first?
+Q: Which roller coaster was Indiana Beach's first?
 A: Galaxy
 - Cornball Express
 - Tigrr
@@ -950,7 +950,7 @@ A: a haunted house
 - a funhouse
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Judge Dredds first name?
+Q: What is Judge Dredd's first name?
 A: Joseph
 - Guido
 - None of these, nobody knows his first name
@@ -959,12 +959,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What sentence does Judge Dredd frequently utter during his duties?
 A: I am the law!
-- Thank Grudd its Friday!
+- Thank Grudd it's Friday!
 - Shop smart, shop S-Mart!
 - Respect my authority!
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Judge Dredds clone-brother, who he turned in to the authorities when he began to break the law?
+Q: What was the name of Judge Dredd's clone-brother, who he turned in to the authorities when he began to break the law?
 A: Rico
 - Nico
 - Tubbs
@@ -978,14 +978,14 @@ A: Daleks from the TV series Dr Who
 - Xenomorphs from the Alien films
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the film Judge Dredd, who plays the title character?
+Q: In the film "Judge Dredd", who plays the title character?
 A: Sylvester Stallone
 - Arnold Schwarzenegger
 - Lou Ferrigno
 - The Rock
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In The New Batman Adventures episode Over the Edge, who does Commissioner Gordon hire to help him kill Batman?
+Q: In The New Batman Adventures episode "Over the Edge", who does Commissioner Gordon hire to help him kill Batman?
 A: Bane
 - The Joker
 - Two-Face
@@ -999,14 +999,14 @@ A: Detective Comics #168
 - Batman#1
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Homestar Runner, what power does the blue diamond on Strong Bads mask give him?
+Q: In Homestar Runner, what power does the blue diamond on Strong Bad's mask give him?
 A: He can mentally open Cold Ones.
 - He can hover about three inches off the ground.
 - He can make a black dot appear on walls.
 - He can change the color of his mask at any time.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Internet cartoon Homestar Runner, Strong Bad works with Homestar and The Cheat at an unnamed tech company, but what is his dream job?
+Q: In the Internet cartoon "Homestar Runner", Strong Bad works with Homestar and The Cheat at an unnamed tech company, but what is his dream job?
 A: 2nd 2nd assistant space whale scrubber
 - universal make-out helper for hot girls
 - death-defying juggling trapeze artist
@@ -1041,14 +1041,14 @@ A: Cool Hand Luke
 - Dirty Sanchez
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the cartoon series Calvin and Hobbes, what is Hobbes?
+Q: In the cartoon series "Calvin and Hobbes", what is Hobbes?
 A: A stuffed tiger
 - A stuffed leopard
 - A boy
 - A beagle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Calvins favorite subject according to the popular comics Calvin and Hobbes?
+Q: What is Calvin's favorite subject according to the popular comics Calvin and Hobbes?
 A: Dinosaurs
 - Mammals
 - Plants
@@ -1069,7 +1069,7 @@ A: Hulk Hogan
 - Hiro Matsuda
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Hulk Hogans wife, whom he married in 1983?
+Q: What is the name of Hulk Hogan's wife, whom he married in 1983?
 A: Linda
 - Jessica
 - Ruth
@@ -1090,10 +1090,10 @@ A: Rocky III
 - Rocky II
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which video game is the following quote from? Ive got muscles in places you've never even heard of.
+Q: Which video game is the following quote from? I've got muscles in places you've never even heard of.
 A: Escape from Monkey Island
 - Grim Fandango
-- Monkey Island 2: LeChucks Revenge
+- Monkey Island 2: LeChuck's Revenge
 - Simon the Sorcerer 3D
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1104,7 +1104,7 @@ A: Call of Duty
 - Battlefield 1942
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Emmett Kellys son, who also played a character named Weary Willie?
+Q: What was the name of Emmett Kelly's son, who also played a character named Weary Willie?
 A: Emmett Kelly Jr.
 - William Kelly
 - Red Skelton
@@ -1118,7 +1118,7 @@ A: Brooklyn Dodgers
 - New York Mets
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Emmett Kellys birth state, which is also the location of the Emmett Kelly Museum.
+Q: Name Emmett Kelly's birth state, which is also the location of the Emmett Kelly Museum.
 A: Kansas
 - Iowa
 - Nevada
@@ -1174,7 +1174,7 @@ A: 1
 - 2
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What hero do these words belong to: I fear no death, I fear no enemy, our strength is eternal
+Q: What hero do these words belong to: "I fear no death, I fear no enemy, our strength is eternal"
 A: Fenix
 - Tessadar
 - Artanis
@@ -1204,12 +1204,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following movies premiered in 1948?
 A: Olive Oyl for President
-- Popyes Romance
+- Popye's Romance
 - Olive and Popeye
 - The Lovely Olive Oyl
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the 1980 movie Popeye, which pair portrayed Popeye and Olive?
+Q: In the 1980 movie "Popeye", which pair portrayed Popeye and Olive?
 A: Robin Williams and Shelley Duvall
 - Robin Williams and Carol Lynnely
 - Robin Williams and Lily Tomlin
@@ -1218,22 +1218,22 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was Sweet Pea?
 A: It is never revealed.
-- Popeyes ward
-- Olive Oyls adopted son
-- Olive Oyls own baby
+- Popeye's ward
+- Olive Oyl's adopted son
+- Olive Oyl's own baby
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Olive Oyls niece?
+Q: Who was Olive Oyl's niece?
 A: Diesel Oyl
 - Vega Oyl
 - Kamon Oyl
 - Sutra Oyl
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What rock group is featured in the Rock n Roller Coaster?
+Q: What rock group is featured in the Rock 'n' Roller Coaster?
 A: Aerosmith
 - Metallica
-- Guns n Roses
+- Guns n' Roses
 - Motley Crew
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1251,14 +1251,14 @@ A: Captain America Comics #1
 - Whiz Comics #2,
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Captain Americas sidekick during World War II?
+Q: Who was Captain America's sidekick during World War II?
 A: Bucky
 - Miss America
 - Union Jack
 - Flag Boy,
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Captain Americas secret identity?
+Q: What is Captain America's secret identity?
 A: Steve Rogers
 - Nick Fury
 - Peter Parker
@@ -1272,7 +1272,7 @@ A: Nomad
 - Outsider
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What team of superheroes discovered Captain Americas body frozen in a block of ice in 1964?
+Q: What team of superheroes discovered Captain America's body frozen in a block of ice in 1964?
 A: Avengers
 - Fantastic Four
 - Defenders
@@ -1286,21 +1286,21 @@ A: Red Skull
 - Just Nazi soldiers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the original shape of Captain Americas shield?
+Q: What was the original shape of Captain America's shield?
 A: Badge-shaped
 - Star-shaped
 - Circular
 - Square
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who played the title role in the 1979 TV movie Captain America?
+Q: Who played the title role in the 1979 TV movie "Captain America"?
 A: Reb Brown
 - Dick Purcell
 - Matt Salinger
 - Scott Paulin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When Captain Americas original sidekick was wounded in combat, who replaced him?
+Q: When Captain America's original sidekick was wounded in combat, who replaced him?
 A: Golden Girl
 - The Human Torch
 - Spitfire

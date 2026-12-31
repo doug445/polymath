@@ -1,7 +1,7 @@
 # category: Video Games (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -313,7 +313,7 @@ A: Dean 'Peppy' Herbert
 - Toby 'FwugRadiation' Fox
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What CoD "Deathstreak" is only featured in Call of Duty : Modern Warfare 2?
+Q: What CoD "Deathstreak" is only featured in Call of Duty: Modern Warfare 2?
 A: Copycat
 - Martrydom
 - Final Stand
@@ -1013,7 +1013,7 @@ A: 2004
 - 2006
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The protagonist in the game "Cave Story" is named
+Q: The protagonist in the game "Cave Story" is named...
 A: Quote
 - Kazuma
 - Curly
@@ -1636,7 +1636,7 @@ A: Malady
 - Exter
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which one of these is NOT a character in the video game Overwatch
+Q: Which one of these is NOT a character in the video game Overwatch?
 A: Garen
 - Reaper
 - Hana Song
@@ -1757,9 +1757,9 @@ N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which of the following games was not a launch title for the Nintendo Gamecube?
 A: Super Mario Sunshine
-- Luigi’s Mansion
+- Luigi's Mansion
 - Star Wars Rogue Squadron II
-- Disney’s Tarzan Untamed
+- Disney's Tarzan Untamed
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: In "Resident Evil 2", which virus was William Birkin mutated by?
@@ -2189,7 +2189,7 @@ A: Cow
 - Pig
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who is the main character of the game series "Ace Attorney" ?
+Q: Who is the main character of the game series "Ace Attorney"?
 A: Phoenix Wright
 - Winston Payne
 - Dahlia Hawthorne
@@ -2224,7 +2224,7 @@ A: Belsar
 - Orn Empire
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In Skylanders Giants, why was Zaps' Wow Pow named "For Riley" ?
+Q: In Skylanders Giants, why was Zaps' Wow Pow named "For Riley"?
 A: As a tribute to a fan who passed away
 - As a reference to a film
 - After one of the writers of the game
@@ -2511,7 +2511,7 @@ A: Bill
 - Zoey
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the default name of the Vampire character in "Shining Soul 2".
+Q: What is the default name of the Vampire character in "Shining Soul 2"?
 A: Bloodstar
 - Sachs
 - Dracuul
@@ -2651,14 +2651,14 @@ A: Project Needlemouse
 - Project Darksphere
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: When was the video game publisher "Ubisoft" founded ?
+Q: When was the video game publisher "Ubisoft" founded?
 A: March 1986
 - April 1990
 - June 2001
 - August 1956
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What do the video games No Man’s Sky and Mighty No. 9 have in common?
+Q: What do the video games No Man's Sky and Mighty No. 9 have in common?
 A: Both were announced in 2013.
 - Both were crowdfunded.
 - Both were developed by indie studios.
@@ -3120,7 +3120,7 @@ A: The I.D.P.D
 - The Y.V.G.G
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How long was the World Record Speed Run of Valve Software's "Half-Life" that was done in 2014.
+Q: How long was the World Record Speed Run of Valve Software's "Half-Life" that was done in 2014?
 A: 20 Minutes, 41 Seconds
 - 45 Minutes, 32 Seconds
 - 5 Minutes, 50 Seconds
@@ -5054,7 +5054,7 @@ A: The Zin Empire
 - The Sons of Samedi
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The “fairy” type made it’s debut in which generation of the Pokemon core series games?
+Q: The "fairy" type made it's debut in which generation of the Pokemon core series games?
 A: 6th
 - 2nd
 - 7th
@@ -5491,7 +5491,7 @@ N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 Q: In the second-generation Pokémon games, which Pokémon can you start with?
 A: Chikorita, Cyndaquil, and Totodile
 - Bulbasaur, Charmander, and Squirtle
-- Treecko,Torchic, and Mudkip
+- Treecko, Torchic, and Mudkip
 - Grassy, Firey, and Watery
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
@@ -5894,7 +5894,7 @@ A: Will Stamper
 - Yuri Lowenthal
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The acronym DOTA stands for
+Q: The acronym DOTA stands for...
 A: Defense of the Ancients
 - Defense of the Artifacts
 - Defense of the Antiques
@@ -5992,7 +5992,7 @@ A: 2013
 - 2011
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In "A Hat in Time", what must Hat Kid collect to finish a level
+Q: In "A Hat in Time", what must Hat Kid collect to finish a level?
 A: A time piece
 - A heart fragment
 - A relic fragment
@@ -6461,7 +6461,7 @@ A: Final Fantasy X-2
 - Final Fantasy XIII-2
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Rocket League is a game which features..
+Q: Rocket League is a game which features...
 A: Cars
 - Helicopters
 - Planes
@@ -6671,7 +6671,7 @@ A: Kirby's Adventure
 - Kirby's Dream Land
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of the following is NOT one of the main characters in Grand Theft Auto V’s story mode?
+Q: Which of the following is NOT one of the main characters in Grand Theft Auto V's story mode?
 A: Tommy Vercetti
 - Michael de Santa
 - Franklin Clinton
@@ -6699,7 +6699,7 @@ A: Nico
 - Sayori
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the Assassin's Creed series,what was the name of Desmond Miles given by Abstergo?
+Q: In the Assassin's Creed series, what was the name of Desmond Miles given by Abstergo?
 A: Subject 17
 - Subject 16
 - Subject 18

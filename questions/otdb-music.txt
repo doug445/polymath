@@ -1,7 +1,7 @@
 # category: Music (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -439,7 +439,7 @@ A: The Prodigy
 - Infected Mushroom
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What musician made the song "F**kin` Perfect" in 2010?
+Q: What musician made the song "F**kin' Perfect" in 2010?
 A: P!nk
 - Mitis
 - Adam lambert
@@ -530,7 +530,7 @@ A: Wham!
 - Culture Club
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What event inspired The Cranberries song "Zombie" ?
+Q: What event inspired The Cranberries song "Zombie"?
 A: The Warrington Bombings
 - September 11 Attacks
 - The Manchester Arena Bombing
@@ -1069,7 +1069,7 @@ A: Radiohead
 - U2
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which one of these people has been in the band ''Metallica'' in the past?
+Q: Which one of these people has been in the band "Metallica" in the past?
 A: Dave Mustaine
 - Kurt Cobain
 - Joey Belladonna
@@ -1363,7 +1363,7 @@ A: Elton John
 - Johnny Cash
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What was the title of ABBA`s first UK hit single?
+Q: What was the title of ABBA's first UK hit single?
 A: Waterloo
 - Mamma Mia
 - Fernando
@@ -1783,7 +1783,7 @@ A: 4/4
 - 2/4
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who was the first Jazz Musician to win the Pulitzer Prize for Music
+Q: Who was the first Jazz Musician to win the Pulitzer Prize for Music?
 A: Wynton Marsalis
 - Michael Brecker
 - Herbie Hancock
@@ -1986,7 +1986,7 @@ A: Dan Smith
 - Chris Wood
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In the song “The Ultimate Showdown of Ultimate Destiny,” who is the only one to survive the battle?
+Q: In the song "The Ultimate Showdown of Ultimate Destiny," who is the only one to survive the battle?
 A: Mr. Rogers
 - Batman
 - Chuck Norris
@@ -2197,7 +2197,7 @@ A: The Naked and Famous
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which one of these rappers is NOT a member of the rap group Wu-Tang Clan?
-A: Dr.Dre
+A: Dr. Dre
 - Ol' Dirty Bastard
 - GZA
 - Method Man
@@ -2415,7 +2415,7 @@ A: Jazz
 - Folk
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who wrote the Sinead O`Connor hit 'Nothing Compares 2 U'?
+Q: Who wrote the Sinead O'Connor hit 'Nothing Compares 2 U'?
 A: Prince
 - Michael Jackson
 - Cameo
@@ -2639,7 +2639,7 @@ A: Mike Posner
 - Harry Styles
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In what year was Avril Lavigne’s first studio album, “Let Go”, released?
+Q: In what year was Avril Lavigne's first studio album, "Let Go", released?
 A: 2002
 - 2001
 - 2004
@@ -2982,7 +2982,7 @@ A: Safety Dance
 - It's a Mistake
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: A classic 1976 song by Blue Oyster Cult features the advice “Don’t Fear The” what?
+Q: A classic 1976 song by Blue Oyster Cult features the advice "Don't Fear The" what?
 A: Reaper
 - Dark
 - Silence

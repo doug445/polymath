@@ -1,7 +1,7 @@
 # category: Animals (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -96,7 +96,7 @@ A: Asia and Africa
 - South America and Australia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The cobras most recognizable feature is its hood, a flap of skin and muscle behind the head, believed to serve this purpose.
+Q: The cobra's most recognizable feature is its hood, a flap of skin and muscle behind the head, believed to serve this purpose.
 A: More threatening appearance
 - Balance control
 - Heat collection from sun rays
@@ -110,7 +110,7 @@ A: Mongoose
 - Eagle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is where the Cobras ribs are situated.
+Q: This is where the Cobra's ribs are situated.
 A: Behind its head
 - In its chest, around the middle of the body
 - Cobras have no ribs
@@ -124,7 +124,7 @@ A: Cocker Spaniel
 - Welsh Corgy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Socks companion at the White House during the Clinton Administration?
+Q: What was the name of Sock's companion at the White House during the Clinton Administration?
 A: Buddy
 - Shoes
 - Bailey
@@ -145,7 +145,7 @@ A: Welsh Corgi
 - Australian Cattle Dog
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Fraisers fathers dog on the hit TV show set in Seattle?
+Q: What was the name of Fraiser's father's dog on the hit TV show set in Seattle?
 A: Eddie
 - Niles
 - Marty
@@ -161,7 +161,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This endangered turtle is the biggest of all living turtles, reaching a length of over 2.7 m (8.8 ft) and weight of 900 kg (2,000 lb).
 A: Leatherback Sea Turtle
-- Kemps Ridley Turtle
+- Kemp's Ridley Turtle
 - Hawksbill Sea Turtle
 - Mesoamerican River Turtle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -250,7 +250,7 @@ A: ewe
 - ram
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the white tigers scientific name?
+Q: What is the white tiger's scientific name?
 A: Panthera tigris
 - Pantha
 - Panthera tigis
@@ -356,7 +356,7 @@ A: A mane
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the average lifespan of a lion living in the wild?
-A: 10 -15 years
+A: 10-15 years
 - 20 - 30 years
 - Less than 10 years
 - Greater than 30 years
@@ -384,7 +384,7 @@ A: When they are distressed or in pain
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the largest eagle ever found on Earth?
-A: Haasts Eagle
+A: Haast's Eagle
 - Golden Eagle
 - Harpy Eagle
 - Bald Eagle
@@ -400,7 +400,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which statement about elephants is untrue?
 A: Elephants do not have great memories
 - Elephants sleep standing up
-- Elephants cry
+- Elephant's cry
 - There are some pink elephants in India
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -467,7 +467,7 @@ A: It was a mascot for Taco Bell.
 - It was a mascot for Taco John.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the word “hippopotamus” mean?
+Q: What does the word "hippopotamus" mean?
 A: River horse
 - Water pig
 - Fat horse
@@ -572,7 +572,7 @@ A: The Tasmanian devil
 - The red kangaroo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Qantas, Australias largest airline company, has what Australian animal on its red-and-white logo?
+Q: Qantas, Australia's largest airline company, has what Australian animal on its red-and-white logo?
 A: Kangaroo
 - Koala
 - Emu
@@ -597,7 +597,7 @@ Q: The venomous lizard Gila monster was named after what?
 A: The Gila River basin
 - The Gila Expedition 1857
 - Alberto Gilardino
-- Gilligans Island
+- Gilligan's Island
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Komodo dragon, the largest living lizard on Earth, lives in which part of the world?
@@ -628,7 +628,7 @@ A: Earth lion
 - Colourful
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Geckos have immovable eyelids and cant blink. How do they keep their eyes clean?
+Q: Geckos have immovable eyelids and can't blink. How do they keep their eyes clean?
 A: They lick their own eyes.
 - A tiny insect lives under their eyelids and cleans their eyes.
 - They dip their eyes in water.
@@ -663,7 +663,7 @@ A: whale shark
 - pygmy shark
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This sharks white belly and grey back make it difficult for prey to spot.
+Q: This shark's white belly and grey back make it difficult for prey to spot.
 A: great white shark
 - hammerhead shark
 - tiger shark
@@ -701,7 +701,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of these is not a subspecies of giraffe?
 A: East African Giraffe
 - Somali Giraffe
-- Rothschilds Giraffe
+- Rothschild's Giraffe
 - Kordofan Giraffe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -925,7 +925,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of these animals is NOT a natural predator of penguins?
 A: Polar Bear
 - Leopard Seal
-- Stellars Sea Eagle
+- Stellar's Sea Eagle
 - Orca (Killer Whale)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -936,7 +936,7 @@ A: Arctic
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What color is a polar bears skin?
+Q: What color is a polar bear's skin?
 A: Black
 - White
 - Pink
@@ -946,7 +946,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: A polar bear is used as the marketing icon for which of these popular products?
 A: Klondike Bars
 - Maytag Freezers
-- Hoods Ice Cream
+- Hood's Ice Cream
 - Popsicles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -971,7 +971,7 @@ A: Capybara
 - Sea Otter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The North American Beaver is Canadas National symbol that adorns which Canadian coin?
+Q: The North American Beaver is Canada's National symbol that adorns which Canadian coin?
 A: Nickle
 - Penny
 - Quarter
@@ -993,10 +993,10 @@ A: The abdomen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This is what mostly attracts a butterfly to a flower.
-A: The flowers nectar
-- The flowers color
-- The flowers shape
-- The flowers smell
+A: The flower's nectar
+- The flower's color
+- The flower's shape
+- The flower's smell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The expression social butterfly is often used to describe a woman. It means that she does this.
@@ -1006,11 +1006,11 @@ A: Flits from one person to another
 - Wears clothes with bright colors
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this old phrase: When you call a dog, he comes right over to you. When you call a cat, she________________.
+Q: Finish this old phrase: "When you call a dog, he comes right over to you. When you call a cat, she________________."
 A: takes a message
 - climbs the curtains
 - runs away from you
-- thinks its dinner time
+- thinks it's dinner time
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Why does your cat interrupt you and want petting when you're on the phone?
@@ -1125,14 +1125,14 @@ A: five
 - three
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were the dodos closest living relatives in nature?
+Q: What were the dodo's closest living relatives in nature?
 A: Pigeons
 - Chickens
 - Parrots
 - Turkeys
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The does “cheetah” mean translated from Sanskrit?
+Q: The does "cheetah" mean translated from Sanskrit?
 A: Spotted One
 - Fast
 - Lightning
@@ -1177,11 +1177,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which one of these is not a species of zebra?
 A: Savanna Zebra
 - Cape Mountain Zebra
-- Grevys Zebra
+- Grevy's Zebra
 - Plains Zebra
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these are not a function of a zebras stripes?
+Q: Which of these are not a function of a zebra's stripes?
 A: A warning sign to other zebras
 - Identification within the herd
 - Heat dissipation
@@ -1202,7 +1202,7 @@ A: Jack jumper ant
 - Fire ant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the three basic parts of an ants body?
+Q: What are the three basic parts of an ant's body?
 A: Head, mesosoma, metasoma
 - Antennae, abdomen, thoraces
 - Head, abdomen, metasoma
@@ -1237,7 +1237,7 @@ A: Anteaters prefer ants to any other type of food.
 - Ants are sometimes put into Thai salads.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Warner Brothers highest grossing film of 1954 was about enormous ants that threatened a small town in the USA. What was the title of this movie?
+Q: Warner Brothers' highest grossing film of 1954 was about enormous ants that threatened a small town in the USA. What was the title of this movie?
 A: Them!
 - Ants!
 - Invasion
@@ -1308,13 +1308,13 @@ A: They run away very quickly.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Although not all bear subspecies are vicious, there is a tendency for increase in bear attacks due to this factor.
-A: Destruction of bears natural habitat
+A: Destruction of bears' natural habitat
 - Pollution
 - Genetical mutation of bears
 - Hunting
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you happen to be near a big cat (e.g. lion, tiger, lynx) that seems to be about to attack you, which of the following shouldn’t you do in any case?
+Q: If you happen to be near a big cat (e.g. lion, tiger, lynx) that seems to be about to attack you, which of the following shouldn't you do in any case?
 A: Turn back and run
 - Scream and shout
 - Try to look larger than you really are
@@ -1342,7 +1342,7 @@ A: African Rhino
 - Sumatran Rhino
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the #1 reason for the rhinos decline worldwide?
+Q: What is the #1 reason for the rhino's decline worldwide?
 A: Poaching
 - Disease
 - Farming
@@ -1489,14 +1489,14 @@ A: The Lost World
 - Dinotopia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the 1980s, who voiced the character of Dino, the pet dinosaur in the animated series The Flintstones?
+Q: In the 1980s, who voiced the character of Dino, the pet dinosaur in the animated series "The Flintstones"?
 A: Mel Blanc
 - Frank Welker
 - Jean Vander Pyl
 - Alan Reed
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Jurassic Park, the fictional island Isla Nublar, where recreated dinosaur species live, is situated in which part of the world?
+Q: In the book "Jurassic Park", the fictional island Isla Nublar, where recreated dinosaur species live, is situated in which part of the world?
 A: Near Costa Rica
 - Near Japan
 - Near Chile
@@ -1510,14 +1510,14 @@ A: All of these
 - Iguanodon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the cartoon Dinosaucers, Bronto Thunder is what kind of dinosaur?
+Q: In the cartoon "Dinosaucers", Bronto Thunder is what kind of dinosaur?
 A: An evolved Apatosaurus
 - An evolved Stegosaurus
 - An evolved Archaeopteryx
 - An evolved Triceratops
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Dinotopia, the fictional place where humans and dinosaurs live together in James Gurneys books and Hallmarks mini series?
+Q: What is Dinotopia, the fictional place where humans and dinosaurs live together in James Gurney's books and Hallmark's mini series?
 A: A hidden island
 - A planet
 - A mountain
@@ -1617,7 +1617,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Islamic history, 570 A.D. was The Year of the Elephant. Which of these happened in that year?
 A: Muhammad was born
-- The Qur’an was written in book form
+- The Qur'an was written in book form
 - Muhammad received his first revelation
 - Muhammad became ill and died
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1626,7 +1626,7 @@ Q: Which is true about elephants?
 A: The elephant is a good swimmer.
 - The elephant is a good jumper.
 - The elephant is not a protected species.
-- An elephants skin is 2.5 inches thick.
+- An elephant's skin is 2.5 inches thick.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the only marsupial in the world that has a backwards pouch?
@@ -1657,7 +1657,7 @@ A: Arid Central
 - Northern Hairy Nosed
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The echidnas diet consists mainly of this group of animals.
+Q: The echidna's diet consists mainly of this group of animals.
 A: Insects
 - Mammals
 - Fish
@@ -1699,7 +1699,7 @@ A: Wyoming
 - Nevada
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the word “mantis” mean?
+Q: What does the word "mantis" mean?
 A: Prophet or fortuneteller
 - Savage insect
 - Killer or hunter
@@ -1741,7 +1741,7 @@ A: Chow Chow
 - Hokkaido
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The representatives of this dog breed are small, have long white silky fur and are also known as Roman Ladies Dogs.
+Q: The representatives of this dog breed are small, have long white silky fur and are also known as Roman Ladies' Dogs.
 A: Maltese
 - Norrbottenspets
 - Phalene
@@ -2056,7 +2056,7 @@ A: All of these
 - It secretes a toxin from the glands on the inside of its elbows.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Brazilian wandering spiders are included in Guinness World Records 2007 as the worlds most venomous spiders. How do they inject their venom?
+Q: The Brazilian wandering spiders are included in Guinness World Records 2007 as the world's most venomous spiders. How do they inject their venom?
 A: By biting
 - By stinging
 - All of these
@@ -2142,14 +2142,14 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the deadliest jellyfish in the world?
 A: Box Jellyfish
-- Lions Mane Jellyfish
+- Lion's Mane Jellyfish
 - Moon Jellyfish
 - Sea Nettle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The blue whale is the largest animal, but what is the largest toothed whale on the planet?
 A: Sperm whale
-- Cuviers Beaked Whale
+- Cuvier's Beaked Whale
 - Orca
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2203,7 +2203,7 @@ A: All of these
 - By rubbing against objects
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What actor directed and starred in the popular 1990 movie Dances with Wolves?
+Q: What actor directed and starred in the popular 1990 movie "Dances with Wolves"?
 A: Kevin Costner
 - Sean Connery
 - Mel Gibson
@@ -2231,7 +2231,7 @@ A: Other wolves
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What type of wolf is White Fang from Jack Londons popular novel White Fang?
+Q: What type of wolf is White Fang from Jack London's popular novel White Fang?
 A: Wolf hybrid
 - Grey wolf
 - White wolf
@@ -2266,7 +2266,7 @@ A: Amphibians
 - Reptiles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What animal is the largest macropod and one of Australias heraldic animals?
+Q: What animal is the largest macropod and one of Australia's heraldic animals?
 A: Red kangaroo
 - Pademelon
 - Grey kangaroo
@@ -2462,7 +2462,7 @@ A: Grey
 - Beige
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following should be avoided in the pet chinchillas diet?
+Q: Which of the following should be avoided in the pet chinchilla's diet?
 A: Fresh vegetables
 - Hay
 - Water
@@ -2567,14 +2567,14 @@ A: Women
 - Bushes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: which of these stories and books have a fox character involved in the storyline?
+Q: Which of these stories and books have a fox character involved in the storyline?
 A: The Adventures of Pinocchio
 - Pippi Longstocking
 - The Little Match Girl
 - Thumbelina
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What eminent musician released his album The Fox in 1981?
+Q: What eminent musician released his album "The Fox" in 1981?
 A: Elton John
 - Tom Johnes
 - Barry White
@@ -2686,7 +2686,7 @@ A: Torpor
 - Stillness
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the reason for Hummingbirds short life-span?
+Q: What is the reason for Hummingbird's short life-span?
 A: Their fast metabolic rate
 - They have many predators.
 - They often get poisoned when feeding on nectar or insects.
@@ -2715,7 +2715,7 @@ A: Because it is approximately the size of a large bee
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where does the Giant Cowbird, a passerine bird found in South America, lay its eggs?
-A: In other birds nests
+A: In other birds' nests
 - On rocks
 - On balconies
 - On the ground
@@ -2945,7 +2945,7 @@ A: All of these
 - Division of labor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is true about ants diet?
+Q: Which of these is true about ants' diet?
 A: Most ants are omnivores.
 - All ants are herbivores.
 - All ants are carnivores.
@@ -3004,8 +3004,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which frog is a skilled glider, able to make two types of turns midair?
 A: Chinese gliding frog
 - Malayan flying frog
-- Benjamins gliding frog
-- Wallaces Flying Frog
+- Benjamin's gliding frog
+- Wallace's Flying Frog
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Some mammals are able to glide and parachute, but bats are the only ones capable of flying. What is the name of the membrane that forms the surface of their wings?
@@ -3071,7 +3071,7 @@ A: Horns
 - Eyes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Adult Goliath beetles, found in Africas tropical forests, feed on what?
+Q: Adult Goliath beetles, found in Africa's tropical forests, feed on what?
 A: Fruits and tree sap
 - Leaves and grasses
 - Insects and other invertebrates
@@ -3095,7 +3095,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which whale expels a reddish-brown fluid when threatened, much like an octopus?
 A: Pygmy sperm whale
 - Dwarf sperm whale
-- Andrew’s beaked whale
+- Andrew's beaked whale
 - Fin whale
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3103,17 +3103,17 @@ Q: Males of this whale species have one tooth that can grow to be 10 feet (3 m) 
 A: Narwhal
 - Strapped-tooth whale
 - Long-finned pilot whale
-- Blainville’s beaked whale
+- Blainville's beaked whale
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The family “delphinidae” include which kind of cetacean?
+Q: The family "delphinidae" include which kind of cetacean?
 A: Dolphins
 - Rorqual whales
 - Southern right whales
 - Porpoises
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The family “phocoenidae” describe which group of cetacean?
+Q: The family "phocoenidae" describe which group of cetacean?
 A: Porpoises
 - Indus and Ganges river dolphins
 - Beaked whales
@@ -3122,7 +3122,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This oceanic dolphin has distinctive yellow patches on its sides. It is mostly found in the northern latitudes of the Atlantic Ocean.
 A: Atlantic white-sided dolphin
-- Hector’s dolphin
+- Hector's dolphin
 - Atlantic yellow-sided dolphin
 - Common dolphin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3135,7 +3135,7 @@ A: Regurgitate it for their young
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What animal is considered the smallest mammal in length on the planet?
-A: Kittis Hog-nosed Bat
+A: Kitti's Hog-nosed Bat
 - None of these
 - Pygmy Jerboa
 - Etruscan Shrew
@@ -3267,7 +3267,7 @@ A: A white stripe on the top of its head
 - A yellow spot on its abdomen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the special talent of the penguin Mumble from the 2006 animated movie Happy Feet?
+Q: What is the special talent of the penguin Mumble from the 2006 animated movie "Happy Feet"?
 A: Tap dancing
 - Shoe making
 - Singing
@@ -3304,7 +3304,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What interesting resting posture does the Indian Treeshrew, a.k.a. Madras Treeshrew, have?
 A: With its tail resting on its head
-- Sprawling on the ground as if its dead
+- Sprawling on the ground as if it's dead
 - Cuddling its rear legs
 - Hanging upside down from a branch
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3610,7 +3610,7 @@ A: Grasses
 - Tree bark
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What statement is true about elephants mammary glands?
+Q: What statement is true about elephants' mammary glands?
 A: They have one pair of mammary glands.
 - They have two pairs of mammary glands.
 - None of these
@@ -3715,7 +3715,7 @@ A: The mother swallows the eggs and incubates them inside her stomach.
 - The female keeps the eggs between her rear legs until they hatch.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these statements is true about the Jacksons Chameleon?
+Q: Which of these statements is true about the Jackson's Chameleon?
 A: It gives birth to 8-30 live young.
 - It lays about 15-30 eggs that hatch in 10 days.
 - It lays about 5-10 eggs that hatch immediately.
@@ -3806,7 +3806,7 @@ A: G-Force
 - Fluffy Spies
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What actor voiced the guinea pig character called Rodney in the 1998 comedy movie Dr. Dolittle?
+Q: What actor voiced the guinea pig character called Rodney in the 1998 comedy movie "Dr. Dolittle"?
 A: Chris Rock
 - Jim Carrey
 - Chris Tucker
@@ -3883,7 +3883,7 @@ A: Pocahontas
 - Mulan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Studies of raccoons intelligence have shown that raccoons are capable of performing this activity.
+Q: Studies of raccoons' intelligence have shown that raccoons are capable of performing this activity.
 A: Opening locks
 - Understanding spoken words
 - Painting
@@ -3967,7 +3967,7 @@ A: Central and South America
 - South Africa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is true about the sloths diet?
+Q: Which of these is true about the sloths' diet?
 A: Sloths are omnivores.
 - Sloths are carnivores.
 - Sloths are autotrophic organisms.
@@ -4012,7 +4012,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of the following statements is wrong?
 A: There are seven living species of sloths.
 - Two-toed sloths have only six cervical vertebrae instead of seven.
-- Sloths hairs grow away from their extremities instead of towards them.
+- Sloths' hairs grow away from their extremities instead of towards them.
 - Three-toed sloths have nine cervical vertebrae instead of seven.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4205,7 +4205,7 @@ A: All of these
 - All bat species have underdeveloped eyesight.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What important bone-building mineral do the cartilage of bats finger bones lack, which makes them very flexible?
+Q: What important bone-building mineral do the cartilage of bats' finger bones lack, which makes them very flexible?
 A: Calcium
 - Potassium
 - Magnesium
@@ -4256,7 +4256,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What bat species is considered the largest in the world?
 A: Golden-capped fruit bat
-- Livingstone’s Fruit Bat
+- Livingstone's Fruit Bat
 - Fijian Monkey-faced Bat
 - Hammer-headed bat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -4353,7 +4353,7 @@ A: China
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the name of the smallest bat species on the planet, endemic to the Asian continent?
-A: Kittis Hog-nosed Bat
+A: Kitti's Hog-nosed Bat
 - Mouse-tailed Bat
 - Sucker-footed Bat
 - Bulldog Bat
@@ -4471,7 +4471,7 @@ A: Isotelus rex
 - Isotelus brachycephalus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The pygidium refers to what section of a trilobites body?
+Q: The pygidium refers to what section of a trilobite's body?
 A: The tail
 - The head
 - None of these
@@ -4548,7 +4548,7 @@ A: Death
 - Luck
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the Aye-aye character from the 2005 animated comedy movie Madagascar?
+Q: What is the name of the Aye-aye character from the 2005 animated comedy movie "Madagascar"?
 A: Maurice
 - Marty
 - Mort
@@ -4583,7 +4583,7 @@ A: Joey
 - Jelly
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This fictional koala character, created by author Dorothy Wall, fist appeared in the 1933 book Jacko - the Broadcasting Kookaburra.
+Q: This fictional koala character, created by author Dorothy Wall, fist appeared in the 1933 book "Jacko - the Broadcasting Kookaburra".
 A: Blinky Bill
 - Nutsy
 - Jeremy
@@ -4601,7 +4601,7 @@ Q: The koala is the only animal species on the planet to possess this quality.
 A: Its brain size is extremely reduced.
 - All of these
 - It sleeps with open eyes.
-- When its hungry, it starts sucking on its tail.
+- When it's hungry, it starts sucking on its tail.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the Greek word Phascolarctos, denoting the genus to which koalas belong, mean?
@@ -4641,7 +4641,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Giraffes sometimes use their extremely long blue tongues for this purpose.
 A: Cleaning insects from their face
-- Stealing eggs from birds nests
+- Stealing eggs from birds' nests
 - Playing games with other giraffes
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -4723,7 +4723,7 @@ A: Odie
 - Goofy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which cartoon dog is one of Mickey Mouses best friends?
+Q: Which cartoon dog is one of Mickey Mouse's best friends?
 A: Goofy
 - Happy
 - Minnie
@@ -4831,7 +4831,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of these American zoos does NOT house Komodo Dragons?
 A: Bronx Zoo
 - Honolulu Zoo
-- Disneys Animal Kingdom
+- Disney's Animal Kingdom
 - Memphis Zoo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4975,7 +4975,7 @@ A: 1-5
 - 1-2
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not a part of the badgers diet?
+Q: Which of these is not a part of the badger's diet?
 A: Insects
 - Birds
 - Ground squirrels
@@ -4993,7 +4993,7 @@ Q: Which of the following best defines the octopus related word midden?
 A: a pile of shells
 - a burrow in the sand used as a den
 - a hole in the rock face or corral used as a den
-- a chemical in the ink sprayed from an octopus siphon
+- a chemical in the ink sprayed from an octopus' siphon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following is the name for an octopuss tongue?
@@ -5045,7 +5045,7 @@ A: in marshes, shallow pools, flooded meadows, and wetlands
 - in the salty ocean
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Tomato Frogs existence is threatened due to what reason?
+Q: Tomato Frog's existence is threatened due to what reason?
 A: Habitat destruction
 - Their legs are used for food in fine dining restaurants.
 - They are hunted for their oils that are used as a skin moisturizer.
@@ -5185,7 +5185,7 @@ A: Transparency
 - Mimic poisonous fish
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Giant Panda and which of the following serve as an Asian countrys national emblem?
+Q: The Giant Panda and which of the following serve as an Asian country's national emblem?
 A: The dragon
 - The Golden Lion Tamarin
 - The Chinese alligator
@@ -5199,7 +5199,7 @@ A: Elephant
 - Bear
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The giant pandas diet is 99% this.
+Q: The giant panda's diet is 99% this.
 A: bamboo
 - bananas
 - fish
@@ -5320,7 +5320,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Ocelot is a nocturnal cat that is also called by this name in certain regions.
 A: All of these
-- McKenneys Wildcat
+- McKenney's Wildcat
 - Jaguarete
 - Painted Leopard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5340,7 +5340,7 @@ A: with only one brain hemisphere in slow-wave sleep
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which is the smallest species of dolphin?
-A: Maui Dolphin/Hectors Dolphin
+A: Maui Dolphin/Hector's Dolphin
 - The Spinner Dolphin
 - The Pacific White-Sided Dolphin
 - The Bottlenose Dolphin
@@ -5425,9 +5425,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following statements is not true about the reproduction of jaguars?
 A: Both males and females provide parenting of the cubs.
-- Jaguars gestation period is 93 - 105 days.
+- Jaguar's gestation period is 93 - 105 days.
 - Female jaguars reach maturity earlier than males.
-- Jaguars mate throughout the whole year.
+- Jaguar's mate throughout the whole year.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: How can jaguars be described in terms of social activity?
@@ -5465,7 +5465,7 @@ A: Leopard
 - Puma
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Jaguars appearance seems to vary across regions and habitats. How do forest jaguars differ from the jaguars in open areas?
+Q: Jaguar's appearance seems to vary across regions and habitats. How do forest jaguars differ from the jaguars in open areas?
 A: Forest jaguars are generally darker and smaller
 - Forest jaguars are generally darker and larger
 - Forest jaguars are generally and more spotted
@@ -5528,7 +5528,7 @@ A: Wasps
 - Bees
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Lions may be skilled predators, but they would also eat carrion. What animal is the lions preferred food?
+Q: Lions may be skilled predators, but they would also eat carrion. What animal is the lion's preferred food?
 A: Wildebeest
 - Rhinoceros
 - Hippopotamus
@@ -5549,7 +5549,7 @@ A: All of these
 - Seeds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these statements is true about the parrots breeding habits?
+Q: Which of these statements is true about the parrot's breeding habits?
 A: Parrots are monogamous.
 - None of these
 - Parrots are polygamous.
@@ -5584,7 +5584,7 @@ A: Up to 80 years
 - 14-15 years
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the predominant color in Amazon Parrots plumage?
+Q: What is the predominant color in Amazon Parrot's plumage?
 A: Green
 - Yellow
 - White
@@ -5795,8 +5795,8 @@ A: Kissing bugs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the largest extant butterfly species on the planet?
-A: Queen Alexandras Birdwing
-- Rajah Brookes Birdwing
+A: Queen Alexandra's Birdwing
+- Rajah Brooke's Birdwing
 - Goliath Birdwing
 - Cairns Birdwing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.

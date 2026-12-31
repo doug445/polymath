@@ -1,7 +1,7 @@
 # category: Animals (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -208,7 +208,7 @@ A: Foxes
 - Alligators
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE.
+Q: What dog breed is one of the oldest breeds of dog and has flourished since before 400 BCE?
 A: Pugs
 - Bulldogs
 - Boxers
@@ -327,7 +327,7 @@ A: Bulbul
 - Sparrow
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which dog breed is named after a region in Croatia
+Q: Which dog breed is named after a region in Croatia?
 A: Dalmatian
 - Pekingnese
 - Chihuahua
@@ -402,7 +402,7 @@ N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 Q: What is the fastest land animal?
 A: Cheetah
 - Lion
-- Thomson’s Gazelle
+- Thomson's Gazelle
 - Pronghorn Antelope
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 

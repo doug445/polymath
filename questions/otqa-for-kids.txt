@@ -1,11 +1,11 @@
 # category: For Kids (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
-Q: What is NOT one of Strong Bads favorite bands in the Internet cartoon Homestar Runner?
+Q: What is NOT one of Strong Bad's favorite bands in the Internet cartoon "Homestar Runner"?
 A: sloshy
 - Peter Frampton
 - Limozeen
@@ -47,7 +47,7 @@ A: Wooden hair.
 - Ice crystal eyes.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Referring to a well-known fairy tale, the millers daughter had to spin what?
+Q: Referring to a well-known fairy tale, the miller's daughter had to spin what?
 A: Dry stalks of wheat.
 - Dried stalks of marsh plant.
 - Dry stalks of grass.
@@ -61,7 +61,7 @@ A: Eastern Europe
 - The Middle East
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Referring to the popular fairy tale, what is the name of the goose girls enchanted horse?
+Q: Referring to the popular fairy tale, what is the name of the goose girl's enchanted horse?
 A: Falada - to speak
 - Saladin - righteousness
 - Fallow - pale in colour
@@ -96,14 +96,14 @@ A: Padma Patil
 - Ginny Weasley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Rons full name?
+Q: What is Ron's full name?
 A: Ronald Bilius Weasley
 - Ronald Perkins Weasley
 - Ronald Arthur Weasley
 - Ronald J. Weasley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is Rons idol?
+Q: Who is Ron's idol?
 A: Viktor Krum
 - Oliver Wood
 - Cedric Diggory
@@ -114,7 +114,7 @@ Q: In which of the first six books does Ron face Voldemort?
 A: Never
 - Goblet of Fire
 - Half-Blood Prince
-- Sorcerers Stone
+- Sorcerer's Stone
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which charm did Doby the House Elf use to get Harry Potter in huge trouble with his Uncle?
@@ -124,23 +124,23 @@ A: A hover charm
 - A flutter charm
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the full name of Harry Potters Headmaster, as revealed in the 5th book?
+Q: What is the full name of Harry Potter's Headmaster, as revealed in the 5th book?
 A: Albus Percival Wulfric Brian Dumbledore
 - Albus Abelforth Wulfric Brian Dumbledore
 - Albus Nicholas Abelforth Dumbledore
 - Albus Wulfric Nicholas Dumbledore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the first task of the Triwizard Tournament (Harry Potter and the Goblet of Fire ), each champion has to fight a different breed of dragon. Which dragon does Fleur Delacour face?
+Q: In the first task of the Triwizard Tournament (Harry Potter and the Goblet of Fire), each champion has to fight a different breed of dragon. Which dragon does Fleur Delacour face?
 A: Welsh Green
 - Swedish Short-Snout
 - Hungarian Horntail
 - Chinese Fireball
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Harry Potters Dudley Dursley has had many traumatic encounters with wizards. Which of the following has not happened to him?
+Q: Harry Potter's Dudley Dursley has had many traumatic encounters with wizards. Which of the following has not happened to him?
 A: He breaks out in horrible zits
-- He gets a pigs tail
+- He gets a pig's tail
 - His tongue is enlarged to almost 4 feet
 - He gets attacted by dementors
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -159,7 +159,7 @@ A: A fifty pence piece
 - A sneak-o-scope
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Rons sisters name is?
+Q: Ron's sister's name is?
 A: Ginny
 - George
 - Ginger
@@ -190,25 +190,25 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Where did Harry buy his wand?
 A: Ollivanders
 - Flourish Blotts
-- J.C. Penneys
+- J.C. Penney's
 - Madame Malkins
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who breaks Harry Potters nose in Harry Potter and the Half-Blood Prince, the sixth novel in the series?
+Q: Who breaks Harry Potter's nose in Harry Potter and the Half-Blood Prince, the sixth novel in the series?
 A: Draco Malfoy
 - Proffesor Snape
 - Lucious Malfoy
 - Lord Voldemort
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who does Harry Potter kiss in the book Harry Potter and the Half-Blood Prince, after Gryffindor wins the Quidditch Cup?
+Q: Who does Harry Potter kiss in the book "Harry Potter and the Half-Blood Prince", after Gryffindor wins the Quidditch Cup?
 A: Ginny Weasley
 - Nobody
 - Cho Chang
 - Hermione Granger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This fictional character suggests the name Dumbledores Army for the organization started by Harry, Hermione, and Ron in the book Harry Potter and the Order of the Phoenix.
+Q: This fictional character suggests the name Dumbledore's Army for the organization started by Harry, Hermione, and Ron in the book "Harry Potter and the Order of the Phoenix".
 A: Ginny Weasly
 - Luna Lovegood
 - Marietta Edgecombe
@@ -369,7 +369,7 @@ A: Bathilda Bagshot
 - Hilda Bagshot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who shot gum up Peeves left nostril?
+Q: Who shot gum up Peeves' left nostril?
 A: Professor Lupin
 - The Bloody Baron
 - Harry
@@ -383,7 +383,7 @@ A: James - Antlers
 - Sirius - Padfoot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the Minister of Magics name in book six?
+Q: What is the Minister of Magic's name in book six?
 A: Scrimgeour
 - Weasly
 - Umbridge
@@ -411,7 +411,7 @@ A: Draught of Living Death
 - Felix Felicis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: She is Tom Riddles mother.
+Q: She is Tom Riddle's mother.
 A: Merope
 - Lily
 - Mekare
@@ -425,7 +425,7 @@ A: abstinence
 - abstraction
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was not at Hermiones table in Herbology?
+Q: Who was not at Hermione's table in Herbology?
 A: Neville
 - Ron
 - They all were
@@ -446,14 +446,14 @@ A: 1998
 - 2001
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Harry Potter and the Chamber of Secrets, during the summer break Harry gets a visit from a character named Dobby. What kind of creature is Dobby?
+Q: In the book "Harry Potter and the Chamber of Secrets", during the summer break Harry gets a visit from a character named Dobby. What kind of creature is Dobby?
 A: a house elf
 - a house dwarf
 - a house Imp
 - a house nymph
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Harry Potter and the Chamber of Secrets, Harry and Ron take a ride with the flying Ford Anglia and crash into what kind of tree?
+Q: In the book "Harry Potter and the Chamber of Secrets", Harry and Ron take a ride with the flying Ford Anglia and crash into what kind of tree?
 A: a whomping willow tree
 - a black willow tree
 - a deadwood Tree
@@ -481,7 +481,7 @@ A: Scotland
 - Northern Ireland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How is the wizarding worlds newspaper, The Daily Prophet, delivered each morning in the Harry Potter novels?
+Q: How is the wizarding world's newspaper, The Daily Prophet, delivered each morning in the Harry Potter novels?
 A: Owl post
 - Workers of the Postal Union 151
 - United Parcel Service
@@ -516,7 +516,7 @@ A: Ford Anglia
 - Flying carpet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: While looking for the Sorcerers Stone, Ron and Harry Potter must play a life-size version of this game.
+Q: While looking for the Sorcerer's Stone, Ron and Harry Potter must play a life-size version of this game.
 A: Chess
 - Monopoly
 - Checkers
@@ -558,21 +558,21 @@ A: Peter, Susan, Edmund, Lucy
 - Peter, Sally, Edward, Lucinda
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which character is the enemy of the four children in the movie The Chronicles of Narnia: The Lion, the Witch and the Wardrobe?
+Q: Which character is the enemy of the four children in the movie "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe"?
 A: The White Witch
 - The Red Witch
 - The Evil Witch
 - The Terrible Witch of the West
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie The Lion, the Witch and the Wardrobe Edmund asked if the White Witch had what candy?
+Q: In the movie "The Lion", the Witch and the Wardrobe Edmund asked if the White Witch had what candy?
 A: Turkish Delight
 - Laffy Taffy
 - Jolly Rancher
 - Turkish Joy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the colour of Susans eyes in the movie The Lion, the Witch and the Wardrobe?
+Q: What was the colour of Susan's eyes in the movie "The Lion", the Witch and the Wardrobe?
 A: blue
 - green
 - brown
@@ -635,7 +635,7 @@ A: Add a clockwise stir after every seventh counterclockwise stir
 - Stir counterclockwise until the potion turns as clear as water
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of creature was Buckbeak from the book Harry Potter and the Prisoner of Azkaban?
+Q: What kind of creature was Buckbeak from the book "Harry Potter and the Prisoner of Azkaban"?
 A: Hippogriff
 - Manticore
 - Unicorn
@@ -649,14 +649,14 @@ A: Hermione
 - Ms. Weasley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Harry Potter books, what is the name of Hagrids three-headed dog?
+Q: In the Harry Potter books, what is the name of Hagrid's three-headed dog?
 A: Fluffy
 - Norbert
 - Aragog
 - Fang
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Harry Potter books, who is Harrys godfather?
+Q: According to the Harry Potter books, who is Harry's godfather?
 A: Sirius Black
 - Remus Lupin
 - Peter Pettigrew
@@ -665,20 +665,20 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what book of the Harry Potter series does professor Trelawney get fired?
 A: Harry Potter and the Order of the Phoenix
-- Harry Potter and the Philosophers Stone
+- Harry Potter and the Philosopher's Stone
 - Harry Potter and the Half-Blood Prince
 - She doesn't get fired in the books
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Harry Potter books, what is Harrys classmate Hermiones full name?
+Q: In the Harry Potter books, what is Harry's classmate Hermione's full name?
 A: Hermione Jean Granger
 - Hermione Cassandra Granger
 - It was never mentioned.
 - Hermione James Dumbledore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which movie did Hermione Granger say the following: Im going to bed, before either one of you have another clever idea to get us killed, or worse, expelled
-A: Harry Potter and the Sorcerers Stone
+Q: In which movie did Hermione Granger say the following: "I'm going to bed, before either one of you have another clever idea to get us killed, or worse, expelled"
+A: Harry Potter and the Sorcerer's Stone
 - Harry Potter and the Prisoner of Azkaban
 - Harry Potter and the Goblet of Fire
 - Harry Potter and the Chamber of Secrets
@@ -740,11 +740,11 @@ A: XXXXXXXX
 - XXXXXXXXXX
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Reeses Pieces cost $0.60. Nerds cost $0.35. Pepsi costs $0.90. Gum costs $0.45. I have $1.25, and want to spend all of my money. What should I buy?
+Q: Reese's Pieces cost $0.60. Nerds cost $0.35. Pepsi costs $0.90. Gum costs $0.45. I have $1.25, and want to spend all of my money. What should I buy?
 A: Pepsi and Nerds
-- Reeses Pieces, Nerds, and Gum
+- Reese's Pieces, Nerds, and Gum
 - Pepsi and Gum
-- Reeses Pieces and Gum
+- Reese's Pieces and Gum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Chad and Jason have a collection of comic books. Chad has 23 books. Together, Chad and Jason have a total of 59 books. How many books does Jason have?
@@ -782,7 +782,7 @@ A: Eustace
 - Digory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the Pevensie children is lured into teaming up with the White Witch in the novel The Lion, the Witch and the Wardrobe?
+Q: Which of the Pevensie children is lured into teaming up with the White Witch in the novel "The Lion", the Witch and the Wardrobe?
 A: Edmund
 - Lucy
 - Susan
@@ -810,7 +810,7 @@ A: Albus Dumbledore
 - Arthur Weasly
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This person is Siriuss brother.
+Q: This person is Sirius's brother.
 A: Regulus
 - Tom
 - Ronald
@@ -824,7 +824,7 @@ A: Llewellyn
 - Diedre
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is Professor Umbridges middle name.
+Q: This is Professor Umbridge's middle name.
 A: Jane
 - Marie
 - Barbara
@@ -866,35 +866,35 @@ A: Jimmy Neutron
 - The fairly odd parents
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Neds Declassified School Survival Guide, who dares Moze to wear a frilly dress with flowers for 48 hours?
+Q: In Ned's Declassified School Survival Guide, who dares Moze to wear a frilly dress with flowers for 48 hours?
 A: Nobody dares her that
 - Ned Bigby
 - Simon Nelson Cook
 - Billy Loomer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this line from the classic childrens book Green Eggs and Ham: I am ______.
+Q: Complete this line from the classic children's book "Green Eggs and Ham": "I am ______."
 A: Sam
 - A Lamb
 - Jean-Claude Van Damme
 - Bam-Bam
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where did Green Eggs and Ham rank according to Publishers Weekly 2001 list of best selling childrens books of all-time?
+Q: Where did Green Eggs and Ham rank according to Publishers Weekly 2001 list of best selling children's books of all-time?
 A: Fourth
 - Second
 - First
 - Third
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this line from the book Green Eggs and Ham: I do not like them in a box! I do not like them with a _____!
+Q: Complete this line from the book "Green Eggs and Ham": "I do not like them in a box! I do not like them with a _____!"
 A: Fox
 - Dog with Chicken Pox
 - Bag of Rocks
 - Clock
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What word is missing in this line from the book Green Eggs and Ham: Would you? Could you? In a ........?
+Q: What word is missing in this line from the book "Green Eggs and Ham": "Would you? Could you? In a ..."?
 A: Car
 - Line at the DMV
 - Jeep
@@ -971,35 +971,35 @@ A: Coach
 - Tight End
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what year did Disney release the film The Little Mermaid?
+Q: In what year did Disney release the film "The Little Mermaid"?
 A: 1989
 - 1889
 - 1985
 - 1885
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the housemaid that served dinner on Ariels first night in the palace in the movie The Little Mermaid?
+Q: What was the name of the housemaid that served dinner on Ariel's first night in the palace in the movie "The Little Mermaid"?
 A: Carlotta
 - Marianne
 - Vanessa
 - Janice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What name did Ursula adopt while in disguise in the movie The Little Mermaid?
+Q: What name did Ursula adopt while in disguise in the movie "The Little Mermaid"?
 A: Vanessa
 - Matilda
 - Gertrude
 - Louise
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When was the film The Little Mermaid released in Germany?
+Q: When was the film "The Little Mermaid" released in Germany?
 A: Nov. 29 1990
 - Nov. 18 1989
 - Nov. 15 1989
 - Nov. 15 1990
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who went first into the barrier in the book Harry Potter and the Chamber of Secrets?
+Q: Who went first into the barrier in the book "Harry Potter and the Chamber of Secrets"?
 A: Percy
 - Ron
 - Fred and George
@@ -1020,32 +1020,32 @@ A: bacon
 - eggs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the title of chapter 11 of the book Harry Potter and the Chamber of Secrets?
+Q: What is the title of chapter 11 of the book "Harry Potter and the Chamber of Secrets"?
 A: The Dueling Club
 - Quidditch
 - The Writing on the Wall
 - The Rogue Bludger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Harry Potter and the Chamber of Secrets, what did Ron keep on doing to his Charms homework?
+Q: In the book "Harry Potter and the Chamber of Secrets", what did Ron keep on doing to his Charms homework?
 A: dropping ink blots on it
 - scribbling on it
 - poking holes in it
 - making finger prints on it
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the first spell cast at the dueling match in the book Harry Potter and the Chamber of Secrets?
+Q: What was the first spell cast at the dueling match in the book "Harry Potter and the Chamber of Secrets"?
 A: Expelliarmus
 - Sarpensortia
 - Wingardium Leviosa
 - Rictusempra
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Harry Potter and the Chamber of Secrets, Tom Riddles diary falls into whose hands?
-A: Ginnys
+Q: In the book "Harry Potter and the Chamber of Secrets", Tom Riddle's diary falls into whose hands?
+A: Ginny's
 - Rons
-- Hermiones
-- Harrys
+- Hermione's
+- Harry's
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who does Malfoy want to be headmaster in Harry Potter and the Chamber of Secrets?
@@ -1104,21 +1104,21 @@ A: Transfiguration
 - Potions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Harry Potter and the Half-Blood Prince we find out that Albus Dumbledore destroyed one of Voldemorts horcruxes. In what item was the horcrux contained?
+Q: In Harry Potter and the Half-Blood Prince we find out that Albus Dumbledore destroyed one of Voldemort's horcruxes. In what item was the horcrux contained?
 A: Ring
 - Diary
 - Necklace
 - Sword
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Harry Potter series, one of Albus Dumbledores closest friends and companions is Fawkes, a creature that resides in Dumbledores office. What kind of creature is Fawkes?
+Q: In the Harry Potter series, one of Albus Dumbledore's closest friends and companions is Fawkes, a creature that resides in Dumbledore's office. What kind of creature is Fawkes?
 A: Phoenix
 - Owl
 - Demon
 - Mouse
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Albus Dumbledores favorite flavor of jam as revealed in Harry Potter and the Half-Blood Prince?
+Q: What is Albus Dumbledore's favorite flavor of jam as revealed in Harry Potter and the Half-Blood Prince?
 A: Raspberry
 - Blueberry
 - Blackberry
@@ -1160,28 +1160,28 @@ A: below
 - green
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were the first names of Harry Potters parents?
+Q: What were the first names of Harry Potter's parents?
 A: Lilly, James
 - Abbie, Harry
 - Liiy, Harry
 - Abbie, James
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these characters is Harry Potters best friend?
+Q: Which of these characters is Harry Potter's best friend?
 A: Ron
 - Dudley
 - George
 - Fred
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following are Harry Potters enemies at school?
+Q: Which of the following are Harry Potter's enemies at school?
 A: Malfoy, Snape
 - Sirius, Remus
 - Malfoy, Neville
 - Dumbledore, Snape
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the potions teacher during Harry Potters sixth year at Hogwarts?
+Q: Who was the potions teacher during Harry Potter's sixth year at Hogwarts?
 A: Horace Slughorn
 - Albus Dumbledoor
 - Fred Weasley
@@ -1195,7 +1195,7 @@ A: Rita Skeeter
 - Ludo Bagman
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Lord Voldemorts real name?
+Q: What is Lord Voldemort's real name?
 A: Tom Marvolo Riddle
 - Tom Voldemort Riddle
 - Tom Marvolo Gaunt
@@ -1244,21 +1244,21 @@ A: A motorcycle
 - A broom
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Harry Potters cousin who often teases and bullies him?
+Q: What is the name of Harry Potter's cousin who often teases and bullies him?
 A: Dudley
 - Malfoy
 - Hagrid
 - Ronald
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the first name of Harry Potters mother?
+Q: What is the first name of Harry Potter's mother?
 A: Lily
 - Pearl
 - Hermione
 - Angel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Ronald Weasleys younger sister in the Harry Potter books?
+Q: What is the name of Ronald Weasley's younger sister in the Harry Potter books?
 A: Ginny
 - Hermione
 - Penelope
@@ -1286,35 +1286,35 @@ A: Fred and George
 - Arthur and Artlene
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the hippogriff that hurt Draco Malfoy in the book Harry Potter and the Prisoner of Azkaban?
+Q: What is the name of the hippogriff that hurt Draco Malfoy in the book "Harry Potter and the Prisoner of Azkaban"?
 A: Buckbeak
 - Norbert
 - Twinky
 - Aragon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the book Harry Potter and the Prisoner of Azkaban?
+Q: Who wrote the book "Harry Potter and the Prisoner of Azkaban"?
 A: J. K. Rowling
 - Judy Blum
 - E. B. White
 - J. R. Rowling
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the form into which Harry Potters godfather transforms in the book Harry Potter and the Prisoner of Azkaban?
+Q: What is the form into which Harry Potter's godfather transforms in the book "Harry Potter and the Prisoner of Azkaban"?
 A: A dog
 - A snake
 - A bird
 - A cat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the new Defence Against the Dark Arts teacher who first appears in the novel Harry Potter and the Prisoner of Azkaban?
+Q: What is the name of the new Defence Against the Dark Arts teacher who first appears in the novel "Harry Potter and the Prisoner of Azkaban"?
 A: Professor Lupin
 - Professor Moody
 - Professor Binns
 - Professor Dumbledore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What did the Defence Against the Dark Arts professor teach Harry after the quidditch match in the book Harry Potter and the Prisoner of Azkaban?
+Q: What did the Defence Against the Dark Arts professor teach Harry after the quidditch match in the book "Harry Potter and the Prisoner of Azkaban"?
 A: The Patronus Charm
 - A way to become invisible
 - How to get rid of a boggart
@@ -1322,10 +1322,10 @@ A: The Patronus Charm
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: How does Harry Potter go to Hogsmede in the third book of the series?
-A: He uses the marauders map and his invisibility cloak.
-- He uses the marauders invisible cloak.
+A: He uses the marauder's map and his invisibility cloak.
+- He uses the marauder's invisible cloak.
 - None of these
-- He uses only the marauders map.
+- He uses only the marauder's map.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Harry Potter and the Prisoner of Azkaban, when Snape taught the Defence Against the Dark Arts, what was the subject the class talked and read about?
@@ -1342,7 +1342,7 @@ A: Time Turner
 - Time Stopper
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who takes Hansel and Gretel to the forest and abandons them there in Grimms classic fairy tale?
+Q: Who takes Hansel and Gretel to the forest and abandons them there in Grimm's classic fairy tale?
 A: their father
 - the with
 - their stepfather
@@ -1356,7 +1356,7 @@ A: The Snow Queen
 - The Little Mermaid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what fairy tale does a curious wife find the dead bodies of her husbands previous wives?
+Q: In what fairy tale does a curious wife find the dead bodies of her husband's previous wives?
 A: Bluebeard
 - Beauty and the Beast
 - King Thrushbeard
@@ -1371,15 +1371,15 @@ A: The Little Mermaid - a key with drops of blood on it
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What popular fairy tale is not a recorded folktale, but an original work?
-A: The Emperors New Clothes
+A: The Emperor's New Clothes
 - Rapunzel
 - Sleeping Beauty
 - The Wolf and the Seven Young Kids
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why does Belle have to live in the castle with the Beast in the fairy tale The Beauty and the Beast?
-A: because her father picked up a flower from the Beasts garden
-- because she picked up a flower from the Beasts garden
+Q: Why does Belle have to live in the castle with the Beast in the fairy tale "The Beauty and the Beast"?
+A: because her father picked up a flower from the Beast's garden
+- because she picked up a flower from the Beast's garden
 - because her sisters have stolen an enchanted mirror and a ring from the Beast
 - because her sisters have stolen jewelry from the Beast
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1464,7 +1464,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What was the one irreconcilable issue between North and South that led to the American Civil War?
 A: slavery
 - status of new western territories
-- states rights
+- states' rights
 - tariffs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1533,19 +1533,19 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which Harry Potter novel did Sirius Black make his first major appearance?
 A: Harry Potter and The Prisoner of Azkaban
-- Harry Potter and The Sorcerers Stone
+- Harry Potter and The Sorcerer's Stone
 - Harry potter and The Chamber of Secrets
 - Harry Potter and the Deathly Hallows
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What magical flying item of Sirius Black was given to Hagrid upon the knowledge of Harry Potters parents death?
+Q: What magical flying item of Sirius Black was given to Hagrid upon the knowledge of Harry Potter's parents' death?
 A: A motorcycle
 - A broomstick
 - A Car
 - A carpet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Sirius Blacks father in the Harry Potter series?
+Q: What was the name of Sirius Black's father in the Harry Potter series?
 A: Orion
 - Teodor
 - Draco
@@ -1560,13 +1560,13 @@ A: Potions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What secret about Professor Snape was divulged in Harry Potter and the Deathly Hallows, which is the final book in the series?
-A: He was in love with Harrys mother.
+A: He was in love with Harry's mother.
 - He was half muggle.
 - He killed Albus Dumbledore.
-- He was Lord Voldemorts brother.
+- He was Lord Voldemort's brother.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Snapes patronus in the Harry Potter series?
+Q: What was Snape's patronus in the Harry Potter series?
 A: Doe
 - Dragon
 - Wolf
@@ -1580,14 +1580,14 @@ A: Defense Against the Dark Arts
 - Divination
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What did Mr. Crouch from the Ministry of Magic call Percy in book 4 of the Harry Potter series?
+Q: What did Mr. Crouch from the Ministry of Magic call Percy in book "4" of the Harry Potter series?
 A: Weatherby
 - Rainlet
 - Cloudy boy
 - Weatherboy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: There were all types of enchantments guarding the Sorcerers Stone. Which teacher put the flying keys there to protect it in the first Harry Potter book?
+Q: There were all types of enchantments guarding the Sorcerer's Stone. Which teacher put the flying keys there to protect it in the first Harry Potter book?
 A: Professor Flitwick
 - Professor Snape
 - Professor Sprout
@@ -1629,7 +1629,7 @@ A: A love potion
 - A potion and spell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Harry Potter and the Half-Blood Prince, a corpse that is re-animated but isn’t alive is called what?
+Q: In the book "Harry Potter and the Half-Blood Prince", a corpse that is re-animated but isn't alive is called what?
 A: Inferi
 - Infery
 - Infreri
@@ -1643,37 +1643,37 @@ A: Snakes
 - Centaurs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Lord Voldemorts real first name?
+Q: What is Lord Voldemort's real first name?
 A: Tom
 - John
 - Michael
 - Ron
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the very first of Lord Voldemorts horcruxes to appear in the Harry Potter series of books?
+Q: What was the very first of Lord Voldemort's horcruxes to appear in the Harry Potter series of books?
 A: Diary
 - Sword
 - Stone
 - Ring
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these Hogwarts founders was Lord Voldemorts ancestor?
+Q: Which of these Hogwarts founders was Lord Voldemort's ancestor?
 A: Slytherin
 - Ravenclaw
 - Huffelpuff
 - Gryffendore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these characters does Voldemort NOT kill in the final Harry Potter book Harry Potter and the Deathly Hallows?
+Q: Which of these characters does Voldemort NOT kill in the final Harry Potter book "Harry Potter and the Deathly Hallows"?
 A: Hagrid
 - Tonks
 - Severus Snape
 - Professor Lupin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What childrens novel features Neverland, the magical island where people cease to age?
+Q: What children's novel features Neverland, the magical island where people cease to age?
 A: Peter and Wendy
-- Alices Adventures in Wonderland
+- Alice's Adventures in Wonderland
 - Pinocchio
 - Pippi Longstocking
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1685,21 +1685,21 @@ A: Both of these
 - Buratino
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is not a character from Lewis Carrolls 1865 novel Alices Adventures in Wonderland?
+Q: Which of the following is not a character from Lewis Carroll's 1865 novel "Alice's Adventures in Wonderland"?
 A: the Chief Weasel
 - the Queen of Hearts
 - the Mock Turtle
 - the March Hare
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the birth name of the author who penned The English Roses, a childrens book that follows the lives of four girls?
+Q: What is the birth name of the author who penned The English Roses, a children's book that follows the lives of four girls?
 A: Madonna Louise Ciccone
 - Theodor Seuss Geisel
 - Helen Beatrix Potter
 - Dorothy Gladys Smith
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What childrens book author named one of his central characters after his son?
+Q: What children's book author named one of his central characters after his son?
 A: A. A. Milne
 - C. S. Lewis
 - Lemony Snicket
@@ -1743,8 +1743,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The first sentence in the second chapter in Harry Potter and the Deathly Hallows is Harry was bleeding. Why is that so?
 A: Harry got cut by a fragment of a mirror.
-- Dudley put a cup of tea right behind Harrys door and Harry stepped on it.
-- Dudley put a glass of water behind Harrys door and Harry stepped on it.
+- Dudley put a cup of tea right behind Harry's door and Harry stepped on it.
+- Dudley put a glass of water behind Harry's door and Harry stepped on it.
 - Harry bit his lip.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1839,7 +1839,7 @@ A: He transformed into a dog.
 - He was able to control one of the dementors.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the new Defense Against the Dark Arts teacher in Harry Potters third year at Hogwarts?
+Q: Who is the new Defense Against the Dark Arts teacher in Harry Potter's third year at Hogwarts?
 A: Remus Lupin
 - Severus Snape
 - Dolores Umbridge
@@ -1860,7 +1860,7 @@ A: Care of Magical Creatures
 - Defense Against the Dark Arts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who gave the Marauders Map to Harry in Harry Potter and the Prisoner of Azkaban?
+Q: Who gave the Marauder's Map to Harry in Harry Potter and the Prisoner of Azkaban?
 A: Fred and George
 - Remus Lupin
 - Argus Filch
@@ -1888,7 +1888,7 @@ A: An oil painting
 - Herbert Chorley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was spattered over the wallpaper on Professor Slughorns house in Harry Potter and the Half-Blood Prince?
+Q: What was spattered over the wallpaper on Professor Slughorn's house in Harry Potter and the Half-Blood Prince?
 A: Dragon blood
 - Pumpkin juice
 - Dwarf blood
@@ -1896,9 +1896,9 @@ A: Dragon blood
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who wrote the magazine named Quibbler in the Half-Blood Prince?
-A: Luna Lovegoods father
+A: Luna Lovegood's father
 - Luna Lovegood
-- Luna Lovegoods uncle
+- Luna Lovegood's uncle
 - Ron Weasley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1916,7 +1916,7 @@ A: Harry - Ginny
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What color was Quirrels turban in the Harry Potter books?
+Q: What color was Quirrel's turban in the Harry Potter books?
 A: purple
 - blue
 - red
@@ -1938,13 +1938,13 @@ A: His father bought brooms for the whole team
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: How is Sirius related to Harry Potter?
-A: He is Harrys Godfather.
-- He is Harrys uncle.
-- He is Harrys cousin.
-- He is Harrys half-brother.
+A: He is Harry's Godfather.
+- He is Harry's uncle.
+- He is Harry's cousin.
+- He is Harry's half-brother.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the teacher in the Harry Potter books that is made fun of by the Marauders map?
+Q: Who is the teacher in the Harry Potter books that is made fun of by the Marauder's map?
 A: Snape
 - Lupin
 - Trelawny
@@ -1958,7 +1958,7 @@ A: J.K. Rowling
 - J.R. Tolkien
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were Hermiones and Chos patronus forms in the Harry Potter books?
+Q: What were Hermione's and Cho's patronus forms in the Harry Potter books?
 A: Swan and Otter
 - Stag and Frog
 - Frog and Otter
@@ -1993,7 +1993,7 @@ A: McGonagall
 - Trelawney
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is head of Slytherin house in the book Harry Potter and the Deathly Hallows?
+Q: Who is head of Slytherin house in the book "Harry Potter and the Deathly Hallows"?
 A: Slughorn
 - McGonagal
 - Sprout
@@ -2022,13 +2022,13 @@ A: 12
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the first book of the Harry Potter series, when Harry, Ron and Hermione went into the restricted corridor, what was the order of the obstacles to get to Quirrell?
-A: Devils Snare, keys, chessboard, potions
-- Keys, Devils Snare, chessboard, potions
-- Chessboard, keys, Devils Snare, potions
-- Devils Snare, chessboard, keys, potions
+A: Devil's Snare, keys, chessboard, potions
+- Keys, Devil's Snare, chessboard, potions
+- Chessboard, keys, Devil's Snare, potions
+- Devil's Snare, chessboard, keys, potions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What shape does Sirius Blacks Animagus take in the 3rd book of the Harry Potter series?
+Q: What shape does Sirius Black's Animagus take in the 3rd book of the Harry Potter series?
 A: a black dog
 - a Dachshund
 - a black cat
@@ -2077,7 +2077,7 @@ A: Esme Squalor
 - Uncle Monty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following were mentioned in the book The Ersatz Elevator?
+Q: Which of the following were mentioned in the book "The Ersatz Elevator"?
 A: The King of Arizona
 - The President of Nepal
 - The Prime Minister of New York
@@ -2094,11 +2094,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In A Series of Unfortunate Events, whose head was always hidden behind a cloud of smoke?
 A: Sirs
 - Phils
-- Beatrices
+- Beatrice's
 - Carmelita Spats
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which of Lemony Snickets books does Jaques Snicket die?
+Q: In which of Lemony Snicket's books does Jaques Snicket die?
 A: The Vile Village
 - The Miserable Mill
 - The Bad Beginning
@@ -2119,7 +2119,7 @@ A: Yo Gabba Gabba!
 - Yo Mama Jama
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The show Blues Clues featured 2 different hosts during its run. What were their names?
+Q: The show "Blue's Clues" featured 2 different hosts during its run. What were their names?
 A: Steve and Joe
 - Stan and Stu
 - Larry and Jake
@@ -2140,7 +2140,7 @@ A: The Wonder Pets
 - The Amazing Animals
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This young boy started off in his cousin Dora the Explorers show, but soon received his own show. He is an animal rescuer, along with his sister, Alicia.
+Q: This young boy started off in his cousin Dora the Explorer's show, but soon received his own show. He is an animal rescuer, along with his sister, Alicia.
 A: Diego
 - Marco
 - Juan
@@ -2154,14 +2154,14 @@ A: Experiment House
 - Experimentation Hall
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What happens to Eustace as a result of Jills showing off at the edge of the cliff in the book The Silver Chair?
+Q: What happens to Eustace as a result of Jill's showing off at the edge of the cliff in the book "The Silver Chair"?
 A: He looses his balance and falls
 - Jill gives him a hug
 - He is attacked by a lion
 - Nothing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel The Silver Chair, Aslan gives Jill and Eustace a task and four signs to help them find the way. What is the task?
+Q: In the novel "The Silver Chair", Aslan gives Jill and Eustace a task and four signs to help them find the way. What is the task?
 A: To find the Prince Rilian, who has been missing for ten years
 - To kill the evil Green Witch, who has terrorized Narnia for a decade
 - To prevent an attack from the underworld upon Narnia
@@ -2182,7 +2182,7 @@ A: Owl
 - Eagle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following statements most correctly describes Puddleglum the Marsh-Wiggles outlook on life in C.S. Lewiss book The Silver Chair?
+Q: Which of the following statements most correctly describes Puddleglum the Marsh-Wiggles' outlook on life in C.S. Lewiss book "The Silver Chair"?
 A: He is a pessimist, but is usually proved wrong
 - He is an optimist and is usually proved wrong
 - He is an optimist, but is usually proved right
@@ -2224,7 +2224,7 @@ A: Centaur
 - Pegasus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which character from the book The Silver Chair accompanies Jill and Eustace back to their own world when Aslan sends them out of his country?
+Q: Which character from the book "The Silver Chair" accompanies Jill and Eustace back to their own world when Aslan sends them out of his country?
 A: Caspian
 - Aslan
 - Rilian
@@ -2259,7 +2259,7 @@ A: 7
 - 5
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the job of Harry Potters dad?
+Q: What was the job of Harry Potter's dad?
 A: He didn't work.
 - none of these
 - minister of magic
@@ -2301,63 +2301,63 @@ A: Dobby
 - Dizzy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Harrys new Defense Against the Dark Arts teacher in the book Harry Potter and the Chamber of Secrets?
+Q: What was the name of Harry's new Defense Against the Dark Arts teacher in the book "Harry Potter and the Chamber of Secrets"?
 A: Gilderoy Lockhart
 - Remus Lupin
 - Dolores Umbridge
 - Professor Quirrel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What do you call the fictional language of snakes, according to J. K. Rowlings second book in the Harry Potter series?
+Q: What do you call the fictional language of snakes, according to J. K. Rowling's second book in the Harry Potter series?
 A: Parseltongue
 - Parsel Language
 - Basilisks
 - Snakish
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How did Riddles Magical Diary go into Ginnys hand in the book Harry Potter and the Chamber of Secrets?
-A: Lucius Malfoy put it in Ginnys cauldron.
+Q: How did Riddle's Magical Diary go into Ginny's hand in the book "Harry Potter and the Chamber of Secrets"?
+A: Lucius Malfoy put it in Ginny's cauldron.
 - She saw it lying on the floor and took it.
 - She found it in her trunk.
-- She found it in the girls bathroom at Hogwarts
+- She found it in the girls' bathroom at Hogwarts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What sort of clothing freed Dobby, the house-elf, from the Malfoys according to the second Harry Potter book?
+Q: What sort of clothing freed Dobby, the house-elf, from the Malfoy's according to the second Harry Potter book?
 A: a sock
 - a hat
 - a pair of footwear
 - a new shirt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: C.S. Lewis titled his book, Prince Caspian, after the main character, but kept one of his working titles as a subtitle. What is the subtitle of this book?
+Q: C.S. Lewis titled his book, "Prince Caspian", after the main character, but kept one of his working titles as a subtitle. What is the subtitle of this book?
 A: Return to Narnia
 - Return of the King
-- Aslans Return
+- Aslan's Return
 - Return of Prince Caspian
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Prince Caspian, what two creatures did the dwarf Nikabrik bring into Prince Caspians counsel in an attempt to convince him to use dark magic against King Miraz?
+Q: In the novel "Prince Caspian", what two creatures did the dwarf Nikabrik bring into Prince Caspian's counsel in an attempt to convince him to use dark magic against King Miraz?
 A: A hag and a werewolf
 - A vampire and an ogre
 - A werewolf and an ogre
 - A hag and a vampire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the Pevensie children first sees Aslan as they journey with the dwarf Trumpkin in the book Prince Caspian?
+Q: Which of the Pevensie children first sees Aslan as they journey with the dwarf Trumpkin in the book "Prince Caspian"?
 A: Lucy
 - Susan
 - Peter
 - Edmund
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During the battle between King Miraz and Peter depicted in the book Prince Caspian, which of the following does not happen?
+Q: During the battle between King Miraz and Peter depicted in the book "Prince Caspian", which of the following does not happen?
 A: Aslan stops the battle before anyone is killed.
 - Miraz is betrayed and killed by his own noblemen.
 - Peter is wounded when Miraz puts his full weight into his shield.
 - King Miraz stumbles and falls flat on his face.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Prince Caspian, what is the name of the Captain of the Mice, whom Aslan rewards with a new tail for the loyalty of his troops?
+Q: In the book "Prince Caspian", what is the name of the Captain of the Mice, whom Aslan rewards with a new tail for the loyalty of his troops?
 A: Reepicheep
 - Peepicheek
 - Cheekipeep
@@ -2371,21 +2371,21 @@ A: Both of these
 - Caspian is the rightful king of Narnia.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What two creatures accompany Edmund as he delivers Peters challenge to King Miraz in the book Prince Caspian?
+Q: What two creatures accompany Edmund as he delivers Peter's challenge to King Miraz in the book "Prince Caspian"?
 A: A giant and a centaur
 - A bear and a squirrel
 - A dwarf and a giant
 - A mouse and a dwarf
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Prince Caspian, which two people are responsible for Prince Caspians great interest in Old Narnia?
+Q: In the novel "Prince Caspian", which two people are responsible for Prince Caspian's great interest in Old Narnia?
 A: His old nurse and his tutor, Cornelius
 - High King Peter and King Edmund
 - The magician Cornelius and the lion, Aslan
 - His aunt, the queen and the dwarf Rikabrik
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Ravenclaws symbol in the Harry Potter series?
+Q: What is Ravenclaw's symbol in the Harry Potter series?
 A: Eagle
 - Snake
 - Bear
@@ -2413,7 +2413,7 @@ A: Malfoy
 - Anthony
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are Voldemorts followers called in the Harry Potter series?
+Q: What are Voldemort's followers called in the Harry Potter series?
 A: Death Eaters
 - Death Munchers
 - Death Masters
@@ -2427,14 +2427,14 @@ A: Dark Master
 - He-Who-Must-Not-Be-Named
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Luna Lovegoods father in the Harry Potter books?
+Q: What is the name of Luna Lovegood's father in the Harry Potter books?
 A: Xenophilius
 - Xewartqwe
 - Piilotorpho
 - Lenopillius
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What English actor portrays Harry Potters best friend, Ron Weasley?
+Q: What English actor portrays Harry Potter's best friend, Ron Weasley?
 A: Rupert Grint
 - Rupert Grant
 - Hugh Mitchell
@@ -2532,7 +2532,7 @@ A: Pepperup Potion
 - Hiccoughing Solution
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which potion, introduced in Harry Potter and the Philosophers Stone, lengthens the lifespan of the drinker as long as they keep drinking it?
+Q: Which potion, introduced in Harry Potter and the Philosopher's Stone, lengthens the lifespan of the drinker as long as they keep drinking it?
 A: Elixir of Life
 - Strengthening Solution
 - Mandrake Restorative Draft
@@ -2596,27 +2596,27 @@ A: eats gillyweed
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where is Harry Potter when he finds out what the second task of the Triwizard Tournament is about?
-A: prefects bathroom
-- girls bathroom
-- teachers bathroom
-- boys bathroom
+A: prefects' bathroom
+- girls' bathroom
+- teachers' bathroom
+- boys' bathroom
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what year was the novel Anne of Green Gables published?
+Q: In what year was the novel "Anne of Green Gables" published?
 A: 1908
 - 1919
 - 1925
 - 1955
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the location of the orphanage from which Anne was adopted in the book Anne of Green Gables?
+Q: What was the location of the orphanage from which Anne was adopted in the book "Anne of Green Gables"?
 A: Nova Scotia
 - New Brunswick
 - Maine
 - Newfoundland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the relationship between Matthew and Marilla, the couple who adopted Anne in Lucy Montgomerys book?
+Q: What was the relationship between Matthew and Marilla, the couple who adopted Anne in Lucy Montgomery's book?
 A: Brother and Sister
 - Father and Daughter
 - Husband and Wife
@@ -2630,7 +2630,7 @@ A: 8
 - 10
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what Canadian province do Marilla and Matthew Cuthbert live in the book Anne of Green Gables?
+Q: In what Canadian province do Marilla and Matthew Cuthbert live in the book "Anne of Green Gables"?
 A: Prince Edward Island
 - None of these
 - New Brunswick
@@ -2644,18 +2644,18 @@ A: Avonlea
 - White Sands
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is Annes surname in the book Anne of Green Gables?
+Q: Which of the following is Anne's surname in the book "Anne of Green Gables"?
 A: Shirley
 - Pye
 - Blythe
 - Cuthbert
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Diana Barry is Annes best friend in the book Anne of Green Gables. How did Anne describe their friendship?
+Q: Diana Barry is Anne's best friend in the book "Anne of Green Gables". How did Anne describe their friendship?
 A: Bosom friends
 - Two peas in a pod
 - Truer than blue
-- Friends til the end
+- Friends 'til the end
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When was Anne of Green Gables - The Musical performed for the first time?
@@ -2672,14 +2672,14 @@ A: The Confederation Center of the Arts
 - The Centennial Theater of the Arts
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Emmy Award-winning actress played Marilla in the 1985 television production of Anne of Green Gables, written and directed by Kevin Sullivan.
+Q: This Emmy Award-winning actress played Marilla in the 1985 television production of "Anne of Green Gables", written and directed by Kevin Sullivan.
 A: Colleen Dewhurst
 - Ellen Burstyn
 - Patricia Hamilton
 - Rosemary Radcliff
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What adjective best describes the character of Mrs. Rachel Lynde from the book Anne of Green Gables?
+Q: What adjective best describes the character of Mrs. Rachel Lynde from the book "Anne of Green Gables"?
 A: All of these
 - Bossy
 - Prying
@@ -2730,14 +2730,14 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the first Horcrux found in Harry Potter and the Deathly Hallows?
 A: The locket
-- Hufflepuffs cup
+- Hufflepuff's cup
 - None of these
 - Nagini
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What did Ron and Hermione use to destroy Hufflepuffs cup?
+Q: What did Ron and Hermione use to destroy Hufflepuff's cup?
 A: Basilisk Fangs
-- Gryffindors sword
+- Gryffindor's sword
 - Their Wands
 - Nothing, Harry destroyed it.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2756,77 +2756,77 @@ A: 13
 - 7
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the ship that Charlotte boarded in the book The True Confessions of Charlotte Doyle?
+Q: What was the name of the ship that Charlotte boarded in the book "The True Confessions of Charlotte Doyle"?
 A: The Seahawk
 - The Seacraft
 - The Doyle Express
 - The Charlotte Doyle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who does the Captain blame for the murder of Mr. Hollybrass in the book The True Confessions of Charlotte Doyle?
+Q: Who does the Captain blame for the murder of Mr. Hollybrass in the book "The True Confessions of Charlotte Doyle"?
 A: Charlotte
-- The ships ghost
+- The ship's ghost
 - Himself
 - Zachariah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the book The True Confessions of Charlotte Doyle, what is the penalty for murder of a ships First Mate?
+Q: According to the book "The True Confessions of Charlotte Doyle", what is the penalty for murder of a ship's First Mate?
 A: hanging
 - a week in the brig
 - getting your hands cut off
-- getting locked in a room with the ships ghost
+- getting locked in a room with the ship's ghost
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the Sea Witch want from the Little Mermaid in exchange for the magic potion in Andersens fairy tale The Little Mermaid?
+Q: What does the Sea Witch want from the Little Mermaid in exchange for the magic potion in Andersen's fairy tale "The Little Mermaid"?
 A: Her tongue/voice
 - Her soul
 - Her heart
 - Her necklace
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the meaning of a falling star according to the late grandmother in Andersens The Little Match Girl?
+Q: What is the meaning of a falling star according to the late grandmother in Andersen's The Little Match Girl?
 A: Someone is dying
 - God is crying
 - Someone is born
 - An angel is coming to earth from Heaven
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What happens to the pea after the prince marries the princess in the fairy tale The Princess and the Pea?
+Q: What happens to the pea after the prince marries the princess in the fairy tale "The Princess and the Pea"?
 A: They put it in the Royal Museum
 - They split it and eat it
 - An anger takes it to Heaven
 - A dove eats it
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Elisa forbidden to do until she finishes knitting the eleven nettle shirts in Hans Christian Andersens fairy tale The Wild Swans?
+Q: What is Elisa forbidden to do until she finishes knitting the eleven nettle shirts in Hans Christian Andersen's fairy tale "The Wild Swans"?
 A: Speak
 - Smile
 - Cut her hair
 - Go out in the sunlight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the word that Kai has to spell using pieces of ice in order to regain his freedom in Andersens fairy tale The Snow Queen?
+Q: What is the word that Kai has to spell using pieces of ice in order to regain his freedom in Andersen's fairy tale "The Snow Queen"?
 A: Eternity
 - Forgiveness
 - Love
 - Purity
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What new name is Thumbelina given at the end of the fairy tale Thumbelina?
+Q: What new name is Thumbelina given at the end of the fairy tale "Thumbelina"?
 A: Maya
 - Bella
 - Rosalind
 - Lily
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What animals mock the little duck in Hans Christian Andersens fairy tale The Ugly Duckling?
+Q: What animals mock the little duck in Hans Christian Andersen's fairy tale "The Ugly Duckling"?
 A: Cat and hen
 - Cat and dog
 - Hen and dog
 - Geese
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of people are unable to see the clothes of the emperor according to the frauds in the fairy tale The Emperors New Clothes?
+Q: What kind of people are unable to see the clothes of the emperor according to the frauds in the fairy tale "The Emperor's New Clothes"?
 A: Stupid people
 - Liars
 - Criminals
@@ -2840,10 +2840,10 @@ A: They are both standing on one leg
 - They are both very sad
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why does Death decide to spare the Chinese Emperors life in the fairy tale The Nightingale by Hans Christian Andersen?
+Q: Why does Death decide to spare the Chinese Emperor's life in the fairy tale "The Nightingale" by Hans Christian Andersen?
 A: He is moved by the song of the bird
 - God forces him to go away
-- He takes the Emperors nightingale in exchange for his life
+- He takes the Emperor's nightingale in exchange for his life
 - He gets scared from a Chinese mask
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2854,7 +2854,7 @@ A: 54
 - 53
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How many people are in the fictional student organisation known as Dumbledores Army?
+Q: How many people are in the fictional student organisation known as Dumbledore's Army?
 A: 28
 - 25
 - 26
@@ -2910,14 +2910,14 @@ A: 7th
 - 3rd
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How many people died in the book Harry Potter and the Sorcerers Stone?
+Q: How many people died in the book "Harry Potter and the Sorcerer's Stone"?
 A: 3
 - 2
 - 4
 - 1
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Harrys first line in the book Harry Potter and the Deathly Hallows?
+Q: What is Harry's first line in the book "Harry Potter and the Deathly Hallows"?
 A: What the?
 - What's this doing here?
 - Ouch!
@@ -2931,7 +2931,7 @@ A: Kingsley Shacklebolt
 - Bill Weasley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What spell does Hermione not approve of according to the book Harry Potter and the Deathly Hallows?
+Q: What spell does Hermione not approve of according to the book "Harry Potter and the Deathly Hallows"?
 A: Muffliato
 - Suctesemptra
 - Demuestio
@@ -2959,14 +2959,14 @@ A: Gemino
 - Magrante
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the chapter of Harry Potter and the Deadly Hallows, titled The Princes Tale, Lily states that these two boys idea of humor is, just evil.
+Q: In the chapter of Harry Potter and the Deadly Hallows, titled "The Prince's Tale", Lily states that these two boys' idea of humor is, just evil.
 A: Mulciber and Avery
 - Macnair and Lucius
 - James and Sirius
 - Lucius and Lestrange
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What characters screams at the end of Harry Potter and the Deadly Hallows on learning of Harrys apparent death.
+Q: What characters screams at the end of Harry Potter and the Deadly Hallows on learning of Harry's apparent death?
 A: McGonagall
 - Hermione
 - Ginny
@@ -2980,28 +2980,28 @@ A: January 29, 1959
 - February 14, 1951
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Disney movie Sleeping Beauty, Princess Aurora is born to King Stefan and Queen Leah and they name her Aurora after what Roman goddess?
+Q: In the Disney movie "Sleeping Beauty", Princess Aurora is born to King Stefan and Queen Leah and they name her Aurora after what Roman goddess?
 A: The goddess of the dawn
 - The goddess of the moon
 - The goddess of the forests
 - The goddess of the clouds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the gift of the third fairy in the Disney movie Sleeping Beauty?
+Q: What is the gift of the third fairy in the Disney movie "Sleeping Beauty"?
 A: She weakens the curse so Aurora will only fall into a deep sleep.
 - She makes Aurora able to live for 500 years.
 - She curses Maleficent with death.
 - She makes a valiant prince fall in love with Aurora.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What do the fairies rename Aurora in the Disney movie Sleeping Beauty?
+Q: What do the fairies rename Aurora in the Disney movie "Sleeping Beauty"?
 A: Briar Rose
 - Dahlia
 - Topaz
 - Jasmine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the animated movie Sleeping Beauty, the fairies enter Maleficents castle and free the prince and give him these two magical objects.
+Q: In the animated movie "Sleeping Beauty", the fairies enter Maleficent's castle and free the prince and give him these two magical objects.
 A: A sword and a shield
 - A robe and sword
 - A watch and a book
@@ -3015,37 +3015,37 @@ A: Comic character
 - Ambiguous character
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This actress reportedly accepted the role of Narcissa Malfoy for the 2009 movie Harry Potter and the Half-Blood Prince, but her agent stated that the rumors were not true.
+Q: This actress reportedly accepted the role of Narcissa Malfoy for the 2009 movie "Harry Potter and the Half-Blood Prince", but her agent stated that the rumors were not true.
 A: Naomi Watts
 - Kate Winslet
 - Meg Ryan
 - Melanie Griffith
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who turns out to be the Half-Blood Prince in the sixth Harry Potter movie Harry Potter and the Half-Blood Prince?
+Q: Who turns out to be the Half-Blood Prince in the sixth Harry Potter movie "Harry Potter and the Half-Blood Prince"?
 A: Severus Snape
 - Draco Malfoy
 - Albus Dumbledore
 - Sirius Black
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the nickname of Sirius Black, whose younger brother Regulus Black appears in a photograph owned by Horace Slughorn in the movie Harry Potter and the Half-Blood Prince 2009?
+Q: What is the nickname of Sirius Black, whose younger brother Regulus Black appears in a photograph owned by Horace Slughorn in the movie "Harry Potter and the Half-Blood Prince 2009"?
 A: Padfoot
 - Bagger
 - Mole
 - Dazzler
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: With whom does Harry Potter form a relationship in the 2009 movie Harry Potter and the Half-Blood Prince?
+Q: With whom does Harry Potter form a relationship in the 2009 movie "Harry Potter and the Half-Blood Prince"?
 A: Ginny Weasley
 - Fleur Delacour
 - Lavender Brown
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the differences between the original plot of the book and the script of 2009 movie Harry Potter and the Half-Blood Prince?
-A: Both the battle in the castle and Dumbledores funeral were not in the script.
-- Dumbledores funeral was not in the script.
+Q: What are the differences between the original plot of the book and the script of 2009 movie "Harry Potter and the Half-Blood Prince"?
+A: Both the battle in the castle and Dumbledore's funeral were not in the script.
+- Dumbledore's funeral was not in the script.
 - The climactic battle in the castle was not in the script.
 - No changes were made.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3057,84 +3057,84 @@ A: David Copperfield
 - Harry Potter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of character did actor Rupert Grint from the 2009 Harry Potter and the Half-Blood Prince depict in a play based on the story of Noahs Ark when he was little?
+Q: What kind of character did actor Rupert Grint from the 2009 Harry Potter and the Half-Blood Prince depict in a play based on the story of Noah's Ark when he was little?
 A: A fish
-- One of Noahs sons
+- One of Noah's sons
 - A lion
 - Noah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these cast members of the 2009 movie Harry Potter and the Half-Blood Prince was born in Paris, France?
+Q: Which of these cast members of the 2009 movie "Harry Potter and the Half-Blood Prince" was born in Paris, France?
 A: Emma Watson
 - Helena Bonham Carter
 - Jessie Cave
 - Bonnie Wright
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of bird is the character from Oscar Wildes fairy tale The Happy Prince?
+Q: What kind of bird is the character from Oscar Wilde's fairy tale "The Happy Prince"?
 A: Swallow
 - Nightingale
 - Sparrow
 - Hummingbird
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does the nightingale from Oscar Wildes story The Nightingale and the Rose find a red rose for the poor student?
+Q: How does the nightingale from Oscar Wilde's story The Nightingale and the Rose find a red rose for the poor student?
 A: It paints a white rose with its blood
 - It steals one
 - It travels trough many countries and dies from exhaustion
 - It prays to God and He sends one
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What happens to the beautiful garden of the giant when he builds a wall to keep children off in Oscar Wildes fairy tale The Selfish Giant?
+Q: What happens to the beautiful garden of the giant when he builds a wall to keep children off in Oscar Wilde's fairy tale "The Selfish Giant"?
 A: Eternal winter sets in the garden
 - There is no more sunshine in the garden, only darkness
 - The small pond dries up and the fish dies
 - All the flowers wither and the birds die
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does Hans from Oscar Wildes fairy tale The Devoted Friend do for a living?
-A: Hes a gardener
+Q: What does Hans from Oscar Wilde's fairy tale The Devoted Friend do for a living?
+A: He's a gardener
 - He is a musician
 - He is a miller
-- Hes a doctor
+- He's a doctor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why does the rocket from Oscar Wildes story The Remarkable Rocket fail to ignite?
+Q: Why does the rocket from Oscar Wilde's story The Remarkable Rocket fail to ignite?
 A: It gets wet
 - It is too lofty
 - It dies
 - It is faulty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why does the shepherd from Oscar Wildes fairy tale The Young King refuse to wear the royal raiment?
+Q: Why does the shepherd from Oscar Wilde's fairy tale "The Young King" refuse to wear the royal raiment?
 A: He has nightmares of where it came from
 - He doesn't want to be a king
 - All of these
 - He finds it ugly
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the last line of the Infanta from Oscar Wildes story The Birthday of the Infanta?
+Q: What is the last line of the Infanta from Oscar Wilde's story The Birthday of the Infanta?
 A: For the future, let those who come to play with me have no hearts.
-- Its a shame Ive forgotten who I was, so let the people decide my fate.
-- Little people will never know what its like being a princess.
+- It's a shame I've forgotten who I was, so let the people decide my fate.
+- Little people will never know what it's like being a princess.
 - Justice shall reign one day when I sit on the throne.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the Soul want from the fisherman in Oscar Wildes fairy tale The Fisherman and his Soul?
+Q: What does the Soul want from the fisherman in Oscar Wilde's fairy tale "The Fisherman and his Soul"?
 A: His heart
 - His only child
 - His hope
 - His most valuable possession
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the mother of the Star-Child from Oscar Wildes fairy tale The Star-Child?
+Q: Who is the mother of the Star-Child from Oscar Wilde's fairy tale "The Star-Child"?
 A: A beggar
 - An angel
 - A witch
 - A star
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the beautiful Star-Child transformed into in Oscar Wildes fairy tale The Star-Child?
+Q: What is the beautiful Star-Child transformed into in Oscar Wilde's fairy tale "The Star-Child"?
 A: A cross between a snake and a toad
 - A flower
 - Vapor
@@ -3158,7 +3158,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: How did Blackstar from the animated series of the same name get stranded in the alien world?
 A: After falling in a black hole
 - After an impact with an asteroid
-- Because of his co-pilots incompetence
+- Because of his co-pilot's incompetence
 - After a time rift
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3176,14 +3176,14 @@ A: Dargo
 - Balkar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How many episodes of the animated series Blackstar ran on American television?
+Q: How many episodes of the animated series "Blackstar" ran on American television?
 A: 13
 - 16
 - 20
 - 10
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At the beginning of the book The Wind in the Willows, what is Mole doing when he gets angry and goes above ground to the river?
+Q: At the beginning of the book "The Wind in the Willows", what is Mole doing when he gets angry and goes above ground to the river?
 A: spring cleaning
 - trying to sleep
 - listening to Mr. Toad
@@ -3204,18 +3204,18 @@ A: Kenneth Grahame
 - James Blish
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What character from The Wind in the Willows gets lost in Wild Wood while looking for Badgers house?
+Q: What character from The Wind in the Willows gets lost in Wild Wood while looking for Badger's house?
 A: Mole
 - Otter
 - Mr. Toad
 - Weasel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel The Wind in the Willows, while Mr. Toad is in jail, this person becomes fond of him and helps him escape.
-A: The jailers daughter
-- Toads cellmate
+Q: In the novel "The Wind in the Willows", while Mr. Toad is in jail, this person becomes fond of him and helps him escape.
+A: The jailer's daughter
+- Toad's cellmate
 - The jailer
-- Toads attorney
+- Toad's attorney
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In order to escape, Toad from The Wind in the Willows is dressed in disguise. What is he disguised as?
@@ -3227,8 +3227,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In The Wind in the Willows, Mr. Toad tries to hitchhike back to the River Bank community. What is the significance of the car and driver that give Toad a ride?
 A: It is the same car that Toad stole earlier
-- It is Toads car, and Badger is the driver
-- It is Rats car, and Badger is the driver
+- It is Toad's car, and Badger is the driver
+- It is Rat's car, and Badger is the driver
 - It is an undercover police car
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3253,70 +3253,70 @@ A: Pink Floyd
 - The Beatles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Based on Mr. Toads car driving in The Wind in the Willows, Mr. Toads Wild Ride was established in 1955. What is it?
+Q: Based on Mr. Toad's car driving in The Wind in the Willows, Mr. Toad's Wild Ride was established in 1955. What is it?
 A: a ride at Disneyland
 - a brand of tennis shoes
 - a Wyoming state police manual
 - a board game
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where does Peter live in the childrens novel Peter and the Shadow Thieves?
+Q: Where does Peter live in the children's novel "Peter and the Shadow Thieves"?
 A: Mollusk Island
 - Fairy Hollow
 - London
 - Never Land
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Peter and the Shadow Thieves, what is the name of Fighting Prawns oldest daughter?
+Q: In Peter and the Shadow Thieves, what is the name of Fighting Prawn's oldest daughter?
 A: Shining Pearl
 - Raven
 - Dana
 - Brilliant Ruby
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the mermaid that flirts with Peter in the book Peter and the Shadow Thieves?
+Q: What is the name of the mermaid that flirts with Peter in the book "Peter and the Shadow Thieves"?
 A: Teacher
 - Singer
 - Beauty
 - Swimmer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who does Peter have to warn about Ombra in the childrens novel Peter and the Shadow Thieves?
+Q: Who does Peter have to warn about Ombra in the children's novel "Peter and the Shadow Thieves"?
 A: Molly
 - Louise
 - Tina
 - Julie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does Peter get to London in the book Peter and the Shadow Thieves?
+Q: How does Peter get to London in the book "Peter and the Shadow Thieves"?
 A: He goes by boat.
 - He takes a taxi.
 - He flies.
 - He swims.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Peter and the Shadow Thieves, the starstuff was in what tower?
+Q: In the book "Peter and the Shadow Thieves", the starstuff was in what tower?
 A: White Tower
 - Bloody Tower
 - Prison Tower
 - Golden Tower
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which fairy is Peters guardian in the book Peter and the Shadow Thieves?
+Q: Which fairy is Peter's guardian in the book "Peter and the Shadow Thieves"?
 A: Tinker Bell
 - Rosy Tone
 - Hornblower
 - Violet Vinger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Harry Potter and the Half-Blood Prince, when Harry is visiting Weasleys Wizard Wheezes, what is the last product mentioned before he followed Draco Malfoy into Knockturn Alley?
+Q: In Harry Potter and the Half-Blood Prince, when Harry is visiting Weasleys' Wizard Wheezes, what is the last product mentioned before he followed Draco Malfoy into Knockturn Alley?
 A: Pygmy Puff
 - Decoy Detonator
 - Fever Fudge
 - Nose Bleed Nougat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of tree does Harry Potter sit under after Dumbledores funeral?
+Q: What kind of tree does Harry Potter sit under after Dumbledore's funeral?
 A: Beech
 - Whomping Willow
 - Spruce
@@ -3330,21 +3330,21 @@ A: Toadspawn
 - Draught of Living Death
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Bellatrix Lestranges wand made of?
+Q: What is Bellatrix Lestrange's wand made of?
 A: Walnut
 - Pine
 - Oak
 - Chestnut
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Zoeys last name on the TV show Zoey 101?
+Q: What is Zoey's last name on the TV show "Zoey 101"?
 A: Brooks
 - Brocks
 - Books
 - Brakes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What year did the TV series Zoey 101 hit the airwaves?
+Q: What year did the TV series "Zoey 101" hit the airwaves?
 A: 2005
 - 2006
 - 2004
@@ -3358,22 +3358,22 @@ A: Dean Rivers
 - Ms. Matthews
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Zoeys high school on Zoey 101?
+Q: What is the name of Zoey's high school on Zoey 101?
 A: PCA
 - ACP
 - PAC
 - CAP
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Zoeys brainiac friend on the sitcom Zoey 101?
+Q: What is the name of Zoey's brainiac friend on the sitcom "Zoey 101"?
 A: Quinn
 - Nicole
 - Ginger
 - Gretchen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What happened to Nicole on the TV show Zoey 101?
-A: She went to an all girls school.
+Q: What happened to Nicole on the TV show "Zoey 101"?
+A: She went to an all girls' school.
 - She got expelled.
 - She moved away.
 - She went to home school.
@@ -3428,28 +3428,28 @@ A: They
 - Hallows
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This word is the 367th word of Hermiones Secret in Harry Potter and the Prisoner of Azkaban.
+Q: This word is the 367th word of Hermione's Secret in Harry Potter and the Prisoner of Azkaban.
 A: By
 - It
 - The
 - Hermione
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the 120th word in Grim Defeat, a chapter of Harry Potter and the Prisoner of Azkaban.
+Q: What is the 120th word in Grim Defeat, a chapter of Harry Potter and the Prisoner of Azkaban?
 A: Send
 - Sirius
 - Grim
 - Letter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the 105th to last word in Diagon Alley, a chapter in Harry Potter and the Sorcerers/Philosophers Stone?
+Q: What is the 105th to last word in Diagon Alley, a chapter in Harry Potter and the Sorcerers/Philosopher's Stone?
 A: Great
 - Happy
 - Hedwig
 - Hagrid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This word is the 224th word of the chapter, titled The Midnight Duel in Harry Potter and the Sorcerers/Philosophers Stone.
+Q: This word is the 224th word of the chapter, titled "The Midnight Duel" in "Harry Potter and the Sorcerers/Philosopher's Stone".
 A: Everyone
 - Snake
 - Filch
@@ -3519,63 +3519,63 @@ A: noun
 - verb
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Disney film is this dialogue from: Uh-oh. Don't tell me. Were about to go over a huge waterfall. Yep. Sharp rocks at the bottom? Most likely. Bring it on?
-A: The Emperors New Groove
+Q: What Disney film is this dialogue from: "Uh-oh. Don't tell me. We're about to go over a huge waterfall. Yep. Sharp rocks at the bottom? Most likely. Bring it on"?
+A: The Emperor's New Groove
 - The Brave Little Toaster
 - Mulan
 - A Goofy Movie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What year did the animated series The Adventures of Jimmy Neutron: Boy Genius 1st air?
+Q: What year did the animated series "The Adventures of Jimmy Neutron: Boy Genius 1st" air?
 A: 2002
 - 2001
 - 2000
 - 2003
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who are Jimmys best friends on the show The Adventures of Jimmy Neutron: Boy Genius?
+Q: Who are Jimmy's best friends on the show "The Adventures of Jimmy Neutron: Boy Genius"?
 A: Carl and Sheen
 - Carl and Bolbi
 - Bolbi and Nick
 - Sheen and Bob
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are Libbys and Cindys last names on the animated show The Adventures of Jimmy Neutron: Boy Genius?
+Q: What are Libby's and Cindy's last names on the animated show "The Adventures of Jimmy Neutron: Boy Genius"?
 A: Folfax and Vortex
 - Johnson and Vortex
 - Weed and Anderson
 - Williams and Washington
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what episode of The Adventures of Jimmy Neutron: Boy Genius are Jimmy and friends diagnosed with superpowers?
+Q: In what episode of "The Adventures of Jimmy Neutron: Boy Genius" are Jimmy and friends diagnosed with superpowers?
 A: The N-Men
 - Super Justice League
 - The Tomorrow Boys
 - Fundemonium
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: On the animated show The Adventures of Jimmy Neutron: Boy Genius, who is Sheens favorite superhero?
+Q: On the animated show "The Adventures of Jimmy Neutron: Boy Genius", who is Sheen's favorite superhero?
 A: UltraLord
 - Bat Man
 - Speed Boy
 - Super Man
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What city do Jimmy and his friends live in on the show The Adventures of Jimmy Neutron: Boy Genius?
+Q: What city do Jimmy and his friends live in on the show "The Adventures of Jimmy Neutron: Boy Genius"?
 A: Retroville
 - Oak Town
 - Retro Park
 - Retroland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Jimmys dads name on The Adventures of Jimmy Neutron: Boy Genius?
+Q: What is Jimmy's dad's name on The Adventures of Jimmy Neutron: Boy Genius?
 A: Hugh
 - Robert
 - James
 - Joseph
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Jimmys dads favorite food on The Adventures of Jimmy Neutron: Boy Genius?
+Q: What is Jimmy's dad's favorite food on The Adventures of Jimmy Neutron: Boy Genius?
 A: pie
 - cookies
 - pizza
@@ -3596,14 +3596,14 @@ A: Fear of monsters under your bed
 - Fear of realtors
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which book by Lemony Snicket does the phrase, It takes a village to raise a child, affect the Baudelaires?
+Q: In which book by Lemony Snicket does the phrase, "It takes a village to raise a child", affect the Baudelaires?
 A: The Vile Village
 - The Penultimate Peril
 - The Wide Window
 - The Bad Beginning
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which statement is true about some of the pages of the book The Ersatz Elevator?
+Q: Which statement is true about some of the pages of the book "The Ersatz Elevator"?
 A: They are just rectangles of black.
 - They look like someone spilled tea on them.
 - They can only be read if you hold the book up to a mirror.
@@ -3628,7 +3628,7 @@ Q: Who is the Beatrice that writer Lemony Snicket always dedicates his books to?
 A: Beatrice Baudelaire
 - A metaphor for V. F. D.
 - Beatrice Quagmire
-- Aunt Josephines sister
+- Aunt Josephine's sister
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The 13th book of A Series of Unfortunate Events ends with the Baudelaires doing what?
@@ -3645,7 +3645,7 @@ A: Klaus Baudelaire, Sunny Baudelaire, Duncan Quagmire
 - Violet Baudelaire, Klaus Baudelaire, Beatrice Snicket
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In A Series of Unfortunate Events, what type of game did Fionas brother invent?
+Q: In A Series of Unfortunate Events, what type of game did Fiona's brother invent?
 A: Card game
 - Ball game
 - Board game
@@ -3659,7 +3659,7 @@ A: Jaques Snicket, Jerome Squalor, Justice Strauss
 - Joseph Spat, Jerome Squalor, Justice Strauss
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which book of A Series of Unfortunate Events did Klauss glasses break?
+Q: In which book of A Series of Unfortunate Events did Klaus's glasses break?
 A: Book 4
 - Book 5
 - Book 2

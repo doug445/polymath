@@ -1,7 +1,7 @@
 # category: Brain Teasers (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -26,7 +26,7 @@ A: The Mirror
 - Old granny
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does this proverb continue: The squeaking wheel gets ...
+Q: How does this proverb continue: "The squeaking wheel gets ..."
 A: The grease
 - The rust
 - Removed
@@ -105,7 +105,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: If the mother of a boy spanks him and then his father comes and does the same, who hurts the most?
 A: The boy
-- The boys brother
+- The boy's brother
 - The mother
 - The father
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -313,7 +313,7 @@ A: hairy, shaggy, covered in hair
 - multicolored
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Stacy was extremely annoyed by Jills PECCADILLO. Jill constantly ate food with her mouth open. What does the word peccadillo mean?
+Q: Stacy was extremely annoyed by Jill's PECCADILLO. Jill constantly ate food with her mouth open. What does the word peccadillo mean?
 A: a petty fault
 - chewing loudly
 - vegetarian
@@ -327,14 +327,14 @@ A: pronounce articulately
 - mime and gesticulate
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Annas brother took his AVUNCULAR duties very seriously. He taught her children how to read, write and speak German. What does avuncular mean?
+Q: Anna's brother took his AVUNCULAR duties very seriously. He taught her children how to read, write and speak German. What does avuncular mean?
 A: Adjective of an uncle
 - Adjective of a mentor
 - Qualities of a Germanic monk
 - Adjective of a father
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When Jack and Jill went to see The Notebook, Jill was surprised at Jacks obvious display of his LACHRYMOSITY. What was Jack doing?
+Q: When Jack and Jill went to see The Notebook, Jill was surprised at Jack's obvious display of his LACHRYMOSITY. What was Jack doing?
 A: crying
 - talking loudly
 - laughing
@@ -439,7 +439,7 @@ A: 28
 - 13
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: A woman once said about a man, I am not his wife but this mans mother is the mother-in-law of my mother. What were the man and the woman?
+Q: A woman once said about a man, I am not his wife but this man's mother is the mother-in-law of my mother. What were the man and the woman?
 A: A daughter and a father
 - A daughter and a grandfather
 - A brother and a sister
@@ -474,7 +474,7 @@ A: love potion
 - alcoholic beverage
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Jack grabbed Janets hand and they began to GAMBOL in the sunshine. They felt like children, not a care in the world. What does gambol mean?
+Q: Jack grabbed Janet's hand and they began to GAMBOL in the sunshine. They felt like children, not a care in the world. What does gambol mean?
 A: to frolic and leap playfully
 - to wager money on an outcome
 - to sing a duet
@@ -607,7 +607,7 @@ A: Xylose
 - Xenon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the characters that have appeared in Brian Herberts Legends of Dune universe, Disneys Aladdin and the video game System Shock 2?
+Q: What is the name of the characters that have appeared in Brian Herbert's Legends of Dune universe, Disney's Aladdin and the video game "System Shock 2"?
 A: Xerxes
 - Xebec
 - Xeric
@@ -649,21 +649,21 @@ A: 11
 - 10
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How long did the Hundred years war last?
+Q: How long did the Hundred years' war last?
 A: 116 years
 - 110 years
 - 98 years
 - 100 years
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Its quarter past three. Of how many degrees is the angle formed by the hands of the clock at this moment?
+Q: It's quarter past three. Of how many degrees is the angle formed by the hands of the clock at this moment?
 A: 7.5
 - 180
 - 15
 - 0
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Charlie asked Margaret how old she was and she answered him: In two years I will be twice as old as I was five years ago. How old is she?
+Q: Charlie asked Margaret how old she was and she answered him: "In two years I will be twice as old as I was five years ago." How old is she?
 A: 12
 - 6
 - 7
@@ -736,11 +736,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Each morning I appear To lie at your feet, All day I follow you No matter how fast you run, Yet I nearly die In the midday sun. What am I?
 A: Your shadow
 - A doppelganger
-- Someone Elses shadow
+- Someone Else's shadow
 - An apparition
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Im one of five, and Im not alive. The one who sent me forth became king, the one who got me died. What am I?
+Q: I'm one of five, and I'm not alive. The one who sent me forth became king, the one who got me died. What am I?
 A: A stone
 - A rock
 - A banana
@@ -754,7 +754,7 @@ A: a mirror
 - shiny things
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: I have eight to spare, in case I lose my one. Im not a number. What am I?
+Q: I have eight to spare, in case I lose my one. I'm not a number. What am I?
 A: a cat
 - a dog
 - nine

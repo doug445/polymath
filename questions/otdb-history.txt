@@ -1,7 +1,7 @@
 # category: History (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -460,7 +460,7 @@ A: Caucasus
 - Voronezh
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who was the leader of the Communist Party of Yugoslavia ?
+Q: Who was the leader of the Communist Party of Yugoslavia?
 A: Josip Broz Tito
 - Karadjordje Petrovic
 - Milos Obilic
@@ -642,7 +642,7 @@ A: Richard III
 - James I
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In 1547 who became the 1st Tsar of Russia
+Q: In 1547 who became the 1st Tsar of Russia?
 A: Ivan the Terrible
 - Alexis of Russia
 - Mikhail Romanov
@@ -1111,7 +1111,7 @@ A: Aristotle
 - King Philip
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who led France during the "Reign of Terror" ?
+Q: Who led France during the "Reign of Terror"?
 A: Maximilien Robespierre
 - Napoleon Bonaparte
 - Jean-Paul Marat
@@ -1650,7 +1650,7 @@ A: The Great Migration
 - The Resettlement
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: From 1940 to 1942, what was the capital-in-exile of Free France ?
+Q: From 1940 to 1942, what was the capital-in-exile of Free France?
 A: Brazzaville
 - Algiers
 - Paris
@@ -1932,7 +1932,7 @@ A: Andrew Jackson
 - John Quincy Adams
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In which year was Nelson Mandela released from prison
+Q: In which year was Nelson Mandela released from prison?
 A: 1990
 - 1994
 - 1992
@@ -1967,7 +1967,7 @@ A: Jomo Kenyatta
 - Oginga Odinga
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which German field marshal was known as the `Desert Fox`?
+Q: Which German field marshal was known as the 'Desert Fox'?
 A: Erwin Rommel
 - Ernst Busch
 - Wolfram Freiherr von Richthofen
@@ -2207,7 +2207,7 @@ N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which of the following African countries was most successful in resisting colonization?
 A: Ethiopia
-- Côte d’Ivoire
+- Côte d'Ivoire
 - Congo
 - Namibia
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.

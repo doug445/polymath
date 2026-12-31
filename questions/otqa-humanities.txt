@@ -1,7 +1,7 @@
 # category: Humanities (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -26,7 +26,7 @@ A: The capitol building is located in the capital.
 - The capital building is located in the capitol.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the following sentence, which word is incorrect? The schools unprincipled principal understands the principle of the argument.
+Q: In the following sentence, which word is incorrect? The school's unprincipled principal understands the principle of the argument.
 A: None of the words is incorrect; the sentence is correct as is.
 - principal
 - unprincipled
@@ -61,14 +61,14 @@ A: Te amo.
 - Ti amo.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Rakastan sinua is one of the ways to say I love you in which European language?
+Q: Rakastan sinua is one of the ways to say "I love you" in which European language?
 A: Finnish
 - Bulgarian
 - French
 - German
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which expression would you use to say I love you in Danish?
+Q: Which expression would you use to say "I love you" in Danish?
 A: Jeg elsker dig.
 - Volim te.
 - I love thee.
@@ -138,7 +138,7 @@ A: Acidiferous
 - Acidifiable
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The monitoring, recording, and measuring of a living organisms basic physiological functions is known as this.
+Q: The monitoring, recording, and measuring of a living organism's basic physiological functions is known as this.
 A: Biotelemetry
 - Biomedicine
 - Bipartisanism
@@ -435,7 +435,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Crwth is a fascinating word. It has no vowels. This is what it means.
 A: Musical instrument
 - Tool
-- Rulers title
+- Ruler's title
 - Pot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -607,7 +607,7 @@ A: Oklahoma
 - Sound of Music
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The hit song If I Were a Rich Man, which reflected the dreams of a poor milkman, came from which musical of the 60s?
+Q: The hit song "If I Were a Rich Man", which reflected the dreams of a poor milkman, came from which musical of the 60s?
 A: Fiddler on the Roof
 - 42nd Street
 - Chicago
@@ -621,14 +621,14 @@ A: Chicago
 - Cats
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The moving song I Am What I Am is sung at the end of Act I of which Jerry Herman hit show?
+Q: The moving song "I Am What I Am" is sung at the end of Act I of which Jerry Herman hit show?
 A: La Cage aux Folles
 - Hello Dolly
 - Damn Yankees
 - My Fair Lady
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which musical of the 50s featured the song Some Enchanted Evening?
+Q: Which musical of the 50s featured the song "Some Enchanted Evening"?
 A: South Pacific
 - Mame
 - Hello Dolly
@@ -677,14 +677,14 @@ A: Titans
 - Humans
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Rembrandts last name?
+Q: What was Rembrandt's last name?
 A: Van Rijn
 - Rembrandt is his last name
 - Van Dyke
 - Bosch
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the first name of Van Goghs brother?
+Q: What was the first name of Van Gogh's brother?
 A: Theo
 - Pierre
 - Edward
@@ -824,7 +824,7 @@ A: Love and beauty
 - Old age and madness
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Odins favorite pets were these creatures.
+Q: Odin's favorite pets were these creatures.
 A: Ravens
 - Bats
 - Hawks
@@ -859,14 +859,14 @@ A: Ask
 - Aud
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what movie does a character say, Yo, Adrian.?
+Q: In what movie does a character say, "Yo, Adrian."?
 A: Rocky
 - The Godfather
 - New York, New York
 - On the Waterfront
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Yo-Yo Ma is considered by most to be the best musician in the world to play this instrument. Yo-Yo Mas nickname for his instrument is Petunia. What type of instrument is Petunia?
+Q: Yo-Yo Ma is considered by most to be the best musician in the world to play this instrument. Yo-Yo Ma's nickname for his instrument is Petunia. What type of instrument is Petunia?
 A: Cello
 - Classical Guitar
 - Flute
@@ -950,7 +950,7 @@ A: English
 - Chinese
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which goddess was Apollos sister?
+Q: Which goddess was Apollo's sister?
 A: Artemis
 - Athena
 - Hestia
@@ -1050,7 +1050,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Mazateco language is the native language of the Mazatec peoples of Oaxaca, Mexico. Besides by words, messages in this language can be conveyed by what other means?
 A: By whistling
-- By clicking ones tongue
+- By clicking one's tongue
 - By tramping
 - By singing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1153,14 +1153,14 @@ A: The Music Man
 - The Will Rogers Follies
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Sportin Life is the likable villain in which Gershwin show?
+Q: Sportin' Life is the likable villain in which Gershwin show?
 A: Porgy and Bess
 - West Side Story
 - Big River
 - Showboat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The beautiful Belle changes everyones fate in which Broadway musical?
+Q: The beautiful Belle changes everyone's fate in which Broadway musical?
 A: Beauty and the Beast
 - The Wiz
 - The Boy From Oz
@@ -1195,7 +1195,7 @@ A: Homo ergaster
 - Homo cerpanensis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This diminutive species was nicknamed hobbits after J.R.R Tolkiens fictional race of similar size.
+Q: This diminutive species was nicknamed hobbits after J.R.R Tolkien's fictional race of similar size.
 A: Homo floresiensis
 - Homo erectus palaejavanicus
 - Homo erectus soloensis
@@ -1223,7 +1223,7 @@ A: Eugene Dubois
 - Svante Paablo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the remains of a prehistoric man, whose discovery in 1996 raised sensitive political issues, related to the Native Americans rights.
+Q: Name the remains of a prehistoric man, whose discovery in 1996 raised sensitive political issues, related to the Native Americans' rights.
 A: Kennewick Man
 - Boxgrave Man
 - Lindow Man
@@ -1258,7 +1258,7 @@ A: kittens
 - goons
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following words best fits this sentence: The next ____ will be out soon for everyone to read.?
+Q: Which of the following words best fits this sentence: "The next ____ will be out soon for everyone to read."?
 A: issue
 - newspaper
 - bubble
@@ -1307,7 +1307,7 @@ A: Funkinetics
 - Aerohop
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these words describes movies that contain extreme and unnecessary violence.
+Q: Which of these words describes movies that contain extreme and unnecessary violence?
 A: gorno
 - xoviolence
 - tremovile
@@ -1419,7 +1419,7 @@ A: Cosimo the Elder
 - Salvestro de Medici
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This one of Donatellos bronze statues was notable as the first unsupported standing work in bronze cast, since classical times.
+Q: This one of Donatello's bronze statues was notable as the first unsupported standing work in bronze cast, since classical times.
 A: David
 - The Feast of Herod
 - Mary Magdalen
@@ -1552,84 +1552,84 @@ A: in the military
 - in a plane
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What character does Beyonce Knowles portray in the 2006 movie Dreamgirls?
+Q: What character does Beyonce Knowles portray in the 2006 movie "Dreamgirls"?
 A: Deena Jones
 - Michelle Morris
 - Lorell Robinson
 - Madeline Robinson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Jamie Foxxs role in the movie Dreamgirls?
+Q: What is Jamie Foxx's role in the movie "Dreamgirls"?
 A: Curtis Taylor, Jr.
 - C. C. White
 - James Thunder Early
 - Marty Madison
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which city does the movie Dreamgirls begin?
+Q: In which city does the movie "Dreamgirls" begin?
 A: Detroit
 - New York City
 - Los Angeles
 - Chicago
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie Dreamgirls, this actress portrays Lorrell Robinson, the only original member of the group who was never the lead singer.
+Q: In the movie "Dreamgirls", this actress portrays Lorrell Robinson, the only original member of the group who was never the lead singer.
 A: Anika Noni Rose
 - Sheryl Lee Ralph
 - Amanda Morris
 - Sharon Leal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who does Eddie Murphy portray in the film Dreamgirls?
+Q: Who does Eddie Murphy portray in the film "Dreamgirls"?
 A: James Thunder Early
 - Marty Madison
 - Wayne
 - Curtis Taylor, Jr.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who portrays Effie Melody White in the 2006 movie Dreamgirls?
+Q: Who portrays Effie Melody White in the 2006 movie "Dreamgirls"?
 A: Jennifer Hudson
 - Jennifer Warens
 - Jennifer Holliday
 - Jennifer Halliday
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie Dreamgirls, who is the only singer to have a child?
+Q: In the movie "Dreamgirls", who is the only singer to have a child?
 A: Effie
 - Madeline
 - Deena
 - Michelle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie Dreamgirls, this actor plays Marty Madison, an old time manager, who is pushed out of business by Curtis.
+Q: In the movie "Dreamgirls", this actor plays Marty Madison, an old time manager, who is pushed out of business by Curtis.
 A: Danny Glover
 - John Lithgow
 - Adam Brooks
 - James Krasinski
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who directed the movie Dreamgirls?
+Q: Who directed the movie "Dreamgirls"?
 A: Bill Condon
 - Michael Bennett
 - James Krasinski
 - Tom Eyen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Jamie Foxx, who stars in the movie Dreamgirls, sang the theme song for what 1999 movie?
+Q: Jamie Foxx, who stars in the movie "Dreamgirls", sang the theme song for what 1999 movie?
 A: Any Given Sunday
 - Anywhere But Here
 - Anything Fo You
-- Anythings Possible
+- Anything's Possible
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This star from Boston Public is the only actress from the original Broadway cast of Dreamgirls who appeared (and sang) in the 2006 movie adaptation.
+Q: This star from Boston Public is the only actress from the original Broadway cast of "Dreamgirls" who appeared (and sang) in the 2006 movie adaptation.
 A: Loretta Devine
 - Diane Adams
 - Sharon Leal
 - Beyonce Knowles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who originated the role of Deena Jones in the Broadway play Dreamgirls?
+Q: Who originated the role of Deena Jones in the Broadway play "Dreamgirls"?
 A: Sheryl Lee Ralph
 - Michelle Adams
 - Beyonve Knowles
@@ -1643,14 +1643,14 @@ A: Jennifer Holliday
 - Jennifer Hudson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How was the movie Dreamgirls rated?
+Q: How was the movie "Dreamgirls" rated?
 A: PG-13
 - X
 - G
 - PG
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The original Broadway play Dreamgirls was designed to feature which actress/singer?
+Q: The original Broadway play "Dreamgirls" was designed to feature which actress/singer?
 A: Nell Carter
 - Sheryl Lee Ralph
 - Diana Ross
@@ -1790,7 +1790,7 @@ A: Contour
 - Trace
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Tango is a complicated dance with even more complicated origins. Angel Villoldo was the first to ever record a Tango. This is the home of Tango (and Angel Villoldo ).
+Q: Tango is a complicated dance with even more complicated origins. Angel Villoldo was the first to ever record a Tango. This is the home of Tango (and Angel Villoldo).
 A: Argentina
 - Spain
 - England
@@ -1811,14 +1811,14 @@ A: ad nauseam
 - sin vibre
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In debating, this term refers to an argument that attacks a persons character, as opposed to the subject of debate.
+Q: In debating, this term refers to an argument that attacks a person's character, as opposed to the subject of debate.
 A: ad hominem
 - ad hoc
 - in argumentatus
 - ad homunculus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is a label inside a book that bears the owners name.
+Q: This is a label inside a book that bears the owner's name.
 A: ex libris
 - ad literatus
 - in libro
@@ -2070,7 +2070,7 @@ A: consternation
 - cacophony
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Pick the word that means annoyance at ones own failures or errors.
+Q: Pick the word that means annoyance at one's own failures or errors.
 A: chagrin
 - cupidity
 - collusion
@@ -2147,7 +2147,7 @@ A: Ailurophilia
 - Apiophilia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Trichophilia is an obsessive love of what ?
+Q: Trichophilia is an obsessive love of what?
 A: Hair
 - The dark
 - Pain
@@ -2168,7 +2168,7 @@ A: Agriozoophilia
 - Atelophilia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is cenophilia ?
+Q: What is cenophilia?
 A: An obsessive love of empty spaces
 - An obsessive love of being dirty
 - An obsessive love of animal fur skins
@@ -2259,7 +2259,7 @@ A: panadero
 - cerrajero
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: You're 5 years old. Your mommy asks you what you want to be when you grow up. You say I wanna be a cowboy. How would you say cowboy in Spanish?
+Q: You're 5 years old. Your mommy asks you what you want to be when you grow up. You say "I wanna be a cowboy." How would you say cowboy in Spanish?
 A: vaquero
 - contador
 - escultor
@@ -2287,7 +2287,7 @@ A: entrenador
 - fraile
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the English word for the Spanish word fiesta ?
+Q: What is the English word for the Spanish word fiesta?
 A: party
 - three
 - nap
@@ -2371,7 +2371,7 @@ A: Tom Baker
 - Tom Collins
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which musician(s) created the rock opera Tommy?
+Q: Which musician(s) created the rock opera "Tommy"?
 A: The Who
 - The Rolling Stones
 - Elton John
@@ -2483,7 +2483,7 @@ A: Emerald Green
 - Yellow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The brow center is associated with a persons extra-sensory perception and inner vision. It is represented by this color.
+Q: The brow center is associated with a person's extra-sensory perception and inner vision. It is represented by this color.
 A: Indigo
 - Green
 - Amber
@@ -2588,7 +2588,7 @@ A: tasse
 - cuillère
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: You’re in France and you want to tell someone that he has a nice tie. What is the word for “tie?”
+Q: You're in France and you want to tell someone that he has a nice tie. What is the word for "tie?"
 A: cravate
 - chaussette
 - chaussure
@@ -2651,7 +2651,7 @@ A: Agreements must be honoured.
 - How can I serve you?
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: To whom can you say Cura te ipsum!?
+Q: To whom can you say "Cura te ipsum!"?
 A: To a doctor, when you do not agree with his/her diagnosis
 - To a policeman who arrests you
 - To your partner, expressing your love
@@ -2665,7 +2665,7 @@ A: By Gods will
 - God wills it
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When is it proper to say Nunc est bibendum?
+Q: When is it proper to say "Nunc est bibendum"?
 A: At a party
 - When you want to smoke
 - In court
@@ -2700,7 +2700,7 @@ A: Love
 - Darkness
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish the proverb: Blood is thicker than ...
+Q: Finish the proverb: "Blood is thicker than ..."
 A: Water
 - Sweat
 - Tears
@@ -2714,7 +2714,7 @@ A: Nine
 - Thousands
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete the popular proverb: Tall oaks grow from ...
+Q: Complete the popular proverb: "Tall oaks grow from ..."
 A: Little acorns
 - Small saplings
 - Nutritious soil
@@ -2737,26 +2737,26 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the missing part of the saying Make a silk purse out of a ...?
 A: Sows ear
-- Cows ear
+- Cow's ear
 - Silk dress
 - Woolen sock
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word of the proverb: A loaded ... makes no noise?
+Q: What is the missing word of the proverb: "A loaded ... makes no noise"?
 A: Wagon
 - Train
 - Gun
 - Horse
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word from the popular saying A burnt child dreads the ...?
+Q: What is the missing word from the popular saying "A burnt child dreads the ..."?
 A: Fire
 - Stove
 - Air conditioner
 - Match
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete the following proverb: Learn to walk before you ...
+Q: Complete the following proverb: "Learn to walk before you ..."
 A: Run
 - Crawl
 - Speak
@@ -2808,7 +2808,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Worshippers of god Dionysus often wore what type of attire over their shoulders?
 A: fawn skin
 - goat-skin
-- lions head
+- lion's head
 - sheep-skin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2826,7 +2826,7 @@ A: Peacock
 - Sparrow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which one of these names is not one of goddess Aphrodites surnames?
+Q: Which one of these names is not one of goddess Aphrodite's surnames?
 A: Telaia
 - Dionaea
 - Anandymene
@@ -2835,9 +2835,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: According to Greek mythology, who was Adonia?
 A: The name of a festival to celebrate Adonis and Aphrodite
-- Adonis and Aphrodites daughter
-- Aphrodites servant
-- Adonis and Aphrodites son
+- Adonis and Aphrodite's daughter
+- Aphrodite's servant
+- Adonis and Aphrodite's son
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Born in Barrow, Suffolk she studied to become one of the most important portrait painters in the 17th century.
@@ -2847,7 +2847,7 @@ A: Mary Beale
 - Artemesia Gentileschi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In her twenties, this Dutch painter became the only female member of the Haarlem painters guild and quickly adopted students of her own.
+Q: In her twenties, this Dutch painter became the only female member of the Haarlem painters' guild and quickly adopted students of her own.
 A: Judith Leyster
 - Anne Killigrew
 - Giovanna Garzoni
@@ -2973,7 +2973,7 @@ A: The consonants CH and LL would not be considered separate letters.
 - The term Castilian would not be used.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie Rent which 4 of the 8 main characters have AIDS?
+Q: In the movie "Rent" which 4 of the 8 main characters have AIDS?
 A: Roger, Mimi, Collins, Angel
 - Roger, Maureen, Mark, Collins
 - Angel, Roger, Bennie, Maureen
@@ -2987,14 +2987,14 @@ A: Heroin
 - Cocaine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the song that Maureen and Joanne sing to each other at their commitment ceremony in the film Rent?
+Q: What is the name of the song that Maureen and Joanne sing to each other at their commitment ceremony in the film "Rent"?
 A: Take Me or Leave Me
 - Like It or Not
 - Walk Away
 - Lesbian Love
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie Rent, what is Marks relation to Maureen?
+Q: In the movie "Rent", what is Mark's relation to Maureen?
 A: They used to date.
 - They are cousins.
 - They are siblings.
@@ -3019,7 +3019,7 @@ Q: What is Ebonics (also known as African American Vernacular and Black English)
 A: A dialect of English
 - Neither a language nor a dialect
 - A separate language in its own right
-- An artificial construct to satisfy some politicians ambitions
+- An artificial construct to satisfy some politicians' ambitions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one of the following languages is not in the same language family as the others?
@@ -3050,7 +3050,7 @@ A: Norway
 - Austria
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The name of the famous womanizer Giacomo Casanova has become synonymous with the art of seduction. Who wrote the book Histoire de ma vie which covers part of Casanovas life?
+Q: The name of the famous womanizer Giacomo Casanova has become synonymous with the art of seduction. Who wrote the book "Histoire" de ma vie which covers part of Casanova's life?
 A: Giacomo Casanova
 - Alexandre Dumas
 - Gustave Flaubert
@@ -3127,7 +3127,7 @@ A: Life force
 - Body
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is a principle of Yoga
+Q: Which of these is a principle of Yoga?
 A: All of the above
 - Positive Thinking and Meditation
 - Proper Diet, Proper Relaxation
@@ -3148,7 +3148,7 @@ A: Asgard
 - Valhalla
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Norse mythology, what kind of animals are Odins two companions that kept him informed of various events?
+Q: In Norse mythology, what kind of animals are Odin's two companions that kept him informed of various events?
 A: ravens
 - eagles
 - wolves
@@ -3158,7 +3158,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What is Bifrost in North mythology?
 A: the rainbow bridge that leads to Asgard
 - the serpent that kills Thor at Ragnarok
-- Odins great hall for fallen warriors
+- Odin's great hall for fallen warriors
 - the wolf that kills Odin at Ragnarok
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3206,7 +3206,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the translation of the saying Cui peccare licet peccat minus?
 A: One who is allowed to sin, sins less.
-- If you don't watch out you wont go far.
+- If you don't watch out you won't go far.
 - When one tries to harm others, he harms himself.
 - The less one knows, the better off they are.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3235,18 +3235,18 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: According to legends why did Artemis transform the hunter Actaeon into a stag?
 A: Because he spied her when she bathed and saw her naked.
 - Because he stole her bow.
-- Because he killed Artemis stag.
+- Because he killed Artemis' stag.
 - Because he refused to build her a temple.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Temple of Artemis is one of Worlds Seven Wonders. Where is it located?
+Q: The Temple of Artemis is one of World's Seven Wonders. Where is it located?
 A: Ephesus
 - Turkey
 - Sparta
 - Athens
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the meaning of goddess Artemis title Elaphebolus?
+Q: What is the meaning of goddess Artemis' title Elaphebolus?
 A: Deer shooting
 - The virgin
 - Queen of the beasts
@@ -3323,14 +3323,14 @@ A: Between
 - Bewitched
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word in the popular saying: All is fair in love and ...?
+Q: What is the missing word in the popular saying: "All is fair in love and ..."?
 A: War
 - Politics
 - Care
 - Hatred
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish the popular proverb: A good example is the best ....
+Q: Finish the popular proverb: "A good example is the best ..."
 A: Sermon
 - Advice
 - Teacher
@@ -3358,7 +3358,7 @@ A: Gardens
 - Biggest victories
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish the popular proverb: Necessity is the mother of ....
+Q: Finish the popular proverb: "Necessity is the mother of ..."
 A: Invention
 - Hunger
 - Hard work
@@ -3367,12 +3367,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the meaning of the popular saying, One good turn deserves another?
 A: Always return a favor.
-- If you've started something good its very hard to stop.
+- If you've started something good it's very hard to stop.
 - If you've been lucky, try your luck once again.
 - If you enjoy something, don't stop doing it.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does the popular saying end: Pride comes before ...?
+Q: How does the popular saying end: "Pride comes before ..."?
 A: A fall
 - You can feel it
 - Troubles
@@ -3382,7 +3382,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What is the meaning of the popular proverb, Stolen fruit is the sweetest?
 A: One craves things that are forbidden.
 - The best things in life are free.
-- Anything is good as long as its free.
+- Anything is good as long as it's free.
 - One appreciates things they haven't paid for.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3393,28 +3393,28 @@ A: Worry
 - The sun
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What popular proverb does this refer to: A disposition towards inquiry deprived the feline of its vital state?
+Q: What popular proverb does this refer to: "A disposition towards inquiry deprived the feline of its vital state"?
 A: Curiosity killed the cat
 - Dead men tell no tales
 - All cats are grey in the dark
 - A cat has nine lives
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What popular saying could this be: There is illumination at the termination of the subterranean excavation?
+Q: What popular saying could this be: "There is illumination at the termination of the subterranean excavation"?
 A: There's a light at the end of the tunnel
 - Failure teaches success
 - It is always darkest before the dawn
 - He who plays with fire gets burnt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What popular proverb is hidden behind these words: The stylus is more potent than the claymore?
+Q: What popular proverb is hidden behind these words: "The stylus is more potent than the claymore"?
 A: The pen is mightier than the sword.
 - Many hands make light work.
 - Men make houses, women make homes.
 - Knowledge in youth is wisdom in age.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What proverb could this refer to: Elementary sartorial techniques initially applied obviate the need for repetitive similar actions to the square of three?
+Q: What proverb could this refer to: "Elementary sartorial techniques initially applied obviate the need for repetitive similar actions to the square of three"?
 A: A stitch in time saves nine
 - Look before you leap
 - Least said soonest mended
@@ -3430,7 +3430,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these proverbs the reverse of Wise men think alike?
 A: Fools seldom differ
-- An idle brain is the devils workshop
+- An idle brain is the devil's workshop
 - Birds of a feather flock together
 - There is a black sheep in every flock
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3449,98 +3449,98 @@ A: Rabbits
 - Colds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does the popular proverb end: When the cats away, the mice ___ ?
+Q: How does the popular proverb end: "When the cat's away, the mice ___"?
 A: Play
 - Disobey
 - Run astray
 - Get drunk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing from the popular saying, One mans trash is another mans ...?
+Q: What is the missing from the popular saying, "One man's trash is another mans ..."?
 A: Treasure
 - Joy
 - Gulash
 - Monster Bash
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which were the two authors of the 1955 Broadway play Inherit the Wind?
+Q: Which were the two authors of the 1955 Broadway play "Inherit the Wind"?
 A: Jerome Lawrence and Robert E. Lee
 - Jerome Robbins and Robert E. Lee
 - Jerome Lawrence and Oliver Grant
 - Jerome Robbins and Oliver Grant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the screenplay for the 1960 Hollywood film Inherit the Wind?
+Q: Who wrote the screenplay for the 1960 Hollywood film "Inherit the Wind"?
 A: Nathan E. Douglas and Harold Jacob Smith
 - Nedrick Young and Billy Rose
 - Jerome Robbins and Harry Selrig
 - Harold Baines and John R. Diefenbach
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where does the title of the play Inherit the Wind come from?
+Q: Where does the title of the play "Inherit the Wind" come from?
 A: The Bible, the Book of Proverbs
 - The Bible, the Book of Psalms
 - The Bible, the Book of Job
 - Shakespeares The Tempest
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The story in the 1955 Broadway play Inherit the Wind is a fictionalized version of what famous event in US history?
+Q: The story in the 1955 Broadway play "Inherit the Wind" is a fictionalized version of what famous event in US history?
 A: The 1925 Scopes trial
 - The 1945 Billy Mitchell trial
 - The 1915 Sacco and Vanzetti trial
 - The 1935 Roe vs Wade trial
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who played Henry Drummond in the 1960 movie Inherit the Wind?
+Q: Who played Henry Drummond in the 1960 movie "Inherit the Wind"?
 A: Spencer Tracy
 - Harry Morgan
 - E.G. Marshall
 - Gene Kelly
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who plays Mathew Harrison Brady in the 1960 movie Inherit the Wind?
+Q: Who plays Mathew Harrison Brady in the 1960 movie "Inherit the Wind"?
 A: Frederick March
 - Gene Kelly
 - Harry Morgan
 - Dick York
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who plays E.K. Hornbeck in the 1960 movie Inherit the Wind?
+Q: Who plays E.K. Hornbeck in the 1960 movie "Inherit the Wind"?
 A: Gene Kelly
 - Noah Beery, Jr.
 - Frederick March
 - Harry Morgan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which actor portrays the defendant Benjamin T. Cates in the 1960 movie Inherit the Wind?
+Q: Which actor portrays the defendant Benjamin T. Cates in the 1960 movie "Inherit the Wind"?
 A: Dick York
 - Noah Beery, Jr.
 - Gene Kelly
 - Harry Morgan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who produced and directed the movie Inherit the Wind?
+Q: Who produced and directed the movie "Inherit the Wind"?
 A: Stanley Kramer
 - Cosmo Kramer
 - Billy Budd
 - Billy Rose
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who did the color cinematography for the 1960 movie Inherit the Wind?
+Q: Who did the color cinematography for the 1960 movie "Inherit the Wind"?
 A: No one
 - Warren Hoffman
 - Jimmy Boyd Smith
 - John Tomlinson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who starred as the defense lawyer in the premiere of the 1955 Broadway play Inherit the Wind?
+Q: Who starred as the defense lawyer in the premiere of the 1955 Broadway play "Inherit the Wind"?
 A: Paul Muni
 - John Gleason
 - Frderick March
 - Henry Fonda
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the premiere of the 1955 Broadway play Inherit the Wind, who played the role of the prosecutor?
+Q: In the premiere of the 1955 Broadway play "Inherit the Wind", who played the role of the prosecutor?
 A: Ed Begley
 - Henry Fonda
 - Jack Warden
@@ -3554,7 +3554,7 @@ A: Fear of the McCarthy HUAC hearings
 - The public did not want a play about Sacco and Vanzetti.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which actor won a 1988 Emmy for his portrayal of the defense lawyer in one of the TV versions of the 1955 play Inherit the Wind?
+Q: Which actor won a 1988 Emmy for his portrayal of the defense lawyer in one of the TV versions of the 1955 play "Inherit the Wind"?
 A: Jason Robards, Jr.
 - Kirk Douglas
 - George C. Scott
@@ -3589,7 +3589,7 @@ A: Spider-man
 - The Hulk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Sigmund Freuds major at the University of Vienna?
+Q: What was Sigmund Freud's major at the University of Vienna?
 A: Medicine
 - Law
 - Geography
@@ -3604,10 +3604,10 @@ A: Fear of death
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What was the reason for the fallout between Sigmund Freud and Carl Jung, who was initially a supporter of Freud?
-A: Freud found some of Jungs ideas unscientific.
+A: Freud found some of Jung's ideas unscientific.
 - All of these
 - They fought over a woman.
-- Jung poked fun at Freuds ideas about dreams.
+- Jung poked fun at Freud's ideas about dreams.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Sigmund Freud, who was a heavy cigar smoker, developed this disease.
@@ -3659,7 +3659,7 @@ A: By a lethal dose of morphine
 - By a gunshot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What name was used to refer to Leonardos famous painting before it was known as Mona Lisa?
+Q: What name was used to refer to Leonardo's famous painting before it was known as Mona Lisa?
 A: A Certain Florentine Lady
 - A Lady from Florence
 - Madam Florentine
@@ -3674,9 +3674,9 @@ A: A courtesan in a gauze veil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these is not among the theories about who is portrayed in the Mona Lisa painting?
-A: The mistress of Leonardos close friend
+A: The mistress of Leonardo's close friend
 - The portrait is an idealization of all womanhood.
-- The portrait is an invention of Leonardos imagination
+- The portrait is an invention of Leonardo's imagination
 - A young man in drag
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3704,7 +3704,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What does the German word Bibliothek mean when translated into English?
 A: Library
 - Bookworm
-- Its not a real word.
+- It's not a real word.
 - Bible
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3726,14 +3726,14 @@ Q: What does the Danish word fødselsdag mean in English? (foudgshlsdag)
 A: Your Birthday
 - February
 - Your house
-- Mothers Day
+- Mother's Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the Czech phrase Dobrý den mean in English?
 A: Good Day/Hello
 - Good Night
 - How Are You?
-- Valentines Day
+- Valentine's Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the English equivalent of the Russian phrase Добро пожаловать (Dobro požalovat)?
@@ -3820,7 +3820,7 @@ A: Ansel Adams
 - Minor White
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great singer/songwriter wrote the song Photographs and Memories?
+Q: Which great singer/songwriter wrote the song "Photographs and Memories"?
 A: Jim Croce
 - Lionel Richie
 - Mariah Carey
@@ -3835,27 +3835,27 @@ A: Pyrrhic victory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What term refers to amyotrophic lateral sclerosis?
-A: Lou Gehrigs Disease
+A: Lou Gehrig's Disease
 - Tourette syndrome
-- Parkinsons disease
-- Brocas disease
+- Parkinson's disease
+- Broca's disease
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Edward Hoppers occupation in his forties?
+Q: What was Edward Hopper's occupation in his forties?
 A: A commercial illustrator
 - An art school professor
-- He ran his familys grocery store
+- He ran his family's grocery store
 - A sailing instructor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where does Edward Hoppers most famous painting, “Nighthawks”, reside?
+Q: Where does Edward Hopper's most famous painting, "Nighthawks", reside?
 A: The Art Institute of Chicago
 - Museum of Modern Art in New York
 - The Whitney Museum of American Art
 - The Des Moines Art Center
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What family member does the Spanish noun ‘abuela’ denote?
+Q: What family member does the Spanish noun 'abuela' denote?
 A: Grandmother
 - Sister
 - Niece
@@ -3869,56 +3869,56 @@ A: Espejo
 - Tenedor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the meaning of the Spanish expression ‘tengo sed’?
+Q: What is the meaning of the Spanish expression 'tengo sed'?
 A: I am thirsty
 - I need to speak
 - I am lonely
 - I am pregnant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What part of the human body does the Spanish word ‘dedo’ denote?
+Q: What part of the human body does the Spanish word 'dedo' denote?
 A: Finger
 - Foot
 - Kidney
 - Elbow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the meaning of the Spanish phrase ‘Le invito a almorzar’?
-A: I’m inviting you to lunch
+Q: What is the meaning of the Spanish phrase 'Le invito a almorzar'?
+A: I'm inviting you to lunch
 - I was invited to a wedding
 - Life leads to death
 - We are moving to a house
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What color does the Spanish word ‘verde’ denote?
+Q: What color does the Spanish word 'verde' denote?
 A: Green
 - Brown
 - Blue
 - Grey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the meaning of the Spanish word ‘ordenador’?
+Q: What is the meaning of the Spanish word 'ordenador'?
 A: Computer
 - Waiter
 - Perambulator
 - Doctor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the Spanish expression ‘Me he perdido el bolso’ mean?
+Q: What does the Spanish expression 'Me he perdido el bolso' mean?
 A: I lost my bag
 - My ex-husband wants me back
 - All this stuff is mine
 - I need to see the doctor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which day of the week does the Spanish word ‘martes’ denote?
+Q: Which day of the week does the Spanish word 'martes' denote?
 A: Tuesday
 - Wednesday
 - Monday
 - Friday
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What number does the Spanish word ‘cien’ denote?
+Q: What number does the Spanish word 'cien' denote?
 A: A hundred
 - Zero
 - Forty
@@ -4037,7 +4037,7 @@ A: Jimmy Slyde
 - Sandman Sims
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Bill Robinsons style of dance emphasizes clean toe taps. Which tap great developed a style that put emphasis on percussive heel stomps?
+Q: Bill Robinson's style of dance emphasizes clean toe taps. Which tap great developed a style that put emphasis on percussive heel stomps?
 A: John W. Bubbles
 - Chuck Green
 - George Primrose
@@ -4051,7 +4051,7 @@ A: He had one leg.
 - He tapped shoeless.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was unique about Howard Simms tap dancing style?
+Q: What was unique about Howard Simms' tap dancing style?
 A: He danced on a 3 square foot plank.
 - He danced backwards.
 - He did acrobatics while dancing.
@@ -4131,7 +4131,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of these is the definition for the word funkify?
 A: to run away in fear
 - to cause a frog or a toad to fly through the air
-- to quickly eat ones meal, not taking time to savor it
+- to quickly eat one's meal, not taking time to savor it
 - to spend all your time trying to make money
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4149,14 +4149,14 @@ A: Cotton Blossom
 - Mississippi Belle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The song Ole Man River from Showboat was written for a notorious basso. Although not in the original production, this basso came on board for the revival in 1932. Who was he?
+Q: The song "Ole Man River" from Showboat was written for a notorious basso. Although not in the original production, this basso came on board for the revival in 1932. Who was he?
 A: Paul Robeson
 - Robert Goulet
 - William Warfield
 - John Raitt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Laurie Williams creepy farm-hand stalker in Oklahoma!?
+Q: What was the name of Laurie Williams' creepy farm-hand stalker in Oklahoma!?
 A: Jud Fry
 - Will Parker
 - Andrew Carnes
@@ -4170,7 +4170,7 @@ A: He had two inter-racial children from a former marriage.
 - He cultivated his plantation using slave labor.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was unusual about Luther Billiss performance of Honey Bun in South Pacific?
+Q: What was unusual about Luther Billis's performance of Honey Bun in South Pacific?
 A: He performed it in drag.
 - He performed it in both Act 1 and Act 2.
 - He performed it in the shower.
@@ -4184,7 +4184,7 @@ A: Leonard Bernstein
 - Oscar Hammerstein
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following actors was not a performer in the original Broadway production of Hair?
+Q: Which of the following actors was not a performer in the original Broadway production of "Hair"?
 A: Matthew Broderick
 - Ben Vereen
 - Meatloaf
@@ -4198,21 +4198,21 @@ A: Flower Drum Song
 - Oklahoma!
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which cat sings Memory in the Andrew Lloyd Weber hit musical, Cats?
+Q: Which cat sings Memory in the Andrew Lloyd Weber hit musical, "Cats"?
 A: Grizabella
 - Griddlebone
 - Jemina
 - Jellylorum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The musical Miss Saigon is based on what classical opera?
+Q: The musical "Miss Saigon" is based on what classical opera?
 A: Madame Butterfly
 - The Mikado
 - Pirates of Penzance
 - La Boheme
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where do Christine and Raoul sing their love duet, All I Ask of You in The Phantom of the Opera?
+Q: Where do Christine and Raoul sing their love duet, "All I Ask of You" in The Phantom of the Opera?
 A: On the roof of the Paris Opera House
 - On stage during a performance of Il Muto
 - In box 5 during a performance of Il Muto
@@ -4262,9 +4262,9 @@ A: Europe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: According to legends, a human can initiate their transformation into a werewolf if they drink rainwater from this source.
-A: Wolfs footprint
+A: Wolf's footprint
 - All of these
-- Dogs water bowl
+- Dog's water bowl
 - Rainwater collected on a rooftop
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4303,7 +4303,7 @@ A: Old women
 - Homeless people
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What accident turns Jack Nicholsons character into a werewolf in the 1994 horror movie Wolf?
+Q: What accident turns Jack Nicholson's character into a werewolf in the 1994 horror movie "Wolf"?
 A: He is bitten by a wolf.
 - He is struck by lightning.
 - He almost drowns and is saved by a wolf.
@@ -4311,10 +4311,10 @@ A: He is bitten by a wolf.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: According to Greek mythology, Lycaon, king of Arcadia, was turned into a werewolf-like creature because he served Zeus a dish of which of the following?
-A: Lycaons child
+A: Lycaon's child
 - A wolf
 - A dog
-- Lycaons servant
+- Lycaon's servant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the wolf-like creature called nahual steal from people according to Mexican legends?
@@ -4366,7 +4366,7 @@ A: Brazil - Salsa
 - Chile - Cueca
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who recorded the Academy Award-winning song to which Baby and Johnny performed their final dance in the 1987 movie Dirty Dancing?
+Q: Who recorded the Academy Award-winning song to which Baby and Johnny performed their final dance in the 1987 movie "Dirty Dancing"?
 A: Bill Medley and Jennifer Warnes
 - Maurice Williams the Zodiacs
 - Otis Redding
@@ -4380,7 +4380,7 @@ A: Jive
 - Quickstep
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The classical tutu, worn by ballerinas, is featured in this French artists ballet paintings.
+Q: The classical tutu, worn by ballerinas, is featured in this French artist's ballet paintings.
 A: Edgar Degas
 - Claude Monet
 - Henri Matisse
@@ -4471,14 +4471,14 @@ A: Asclepius
 - Polydeuces
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which one of these is the name of Helen of Troys daughter from Menelaus?
+Q: Which one of these is the name of Helen of Troy's daughter from Menelaus?
 A: Hermione
 - Iphigenia
 - Clytemnestra
 - Aethra
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Some legends state that Helen of Troy’s mother was Nemesis and she threw the egg from which Helen was born. Who did Helen share this egg with?
+Q: Some legends state that Helen of Troy's mother was Nemesis and she threw the egg from which Helen was born. Who did Helen share this egg with?
 A: Dioscuri
 - Pleisthenes
 - Asclepius
@@ -4499,7 +4499,7 @@ A: Rudy
 - Jimmy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which New York hardcore punk band did parody hardcore dancing in their music video Step Down?
+Q: Which New York hardcore punk band did parody hardcore dancing in their music video "Step Down"?
 A: Sick of it All
 - Minor Threat
 - Agnostic Front
@@ -4534,7 +4534,7 @@ A: Air guitar
 - No strings attached
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Swedish metal band pretends to play instruments in the video New Millennium Cyanide Christ, while actually only moving their hands and bodies?
+Q: Which Swedish metal band pretends to play instruments in the video "New Millennium Cyanide Christ", while actually only moving their hands and bodies?
 A: Meshuggah
 - In Flames
 - Therion
@@ -4621,11 +4621,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What does Meter Megale mean?
 A: Great Mother
 - Mother of Earth
-- Gods Mother
+- God's Mother
 - Mother of Universe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Salvador Dalís birth name?
+Q: What is Salvador Dalí's birth name?
 A: Salvador Domingo Felipe Jacinto Dalí i Domènech
 - Francisco Salvador Jacinto Dalí i Domènech
 - Silvester Pedro Anjel Domingo Dalí
@@ -4639,7 +4639,7 @@ A: May 11, 1904
 - March 14, 19010
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Salvador Dalis works can be attributed to this art movement.
+Q: Salvador Dali's works can be attributed to this art movement.
 A: All of these
 - Cubism
 - Dada
@@ -4653,14 +4653,14 @@ A: Marquis of Pubol
 - Baron of Pubol
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the cause of Salvador Dalis death?
+Q: What was the cause of Salvador Dali's death?
 A: He died from a heart failure.
 - He died from food poisoning.
 - He committed suicide.
 - He died in a fire that broke out in his house.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Salvador Dalis wife, who was also his muse?
+Q: What was the name of Salvador Dali's wife, who was also his muse?
 A: Gala
 - Frida
 - Josephine
@@ -4669,7 +4669,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Dali collaborated with British poet Edward James on these two notable surrealist art works.
 A: Lobster Telephone and the Mae West Lips Sofa
-- Ballerina in a Deaths Head and The Temptation of St. Anthony
+- Ballerina in a Death's Head and The Temptation of St. Anthony
 - The Persistence of Memory and Swans Reflecting Elephants
 - Dematerialization Near the Nose of Nero and Galatea of The Spheres
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -4744,7 +4744,7 @@ A: In lakes
 - In the woods
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What creature from Arthurian legends has a serpents head, a leopards body and deers feet?
+Q: What creature from Arthurian legends has a serpent's head, a leopard's body and deer's feet?
 A: Questing Beast
 - Cockatrice
 - Azure Dragon
@@ -4835,7 +4835,7 @@ A: Dominican Republic
 - Brazil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What dance does Al Pacinos character perform in the 1992 movie Scent of a Woman, when he gets enchanted by the perfume of his dancing partner?
+Q: What dance does Al Pacino's character perform in the 1992 movie "Scent of a Woman", when he gets enchanted by the perfume of his dancing partner?
 A: Tango
 - Bolero
 - Flamenco
@@ -4975,7 +4975,7 @@ A: He collected tons of art pieces.
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What common name was given to Rembrandts famous painting, The Company of Frans Banning Cocq and Willem van Ruytenburch?
+Q: What common name was given to Rembrandt's famous painting, The Company of Frans Banning Cocq and Willem van Ruytenburch?
 A: The Night Watch
 - The Guard of the Tower
 - The Evening Council
@@ -4989,11 +4989,11 @@ A: Stereoblindness
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the man whose corpse is depicted in Rembrandts famous painting The Anatomy Lesson of Dr. Nicolaes Tulp?
+Q: Who is the man whose corpse is depicted in Rembrandt's famous painting The Anatomy Lesson of Dr. Nicolaes Tulp?
 A: A criminal
-- Rembrandts father
+- Rembrandt's father
 - Rembrandt himself
-- Rembrandts son
+- Rembrandt's son
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: During what century did painter Rembrandt live and work?
@@ -5010,14 +5010,14 @@ A: the greatest and most natural movement
 - the best possible combination of light, shadow and color
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is true about Rembrandts famous painting The Storm on the Sea of Galilee that was stolen in 1990?
+Q: Which of these is true about Rembrandt's famous painting The Storm on the Sea of Galilee that was stolen in 1990?
 A: It is the only marine painting by Rembrandt.
 - It is Rembrandts only work to feature the image of Jesus.
 - All of these
 - It is the only painting by Rembrandt to feature religious images.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word from the Chinese proverb: If the wind comes from an empty ..., its not without a reason?
+Q: What is the missing word from the Chinese proverb: "If the wind comes from an empty ..., it's not without a reason"?
 A: Cave
 - Room
 - Chest
@@ -5031,14 +5031,14 @@ A: Keeping what you have but looking for better options
 - Taking what you have for granted
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What word is missing from the Chinese proverb: A ... can start a fire that burns the entire prairie?
+Q: What word is missing from the Chinese proverb: "A ... can start a fire that burns the entire prairie"?
 A: Spark
 - Child
 - Match
 - Straw
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete the Chinese proverb, ‘… must be chiseled before it can be considered a gem’.
+Q: Complete the Chinese proverb, '... must be chiseled before it can be considered a gem'.
 A: Jade
 - Amethyst
 - Diamond
@@ -5066,7 +5066,7 @@ A: the devil
 - your neighbor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word from the following Chinese proverb: To hit a ... with a meat-bun?
+Q: What is the missing word from the following Chinese proverb: "To hit a ... with a meat-bun"?
 A: Dog
 - Cook
 - Wall
@@ -5101,28 +5101,28 @@ A: A church
 - Type of horsedrawn carriage used in Victorian times
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The following sentence is written in what language: I trädgården låg ett gammalt hus, och i huset bodde Pippi Långstrump?
+Q: The following sentence is written in what language: "I trädgården låg ett gammalt hus, och i huset bodde Pippi Långstrump"?
 A: Swedish
 - Dutch
 - Danish
 - German
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what language is this line: Mariachi me acompaña cuando canto mi canción?
+Q: In what language is this line: "Mariachi me acompaña cuando canto mi canción"?
 A: Spanish
 - Swedish
 - French
 - Hebrew
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the language in which this sentence is written: He otunwahe kin el tuktel owotetipi wanzi han hwo.
+Q: Name the language in which this sentence is written: "He otunwahe kin el tuktel owotetipi wanzi han hwo."
 A: Lakota
 - Japanese
 - Icelandic
 - Hawaiian
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what language is the sentence: Kalevala on inspiroinut monia kirjailijoita myös Suomen ulkopuolella?
+Q: In what language is the sentence: "Kalevala on inspiroinut monia kirjailijoita myös Suomen ulkopuolella"?
 A: Finnish
 - Hungarian
 - German
@@ -5164,7 +5164,7 @@ A: Constantly stealing food from him
 - Constantly stealing gold from him
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Hugin and Munin are Odins two companion birds in Norse mythology. They are these bird species.
+Q: Hugin and Munin are Odin's two companion birds in Norse mythology. They are these bird species.
 A: Ravens
 - Hawks
 - Doves
@@ -5179,7 +5179,7 @@ A: Olive leaf
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Garuda is one of the main forms of God in Hinduism. He is described as having all of these except one.
-A: Ravens beak
+A: Raven's beak
 - Red wings
 - Golden body
 - White face
@@ -5433,7 +5433,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In which culture is pressing noses used as a greeting?
 A: Maori (New Zealand)
 - Eskimo (Finland)
-- Inca (Peru,Bolivia)
+- Inca (Peru, Bolivia)
 - Zulu (South Africa)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -5514,14 +5514,14 @@ A: Nietzsche
 - Dewey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Andrew Lloyd Webber song I Don't Know How to Love Him is about what character?
+Q: The Andrew Lloyd Webber song "I Don't Know How to Love Him" is about what character?
 A: Jesus Christ
 - The Phantom of the Opera
 - Judas Iscariot
 - Juan Perón
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these songs from the movie Cabaret originated in the Broadway version?
+Q: Which of these songs from the movie "Cabaret" originated in the Broadway version?
 A: Tomorrow Belongs to Me
 - Mein Herr
 - Maybe this Time
@@ -5535,14 +5535,14 @@ A: An Ordinary Couple
 - How Can Love Survive?
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This ensemble song was removed just prior to the opening of the musical Show Boat, but its music remained as part of the overture.
-A: Misrys Comin Around
+Q: This ensemble song was removed just prior to the opening of the musical "Show Boat", but its music remained as part of the overture.
+A: Misry's Comin' Around
 - Cotton Blossom
-- Til Good Luck Comes My Way
+- 'Til Good Luck Comes My Way
 - Life Upon the Wicked Stage
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The song Send in the Clowns from the musical A Little Night Music was specifically written for which actress?
+Q: The song "Send in the Clowns" from the musical "A Little Night Music" was specifically written for which actress?
 A: Glynis Johns
 - Shirley Jones
 - Elizabeth Taylor
@@ -5556,14 +5556,14 @@ A: Come What May, Moulin Rouge
 - Somewhere Over the Rainbow, The Wizard of Oz
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The song A Little Priest, from Stephen Sondheims 1979 musical Sweeney Todd, is about what?
+Q: The song "A Little Priest", from Stephen Sondheim's 1979 musical "Sweeney Todd", is about what?
 A: Cannibalism
 - Christian Charity
 - Catholicism vs. Protestantism
 - Clergy Corruption
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to a popular song from the 2003 puppet musical Avenue Q, what is the Internet for?
+Q: According to a popular song from the 2003 puppet musical "Avenue Q", what is the Internet for?
 A: Porn
 - Quizzes
 - MySpace
@@ -5577,7 +5577,7 @@ A: Sir Ector
 - Sir Grummore Grummursum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the popular childrens animated musical, Quest For Camelot, what well-known female singer provided the singing voice for Lady Juliana?
+Q: In the popular children's animated musical, "Quest For Camelot", what well-known female singer provided the singing voice for Lady Juliana?
 A: Cèline Dion
 - Brittney Spears
 - Faith Hill
@@ -5612,7 +5612,7 @@ A: Flute
 - Guitar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does Korih, one of Athenas names, mean?
+Q: What does Korih, one of Athena's names, mean?
 A: Virgin
 - Hero
 - Goddess
@@ -5752,7 +5752,7 @@ A: Germanic
 - Baltic
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Grimms law describes what Proto-Indo-European language?
+Q: The Grimm's law describes what Proto-Indo-European language?
 A: Proto-Germanic language
 - Proto-Celtic language
 - Proto-Greek language
@@ -5789,9 +5789,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: How is the Echidna described Greek mythology?
 A: Half-woman, half-serpent
-- Womans body, with a fish tail
+- Woman's body, with a fish tail
 - None of these
-- Womans body, with serpents instead of hair
+- Woman's body, with serpents instead of hair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What kind of creature is Pegasus according to Greek legends?
@@ -5808,7 +5808,7 @@ A: Inner inspiration
 - Divine gift
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Michelangelos view of nature and its place in art?
+Q: What was Michelangelo's view of nature and its place in art?
 A: He saw it as an enemy.
 - He believed the human being was a masterpiece of Mother Nature.
 - He saw nature as a miracle.
@@ -5906,7 +5906,7 @@ A: The baby weighs 9 pounds.
 - She has left her husband for him.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Identify the Operator in the sentence: The football match must have been played last Saturday.
+Q: Identify the Operator in the sentence: "The football match must have been played last Saturday."
 A: must
 - have
 - been
@@ -5934,7 +5934,7 @@ A: Alternation
 - Explanation
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this line from a song, featured in the movie Cannibal! The Musical: The sky is blue and all the leaves are green. The airs as warm as ...
+Q: Complete this line from a song, featured in the movie "Cannibal! The Musical": The sky is blue and all the leaves are green. The airs as warm as ...
 A: a baked potato
 - a toaster oven
 - an apple pie

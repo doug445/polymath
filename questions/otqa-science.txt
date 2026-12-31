@@ -1,7 +1,7 @@
 # category: Science (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -12,14 +12,14 @@ A: Water droplets and ice crystals
 - Dust mites
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This formation is a conical hill or mountain. It is formed by mantle material being pressed through an opening in the Earths crust.
+Q: This formation is a conical hill or mountain. It is formed by mantle material being pressed through an opening in the Earth's crust.
 A: A volcano
 - A hill
 - An earthquake
 - A geyser
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Japan suffers from this event very often. It is the sudden, light or violent movement of the earths surface caused by the release of energy in the earths crust.
+Q: Japan suffers from this event very often. It is the sudden, light or violent movement of the earth's surface caused by the release of energy in the earth's crust.
 A: Earthquake
 - Volcano
 - Tide
@@ -57,7 +57,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: These are places of arid land with really low rainfall and high tempertures variation. Their vegetation is insignificant and the population of people and animals is very limited.
 A: Deserts
 - Oceans
-- Raiforests
+- Raiforest's
 - The equator
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -173,7 +173,7 @@ A: Saturn
 - Venus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This planet of the Solar System was named after a Greek god of the sea and earthquakes. The name is actually the Roman translation of the gods name.
+Q: This planet of the Solar System was named after a Greek god of the sea and earthquakes. The name is actually the Roman translation of the gods' name.
 A: Neptune
 - Mercury
 - Pluto
@@ -194,7 +194,7 @@ A: Earth
 - Mars
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Solar System celestial bodys revolution around the Sun takes 248 years?
+Q: Which Solar System celestial body's revolution around the Sun takes 248 years?
 A: Pluto
 - Saturn
 - Neptune
@@ -236,7 +236,7 @@ A: TTYL - To Tell You a Lie
 - TIA - Thanks In Advance
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of these things will not help you to get in touch with your neighbours PC.
+Q: One of these things will not help you to get in touch with your neighbour's PC.
 A: Cache server
 - Hub
 - Router
@@ -303,7 +303,7 @@ Q: Jell-O, the popular gelatin dessert, is made in part, from what?
 A: Bones and hides
 - Red ants
 - None of these
-- Horses and cows hooves
+- Horses and cow's hooves
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these statements, related to the effects of eating turkey, is true?
@@ -335,13 +335,13 @@ A: Hepatitis A
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This progressive generative disease of the brain results in loss of cognitive ability and uncontrolled movements, called chorea, the Greek word for dance.
-A: Huntingtons Disease
-- Alzheimers Disease
+A: Huntington's Disease
+- Alzheimer's Disease
 - Myasthenia Gravis
 - Multiple Sclerosis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is best describes the cause of Parkinsons disease?
+Q: Which of these is best describes the cause of Parkinson's disease?
 A: A decrease in a neurotransmitter
 - A brain injury
 - Changes in the myelin sheath of the neuron
@@ -355,7 +355,7 @@ A: Hearing aid
 - A wheelchair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these medical terms means difficulty in swallowing.
+Q: Which of these medical terms means difficulty in swallowing?
 A: dysphagia
 - dyspepsia
 - dysuria
@@ -390,7 +390,7 @@ A: Janu
 - Pot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is marijuanas primary active ingredient?
+Q: What is marijuana's primary active ingredient?
 A: THC
 - TCB
 - TAC
@@ -593,7 +593,7 @@ A: Septicemic Plague
 - Bubonic Plague
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This terrible disease killed as much as 5% of the worlds population and affected almost 20% in just six months.
+Q: This terrible disease killed as much as 5% of the world's population and affected almost 20% in just six months.
 A: Spanish Flu
 - Measles
 - Bubonic plague
@@ -642,7 +642,7 @@ A: Getting exercise
 - Drinking a lot of water
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At what time in a womans life is she most likely to gain the most weight?
+Q: At what time in a woman's life is she most likely to gain the most weight?
 A: During pregnancy
 - After the age of 60
 - Before her menstruation
@@ -709,7 +709,7 @@ Q: In medicine, which of these brain disorders does the term prosopagnosia refer
 A: The Inability to recognize faces
 - The inability to express emotions
 - Misinterpretation of basic human expressions
-- Total indifference to others expressions
+- Total indifference to others' expressions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What emotional state does the gesture of narrowed eyes convey?
@@ -778,18 +778,18 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: The Moon is changing its position it relation to the Earth. In what way?
 A: Moving away
 - Getting closer
-- Moving along the Earths Y axis
-- Moving along the Earths X axis
+- Moving along the Earth's Y axis
+- Moving along the Earth's X axis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which factor ensures that many of the craters on the Moons surface remain well preserved in comparison to those on Earth?
+Q: Which factor ensures that many of the craters on the Moon's surface remain well preserved in comparison to those on Earth?
 A: The lack of atmosphere
 - The strong solar rays
 - The rotating movement
-- The influence of Earths gravity
+- The influence of Earth's gravity
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Moons shape is not quite round. What does it resemble?
+Q: Moon's shape is not quite round. What does it resemble?
 A: Egg
 - Kiwi
 - Pear
@@ -798,7 +798,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: A compass cannot be used on the Moon. What factor is responsible for this?
 A: Lack of a magnetic field
-- Influence of Earths gravity
+- Influence of Earth's gravity
 - Asteroid impacts
 - Lack of gravity on the Moon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -845,7 +845,7 @@ A: soil
 - rain
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This country, known for the worlds longest continuously used written language system, is the subject of study of sinology.
+Q: This country, known for the world's longest continuously used written language system, is the subject of study of sinology.
 A: China
 - Singapore
 - Japan
@@ -880,7 +880,7 @@ A: muscles
 - hairs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What term is used to designate a hurricanes calm, low-pressure center around which winds of high velocity spin?
+Q: What term is used to designate a hurricane's calm, low-pressure center around which winds of high velocity spin?
 A: Eye
 - Outer rim
 - Eye wall
@@ -915,7 +915,7 @@ A: Digestive system
 - Nervous system
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Poisoning by this substance is often referred to as painters colic.
+Q: Poisoning by this substance is often referred to as painters' colic.
 A: Lead
 - Thallium
 - Barium
@@ -1071,9 +1071,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: People with this disorder have difficulty engaging in everyday human interaction.
 A: Autism
-- Huntingtons Disease
+- Huntington's Disease
 - Cerebral Palsy
-- Addisons Disease
+- Addison's Disease
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Located in the upper anterior portion of the chest cavity, the thymus is an organ belonging to which system of the human body?
@@ -1308,7 +1308,7 @@ A: Left Temporal Lobe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following disorders is not of the Endocrine System?
-A: Parkinsons Disease
+A: Parkinson's Disease
 - Hyperthyroidism
 - Diabetes
 - Osteoporosis
@@ -1335,14 +1335,14 @@ A: Czech republic
 - Brazil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This was the first popular WWW browser. Microsofts Internet Explorer is also based on it.
+Q: This was the first popular WWW browser. Microsoft's Internet Explorer is also based on it.
 A: NCSA Mosaic
 - Opera
 - lynx
 - Netscape Navigator
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: It was the Internets progenitor and the first large geographically separated network.
+Q: It was the Internet's progenitor and the first large geographically separated network.
 A: ARPANET
 - NSFNET
 - UUCP
@@ -1498,7 +1498,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the function of the thalamus, a part of the human brain with an egg-like shape?
 A: It deals with the various types of sensory information.
-- It regulates the organisms automatic functions.
+- It regulates the organism's automatic functions.
 - It helps humans to keep their balance.
 - It is not known.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1545,7 +1545,7 @@ A: Phylogenetics
 - Paleontology
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This ancient Greek philosopher, who taught Alexander the Great, wrote a book on zoology entitled History of Animals.
+Q: This ancient Greek philosopher, who taught Alexander the Great, wrote a book on zoology entitled "History of Animals".
 A: Aristotle
 - Plato
 - Socrates
@@ -1602,10 +1602,10 @@ A: Kinetic theory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Law of Inertia is also referred to as this.
-A: Newtons First Law
-- Newtons Third Law
+A: Newton's First Law
+- Newton's Third Law
 - Fundamental law of dynamics
-- Newtons Second Law
+- Newton's Second Law
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: These two additive primary colors should be combined in order to get the color yellow.
@@ -1615,7 +1615,7 @@ A: Green and red
 - Red and blue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Contrary to this celestial bodys true nature, the term asteroid means what according to its greek origins?
+Q: Contrary to this celestial body's true nature, the term asteroid means what according to its greek origins?
 A: Star-like
 - Cone-shaped
 - Planet-like
@@ -1633,7 +1633,7 @@ Q: Which of these is a celestial body, which produces the effect known as shooti
 A: Meteoroid
 - Asteroid
 - Comet
-- Another planets satellite
+- Another planet's satellite
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Distances in the universe are enormous compared to those we are used to, so scientists use light years for measurement. Approximately how many miles does a light year represent?
@@ -1646,7 +1646,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In astrophysics, which theorem defines what parameters black holes are characterized by?
 A: Black holes have no hair
 - No-ghost theorem
-- Brouwers Fixed point theorem
+- Brouwer's Fixed point theorem
 - Hairy ball theorem
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1664,7 +1664,7 @@ A: Nebulae
 - Galaxy cluster clouds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The discovery of cosmic object 2003 UB313 caused much stir in astronomers circles. Its discoverers declared 2003 UB313 to be what?
+Q: The discovery of cosmic object 2003 UB313 caused much stir in astronomers' circles. Its discoverers declared 2003 UB313 to be what?
 A: The tenth planet in the Solar system
 - A new galaxy
 - A possible black hole near the edge of the Solar system
@@ -1685,14 +1685,14 @@ A: A matrix
 - A factorial
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: To find the acceleration of a particle what would we do to the velocity ?
+Q: To find the acceleration of a particle what would we do to the velocity?
 A: Differentiate once
 - Integrate twice
 - Differentiate twice
 - Integrate once
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The sides of a triangle are 1 inch, 2 inches and 3 inches. What is the perimeter of the triangle.
+Q: The sides of a triangle are 1 inch, 2 inches and 3 inches. What is the perimeter of the triangle?
 A: It has no perimeter
 - 6 cubic inches
 - 6 square inches
@@ -1839,7 +1839,7 @@ A: Pluto
 - Mercury
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which planet was named after the ancient Romans’ king of the gods?
+Q: Which planet was named after the ancient Romans' king of the gods?
 A: Jupiter
 - Mars
 - Neptune
@@ -1958,7 +1958,7 @@ A: parent over shoulder
 - pressing on solo (going it alone)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does SYS mean when used in instant messaging ?
+Q: What does SYS mean when used in instant messaging?
 A: see you soon
 - still your spouse
 - see your sister
@@ -2056,7 +2056,7 @@ A: Proctologist
 - Vascular surgeon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This kind of doctor is an expert in such diseases as Lupus, Sjogrens Syndrome, and Dermatomyositis.
+Q: This kind of doctor is an expert in such diseases as Lupus, Sjogren's Syndrome, and Dermatomyositis.
 A: Rheumatologist
 - Otorrhinolaryngologist
 - Internist
@@ -2091,7 +2091,7 @@ A: Radiologist
 - Psychiatrist
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What do we call the ratio of a circles circumference to its diameter?
+Q: What do we call the ratio of a circle's circumference to its diameter?
 A: Pi
 - i
 - e
@@ -2112,7 +2112,7 @@ A: i
 - Pi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What do we call the base for natural logarithms ?
+Q: What do we call the base for natural logarithms?
 A: e
 - i
 - Pi
@@ -2133,14 +2133,14 @@ A: 8 cubic inches
 - 8 square inches
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great 20th century mathematician died because he refused to eat ?
+Q: Which great 20th century mathematician died because he refused to eat?
 A: Kurt Godel
 - Robert Schatten
 - Paul Erdos
 - Paul Wittenberg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you multiplied all the whole numbers together, what would the answer be ?
+Q: If you multiplied all the whole numbers together, what would the answer be?
 A: 0
 - aleph zero
 - infinite
@@ -2154,14 +2154,14 @@ A: They are the same size
 - The set of all odd numbers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If you flip a fair coin three times what is the probability you will get three heads ?
+Q: If you flip a fair coin three times what is the probability you will get three heads?
 A: one out of eight
 - one out of six
 - one out of three
 - three out of eight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Going in a circle counter-clockwise is called left-handed. Why ?
+Q: Going in a circle counter-clockwise is called left-handed. Why?
 A: If you turn counter-clockwise your left hand is nearer the center
 - It is the way that hurricane winds blow
 - Newton called it that way so we follow his way
@@ -2189,7 +2189,7 @@ A: Insomnia
 - Peripheral Neuropathy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which one of the following medications treats Alzheimers Disease (dementia)?
+Q: Which one of the following medications treats Alzheimer's Disease (dementia)?
 A: Aricept (donepezil)
 - Topamax (topiramate)
 - Effexor (venlafaxine)
@@ -2287,7 +2287,7 @@ A: R. ventricle to R. and L. pulmonary arteries to R L lung
 - R ventricle to R pulmonary artery to R lung
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How long on average does it take for the suns rays to reach earth?
+Q: How long on average does it take for the sun's rays to reach earth?
 A: just over 8 minutes
 - just over 8 hours
 - just over 80 minutes
@@ -2315,7 +2315,7 @@ A: Black Salamander
 - Sumatran Rhino
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How often does Halleys comet appear?
+Q: How often does Halley's comet appear?
 A: Every 76 years
 - Every 100 years
 - Every 30 years
@@ -2434,7 +2434,7 @@ A: Chloroplasts
 - Vacuoles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not among the vacuoles functions in the cell?
+Q: Which of these is not among the vacuoles' functions in the cell?
 A: Production of ATP
 - Exporting unwanted substances
 - Capturing food materials
@@ -2448,7 +2448,7 @@ A: Digestive enzymes
 - Restriction enzymes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which organelle makes up the cells translational apparatus that translates Messenger RNA (mRNA) into polypeptide chains?
+Q: Which organelle makes up the cell's translational apparatus that translates Messenger RNA (mRNA) into polypeptide chains?
 A: Ribosome
 - Lysosome
 - Mitochondrion
@@ -2625,7 +2625,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is called a capitated plan in the medical fields?
 A: An insurance plan, which pays the doctor a certain amount per month
-- A treatment plan which relates to the patients head.
+- A treatment plan which relates to the patient's head.
 - An insurance plan, which only covers up to a certain amount per visit
 - A treatment plan which has a definite endpoint.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2644,7 +2644,7 @@ A: You told the nurse you are not allergic to any medications.
 - You missed an appointment.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If the nurse approaches the doctor and says, Doctor, there's a code in the lobby, what is the doctor likely to do?
+Q: If the nurse approaches the doctor and says, "Doctor, there's a code in the lobby", what is the doctor likely to do?
 A: Tell the nurse to call 911
 - Say thank you and resume what he was doing
 - Go home because the office is closed for the day
@@ -2674,7 +2674,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Why do two patients sometimes have appointments with the same doctor at the same time?
 A: Because of no-shows
-- Because the doctors time is more valuable than the patients time
+- Because the doctor's time is more valuable than the patient's time
 - Usually due to a scheduling error
 - To make the patients angry
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2749,10 +2749,10 @@ A: NBC
 - Fox
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following was the first womens advocacy show?
+Q: Which of the following was the first women's advocacy show?
 A: Leave It To The Girls
-- The Ladies Hour
-- The Ladies Home Journal Hour
+- The Ladies' Hour
+- The Ladies' Home Journal Hour
 - Girl Talk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2833,7 +2833,7 @@ A: Red marrow
 - Green marrow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In some animals life cycle there are several stages of development involving abrupt bodily changes. What is this biological process called?
+Q: In some animals' life cycle there are several stages of development involving abrupt bodily changes. What is this biological process called?
 A: Metamorphosis
 - Birth
 - Adolescence
@@ -2861,7 +2861,7 @@ A: Friction
 - Molecular force
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This annually awarded architecture prize is usually referred to as ‘The Nobel Prize for Architecture’.
+Q: This annually awarded architecture prize is usually referred to as 'The Nobel Prize for Architecture'.
 A: Pritzker Architecture Prize
 - Thomas Jefferson Medal
 - Aga Khan Award
@@ -2883,10 +2883,10 @@ A: Antonio Gaudi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: There are seven tall buildings in Moscow, regarded as typical examples of Stalinist Architecture. What are these similarly designed buildings referred to?
-A: ‘Stalin’s Seven Sisters’
-- ‘Stalin’s Seven Wonders’
-- ‘Stalin’s Seven Giants’
-- ‘Stalin’s Seven Brothers’
+A: 'Stalin's Seven Sisters'
+- 'Stalin's Seven Wonders'
+- 'Stalin's Seven Giants'
+- 'Stalin's Seven Brothers'
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The groundbreaking design of this building was created by Danish architect, Jorn Utzon. It is located by the sea, and its roof resembles white sails.
@@ -2912,9 +2912,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In The Wizard of Oz movie, Scarecrow states which very important mathematical theorem?
 A: The Law of Pythagoras
-- Euclids Fifth Postulate
-- Eulers Theorem
-- Newtons Axiom
+- Euclid's Fifth Postulate
+- Euler's Theorem
+- Newton's Axiom
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In this movie Ayla, played by Daryl Hannah, teaches her new family to count all the way to ten.
@@ -2931,7 +2931,7 @@ A: Stand and Deliver
 - Pi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Proof was originally a play about a brilliant mathematician who worries about inheriting her fathers insanity. Which actress was the star of the 2005 movie of the same name?
+Q: Proof was originally a play about a brilliant mathematician who worries about inheriting her father's insanity. Which actress was the star of the 2005 movie of the same name?
 A: Gwyneth Platrow
 - Kate Blanchett
 - Claire Danes
@@ -2945,7 +2945,7 @@ A: Straw Dogs
 - Sphere
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which movie does Bud Abbott “prove to Lou Costello that 13 x 7 = 28?
+Q: In which movie does Bud Abbott "prove" to Lou Costello that 13 x 7 = 28?
 A: In the Navy
 - Splinters in the Navy
 - You're in the Navy
@@ -2994,7 +2994,7 @@ A: The weapon of Zeus
 - A symbol of good fortune
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of Santa Klaus reindeers’ name means lightning?
+Q: Which of Santa Klaus reindeers' name means lightning?
 A: Blitzen
 - Dasher
 - Prancer
@@ -3047,7 +3047,7 @@ Q: All telephones in the USA were shut down on August 2, 1922. Why?
 A: It was the day when Alexander Graham Bell died.
 - The International Brotherhod of Communications Workers went on strike.
 - The electrical workers in New York, Chicago, and Washington went on strike.
-- It was the day for the Orson Welles War of the Worlds radio telecast.
+- It was the day for the Orson Welles' War of the Worlds radio telecast.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these events occurred in 1589?
@@ -3071,16 +3071,16 @@ A: Galileo
 - Santorio Santorio
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which city was Albert Einstein born ?
+Q: In which city was Albert Einstein born?
 A: Ulm
 - Berlin
 - Bonn
 - Munich
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Einsteins father owned a company that made small magnetos, which he was later forced to sell to this, much larger corporation.
+Q: Einstein's father owned a company that made small magnetos, which he was later forced to sell to this, much larger corporation.
 A: Siemens
-- Bavarian Electrical Supplies , GmbH
+- Bavarian Electrical Supplies, GmbH
 - Krups
 - BMW
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3092,7 +3092,7 @@ A: Princeton, New Jersey
 - Boca Raton, Florida
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which type of car did Einstein own while in the USA ?
+Q: Which type of car did Einstein own while in the USA?
 A: None
 - Buick
 - Packard
@@ -3148,7 +3148,7 @@ A: sunflower oil
 - cookies
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the building block of green plants that cant be broken down into sugar molecules and passes through the human body undigested?
+Q: What is the building block of green plants that can't be broken down into sugar molecules and passes through the human body undigested?
 A: dietary fiber
 - glucose
 - dextrose
@@ -3218,7 +3218,7 @@ A: Salt
 - Mecurium
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The members of which profession used to be called leechers” because of the methods they used in the past?
+Q: The members of which profession used to be called "leechers" because of the methods they used in the past?
 A: Doctors
 - Pharmacists
 - Dentists
@@ -3295,7 +3295,7 @@ A: Charles Richard Drew
 - Franklin McLean.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these statements about Petroleum, sometimes called ‘black gold’, is not true?
+Q: Which of these statements about Petroleum, sometimes called 'black gold', is not true?
 A: It is a renewable resource.
 - It is used for the production of solvents, fertilizers and plastics.
 - It is found in formations in he Earth.
@@ -3330,14 +3330,14 @@ A: Spindletop Oil Field
 - Elk Hills Field
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The term ‘petrodollar’, a dollar earned by a country through the sale of oil, was invented in 1973 by this Egyptian-born American professor and economist.
+Q: The term 'petrodollar', a dollar earned by a country through the sale of oil, was invented in 1973 by this Egyptian-born American professor and economist.
 A: Ibrahim Oweiss
 - M. King Hubert
 - Ronald R. Cooke
 - Matthew R. Simmons
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This industrial facility, sometimes called a ‘tank farm’ or a ‘terminal’, is used for the storage of oil.
+Q: This industrial facility, sometimes called a 'tank farm' or a 'terminal', is used for the storage of oil.
 A: Oil depot
 - Oil gusher
 - Oil barrel
@@ -3351,7 +3351,7 @@ A: Romania
 - Italy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Arab-Israeli War in 1973, known as Yom Kippur War, triggered the ‘1973 oil crisis’. What action did the Arab members of OPEC undertake as part of their strategy?
+Q: The Arab-Israeli War in 1973, known as Yom Kippur War, triggered the '1973 oil crisis'. What action did the Arab members of OPEC undertake as part of their strategy?
 A: All of these
 - They raised the price of oil
 - They proclaimed an embargo on oil exports to the Netherlands
@@ -3450,27 +3450,27 @@ A: Field generators
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these correctly defines the mathematical constant pi?
-A: The ratio of a circles circumference to its diameter.
-- The ratio of a circles area to its radius.
-- The ratio of a circles area to its diameter.
-- The ratio of a circles circumference to its radius.
+A: The ratio of a circle's circumference to its diameter.
+- The ratio of a circle's area to its radius.
+- The ratio of a circle's area to its diameter.
+- The ratio of a circle's circumference to its radius.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the exact value of the mathematical constant pi, a real number which is in common use in mathematics, physics, and engineering?
 A: There is no answer
 - 3.14
-- square root of ( 16 / (square root of 3) )
+- square root of (16 / (square root of 3))
 - 22/7
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The mathematical constant Pi is inherently involved in which of these math problems ?
+Q: The mathematical constant Pi is inherently involved in which of these math problems?
 A: Squaring the circle
 - Calculating the area of polygons
 - Calculating the number of years it takes to double your money in an investment
-- Finding the optimum value for the weight of a buildings foundation
+- Finding the optimum value for the weight of a building's foundation
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Whose was the proposal to use the 16th letter of the Greek alphabet, π, as a symbol for Archimedes constant, also known as Ludolphs number?
+Q: Whose was the proposal to use the 16th letter of the Greek alphabet, π, as a symbol for Archimedes' constant, also known as Ludolph's number?
 A: William Jones
 - Isaac Newton
 - Leonhard Euler
@@ -3491,14 +3491,14 @@ A: By using larger and larger computers we can one day find the exact value of p
 - Lars Erickson wrote a symphony based on pi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: As you calculate more and more decimal places for the mathematical constant pi, you will eventually reach Feynmans Point. Which one of these most accurately defines Feynmans Point?
+Q: As you calculate more and more decimal places for the mathematical constant pi, you will eventually reach Feynman's Point. Which one of these most accurately defines Feynmans Point?
 A: The place where the decimal value of pi shows three 9s in a row
 - The decimal place where we have five nines in a row
 - The decimal place where we have six zeros in a row
 - The last decimal place we know
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Waters extraordinary physical properties are a result of its chemical structure - it consists of two hydrogen atoms and one oxygen atom bonded in what type of molecule?
+Q: Water's extraordinary physical properties are a result of its chemical structure - it consists of two hydrogen atoms and one oxygen atom bonded in what type of molecule?
 A: Polar
 - Diatomic
 - Nonpolar
@@ -3512,7 +3512,7 @@ A: Water absorbs light in the red range
 - Water radiates in the blue range
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: High surface tension, one of waters properties, is crucial for the survival of life on the planet, because it enables what vital process?
+Q: High surface tension, one of water's properties, is crucial for the survival of life on the planet, because it enables what vital process?
 A: Transport of nutrients
 - Dissolving of nutrients
 - Recycling of nutrients
@@ -3568,14 +3568,14 @@ A: Cauliflory
 - Thin bark
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Extract from the Periwinkle plant is one of the worlds most powerful drugs, used to fight this disease.
+Q: Extract from the Periwinkle plant is one of the world's most powerful drugs, used to fight this disease.
 A: Cancer
 - Hepatitis B
 - AIDS
 - Psoriosis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Toco Toucans strange appearance is due this.
+Q: The Toco Toucan's strange appearance is due this.
 A: Its bill
 - Its movement
 - Its eyes
@@ -3708,7 +3708,7 @@ A: Am
 - Ac
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the chemical symbol of Einsteinium, a rare earth metal named after Albert Einstein.
+Q: What is the chemical symbol of Einsteinium, a rare earth metal named after Albert Einstein?
 A: Es
 - Et
 - Ei
@@ -3757,7 +3757,7 @@ A: neither flying nor marine dinosaurs
 - marine dinosaurs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the most impressive feature of the Stegosaurus appearance, which makes it the most easily identifiable dinosaur even for the non-expert observer?
+Q: What was the most impressive feature of the Stegosaurus' appearance, which makes it the most easily identifiable dinosaur even for the non-expert observer?
 A: Kite-shaped plates
 - Long neck
 - Enormous tail
@@ -4038,9 +4038,9 @@ A: Gay-Related Immune Deficiency
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following statements about AIDS is true?
-A: You cant get AIDS from a mosquito bite.
+A: You can't get AIDS from a mosquito bite.
 - AIDS can be transmitted through casual contact with an HIV-positive person.
-- You cant get AIDS through oral sex.
+- You can't get AIDS through oral sex.
 - HIV does not actually cause AIDS.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4088,40 +4088,40 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When a heterosexual couple has sex using a latex condom, what can create risk of HIV-infection?
 A: Oil-based lubricants
-- The condoms tentacles
+- The condom's tentacles
 - Nothing
 - Water-based lubricants
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Earths atmosphere comprises of which two main elements?
+Q: The Earth's atmosphere comprises of which two main elements?
 A: Oxygen and Nitrogen
 - Oxygen and Hydrogen
 - Hydrogen and Oxone
 - Nitrogen and Hydrogen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the Earths first artificial satellite?
+Q: What was the name of the Earth's first artificial satellite?
 A: Sputnik 1
 - Telstar 1
 - Telos 1
 - Explorer 1
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which planet in the Solar System is sometimes referred to as Earths sister planet?
+Q: Which planet in the Solar System is sometimes referred to as Earth's sister planet?
 A: Venus
 - Mercury
 - Mars
 - Pluto
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What percentage of the Earths surface is covered by water?
+Q: What percentage of the Earth's surface is covered by water?
 A: Roughly 70%
 - Exactly 50%
 - Roughly 25%
 - Roughly 50%
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This famous mathematician’s main interest was set theory. He is famous for his diagonal method” of proof.
+Q: This famous mathematician's main interest was set theory. He is famous for his "diagonal method" of proof.
 A: Cantor
 - Euler
 - Goedel
@@ -4156,11 +4156,11 @@ A: A trapezoid
 - An ellipse
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Both Newton and Leibnitz claimed credit for inventing” calculus. Which statement about calculus is true?
+Q: Both Newton and Leibnitz claimed credit for "inventing" calculus. Which statement about calculus is true?
 A: Whoever invented it, we use Leibnitz notation.
 - Gauss really invented it.
 - Euler really invented it.
-- Whoever invented it, we use Newton’s notation.
+- Whoever invented it, we use Newton's notation.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first US President to publish a mathematical proof?
@@ -4180,14 +4180,14 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What is the male reproductive organ which secretes an alkaline fluid?
 A: prostate gland
 - seminal vesicle
-- cowpers gland
+- cowper's gland
 - penis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The seminal vesicle opens into which of the following?
 A: urethra
 - vas deferens
-- cowpers gland
+- cowper's gland
 - penis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4290,7 +4290,7 @@ A: Corn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Choose the statement about watermelon snow that is not true.
-A: Watermelon snow is created when the suns rays reflect off of it.
+A: Watermelon snow is created when the sun's rays reflect off of it.
 - Watermelon snow is pink in color.
 - Watermelon snow is caused by red colored algae.
 - Watermelon snow smells like watermelon.
@@ -4340,9 +4340,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The absolute hardness of a diamond measures 1500, on which scale?
 A: Mohs scale of mineral hardness
-- Grubers scale of mineral hardness
+- Gruber's scale of mineral hardness
 - Hans scale of mineral hardness
-- Abels scale of mineral hardness
+- Abel's scale of mineral hardness
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What scale is used by astronomers to rate the potential hazard of impact of a near-earth object?
@@ -4380,7 +4380,7 @@ A: Summer, because water temperatures are warmest
 - Winter, due to the delta between air and water temperatures
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Fujita scale rates a tornados intensity by the damage it inflicts on human-built structures, this scale classifies hurricanes by the intensity of their sustained winds.
+Q: The Fujita scale rates a tornado's intensity by the damage it inflicts on human-built structures, this scale classifies hurricanes by the intensity of their sustained winds.
 A: Saffir-Simpson scale
 - Beaufort scale
 - Kardashev scale
@@ -4390,15 +4390,15 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of the following statements best describes a storm surge?
 A: Onshore rush of water associated with a low pressure weather system
 - Sudden and rapid increase of the intensity of a storm
-- Expansion of the hurricanes eye
+- Expansion of the hurricane's eye
 - Windstorm characterized by a twisting, funnel-shaped cloud
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Anemometers, from the Greek word anemos meaning wind, can be used to measure this.
-A: Winds Pressure and Velocity
-- Winds Moisture and Velocity
-- Winds Velocity
-- Winds Pressure
+A: Wind's Pressure and Velocity
+- Wind's Moisture and Velocity
+- Wind's Velocity
+- Wind's Pressure
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In a tropical cyclone, this area is characterized with the strongest winds, the tallest clouds, and the heaviest rain.
@@ -4464,7 +4464,7 @@ A: Ecliptic
 - Corona
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the point where an objects orbit passes through the plane of Earths orbit.
+Q: Name the point where an object's orbit passes through the plane of Earth's orbit.
 A: Node
 - Apogee
 - Prominence
@@ -4481,7 +4481,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What is perihelion?
 A: the orbital point of the closest approach to the sun
 - the orbital point of greatest distance from the sun
-- the darkening of the moon when it moves through the Earths shadow
+- the darkening of the moon when it moves through the Earth's shadow
 - any planet visible in the sky just after sunset
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4506,7 +4506,7 @@ A: Marine Protected Area
 - Mammal Protection Act
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This country is the worlds largest exporter of corals.
+Q: This country is the world's largest exporter of corals.
 A: Indonesia
 - India
 - Australia
@@ -4611,7 +4611,7 @@ A: Skeletal
 - Endocrine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: A cells life cycle is the series of changes the cell goes through from the time it is formed until it reproduces itself. It includes two stages. What are these two stages?
+Q: A cell's life cycle is the series of changes the cell goes through from the time it is formed until it reproduces itself. It includes two stages. What are these two stages?
 A: Cell division and interphase
 - Interphase and cytokinesis
 - Cytokinesis and mitosis
@@ -4744,14 +4744,14 @@ A: Natural Selection
 - Macro Evolution
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This monastic egghead pioneered the study of genetics, which eventually explained the mechanisms of speciation through genetic mutation. Who is the “father of modern genetics?”
+Q: This monastic egghead pioneered the study of genetics, which eventually explained the mechanisms of speciation through genetic mutation. Who is the "father of modern genetics?"
 A: Gregor Mendel
 - James Watson
 - Jean-Baptiste Lamarck
 - Francis Crick
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This animals evolutionary lineage is the best documented and the most clearly understood.
+Q: This animal's evolutionary lineage is the best documented and the most clearly understood.
 A: Horse
 - Human
 - Dog
@@ -4828,7 +4828,7 @@ A: Jupiter
 - Saturn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these characteristics makes Saturns moon Titan unique among all moons in the solar system?
+Q: Which of these characteristics makes Saturn's moon Titan unique among all moons in the solar system?
 A: It is the only moon to have a dense atmosphere.
 - It is the only moon that is considered a captured object.
 - It is the only moon with active volcanoes on its surface.
@@ -4849,7 +4849,7 @@ A: Io
 - Ganymede
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Named after the leading sylph in Alexander Popes poem Rape of the Lock, the moon Ariel is the natural satellite of which planet of the solar system?
+Q: Named after the leading sylph in Alexander Pope's poem "Rape of the Lock", the moon Ariel is the natural satellite of which planet of the solar system?
 A: Uranus
 - Jupiter
 - Neptune
@@ -4933,7 +4933,7 @@ A: Dendrology
 - Arboretology
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The earliest trees on the planet were a type of ferns and are considered to have appeared in which period of Earths geological history?
+Q: The earliest trees on the planet were a type of ferns and are considered to have appeared in which period of Earth's geological history?
 A: Paleozoic
 - Cenozoic
 - Precambrian
@@ -4968,7 +4968,7 @@ A: It is the oldest known living organism.
 - It is the largest living organism.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the city of Athens, Georgia, USA , there is a White Oak tree with more rights than any other tree. What is so special about this tree?
+Q: In the city of Athens, Georgia, USA, there is a White Oak tree with more rights than any other tree. What is so special about this tree?
 A: It owns itself.
 - Touching it is against the law.
 - It owns a human being.
@@ -4991,16 +4991,16 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Pi is an issue of interest for mathematicians and math lovers from all over the world. In Japanese, what does the expression En syu ritsu refer to?
 A: The Japanese term for pi
-- Mitsubishis motto for the quest for finding better values of pi
+- Mitsubishi's motto for the quest for finding better values of pi
 - The largest computer in Japan used for finding even greater values for pi
 - The Japanese term for an infinite number
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what famous math problem, first posed in the 18th century by a French mathematician, is pi involved?
-A: Buffons Needle Problem
+A: Buffon's Needle Problem
 - The travelling salesman problem
-- Zenos Paradox of the Tortoise
-- Zenos Paradox of Achilles
+- Zeno's Paradox of the Tortoise
+- Zeno's Paradox of Achilles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was first to prove that beside an irrational number, pi is also transcendental number (i.e. is not a root to any polynomial equation with rational coefficients)?
@@ -5024,7 +5024,7 @@ A: Prolog
 - PL/I
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The fundamental book The C Programming Language was written in 1978 by BWK and what other computer scientist?
+Q: The fundamental book "The C Programming Language" was written in 1978 by BWK and what other computer scientist?
 A: DMR
 - DRM
 - MDR
@@ -5047,7 +5047,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of effect of these is the main reason for the existence of the water cycle on Earth?
 A: The Sun
-- Thermal energy in the Earths core
+- Thermal energy in the Earth's core
 - Gravitational forces
 - The Moon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5108,7 +5108,7 @@ A: Smog
 - Ozone
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This gas is produced mainly by automobiles. It hiders the bodys ability to carry oxygen in the blood, causing serious problems for people with cardiovascular diseases.
+Q: This gas is produced mainly by automobiles. It hiders the body's ability to carry oxygen in the blood, causing serious problems for people with cardiovascular diseases.
 A: Carbon monoxide
 - Acid sulfates
 - Carbon oxide
@@ -5136,7 +5136,7 @@ A: Black carbon pollution
 - Indoor pollution
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This defect of Earths atmosphere, caused by industrial pollution, lets more radiation reach the surface of our planet.
+Q: This defect of Earth's atmosphere, caused by industrial pollution, lets more radiation reach the surface of our planet.
 A: The Ozone Hole
 - The Greenhouse Hole
 - The Smoke Hole
@@ -5269,7 +5269,7 @@ A: Adrenomegaly
 - Adrenopathy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the closest point to the sun in the Earths orbit called?
+Q: What is the closest point to the sun in the Earth's orbit called?
 A: Perihelion
 - Aphelion
 - Summer Solstice
@@ -5311,14 +5311,14 @@ A: Theodore Fujita
 - Alvin Fujita
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Its the middle of July. You are in Louisville, KY, USA and you cross over the Ohio River into Jeffersonville, IN. You have effectively gone:
+Q: It's the middle of July. You are in Louisville, KY, USA and you cross over the Ohio River into Jeffersonville, IN. You have effectively gone:
 A: Backwards in Time
 - Forward in Time
 - Time Stands Still
 - You have broken the time continuum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Referring to the previous question, if its 6:00 P.M. in Ossining, NY, what time is it in Honolulu, Hawaii?
+Q: Referring to the previous question, if it's 6:00 P.M. in Ossining, NY, what time is it in Honolulu, Hawaii?
 A: 12 Noon
 - 3:00 PM
 - 12 Midnight
@@ -5326,45 +5326,45 @@ A: 12 Noon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following fast food meals has the most calories?
-A: Subways 12 inch Double Meat Classic Tuna Sub on white
-- McDonalds Chicken Selects Premium Breast Strips (10 pc)
-- KFCs Popcorn Chicken - Family
-- McDonalds Deluxe Breakfast
+A: Subway's 12 inch Double Meat Classic Tuna Sub on white
+- McDonald's Chicken Selects Premium Breast Strips (10 pc)
+- KFC's Popcorn Chicken - Family
+- McDonald's Deluxe Breakfast
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following meals is the best source of fibers?
-A: Arbys Market Fresh Ultimate BLT Wrap
+A: Arby's Market Fresh Ultimate BLT Wrap
 - Subway Chicken Bacon Ranch Wrap (with cheese)
-- Wendys Crispy Chicken Nuggets (5 pieces)
+- Wendy's Crispy Chicken Nuggets (5 pieces)
 - Taco Bell Fiesta Taco Salad
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following fast food items provides the consumer with the greatest amount of calories from fat?
-A: Dominos Garlic Sauce
+A: Domino's Garlic Sauce
 - Whopper Jr. With Cheese
-- Hardees 1/3 LB Mushroom and Swiss Thickburger
+- Hardee's 1/3 LB Mushroom and Swiss Thickburger
 - Taco Bell Nachos BellGrande
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these salads has the lowest amount of carbohydrates and sugar?
 A: Burger King Fire-Grilled Chicken Caesar Salad
-- Wendys Chicken BLT Salad
-- Arbys Market Fresh Santa Fe Salad
+- Wendy's Chicken BLT Salad
+- Arby's Market Fresh Santa Fe Salad
 - Taco Bell Fiesta Taco Salad
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following sauces provides the highest percent of calories from fat?
-A: Arbys Light Mayonnaise Packet
-- Burger Kings Honey Flavored Dipping Sauce
-- Hardees Pancake Syrup
-- McDonalds Barbeque Sauce
+A: Arby's Light Mayonnaise Packet
+- Burger King's Honey Flavored Dipping Sauce
+- Hardee's Pancake Syrup
+- McDonald's Barbeque Sauce
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The number of total calories, carbohydrates, fats, and sodium per serving is reported to be highest in which of the following meals?
-A: Hardees Kids Meal - Slammers
+A: Hardee's Kids Meal - Slammers
 - Burger King WHOPPER JR.
-- McDonalds Cheeseburger
-- Wendys Jr. Hamburger
+- McDonald's Cheeseburger
+- Wendy's Jr. Hamburger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Silver and gold are in the same group on the periodic table. What group are they in and what are their atomic symbols, respectively?
@@ -5416,18 +5416,18 @@ A: It is a transcendental and irrational number.
 - It is a rational transcendental number.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why was the letter e” chosen to denote the important mathematical constant e?
+Q: Why was the letter "e" chosen to denote the important mathematical constant e?
 A: It stands for exponential.
 - It was arbitrarily chosen by Latin scholars.
-- Its the first letter of a mathematicians name.
+- It's the first letter of a mathematician's name.
 - The first 4 letters of the alphabet were already taken.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: e^(pi*i) +1 = 0 is an important formula, involving the key mathematical constant e, which is popularly known as what?
-A: Eulers Equation
-- Einsteins Equation
+A: Euler's Equation
+- Einstein's Equation
 - The Hyperbolic Cosine Law
-- Newtons Equation
+- Newton's Equation
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The constant e is present in countless fields of mathematics but its most significant function is related to its use in what?
@@ -5521,7 +5521,7 @@ A: Analytic geometry
 - Riemannian geometry
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Consider this infinite series: 1/2+1/4+1/8+1/16+1/32 +.... If we add all these terms, what do we get?
+Q: Consider this infinite series: 1/2+1/4+1/8+1/16+1/32 +... If we add all these terms, what do we get?
 A: 1
 - 3/4
 - You cannot add an infinite series of numbers
@@ -5563,14 +5563,14 @@ A: Hemophilia
 - Thalassemia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What prevents scientists from fulfilling one of science fiction writers dreams - to clone a dinosaur?
+Q: What prevents scientists from fulfilling one of science fiction writers' dreams - to clone a dinosaur?
 A: The need for a mother from a closely related species
 - The lack of knowledge about their embryonal development
 - The difference in environmental conditions now and then
 - Lack of live dinosaur tissue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Cloning and the boundless possibilities it offers is a challenging topic for scriptwriters imagination. All but one of these science fiction movies involve cloning in their plots.
+Q: Cloning and the boundless possibilities it offers is a challenging topic for scriptwriters' imagination. All but one of these science fiction movies involve cloning in their plots.
 A: The Green Mile
 - Jurassic Park
 - The 6th Day
@@ -5748,21 +5748,21 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: This is an early computation device used in the 12th century by the Chinese.
 A: Abacus
 - Pascaline
-- Napiers Bone
-- Jacquards Loom
+- Napier's Bone
+- Jacquard's Loom
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What computational device was designed by Charles Babbage?
 A: Difference Engine
 - Abacus
 - Pascaline
-- Holleriths Punch Card
+- Hollerith's Punch Card
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What computational device was invented in 1617?
-A: Napiers bones
+A: Napier's bones
 - Abacus
-- Jacquards Loom
+- Jacquard's Loom
 - Analytical engine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6011,14 +6011,14 @@ A: Cappadocia
 - Istanbul
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: St Marks Basilica, a prominent example of Byzantine architecture, is located in which Italian city?
+Q: St Mark's Basilica, a prominent example of Byzantine architecture, is located in which Italian city?
 A: Venice
 - Milan
 - Rome
 - Florence
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Unlike most animals eyes, the eyes of fish and snakes usually have a fixed lens size. How do these animals eyes focus then?
+Q: Unlike most animals' eyes, the eyes of fish and snakes usually have a fixed lens size. How do these animals' eyes focus then?
 A: By telescoping the lens
 - By rotating the lens
 - By tilting the lens
@@ -6084,7 +6084,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In the metric system, what unit is used to measure temperature?
 A: degrees Kelvin
 - degrees Fahrenheit
-- degrees Centigrade(Celsius)
+- degrees Centigrade (Celsius)
 - degrees Rankine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6179,7 +6179,7 @@ A: (0 or 1) -- 14
 - -7 -- 0
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Fill in the missing letter in this chain that has to do with the Solar System we live in: M, V, E, M, J, _, U, N.
+Q: Fill in the missing letter in this chain that has to do with the Solar System we live in: "M, V, E, M, J, _, U, N."
 A: S
 - R
 - P
@@ -6431,7 +6431,7 @@ A: transistors
 - processors
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In their third generation computers flourished, thanks Jack St. Clair Kilbys and Robert Noyces independent invention. What did they invent?
+Q: In their third generation computers flourished, thanks Jack St. Clair Kilbys and Robert Noyce's independent invention. What did they invent?
 A: integrated circuit (or microchip)
 - the transistor
 - the first computer program
@@ -6473,7 +6473,7 @@ A: Chimpanzee
 - Orangutan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Arecibo Observatory, located approximately 12 miles south-southwest from Arecibo, Puerto Rico, is notable for owning the worlds largest single-aperture telescope of this type.
+Q: The Arecibo Observatory, located approximately 12 miles south-southwest from Arecibo, Puerto Rico, is notable for owning the world's largest single-aperture telescope of this type.
 A: Radio telescope
 - Dioptric telescope
 - Catadioptric telescope
@@ -6508,7 +6508,7 @@ A: W. M. Keck Observatory
 - Roque de los Muchachos Observatory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: NASAs Chandra space observatory launched on July 23, 1999 uses what type of telescopes?
+Q: NASA's Chandra space observatory launched on July 23, 1999 uses what type of telescopes?
 A: X-ray telescopes
 - Optical telescopes
 - Infrared telescopes
@@ -6522,14 +6522,14 @@ A: Chile
 - Brazil
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: All planets, comets and asteroids orbit around the Sun. What percentage of the Solar Systems mass does the Sun account for?
+Q: All planets, comets and asteroids orbit around the Sun. What percentage of the Solar System's mass does the Sun account for?
 A: 99.8%
 - around one-half
 - 86.2%
 - around 10%
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This tasteless, colorless and odorless chemical element makes up most of the Suns volume (approx. 92%).
+Q: This tasteless, colorless and odorless chemical element makes up most of the Sun's volume (approx. 92%).
 A: Hydrogen
 - Chromium
 - Magnesium
@@ -6540,7 +6540,7 @@ Q: The surface temperature of the Sun is 5,780 K, which makes it white. Why does
 A: because of the blue color of the sky
 - due to the electromagnetic radiation
 - because of the distance the light travels
-- because of our eyes inability to see light in that range
+- because of our eyes' inability to see light in that range
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Sun is a main sequence star and as such generates energy by this process, joining hydrogen nuclei together into helium.
@@ -6550,7 +6550,7 @@ A: nuclear fusion
 - induced gamma emission
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This commercially available non-toxic gas makes up 25% of the Suns mass. It is used in deep diving to reduce the effects of narcosis.
+Q: This commercially available non-toxic gas makes up 25% of the Sun's mass. It is used in deep diving to reduce the effects of narcosis.
 A: helium
 - nitrogen
 - hydrogen
@@ -6561,7 +6561,7 @@ Q: What is referred to as the solar apex?
 A: the direction the Sun travels through space
 - the highest point the Sun reaches during the day
 - the warmest day of the year as measured on the equator
-- the highest UV reading taken from the earths surface
+- the highest UV reading taken from the earth's surface
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Most cultures have a solar diety, someone who represents the Sun. Who is the chief solar diety in Hinduism?
@@ -6581,7 +6581,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of the following is the natural habitat of the bacteria?
 A: All of these
 - The air and sea water
-- Earths surface and fresh water
+- Earth's surface and fresh water
 - Underground and the icebergs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -6711,7 +6711,7 @@ A: Ankles
 - Hips
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What disease took many lives in Russia, Poland and Romania during World War I ?
+Q: What disease took many lives in Russia, Poland and Romania during World War I?
 A: Typhus
 - Malaria
 - Smallpox
@@ -6725,7 +6725,7 @@ A: Cholera
 - Flu
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1952, this disease struck the U.S. and became the worst epidemic in the nations history at that time.
+Q: In 1952, this disease struck the U.S. and became the worst epidemic in the nation's history at that time.
 A: Polio
 - Small Pox
 - Malaria
@@ -6949,14 +6949,14 @@ A: Taking blood pressure
 - Ultrasound examination of the fetus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is heavy water made of ?
+Q: What is heavy water made of?
 A: Two deuterium atoms and one oxygen atom
 - Two hydrogen atoms and two oxugen atoms
 - Two oxygen atoms and one hydrogen atom
 - Three hydrogen atoms and one oxygen molecule.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The USA leads” the world in per capita consumption of water. Which country is second?
+Q: The USA "leads" the world in per capita consumption of water. Which country is second?
 A: Canada
 - China
 - India
@@ -6991,7 +6991,7 @@ A: Tides are caused by the gravitational forces of both the Moon and the Sun.
 - Tides are caused by the gravitational effect of the Moon only.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the term for the points in the lunar cycle when the tides range is minimal?
+Q: What is the term for the points in the lunar cycle when the tide's range is minimal?
 A: Neap Tide
 - Ebb Tide
 - Adoble Tide
@@ -7007,12 +7007,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: It is amazing but true that sometimes hot water can freeze faster than cold water. What is this effect called?
 A: Mpemba Effect
-- Deplembes Effect
+- Deplembe's Effect
 - Fourier Effect
 - Torricelli Effect
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The 2005 movie Water centered on people from this country.
+Q: The 2005 movie "Water" centered on people from this country.
 A: India
 - Morocco
 - China
@@ -7187,14 +7187,14 @@ A: Fred Waring
 - Gene Armor Polly
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Earths atmosphere is about 78.8 % nitrogen and almost 21 % oxygen. This element is the third most abundant comprising about 0.93 % of the atmosphere.
+Q: The Earth's atmosphere is about 78.8 % nitrogen and almost 21 % oxygen. This element is the third most abundant comprising about 0.93 % of the atmosphere.
 A: Argon
 - Helium
 - Krypton
 - Phosphorous
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which is the highest layer of the Earth’s atmosphere?
+Q: Which is the highest layer of the Earth's atmosphere?
 A: Exosphere
 - Iconosphere
 - Ectosphere
@@ -7404,7 +7404,7 @@ A: John Cockroft and Ernest Walton
 - Leo Szilard and Edward Teller
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This place, popular as the center of the Whiskey rebellion, is the worlds first nuclear powered city.
+Q: This place, popular as the center of the Whiskey rebellion, is the world's first nuclear powered city.
 A: Pittsburgh, Pennsylvania
 - San Diego, CA
 - Baltimore
@@ -7439,7 +7439,7 @@ A: Robert R. Wilson
 - Ernest O. Lawrence
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the red supergiant that marks Orions right shoulder?
+Q: What is the name of the red supergiant that marks Orion's right shoulder?
 A: Betelgeuse
 - Taneriss
 - Bellatrix
@@ -7453,7 +7453,7 @@ A: Sirius
 - Aldeberan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the star cluster that is also known as “The Seven Sisters”?
+Q: What is the name of the star cluster that is also known as "The Seven Sisters"?
 A: Pleiades
 - Bennekryse
 - Arcturus
@@ -7496,23 +7496,23 @@ A: Summer Triangle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these statements is NOT true about Pluto?
-A: It is the largest object of the Solar Systems asteroid belt.
+A: It is the largest object of the Solar System's asteroid belt.
 - It is a dwarf-planet.
 - It is a binary planet.
 - It is a member of the Kupier belt.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Spectroscopic analysis revealed that Plutos surface is composed mainly of this element.
+Q: Spectroscopic analysis revealed that Pluto's surface is composed mainly of this element.
 A: Nitrogen
 - Oxygen
 - Carbon
 - Ozone
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which is the wrong statement about the features of Plutos orbit?
-A: At certain moments in time, it crosses Neptunes orbit.
+Q: Which is the wrong statement about the features of Pluto's orbit?
+A: At certain moments in time, it crosses Neptune's orbit.
 - In the long term, it is chaotic.
-- It is inclined compared to the plane of other planets orbits.
+- It is inclined compared to the plane of other planets' orbits.
 - It is elliptical.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -7609,7 +7609,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Approximately how much paper does the average American use in one year?
 A: 580 pounds
-- One ton ( 2000 pounds)
+- One ton (2000 pounds)
 - 3,400 pounds
 - 1,500 pounds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -7635,49 +7635,49 @@ A: Coffins
 - Dog houses
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What father-daughter film stars as on-screen father and daughter Moses and Addie in the movie Paper Moon?
-A: Ryan ONeal and Tatum ONeal
+Q: What father-daughter film stars as on-screen father and daughter Moses and Addie in the movie "Paper Moon"?
+A: Ryan O'Neal and Tatum O'Neal
 - None of these
 - Paul Newman and Nell Potts
 - Henry Fonda and Jane Fonda
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What valley in California is referenced in Jack Londons novel The Valley of the Moon?
+Q: What valley in California is referenced in Jack London's novel The Valley of the Moon?
 A: Sonoma Valley
 - Death Valley
 - Sierra Valley
 - Deep Springs Valley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The soundtrack for which of these movies does not include the popular song Blue Moon, written by Richard Rodgers and Lorenz Hart?
+Q: The soundtrack for which of these movies does not include the popular song "Blue Moon", written by Richard Rodgers and Lorenz Hart?
 A: Bitter Moon
 - Grease
 - Blue Moon (2002)
 - Notting Hill
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Academy Award-winning European-born director produced and directed the drama movie Bitter Moon, starring Peter Coyote?
+Q: What Academy Award-winning European-born director produced and directed the drama movie "Bitter Moon", starring Peter Coyote?
 A: Roman Polanski
 - Emir Kusturica
 - Milos Forman
 - Pedro Almodovar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Australian pop duo performed the 1990s hit To the Moon and Back?
+Q: What Australian pop duo performed the 1990s hit "To the Moon and Back"?
 A: Savage Garden
 - The Seekers
 - Soundgarden
 - INXS
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Samuel Coleridges longest poem which contains the lines: The moving Moon went up the sky. And nowhere did abide.
+Q: Name Samuel Coleridge's longest poem which contains the lines: "The moving Moon went up the sky. And nowhere did abide."
 A: The Rime of the Ancient Mariner
 - Kubla Khan
 - A Vision in a Dream
 - The Pains of Sleep
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What actress won the Academy Award for Best Actress for the portrayal of Loretta Castorini in the romantic comedy Moonstruck?
+Q: What actress won the Academy Award for Best Actress for the portrayal of Loretta Castorini in the romantic comedy "Moonstruck"?
 A: Cher
 - Olympia Dukakis
 - Sophia Loren
@@ -7813,7 +7813,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which statement is untrue?
 A: When a gorilla is angry it shows its teeth.
 - Mosquitoes have teeth.
-- The Statue of Libertys teeth are 3 feet wide.
+- The Statue of Liberty's teeth are 3 feet wide.
 - Lemon sharks grow new teeth every two weeks.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -7824,7 +7824,7 @@ A: Little Shop of Horrors
 - Wicked
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In a 1976 thriller, as Sir Laurence Oliviers character drills into Dustin Hoffmans characters unanesthesied tooth, he asks Hoffmans character this question.
+Q: In a 1976 thriller, as Sir Laurence Olivier's character drills into Dustin Hoffman's character's unanesthesied tooth, he asks Hoffman's character this question.
 A: Is it safe?
 - Will they come?
 - Where are the jewels?
@@ -7922,7 +7922,7 @@ A: Just under 10 hours
 - 55 hours
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What famous scientist discovered Jupiters four largest satellites?
+Q: What famous scientist discovered Jupiter's four largest satellites?
 A: Galileo Galilei
 - Giovanni Cassini
 - Johannes Kepler
@@ -7965,7 +7965,7 @@ A: It controls the amount of light that reaches the retina.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where exactly is the retina of the eye positioned?
-A: Its lining the inner surface of the eye.
+A: It's lining the inner surface of the eye.
 - Retina is a synonym of pupil.
 - Along the optic nerve.
 - Right behind the pupil
@@ -8111,7 +8111,7 @@ A: ICMP
 - ARP
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these commands will return a Windows® computers node IP address, Subnet mask and information on whether it was assigned via DHCP and how long the lease is?
+Q: Which of these commands will return a Windows® computer's node IP address, Subnet mask and information on whether it was assigned via DHCP and how long the lease is?
 A: ipconfig /all
 - ifconfig /all
 - ipconfig
@@ -8132,7 +8132,7 @@ A: Fiber optic cable
 - UDP
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If your cell phone runs out of power, this gadget will come to the rescue. Just plug it into your mobile phones charging port and turn the crank.
+Q: If your cell phone runs out of power, this gadget will come to the rescue. Just plug it into your mobile phone's charging port and turn the crank.
 A: SOS Charger
 - Manual Cranker Battery
 - New Cell Phone
@@ -8174,14 +8174,14 @@ A: Mariner 10
 - Mariner 9
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the most abundant element in Mercurys atmosphere?
+Q: What is the most abundant element in Mercury's atmosphere?
 A: Oxygen
 - Nitrogen
 - Helium
 - Boron
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What element comprises more than half of Mercurys mass?
+Q: What element comprises more than half of Mercury's mass?
 A: Iron
 - Lead
 - Nickel
@@ -8239,7 +8239,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these methods is a reliable way to distinguish a natural pearl from a cultured one and a fake one?
 A: All of these
-- Rubbing the pearl on ones teeth
+- Rubbing the pearl on one's teeth
 - X-ray examination
 - Microscopic examination
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -8398,7 +8398,7 @@ A: Helios 2
 - Mariner 10
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the size of Mars compared to the size of Earth.
+Q: What is the size of Mars compared to the size of Earth?
 A: Mars is smaller than Earth.
 - The two planets can not be compared.
 - They are the same size.
@@ -8524,14 +8524,14 @@ A: water
 - gas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Saturn is the Roman name of the Greek Titan Cronus. Who is Cronus son?
+Q: Saturn is the Roman name of the Greek Titan Cronus. Who is Cronus' son?
 A: Zeus
 - Neptune
 - Apollo
 - Hera
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Saturns largest moon is known by what name?
+Q: Saturn's largest moon is known by what name?
 A: Titan
 - Europa
 - Ganymede
@@ -8545,7 +8545,7 @@ A: just under 30 years
 - about 15 years
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the spacecraft that entered Saturns orbit in 2004?
+Q: What is the name of the spacecraft that entered Saturn's orbit in 2004?
 A: Cassini
 - Pioneer 11
 - Voyager 2
@@ -8668,7 +8668,7 @@ Q: What is the exact meaning of the term epiparasite?
 A: A parasite whose host is another parasite
 - A specific type of parasite that lives in the human skin
 - A parasite that is actually beneficial for its host
-- An external parasite that lives on the outside of its hosts body
+- An external parasite that lives on the outside of its host's body
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What kind of symptoms do parasite infections usually induce in humans?
@@ -8722,7 +8722,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these statements is not true about the head louse, which is an ectoparasite in humans?
 A: It has eight powerful legs specialized for jumping.
-- It cant fly.
+- It can't fly.
 - It has two antennae on its head.
 - It feeds on blood.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -8797,7 +8797,7 @@ A: Spleen
 - Larynx
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which ody part of the human body can the Darwins tubercle be found in some individuals?
+Q: In which ody part of the human body can the Darwin's tubercle be found in some individuals?
 A: Ear
 - Tongue
 - Nose
@@ -8811,7 +8811,7 @@ A: Pelvis
 - Duodenum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Brocas area is located in the human brain. What is it responsible for?
+Q: Broca's area is located in the human brain. What is it responsible for?
 A: Speech
 - Hearing
 - Sleep patterns
@@ -8839,7 +8839,7 @@ A: Arteries
 - Neurons
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The so-called McBurneys point is located in this part of the human body.
+Q: The so-called McBurney's point is located in this part of the human body.
 A: Abdomen
 - Thorax
 - Foot
@@ -8848,7 +8848,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The absence of the protein called Christmas factor, a.k.a. factor IX, from the human body results in this serious disease.
 A: Hemophilia
-- Parkinsons disease
+- Parkinson's disease
 - Epilepsy
 - Diabetes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -8989,7 +8989,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In atomic physics what does the term magnetic moment refer to?
 A: The magnetic field produced by an atom
 - The moment in which an atom enters a magnetic field
-- A miniature slice of time in an atoms magnetic interaction with other particles
+- A miniature slice of time in an atom's magnetic interaction with other particles
 - The moment in which an atom becomes magnetized
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -9028,7 +9028,7 @@ A: Isotopes that are not radioactive
 - Isotopes that do not form bonds
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which is the force that binds together protons and neutrons together and thus forms the atoms nucleus?
+Q: Which is the force that binds together protons and neutrons together and thus forms the atom's nucleus?
 A: Strong interaction
 - Electromagnetic force
 - Gravitation
@@ -9095,10 +9095,10 @@ Q: The horse of what fictional hero is called Tornado?
 A: Zorro
 - Don Quixote
 - Don Juan
-- dArtagnan
+- d'Artagnan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What actress starred in the 1996 disaster movie Twister?
+Q: What actress starred in the 1996 disaster movie "Twister"?
 A: Helen Hunt
 - Meg Ryan
 - Jodie Foster
@@ -9140,7 +9140,7 @@ A: The Greek god of the sky
 - The Babylonian god of the sky
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What element comprises the bulk of Uranus atmosphere?
+Q: What element comprises the bulk of Uranus' atmosphere?
 A: Hydrogen
 - Ozone
 - Carbon Dioxide
@@ -9161,7 +9161,7 @@ A: 13 rings
 - 5 rings
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which is the largest of Uranus moons?
+Q: Which is the largest of Uranus' moons?
 A: Titania.
 - Miranda.
 - Ariel.
@@ -9273,23 +9273,23 @@ A: Slavery
 - Live animal skinning
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what country did Charles Darwin experience an earthquake, leading him to form a theory on the movements of the Earths crust?
+Q: In what country did Charles Darwin experience an earthquake, leading him to form a theory on the movements of the Earth's crust?
 A: Chile
 - Australia
 - France
 - South Africa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the supposed reason for Charles Darwins health problems that started in 1837?
+Q: What was the supposed reason for Charles Darwin's health problems that started in 1837?
 A: Overwork
 - Allergy
 - Depression
 - A mysterious disease that he caught during his first voyage
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these statements is true about Charles Darwins wife, Emma Wedgwood?
+Q: Which of these statements is true about Charles Darwin's wife, Emma Wedgwood?
 A: She was known for her charity work
-- She was Charles second cousin
+- She was Charles' second cousin
 - She was two years older than Charles
 - She was quick-tempered and often argued with her husband
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -9301,7 +9301,7 @@ A: All of these
 - Anne Elizabeth Darwin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Charles Darwins second son and fifth child, who became a prominent astronomer and mathematician?
+Q: Who was Charles Darwin's second son and fifth child, who became a prominent astronomer and mathematician?
 A: George Howard Darwin
 - Leonard Darwin
 - Francis Darwin
@@ -9399,21 +9399,21 @@ A: Lead
 - Tin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Alchemists were in search of ‘panacea’. What is panacea?
+Q: Alchemists were in search of 'panacea'. What is panacea?
 A: Remedy for all ailments
 - The meaning of life
 - The Holy Grail
-- A piece of Jesus Christ’s cross
+- A piece of Jesus Christ's cross
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the special magic power of the philosophers stone that alchemists were searching for?
+Q: What was the special magic power of the philosopher's stone that alchemists were searching for?
 A: It would give them unprecedented knowledge.
 - It would bring them luck and happiness.
 - It would grant them eternal life.
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the word ‘alchemy’ generally believed to mean literally?
+Q: What is the word 'alchemy' generally believed to mean literally?
 A: The art of transformation
 - All in one
 - All is possible
@@ -9434,7 +9434,7 @@ A: Roger Bacon
 - Galileo Galilei
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the author of the 1988 book ‘The Alchemist’?
+Q: Who is the author of the 1988 book "The Alchemist"?
 A: Paulo Coehlo
 - J. K. Rowling
 - Umberto Eco
@@ -9525,7 +9525,7 @@ A: Contractions of the uterus
 - Ovulation
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Weve all heard about the importance of insulin, but where does its name come from?
+Q: We've all heard about the importance of insulin, but where does its name come from?
 A: It comes from the Latin insula, which means island.
 - It means that it is produced inside the body.
 - Its name means reduces sugar in Greek.
@@ -9540,7 +9540,7 @@ A: All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Testosterone is a male hormone secreted in the testes in males and ovaries in females. Its deficiency is related to various disorders such as this one.
-A: Alzheimer’s Disease
+A: Alzheimer's Disease
 - All of these
 - Blindness
 - Melanoma
@@ -9651,14 +9651,14 @@ A: Flies
 - Lizards
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which part of the digestive system are the so-called Brunners glands located?
+Q: In which part of the digestive system are the so-called Brunner's glands located?
 A: Duodenum
 - Stomach
 - Colon
 - Small intestine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What type of duct is the Whartons duct found in the human body?
+Q: What type of duct is the Wharton's duct found in the human body?
 A: Salivary duct
 - Tear duct
 - Sweat duct
@@ -9679,7 +9679,7 @@ A: Liver
 - Kidney
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what part of the human body are Von Ebners glands located?
+Q: In what part of the human body are Von Ebner's glands located?
 A: Tongue
 - Skin
 - All of these
@@ -9707,14 +9707,14 @@ A: Eyelids
 - Lips
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which part of the human body are Sharpeys fibers found?
+Q: In which part of the human body are Sharpey's fibers found?
 A: All of these
 - Skull
 - Bones
 - Teeth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What human internal organ contains Luschkas crypts?
+Q: What human internal organ contains Luschka's crypts?
 A: Gallbladder
 - Uterus
 - Urinary bladder
@@ -9821,9 +9821,9 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these methods is used in traditional Chinese medicine to diagnose conditions and diseases?
 A: All of these
-- Listening to the patients voice
-- Exploring the patients body odors
-- Checking the patients hair
+- Listening to the patient's voice
+- Exploring the patients' body odors
+- Checking the patient's hair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What traditional Chinese food is believed to improve the skin and the function of the spleen, and to promote appetite?
@@ -9833,7 +9833,7 @@ A: Bird nest
 - Bamboo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What part of a ducks body is recommended for treating coughs in traditional Chinese medicine?
+Q: What part of a duck's body is recommended for treating coughs in traditional Chinese medicine?
 A: Gizzard
 - Eyes
 - Bill
@@ -9896,7 +9896,7 @@ A: China
 - India
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the most important occupation to Socrates according to Xenophons ‘Symposium’?
+Q: What was the most important occupation to Socrates according to Xenophon's 'Symposium'?
 A: Discussing philosophy
 - Creating beauty
 - Studying sciences
@@ -9931,7 +9931,7 @@ A: Ignorance
 - Hopelessness
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How did Socrates describe the so-called ‘demonic sign’ that he claimed to appear to him when he was about to make a mistake?
+Q: How did Socrates describe the so-called 'demonic sign' that he claimed to appear to him when he was about to make a mistake?
 A: Inner voice
 - Natural disaster
 - None of these
@@ -9952,7 +9952,7 @@ A: That he would rebuild his hometown
 - All of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish the popular quote by the great Greek philosopher Aristotle: ‘There was never a genius without a tincture of…’.
+Q: Finish the popular quote by the great Greek philosopher Aristotle: "'There was never a genius without a tincture of...'."
 A: Madness
 - Sorrow
 - Scepticism
@@ -10092,7 +10092,7 @@ A: Phalanges
 - Vertabrae
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to the Bible, Eve was made out of which of Adams bones?
+Q: According to the Bible, Eve was made out of which of Adams' bones?
 A: Rib
 - Tibia
 - Rhombus
@@ -10109,7 +10109,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What are baby teeth scientifically called?
 A: Deciduous teeth
 - Toddler teeth
-- Begginers teeth
+- Begginer's teeth
 - Osseous Tissue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -10253,7 +10253,7 @@ A: Lotus
 - Lily
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which girls name is also a the name of a computer programming language?
+Q: Which girl's name is also a the name of a computer programming language?
 A: Ada
 - Amelia
 - Anna
@@ -10386,7 +10386,7 @@ A: Roasting
 - Sauteing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This mineral, an important component of all living creatures cellular membranes, is one of the major minerals required in the structural composition of bones and teeth.
+Q: This mineral, an important component of all living creatures' cellular membranes, is one of the major minerals required in the structural composition of bones and teeth.
 A: Phosphorus
 - Iron
 - Potassium
@@ -10565,7 +10565,7 @@ Q: Vincent Price portrayed Egghead in what popular 1960s television series?
 A: Batman
 - Get Smart
 - Superman
-- Gilligans Island
+- Gilligan's Island
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where is Egg Island located?
@@ -10575,7 +10575,7 @@ A: Bahamas
 - Mexico
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of an Easter egg made for the Russian Tsars between 1885 and 1917.
+Q: What is the name of an Easter egg made for the Russian Tsars between 1885 and 1917?
 A: Fabergé Egg
 - Peter Egg
 - Russian Egg
@@ -10618,10 +10618,10 @@ A: Positive buoyancy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is a hydrometer?
-A: An instrument used to measure a liquids density
+A: An instrument used to measure a liquid's density
 - None of these
-- An instrument used to measure a liquids temperature
-- An instrument used to measure a liquids weight
+- An instrument used to measure a liquid's temperature
+- An instrument used to measure a liquid's weight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: If the crow has any interruption in her note like hiccup, or a croak with a kind of swallowing, it signifies this event.
@@ -10659,7 +10659,7 @@ A: Scarlet Pimpernel
 - Daisy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: If at noon on the 2nd of February you see this animals shadow, be sure the weather will be cold.
+Q: If at noon on the 2nd of February you see this animal's shadow, be sure the weather will be cold.
 A: A groundhog
 - A weasel
 - A hedgehog
@@ -10694,7 +10694,7 @@ A: Hurricane John
 - Hurricane Kyle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The word hurricane” comes from the name of a Caribbean god - Huracan. Huracan was god of what?
+Q: The word "hurricane" comes from the name of a Caribbean god - Huracan. Huracan was god of what?
 A: The storms
 - The sea
 - The weather
@@ -10757,7 +10757,7 @@ A: Sagittarius
 - Libra
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these names refers to a large group of asteroids in Jupiters orbit?
+Q: Which of these names refers to a large group of asteroids in Jupiter's orbit?
 A: The Trojan asteroids
 - The Hellenic asteroids
 - The Roman asteroids
@@ -10788,7 +10788,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: If a prescription has the terms NS and OS written on it, what does this probably mean?
 A: You have an eye problem.
 - You need an IV.
-- You cant get more of your ulcer medication.
+- You can't get more of your ulcer medication.
 - You have really bad dandruff.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -10869,7 +10869,7 @@ A: Law of Cosines
 - Law of Verseed Sines
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is sometimes called Eulers Formula.
+Q: This is sometimes called Euler's Formula.
 A: e^(pi*i)+1=0
 - a^2+b^2=c^2
 - e=m*c^2
@@ -10884,10 +10884,10 @@ A: E=M*C^2
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the name of this famous theorem? If x, y, and z are non-zero positive integers, then x^n+y^n=z^n has no solution if n is an integer greater than two.
-A: Fermats Theorem
+A: Fermat's Theorem
 - Gauss Theorem
-- Eulers Theorem
-- Riemanns Hypothesis
+- Euler's Theorem
+- Riemann's Hypothesis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: x^2+y^2=r^2 is which equation?
@@ -10953,7 +10953,7 @@ A: The Comet Orchid
 - Sundew
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which tree, that grows on the Canary Islands, Cape Verde and Madeira, secretes a reddish juice, called Dragons blood?
+Q: Which tree, that grows on the Canary Islands, Cape Verde and Madeira, secretes a reddish juice, called Dragon's blood?
 A: Dracaena draco
 - Para rubber tree
 - The Canary Island Pine
@@ -10988,7 +10988,7 @@ A: Mercury and Venus
 - Venus and Mars
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which natural satellite is Jupiters largest moon as well as the largest moon in the whole Solar System?
+Q: Which natural satellite is Jupiter's largest moon as well as the largest moon in the whole Solar System?
 A: Ganymede
 - Titan
 - Io
@@ -11002,7 +11002,7 @@ A: Charon
 - Larissa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the fifth largest moon of Jupiter, named after the nymph of Greek Mythology, who nursed young Zeus (Jupiter) with goat milk.
+Q: What is the fifth largest moon of Jupiter, named after the nymph of Greek Mythology, who nursed young Zeus (Jupiter) with goat milk?
 A: Amalthea
 - Galatea
 - Mimas
@@ -11030,7 +11030,7 @@ A: Hyperion
 - Oberon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This natural satellite, named after Neptunes son from the Greek Mythology, is the largest moon of the planet Neptune.
+Q: This natural satellite, named after Neptune's son from the Greek Mythology, is the largest moon of the planet Neptune.
 A: Triton
 - Nereid
 - Phoebe
@@ -11065,7 +11065,7 @@ A: HTC
 - Samsung
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Announced in 2002, model 6370 was what manufacturers first CDMA2000 1X handset?
+Q: Announced in 2002, model 6370 was what manufacturer's first CDMA2000 1X handset?
 A: Nokia
 - Siemens
 - Sony Ericsson
@@ -11073,7 +11073,7 @@ A: Nokia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In August 2002, this wireless company announced the availability of roaming in 35 countries. It was later bought out by Cingular Wireless.
-A: ATT Wireless
+A: AT&T Wireless
 - T-mobile
 - VoiceStream
 - Verizon Wireless
@@ -11282,7 +11282,7 @@ A: About 24 to 28 days
 - About once a year
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Suns magnetic field, driven by the Solar Wind, can reach distances how far out into space?
+Q: The Sun's magnetic field, driven by the Solar Wind, can reach distances how far out into space?
 A: Into Interstellar space
 - Just past the orbit of Mercury
 - Just inside the orbit of Jupiter
@@ -11380,7 +11380,7 @@ A: South and North America
 - South America and Africa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is NOT one of cactis mechanisms for preserving water?
+Q: Which of these is NOT one of cacti's mechanisms for preserving water?
 A: Reduced stem volume
 - A waxy coating on the surface of the plant
 - Reduced surface area
@@ -11548,14 +11548,14 @@ A: Capricorn
 - Sagittarius
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This moon of Saturn looks somewhat like a bulls eye if viewed from a certain angle because of the huge Herschel crater on its surface.
+Q: This moon of Saturn looks somewhat like a bull's eye if viewed from a certain angle because of the huge Herschel crater on its surface.
 A: Mimas
 - Rhea
 - Tethys
 - Ymir
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Saturns atmosphere consists mostly of these two gases.
+Q: Saturn's atmosphere consists mostly of these two gases.
 A: hydrogen and helium
 - hydrogen and methane
 - methane and ammonia
@@ -11639,7 +11639,7 @@ A: Kakadu plum
 - Rose hip
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The highest concentration of vitamin C in animals bodies is in their liver. Which of these animals has the largest quantity of vitamin C in its liver?
+Q: The highest concentration of vitamin C in animals' bodies is in their liver. Which of these animals has the largest quantity of vitamin C in its liver?
 A: Calf
 - Pig
 - Chicken
@@ -11730,7 +11730,7 @@ A: A 25-year-old single woman who is pregnant and unemployed
 - A 25-year-old self-employed married man with 5 children
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The State Childrens Health Insurance Program (SCHIP) was primarily designed to do what?
+Q: The State Children's Health Insurance Program (SCHIP) was primarily designed to do what?
 A: Provide health insurance to children who do not qualify for Medicaid
 - Provide additional health insurance to children who are receiving Medicaid
 - Provide health insurance to disabled children
@@ -11793,7 +11793,7 @@ A: Europe
 - Asia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to Greek mythology, Zeus saved one of Asclepius students from his wrath by turning him into this flower.
+Q: According to Greek mythology, Zeus saved one of Asclepius' students from his wrath by turning him into this flower.
 A: Peony
 - Rose
 - Forget-me-not

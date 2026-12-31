@@ -1,7 +1,7 @@
 # category: Literature (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -30,7 +30,7 @@ Q: Ape and Essance; Eyeless in Gaza; Point Counter Point
 A: Aldous Huxley
 - J.D. Salinger
 - Maya Angelou
-- William Butler Yeatts
+- William Butler Yeatt's
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: 1984; Animal Farm
@@ -110,8 +110,8 @@ A: 1984
 - Deliverance
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Lewis Carrolls work was banned in China because in it humans and animals used the same language.
-A: Alices Adventures in Wonderland
+Q: This Lewis Carroll's work was banned in China because in it humans and animals used the same language.
+A: Alice's Adventures in Wonderland
 - Sylvie and Bruno
 - Through The Looking Glass
 - The Hunting of the Snark
@@ -124,22 +124,22 @@ A: The Bible
 - Arabian Nights
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This book was censored in 1985 in Cairo, Egypt as it contained obscene passages which posed a threat to the countrys moral fabric.
+Q: This book was censored in 1985 in Cairo, Egypt as it contained obscene passages which posed a threat to the country's moral fabric.
 A: Arabian Nights
 - Don Quixote
 - Analects
 - Brave New World
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: An edition of Miltons works was bound in:
+Q: An edition of Milton's works was bound in:
 A: Human skin
 - Golden plates
-- Bears fur
+- Bear's fur
 - Used newspapers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Binding books with human hide was a common practice once. Why?
-A: Because the narrative in the book was about the story of the hides owner
+A: Because the narrative in the book was about the story of the hide's owner
 - Because of lack of any other proper material
 - Because this sold the books more quickly than anything
 - Because it was fashionable at the time
@@ -159,7 +159,7 @@ A: Richard III
 - Othello
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to psychologists villains in fairy-tales actually have an important role for the childrens mind formation, namely:
+Q: According to psychologists villains in fairy-tales actually have an important role for the children's mind formation, namely:
 A: They help children decide what is bad
 - They make the story really funny
 - They are interesting models of behaviour
@@ -201,7 +201,7 @@ A: Jonathan Kellerman
 - Ross McDonald
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Colin Creevys brother, who appears in the book Harry Potter and the Order of the Phoenix?
+Q: What is the name of Colin Creevy's brother, who appears in the book "Harry Potter and the Order of the Phoenix"?
 A: Dennis Creevy
 - Carson Creevy
 - Darian Creevy
@@ -222,7 +222,7 @@ A: She charmed little yellow birds to fly at Ron and peck him.
 - She charmed a chair to fly across the room at Ron.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Harry Potter and the Philosophers Stone, before Harry went to fight Professor Quirrel and He-Who-Must-Not-Be-Named, Hermione helped him with a task that involved what?
+Q: In Harry Potter and the Philosopher's Stone, before Harry went to fight Professor Quirrel and He-Who-Must-Not-Be-Named, Hermione helped him with a task that involved what?
 A: A set of potions sent from Professor Snape
 - A chess set by Professor Flitwick
 - An ancient textbook sent from Professor Binns
@@ -236,14 +236,14 @@ A: Professor Gilderoy Lockhart
 - Professor Cedric Diggory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Harry Potter and the Philosophers Stone, what was the password to the Gryffindor tower during Halloween?
+Q: In Harry Potter and the Philosopher's Stone, what was the password to the Gryffindor tower during Halloween?
 A: Pig snout
 - Fairy lights
 - None of these
-- Zebras tail
+- Zebra's tail
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Harry Potter and the Philosophers Stone, who gave Nearly-Headless Nick the rejection letter from the Headless Hunt?
+Q: In Harry Potter and the Philosopher's Stone, who gave Nearly-Headless Nick the rejection letter from the Headless Hunt?
 A: Sir Patrick Delaney-Podmore
 - Sir Delaney Patrick-Podmore
 - Sir Sturgis Podmore
@@ -264,7 +264,7 @@ A: Nigel
 - Collin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who took over the Fat Ladys job after she was scared out of her portrait in Harry Potter and the Prisoner of Azkaban?
+Q: Who took over the Fat Lady's job after she was scared out of her portrait in Harry Potter and the Prisoner of Azkaban?
 A: Sir Cadogan
 - Trolls
 - Sirius Black
@@ -306,14 +306,14 @@ A: Ravenclaw
 - Hufflepuff
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who gave Dudley a pigs tail using a pink umbrella in the book Harry Potter and the Philosophers Stone?
+Q: Who gave Dudley a pig's tail using a pink umbrella in the book "Harry Potter and the Philosopher's Stone"?
 A: Rubeus Hagrid
 - Draco Malfoy
 - Vernon Dursley
 - Harry Potter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Harry Potter and the Philosophers Stone, after getting off the Hogwarts Express, how did Harry and his fellow First Years get to the castle?
+Q: In Harry Potter and the Philosopher's Stone, after getting off the Hogwarts Express, how did Harry and his fellow First Years get to the castle?
 A: by boat across the lake
 - on their broomsticks
 - in a flying car
@@ -327,21 +327,21 @@ A: Firenze
 - Hermione Granger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why were Harry and Hermione at the top of the tallest astronomy tower when they were caught by Filch in Harry Potter and the Philosophers Stone?
-A: They were giving Norbert to Charlies friends.
+Q: Why were Harry and Hermione at the top of the tallest astronomy tower when they were caught by Filch in Harry Potter and the Philosopher's Stone?
+A: They were giving Norbert to Charlie's friends.
 - They were having a meal.
 - They were fighting Death Eaters.
 - They were doing their homework.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Harry Potters first Famous Witch and Wizards card according to the first volume of the series?
+Q: What was Harry Potter's first Famous Witch and Wizards card according to the first volume of the series?
 A: Albus Dumbledore
 - Godric Gryffindor
 - Helga Hufflepuff
 - Merlin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who gave Harry his invisibility cloak in Harry Potter and the Philosophers Stone?
+Q: Who gave Harry his invisibility cloak in Harry Potter and the Philosopher's Stone?
 A: Dumbledore
 - Molly Weasley
 - Hermione
@@ -350,7 +350,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which Stephen King story do we meet the evil Randall Flagg?
 A: The Stand
-- Salems Lot
+- Salem's Lot
 - It
 - Rose Madder
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -407,7 +407,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In which Stephen King story to we meet the intriguing stranger Andre Linoge?
 A: Storm of the Century
 - Misery
-- Salems Lot
+- Salem's Lot
 - Carrie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -432,7 +432,7 @@ A: The Dead Zone
 - Graveyard Shift
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Arnie Cunninghams character is a nerdy high school student from which Stephen King story?
+Q: Arnie Cunningham's character is a nerdy high school student from which Stephen King story?
 A: Christine
 - Children of the Corn
 - Cujo
@@ -447,7 +447,7 @@ A: Shannara
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In this sci-fi story, a young boy is given advanced training and then tricked into destroying an invading an alien fleet.
-A: Enders Game
+A: Ender's Game
 - The Boat of a Million Years
 - Wisdom Beyond Fear
 - Harsh Reality
@@ -481,49 +481,49 @@ A: The Sword of Truth
 - Battle Mage Trilogy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which sci-fi classic features the story of an alien invasion thwarted by earths microorganisms?
+Q: Which sci-fi classic features the story of an alien invasion thwarted by earth's microorganisms?
 A: War of the Worlds
 - Speaker for the Dead
 - Close Encounters
 - 2001: Space Odyssey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which fantasy series by C.S. Lewis includes a book entitled The Voyage of the Dawn Treader?
+Q: Which fantasy series by C.S. Lewis includes a book entitled "The Voyage of the Dawn Treader"?
 A: The Chronicles of Narnia
 - The Magic of Xanth
 - Lord of the Rings
 - The Pirates of Psion
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Gone with the Wind, what is Scarlett O Haras first name?
+Q: In the novel "Gone with the Wind", what is Scarlett O Hara's first name?
 A: Katie
 - Scarlett
 - Carreen
 - Melanie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which war is described in the novel Gone with the Wind?
+Q: Which war is described in the novel "Gone with the Wind"?
 A: The Civil War
 - The war in Iraq
 - The war of 1812
 - The Revolutionary War
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Gone with the Wind, what was the name of Scarletts first house -- the house she had her childhood in and loved more than anything?
+Q: In the novel "Gone with the Wind", what was the name of Scarlett's first house -- the house she had her childhood in and loved more than anything?
 A: Tara
 - Leps
 - Ward
 - Yern
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Gone with the Wind, what were the names of the two slaves Scarletts father bought, and what relationship did they have?
+Q: In the novel "Gone with the Wind", what were the names of the two slaves Scarlett's father bought, and what relationship did they have?
 A: DIlcey and Prissy, mother and daughter
 - Dilcey and Prissy, cousins
 - Mammie and Prissy, sisters
 - Mammie and Dilcey, best friends
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Published in January 1990, this is the last book written and illustrated by Dr. Seuss. In the US, its a popular graduation gift.
+Q: Published in January 1990, this is the last book written and illustrated by Dr. Seuss. In the US, it's a popular graduation gift.
 A: Oh, the Places You'll Go!
 - My Book about ME
 - I Am NOT Going to Get Up Today!
@@ -551,21 +551,21 @@ A: C S Lewis
 - Brothers Grimm
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This famous childrens poet wrote Where the Sidewalk Ends and The Giving Tree.
+Q: This famous children's poet wrote Where the Sidewalk Ends and The Giving Tree.
 A: Shel Silverstien
 - Dr Seuss
 - none of these
 - Lewis Carrol
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Don Quixote by Spanish author Miguel de Cervantes Saavedra, who is the witty squire and companion to Alonso Quixano?
+Q: In the novel "Don Quixote" by Spanish author Miguel de Cervantes Saavedra, who is the witty squire and companion to Alonso Quixano?
 A: Sancho Panza
 - Aldonzo Lorenzo
 - Antonio de la Gandara
 - Che Guevara
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The famous line In the room the women come and go, talking of Michelangelo is from the poem The Love Song of J. Alfred Prufrock by this influential 20th century poet.
+Q: The famous line In the room the women come and go, talking of Michelangelo is from the poem "The Love Song of J. Alfred Prufrock" by this influential 20th century poet.
 A: T. S. Eliot
 - W. H. Auden
 - Robert Browning
@@ -586,7 +586,7 @@ A: Jane Eyre
 - The Turn of the Screw
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Fifteen men on the dead mans chest— Yo-ho-ho, and a bottle of rum! is a famous line from Treasure Island, a novel by this author published in 1883.
+Q: "Fifteen men on the dead man's chest— Yo-ho-ho, and a bottle of rum!" is a famous line from Treasure Island, a novel by this author published in 1883.
 A: Robert Louis Stevenson
 - James Fenimore Cooper
 - Ralph Waldo Emerson
@@ -607,30 +607,30 @@ A: Moby Dick by Herman Melville
 - The Jungle by Upton Sinclair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Stephen Kings novel Bag of Bones, what is the location of the Noonans summer home?
+Q: In Stephen King's novel "Bag of Bones", what is the location of the Noonan's summer home?
 A: Sarah Laughs
 - Black House
 - Parilloud
 - Lewiston
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Dolores Claibornes wealthy employer in the Stephen King novel Dolores Claiborne?
+Q: What is the name of Dolores Claiborne's wealthy employer in the Stephen King novel "Dolores Claiborne"?
 A: Vera Donovan
-- Jamie ONeal
+- Jamie O'Neal
 - Selena Cook
 - Joe St. George
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the horror novel Misery, Annie Wilkes was referred to by the newspapers as what?
+Q: In the horror novel "Misery", Annie Wilkes was referred to by the newspapers as what?
 A: The Dragon Lady
 - The Baby Slayer
 - The Black Widow
 - Misery
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Stephen Kings first published novel?
+Q: What is Stephen King's first published novel?
 A: Carrie
-- Salems Lot
+- Salem's Lot
 - The Stand
 - The Shining
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -642,7 +642,7 @@ A: The Talisman
 - Shadowland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Pet Semetary, what is the name of the Creeds cat that is buried and returns to life?
+Q: In the novel "Pet Semetary", what is the name of the Creeds' cat that is buried and returns to life?
 A: Church
 - Jud
 - Gage
@@ -684,49 +684,49 @@ A: Courtroom 10
 - Courtroom 7
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In chapter 24 of book 5, what breaks Snapes attempt to use Legilimency on Harry Potter?
-A: The vision of Cedrics dead body
-- Fluffys attack on Harry, Hermione and Ron
-- Voldemorts re-birth
-- The Dementors kiss on Sirius
+Q: In chapter 24 of book "5", what breaks Snape's attempt to use Legilimency on Harry Potter?
+A: The vision of Cedric's dead body
+- Fluffy's attack on Harry, Hermione and Ron
+- Voldemort's re-birth
+- The Dementor's kiss on Sirius
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the novel Gone With the Wind?
+Q: Who wrote the novel "Gone With the Wind"?
 A: Margaret Mitchell
-- Pansey OHara
+- Pansey O'Hara
 - Ann Marie Tyler
 - Jacqueline Susan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 2000, Alice Randall wrote a new version of Gone With the Wind in which the story is told from the point of view of the slaves. What was the name of this novel?
 A: The Wind Done Gone
-- Scarletts Troubles
+- Scarlett's Troubles
 - Went With the Wind
-- Tomorrow Aint Another Day
+- Tomorrow Ain't Another Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who portrayed Ashley Wilkes in the popular movie Gone with the Wind?
+Q: Who portrayed Ashley Wilkes in the popular movie "Gone with the Wind"?
 A: Leslie Howard
 - Gary Cooper
 - Groucho Marx
 - Voctor Jory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Three men are given credit as directors of the movie Gone with the Wind. Which one of the following directors is not among them?
+Q: Three men are given credit as directors of the movie "Gone with the Wind". Which one of the following directors is not among them?
 A: Raoul Walsh
 - Sam Wood
 - George Cukor
 - Victor Fleming
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How much did David O. Selznick pay for the rights to the book Gone with the Wind?
+Q: How much did David O. Selznick pay for the rights to the book "Gone with the Wind"?
 A: $50,000
 - $5,000,000
 - nothing
 - $5,000
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The producer of the movie Gone with the Wind was short of money and needed a male lead. With whom did he make a deal?
+Q: The producer of the movie "Gone with the Wind" was short of money and needed a male lead. With whom did he make a deal?
 A: With his father-in-law
 - With Columbia Films
 - With his father
@@ -761,7 +761,7 @@ A: The Grapes of Wrath
 - An American Tragedy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is not a character depicted by Joseph Heller in his anti-war novel Catch-22?
+Q: Which of the following is not a character depicted by Joseph Heller in his anti-war novel "Catch-22"?
 A: Papa Monzano
 - Major Major Major Major
 - Chief White Halfoat
@@ -789,7 +789,7 @@ A: Carl Sandburg
 - Langston Hughes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the semi-autobiographical novel Junkie, which gives an account of the lifestyle of heroin addicts in the early 1950s?
+Q: Who wrote the semi-autobiographical novel "Junkie", which gives an account of the lifestyle of heroin addicts in the early 1950s?
 A: William S. Burroughs
 - Jack Kerouac
 - Philip Roth
@@ -798,7 +798,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In this book, a man loses his memory during the war, falls in love and marries, then hits his head and remembers his former life, forgetting his wife completely.
 A: Random Harvest
-- The Razors Edge
+- The Razor's Edge
 - Round the Bend
 - For Whom the Bell Tolls
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -820,11 +820,11 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: The main character of this novel can make people disappear from existence with an effort of will.
 A: Stranger in a Strange Land
 - Steppenwolf
-- The Mote in Gods Eye
+- The Mote in God's Eye
 - When the Bough Breaks
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Electrodes are implanted into the brain of this book’s protagonist in an effort to cure his seizures. But the electrodes fire too often, making him go on a murderous rampage.
+Q: Electrodes are implanted into the brain of this book's protagonist in an effort to cure his seizures. But the electrodes fire too often, making him go on a murderous rampage.
 A: The Terminal Man
 - The Electric Michelangelo
 - Altered States
@@ -852,7 +852,7 @@ A: An Old Captivity
 - Lost Horizon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the movie that ends with the following line: Louis. I think this is the beginning of a beautiful friendship.
+Q: Name the movie that ends with the following line: "Louis. I think this is the beginning of a beautiful friendship."
 A: Casablanca
 - The African Queen
 - The Maltese Falcon
@@ -866,42 +866,42 @@ A: John Milton
 - James Joyce
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Mother of Mercy! Is this the end of Rico? is the last line of this great movie.
+Q: "Mother of Mercy! Is this the end of Rico?" is the last line of this great movie.
 A: Little Ceasar
 - The Great Santini
-- Carlitos Way
+- Carlito's Way
 - Midnight Cowboy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Shakespearean play ends with this line: So thanks to all at once and to each one, Whom we invite to see us crowned at Scone.
+Q: Which Shakespearean play ends with this line: "So thanks to all at once and to each one, Whom we invite to see us crowned at Scone."
 A: Macbeth
 - Henry IV, Part I
 - Hamlet
 - Othello
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great movie ends with this line: Victory is Ours!?
+Q: Which great movie ends with this line: "Victory is Ours!"?
 A: Duck Soup
 - Dr. Strangelove
 - The Battleship Potempkin
 - The Great Dictator
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great movie ends with this line: The, uh, stuff that dreams are made of. Huh?
+Q: Which great movie ends with this line: "The, uh, stuff that dreams are made of. Huh"?
 A: The Maltese Falcon
 - Casablanca
 - Sahara
 - Citizen Kane
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which great movie ends with these lines: O-Lan, you are the Earth.?
+Q: Which great movie ends with these lines: "O-Lan, you are the Earth."?
 A: The Good Earth
 - The Day the Earth Stood Still
 - Green Mansions
 - Lost Horizon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which movie ends with these lines: Hello everybody. This is Mrs. Norman Maine.?
+Q: Which movie ends with these lines: "Hello everybody. This is Mrs. Norman Maine."?
 A: A Star is Born
 - Citizen Kane
 - Radio Star
@@ -910,12 +910,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This movie is about a drifter, who works for a cruel boss at a textile mill, and comes across a mutated rat with no eyes or legs.
 A: Graveyard Shift
-- Cats Eye
+- Cat's Eye
 - Sometimes They Come Back
 - Pet Sematary
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This actress played the little girl, Amanda, in the horror movie Cats Eye.
+Q: This actress played the little girl, Amanda, in the horror movie "Cat's Eye".
 A: Drew Barrymore
 - Alyssa Milano
 - Molly Ringwald
@@ -929,14 +929,14 @@ A: The Shining
 - Pet Sematary
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What animal was the main character in the horror movie Cujo?
+Q: What animal was the main character in the horror movie "Cujo"?
 A: Dog
 - Snake
 - Alligator
 - Cat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What actress plays Annie Wilkes in the movie Misery?
+Q: What actress plays Annie Wilkes in the movie "Misery"?
 A: Kathy Bates
 - none of these
 - Terri Garr
@@ -951,7 +951,7 @@ A: The Pickwick Papers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which novel by Thomas Hardy had the subtitle A Pure Woman, which shocked Victorian readers?
-A: Tess of the dUrbervilles
+A: Tess of the d'Urbervilles
 - The Hand of Ethelberta
 - The Return of the Native
 - Emma
@@ -980,12 +980,12 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these books were written by Victorian novelist Mary Anne Evans, commonly known as George Eliot?
 A: Middlemarch, The Mill on the Floss, Adam Bede
-- The Mill on the Floss, Adam Bede, A Room of Ones Own
+- The Mill on the Floss, Adam Bede, A Room of One's Own
 - The Mill on the Floss, Vanity Fair, Adam Bede
 - Middlemarch, North and South, Vanity Fair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This novel, which satirizes society in early 19th-century England, opens at Miss Pinkertons Academy for Young Ladies.
+Q: This novel, which satirizes society in early 19th-century England, opens at Miss Pinkerton's Academy for Young Ladies.
 A: Vanity Fair
 - Jane Eyre
 - Wuthering Heights
@@ -999,7 +999,7 @@ A: Frankenstein
 - The Last Man
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the two cities named in the title of Charles Dickens historical novel A Tale of Two Cities?
+Q: What are the two cities named in the title of Charles Dickens' historical novel "A Tale of Two Cities"?
 A: Paris and London
 - London and Manchester
 - Dublin and London
@@ -1083,56 +1083,56 @@ A: Vanity Fair
 - The Rise of Sila Lapham
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Jurassic Park, the zoo-like amusement park is on an island, situated off the shore of what country?
+Q: In the novel "Jurassic Park", the zoo-like amusement park is on an island, situated off the shore of what country?
 A: Costa Rica
 - El Salvador
 - Honduras
 - Mexico
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Ian Malcolm, a character from the book Jurassic Park, is an expert in which field?
+Q: Ian Malcolm, a character from the book "Jurassic Park", is an expert in which field?
 A: Chaos Theory
 - Languages
 - Geology
 - History
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This dinosaur, depicted in the novel Jurassic Park, was a very beautiful carnivore but spat poison to blind its prey.
+Q: This dinosaur, depicted in the novel "Jurassic Park", was a very beautiful carnivore but spat poison to blind its prey.
 A: Dilophosaur
 - Microceratops
 - Styracosaur
 - Procompsognathid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the occupation of Donald Gennaro, the character in the book Jurassic Park who originally tried to get Jurassic Park shut down?
+Q: What was the occupation of Donald Gennaro, the character in the book "Jurassic Park" who originally tried to get Jurassic Park shut down?
 A: Lawyer
 - Paleontologist
 - Mathematician
 - Senator
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The dinosaurs, featured in Michael Crichtons novel Jurassic Park, were supposedly not able to breed inside the park for what reason?
+Q: The dinosaurs, featured in Michael Crichton's novel "Jurassic Park", were supposedly not able to breed inside the park for what reason?
 A: They were all female
 - They were all neutered at birth
 - They were all male
 - They were fed a special drug to keep them from breeding
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the movie Gone With the Wind Scarlett had three husbands. Who was the first?
+Q: In the movie "Gone With the Wind" Scarlett had three husbands. Who was the first?
 A: Charles Hamilton
 - Brent Tarleton
 - Frank Kennedy
 - Stuart Tarleton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the film Gone with the Wind, Scarletts first husband died in the early days of the Civil War. What was the cause of his death?
+Q: In the film "Gone with the Wind", Scarlett's first husband died in the early days of the Civil War. What was the cause of his death?
 A: Measles and pneumonia
 - He died under enemy attack.
 - Consumption
 - Flu
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the film Gone with the Wind, when Rhett and Scarlett came back from their honeymoon they brought a gift for Mammy. What was it?
+Q: In the film "Gone with the Wind", when Rhett and Scarlett came back from their honeymoon they brought a gift for Mammy. What was it?
 A: Red silk petticoat
 - White silk nightgown
 - White silk petticoat
@@ -1146,49 +1146,49 @@ A: Hattie McDaniel
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where did Gone with the Wind character Rhett get the inspiration for his and Scarletts daughters name from?
+Q: Where did Gone with the Wind character Rhett get the inspiration for his and Scarlett's daughter's name from?
 A: The confederate flag
 - A nursery rhyme his mother had sung to him as a child
 - The southern skies
 - Mammy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following lines from the movie Gone with the Wind was voted as the #1 movie quote by the American Film Institute?
+Q: Which of the following lines from the movie "Gone with the Wind" was voted as the #1 movie quote by the American Film Institute?
 A: Frankly my dear, I don't give a damn.
 - After all, tomorrow is another day!
-- I don't know nothin bout birthin no babies!
-- As God is my witness, Ill never be hungry again!
+- I don't know nothin' bout birthin' no babies!
+- As God is my witness, I'll never be hungry again!
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was NOT true of Scarletts second husband in Gone with the Wind?
+Q: What was NOT true of Scarlett's second husband in Gone with the Wind?
 A: He divorced Scarlett to marry her sister, Sue-Ellen.
 - The physical affliction he returned from the war with was body lice.
-- He died on a mission to avenge Scarletts attack in Shantytown.
+- He died on a mission to avenge Scarlett's attack in Shantytown.
 - He owned a sawmill.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the Atlanta street where fictional character Scarlett OHara lived with Aunt Pittypat?
+Q: What was the name of the Atlanta street where fictional character Scarlett O'Hara lived with Aunt Pittypat?
 A: Peachtree
 - Weeping Willow
 - Elm
 - Southern Pine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following caused the death of Scarlett and Rhetts daughter?
+Q: Which of the following caused the death of Scarlett and Rhett's daughter?
 A: She broke her neck while jumping her pony.
 - She succumbed to influenza.
 - She was a war casualty.
 - She mysteriously died in her crib.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What actress portrayed the character in Gone with the Wind who claimed she knew everythin bout birthin babies when, in reality, she knew nothin?
+Q: What actress portrayed the character in Gone with the Wind who claimed she knew everythin' bout birthin' babies when, in reality, she knew nothin'?
 A: Butterfly McQueen
 - Dorothy McDaniel
 - Dorothy Dandridge
 - Hattie McDaniel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Scarlett OHara wasted much of her life pining after Ashley Wilkes who was played by this actor.
+Q: Scarlett O'Hara wasted much of her life pining after Ashley Wilkes who was played by this actor.
 A: Leslie Howard
 - Errol Flynn
 - George Reeves
@@ -1261,7 +1261,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In 1989, the author of this book and all those involved in its publication were sentenced to death by the Supreme Leader of Iran.
 A: The Satanic Verses
 - Songs of Enchantment
-- Lady Chatterleys Lover
+- Lady Chatterley's Lover
 - The Gate at the End of the World
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1321,7 +1321,7 @@ A: Order of the Phoenix
 - Half-Blood Prince
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Harry Potter and the Prisoner of Azkaban, Draco Malfoy was attacked by this kind of creature while in his Care for Magical Creatures class?
+Q: In the book "Harry Potter and the Prisoner of Azkaban", Draco Malfoy was attacked by this kind of creature while in his Care for Magical Creatures class?
 A: Hippogryph
 - Werewolf
 - Blast-Ended Skrewt
@@ -1338,7 +1338,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Humbert Humbert, Valeria and Charlotte Haze are characters from this literary work.
 A: Lolita
 - The Day of the Triffids
-- All the Kings Men
+- All the King's Men
 - Naked Lunch
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1357,7 +1357,7 @@ A: Beloved
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Willie Stark, Anne Stanton, Judge Montague Irving are characters from this novel.
-A: All the Kings Men
+A: All the King's Men
 - Lady Lovelace
 - The Sun Also Rises
 - The Grapes of Wrath
@@ -1405,7 +1405,7 @@ A: All Quiet on the Western Front
 - The Black Obelisk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the author of Animal Farm, an anti-Stalinist novella, which was confiscated in Germany by Allied troops.
+Q: Name the author of "Animal Farm", an anti-Stalinist novella, which was confiscated in Germany by Allied troops.
 A: George Orwell
 - William Faulkner
 - Erich Maria Remarque
@@ -1419,7 +1419,7 @@ A: Lolita
 - Terra Incognita
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the author of the book My Struggle (Mein Kampf) which was banned due to anti-Nazi laws?
+Q: Who is the author of the book "My Struggle" (Mein Kampf) which was banned due to anti-Nazi laws?
 A: Adolph Hitler
 - Hermann Esser
 - Joseph Goebbels
@@ -1441,7 +1441,7 @@ A: Naked Lunch
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What classic satirical novel by Jonathan Swift was banned in Ireland for being wicked and obscene?
-A: Gullivers Travels
+A: Gulliver's Travels
 - A Journal to Stella
 - A Modest Proposal
 - Robinson Crusoe
@@ -1456,7 +1456,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What 2003 best-selling novel by Dan Brown was denounced by Roman Catholics for being anti-Christian?
 A: The Da Vinci Code
-- Foucaults Pendulum
+- Foucault's Pendulum
 - The Solomon Key
 - Digital Fortress
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1468,7 +1468,7 @@ A: Rebecca
 - Jane Eyre
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What novel opens with this line: It was a cold day in April and the clock was striking thirteen.?
+Q: What novel opens with this line: "It was a cold day in April and the clock was striking thirteen."?
 A: 1984
 - Brave New World
 - A Clockwork Orange
@@ -1500,52 +1500,52 @@ Q: All this happened, more or less is the first sentence of this book.
 A: Slaughterhouse Five
 - Stalag 17
 - Little Big Man
-- The Devils Advocate
+- The Devil's Advocate
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which literary work opens with this line: To be born again, sang Gibreel Farishta tumbling from the heavens, first you have to die.?
+Q: Which literary work opens with this line: "To be born again, sang Gibreel Farishta tumbling from the heavens, first you have to die."?
 A: Satanic Verses
 - The Arabian Nights
 - The Metamorphosis
 - The 1001 Arabian Nights
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this statement made by Oscar Wilde: America is the only country that went from barbarism to decadence without .............................
+Q: Finish this statement made by Oscar Wilde: "America is the only country that went from barbarism to decadence without ..."
 A: civilization in between
 - shame
 - missing a stride
 - looking back
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this witty remark made by playwright Oscar Wilde: We are all in the gutter, but some of us ............
+Q: Finish this witty remark made by playwright Oscar Wilde: "We are all in the gutter, but some of us ..."
 A: are looking at the stars
 - make the best of it
 - are gutter rats
 - claw our way out
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does this Oscar Wilde quote end: My wallpaper and I are fighting a duel to the death. ................................ ?
+Q: How does this Oscar Wilde quote end: "My wallpaper and I are fighting a duel to the death. ..."?
 A: One or other of us has got to go
 - I will shred it off the walls if I have to
 - I have counted every flower twice
 - One or the other will win the battle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this quote by Oscar Wilde: Anyone who lives within their means suffers from ...................................
+Q: Finish this quote by Oscar Wilde: "Anyone who lives within their means suffers from ..."
 A: a lack of imagination
 - a lack of friends with money
 - a lack of debtors
 - a lack of wealthy family members
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this quote by Oscar Wilde: But what is the difference between literature and journalism?........................................
+Q: Complete this quote by Oscar Wilde: "But what is the difference between literature and journalism?..."
 A: Journalism is unreadable and literature is not read. That is all.
 - Literature is art and journalism is rubbish. That is all.
 - Journalism is an account of facts and literature is fiction. That is all.
 - Literature is the only thing worth reading. That is all.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this remark made by Irish author Oscar Wilde: There are only two kinds of people who are really fascinating ..................
+Q: Complete this remark made by Irish author Oscar Wilde: "There are only two kinds of people who are really fascinating ..."
 A: people who know absolutely everything, and people who know absolutely nothing.
 - people who owe you money, and people you avoid
 - people with a thirst for knowledge, and idiots
@@ -1575,7 +1575,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What Shakespearean tragedy, set in Denmark, explores the themes of treachery and revenge?
 A: Hamlet
-- Winters Tale
+- Winter's Tale
 - Romeo and Juliet
 - Othello
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1587,24 +1587,24 @@ A: The Comedy of Errors
 - The Merchant of Venice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of the major themes of this romantic comedy, incorporating mythological elements, is summed up in Lysanders comment, “The course of true love never did run smooth”.
-A: A Midsummer Nights Dream
+Q: One of the major themes of this romantic comedy, incorporating mythological elements, is summed up in Lysander's comment, "The course of true love never did run smooth".
+A: A Midsummer Night's Dream
 - The Tempest
 - Twelfth Night
 - Much Ado About Nothing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Shakespeares history play Henry V depicts events occurring immediately before and after the Battle of Agincourt. During which war was this battle fought?
-A: the Hundred Years War
+Q: Shakespeare's history play Henry V depicts events occurring immediately before and after the Battle of Agincourt. During which war was this battle fought?
+A: the Hundred Years' War
 - the Austro-Hungarian War
 - the Prussian War
 - the War of the Rough Wooing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This pastoral comedy contains one of Shakespeares most quoted monologues, which opens with the lines, All the worlds a stage, And all the men and women merely players.
+Q: This pastoral comedy contains one of Shakespeare's most quoted monologues, which opens with the lines, All the worlds a stage, And all the men and women merely players.
 A: As You Like It
-- The Winters Tale
-- A Midsummer Nights Dream
+- The Winter's Tale
+- A Midsummer Night's Dream
 - The Merry Wives of Windsor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1615,42 +1615,42 @@ A: The Tempest
 - Richard III
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Pride and Prejudice, how many daughters do Mr. and Mrs. Bennet have?
+Q: In the novel "Pride and Prejudice", how many daughters do Mr. and Mrs. Bennet have?
 A: five
 - four
 - six
 - three
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who does Lydia run away with in Jane Austins book Pride and Prejudice?
+Q: Who does Lydia run away with in Jane Austin's book "Pride and Prejudice"?
 A: Wickham
 - Bingley
 - Darcy
 - Forster
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these characters from the novel Pride and Prejudice is Elizabeth Bennets neighbour and friend?
+Q: Which of these characters from the novel "Pride and Prejudice" is Elizabeth Bennet's neighbour and friend?
 A: Charlotte Lucas
 - Mrs. Hurst
 - Miss Bingley
 - Mrs. Gardner
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which sister has an uncontrollable cough in the beginning of the novel Pride and Prejudice?
+Q: Which sister has an uncontrollable cough in the beginning of the novel "Pride and Prejudice"?
 A: Katherine
 - Lydia
 - Elizabeth
 - Mary
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Bennet sister loves to exhibit her talent at parties according to the novel Pride and Prejudice?
+Q: Which Bennet sister loves to exhibit her talent at parties according to the novel "Pride and Prejudice"?
 A: Mary
 - Katherine
 - Lydia
 - Jane
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these professions has Mr. Wickham not tried in the book Pride and Prejudice?
+Q: Which of these professions has Mr. Wickham not tried in the book "Pride and Prejudice"?
 A: Groundskeeper
 - Law
 - Clergy
@@ -1664,7 +1664,7 @@ A: Samuel Clemens
 - William Porter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the pen name of Eric Blair, the author of the novel Animal Farm, which satirizes totalitarian government and human stupidity?
+Q: What was the pen name of Eric Blair, the author of the novel "Animal Farm", which satirizes totalitarian government and human stupidity?
 A: George Orwell
 - Lewis Carroll
 - Daniel Defoe
@@ -1713,77 +1713,77 @@ A: Ayn Rand
 - Silence Dogood
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is a pseudonym used by Theodor Geisel, the iconic American author of over 60 childrens books including Green Eggs and Ham and The Cat in the Hat?
+Q: Which of these is a pseudonym used by Theodor Geisel, the iconic American author of over 60 children's books including Green Eggs and Ham and The Cat in the Hat?
 A: All of these
 - Rosetta Stone
 - Theo. LeSieg
 - Dr. Seuss
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this popular thought by Mark Twain: Compliments embarass me - I always feel that they...
+Q: Finish this popular thought by Mark Twain: "Compliments embarass me - I always feel that they..."
 A: haven't said enough.
 - make me feel old and too revered.
 - praise me insincerely.
 - give me too much credit for things other people have done.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which is the correct ending of this quotation by Mark Twain: A classic is something everybody wants to have read and...?
+Q: Which is the correct ending of this quotation by Mark Twain: "A classic is something everybody wants to have read and..."?
 A: nobody wants to read.
 - everybody easily understands.
 - nobody has ever willingly read.
 - everybody should have already read.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: FInish the popular quote by Mark Twain: ...each place has its advantages - heaven for climate and hell for...
+Q: FInish the popular quote by Mark Twain: "...each place has its advantages - heaven for climate and hell for..."
 A: society.
-- seeing ones enemies.
+- seeing one's enemies.
 - punishment.
 - pleasure.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the correct answer to the following question according to writer an humorist Mark Twain: What’s the difference between a taxidermist and a tax collector?
+Q: What is the correct answer to the following question according to writer an humorist Mark Twain: What's the difference between a taxidermist and a tax collector?
 A: The taxidemist only takes your skin.
 - The tax collector is an elected official.
 - There is no difference. They both skin you.
 - The tax collector has no warm blood.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this humors remark by Mark Twain: The report of my death was...
+Q: Finish this humor's remark by Mark Twain: "The report of my death was..."
 A: an exaggeration.
 - based on rumor and hearsay.
 - a bit premature.
 - only wishful thinking.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the correct ending of the following quote by Mark Twain: Always obey your parents - especially when...?
+Q: What is the correct ending of the following quote by Mark Twain: "Always obey your parents - especially when..."?
 A: they are present.
 - they are in striking distance.
 - they are still alive.
 - they are younger than you.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this popular thought by humorist and author Mark Twain:Always do right. This will gratify some people and...
+Q: Finish this popular thought by humorist and author Mark Twain: "Always do right." This will gratify some people and...
 A: astonish the rest.
 - be an example to others.
 - get you into heaven.
 - shock the world.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does this thought by Mark Twain end: Man is the only religious animal. He is the only animal that has the True Religion--?
+Q: How does this thought by Mark Twain end: "Man is the only religious animal. He is the only animal that has the True Religion--"?
 A: several of them.
 - a guilty conscience.
 - money.
 - and endlessly betrays it.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the correct ending of the following thought by Mark Twain: Everybody talks about the weather, but...?
+Q: What is the correct ending of the following thought by Mark Twain: "Everybody talks about the weather, but..."?
 A: no one does anything about it.
 - that's all they do...talk.
 - no one understands it.
 - the weather doesn't really care.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does this thought by Mark Twain end: To be good is noble; but to show others how to be good is nobler and...?
+Q: How does this thought by Mark Twain end: "To be good is noble; but to show others how to be good is nobler and..."?
 A: is no trouble.
 - saintly.
 - practically impossible.
@@ -1797,14 +1797,14 @@ A: Henry Wadsworth Longfellow
 - Edgar Allen Poe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1979, this actress played the part of Agatha Christie in the film Agatha.
+Q: In 1979, this actress played the part of Agatha Christie in the film "Agatha".
 A: Vanessa Redgrave
 - Caroline Sullivan
 - Lynn Redgrave
 - Katherine Hepburn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the occupation of Agatha Christies second husband?
+Q: What was the occupation of Agatha Christie's second husband?
 A: archaeologist
 - naval engineer
 - playwright
@@ -1825,7 +1825,7 @@ A: Emily Bronte
 - Victor Hugo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the play, The Jew of Malta?
+Q: Who wrote the play, "The Jew of Malta"?
 A: Marlowe
 - Shakespeare
 - Gardner
@@ -1874,7 +1874,7 @@ A: Ayn Rand
 - Voltaire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which of William Shakespeares tragedies does a minor character disappear in Act III with no explanation given?
+Q: In which of William Shakespeare's tragedies does a minor character disappear in Act III with no explanation given?
 A: King Lear
 - Macbeth
 - Othello
@@ -1909,14 +1909,14 @@ A: Lawrence of Arabia
 - Dalai Lama
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The movie The Seven Year Itch contains the iconic scene, in which Marilyn Monroe has her dress blown up by a passing train. What line does she deliver when this happens?
+Q: The movie "The Seven Year Itch" contains the iconic scene, in which Marilyn Monroe has her dress blown up by a passing train. What line does she deliver when this happens?
 A: Isn't it delicious?
 - Isn't it too windy?
 - Isn't this sweet?
 - Isn't it fantastic?
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What book in the popular Harry Potter series contains a chapter titled The Seven Potters?
+Q: What book in the popular Harry Potter series contains a chapter titled "The Seven Potters"?
 A: Harry Potter and the Deathly Hallows
 - Harry Potter and the Order of the Phoenix
 - Harry Potter and the Half-Blood Prince
@@ -1930,21 +1930,21 @@ A: 7
 - Love Is the Seventh Wave
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the crime thriller Se7en, that deals with a series of murders inspired by the seven deadly sins, Joe Doe, the murderer, admits that he, himself, is guilty of this sin.
+Q: In the crime thriller "Se7en", that deals with a series of murders inspired by the seven deadly sins, Joe Doe, the murderer, admits that he, himself, is guilty of this sin.
 A: envy
 - wrath
 - none of these
 - pride
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What bands 7th studio album was titled Seventh Son of a Seventh Son?
+Q: What band's 7th studio album was titled "Seventh Son of a Seventh Son"?
 A: Iron Maiden
 - The Rolling Stones
 - Judas Priest
 - Led Zeppelin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Seinfeld episode The Seven, this character revealed that he wanted to name his first child Seven.
+Q: In the Seinfeld episode "The Seven", this character revealed that he wanted to name his first child Seven.
 A: George Costanza
 - George Steinbrenner
 - Jerry Seinfeld
@@ -1966,13 +1966,13 @@ A: The Hours
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This film directed by Taylor Hackford was based on a novel by Andrew Neiderman and featured Keanu Reeves and Charlize Theron.
-A: The Devils Advocate
+A: The Devil's Advocate
 - Sweet November
 - Monster
 - The Long Walk Home
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This 1994 film, nominated for four Academy Awards and directed and produced by Robert Redford was based on Richard Goodwins book Remembering America: A Voice From the Sixties.
+Q: This 1994 film, nominated for four Academy Awards and directed and produced by Robert Redford was based on Richard Goodwin's book "Remembering America: A Voice From the Sixties".
 A: Quiz Show
 - Promised Land
 - Ordinary People
@@ -1986,14 +1986,14 @@ A: Babe
 - Crocodile Dundee
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This 1997 science fiction movie directed by Robert Zemeckis was adapted from Carl Sagans novel of the same title.
+Q: This 1997 science fiction movie directed by Robert Zemeckis was adapted from Carl Sagan's novel of the same title.
 A: Contact
 - Cosmos
 - Back to the Future
 - A.I.: Artificial Intelligence
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This authors Pulitzer Prize-winning novel American Pastoral and his 1969 bestseller Portnoys Complaint were both included in Time magazines 100 Best Novels list.
+Q: This author's Pulitzer Prize-winning novel American Pastoral and his 1969 bestseller Portnoy's Complaint were both included in Time magazine's 100 Best Novels list.
 A: Philip Roth
 - Jack Kerouac
 - John Fowles
@@ -2007,14 +2007,14 @@ A: To Kill a Mockingbird
 - The Sound and the Fury
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This British authors novels Brideshead Revisited and A Handful of Dust both appeared on the list of Time magazines list of 100 Greatest Novels.
+Q: This British author's novels Brideshead Revisited and A Handful of Dust both appeared on the list of Time magazine's list of 100 Greatest Novels.
 A: Evelyn Waugh
 - Ian McEwan
 - Martin Amis
 - Salman Rushdie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What allegorical novel, included on Time magazines 100 Greatest Novels list, follows a group of young boys marooned on a desert tropical island?
+Q: What allegorical novel, included on Time magazine's 100 Greatest Novels list, follows a group of young boys marooned on a desert tropical island?
 A: Lord of the Flies
 - Native Son
 - The Lord of the Rings
@@ -2025,7 +2025,7 @@ Q: This novel by Jack Kerouac, regarded as the defining work of the Beat Generat
 A: On the Road
 - Naked Lunch
 - A Passage to India
-- Midnights Children
+- Midnight's Children
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following acknowledged literary works was left out of the list of 100 Best English-language Novels, published in Time magazine in 2006?
@@ -2035,14 +2035,14 @@ A: all of these
 - The Adventures of Huckleberry Finn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What novel on Time magazines Best Novels list follows Holden Caulfield, a character that has come to be associated with teenage angst and rebellion?
+Q: What novel on Time magazine's Best Novels list follows Holden Caulfield, a character that has come to be associated with teenage angst and rebellion?
 A: The Catcher in the Rye
 - The Moviegoer
 - The Blind Assassin
 - A Clockwork Orange
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What fantasy novel, focusing on the adventures of the Pevensie siblings and set approximately in 1940, appeared on Time magazines 100 Best English-language Novels?
+Q: What fantasy novel, focusing on the adventures of the Pevensie siblings and set approximately in 1940, appeared on Time magazine's 100 Best English-language Novels?
 A: The Lion, the Witch and the Wardrobe
 - The Painted Bird
 - The Lord of the Rings
@@ -2056,7 +2056,7 @@ A: Daniel Defoe
 - Sir Walter Scott
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: A neurological condition, characterised by altered perceptions of body image and visual illusions, was named after this character from childrens literature.
+Q: A neurological condition, characterised by altered perceptions of body image and visual illusions, was named after this character from children's literature.
 A: Alice in Wonderland
 - Pinocchio
 - Peter Pan
@@ -2070,7 +2070,7 @@ A: Robin Hood effect
 - Sir Lancelot effect
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these eponyms, derived from Jonathan Swifts novel Gullivers Travels, means a crude person, lacking in intelligence?
+Q: Which of these eponyms, derived from Jonathan Swift's novel "Gulliver's Travels", means a crude person, lacking in intelligence?
 A: yahoo
 - lilliputian
 - struldbrug
@@ -2084,7 +2084,7 @@ A: Pickwickian - haughty, conceited
 - Fagin - an adult who instructs children in crime
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This authors best-selling novel brought the term Pollyana into the English language to describe an illogically and blindly optimistic person.
+Q: This authors' best-selling novel brought the term Pollyana into the English language to describe an illogically and blindly optimistic person.
 A: Eleanor H. Porter
 - Harper Lee
 - Louisa May Alcott
@@ -2133,7 +2133,7 @@ A: The Toronto Star
 - The Quebec Star
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Our Time was first published in 1925 and marked Hemingways American debut. Which of the following short story titles is not part of this collection?
+Q: In Our Time was first published in 1925 and marked Hemingway's American debut. Which of the following short story titles is not part of this collection?
 A: The Killers
 - Indian Camp
 - The Battler
@@ -2161,7 +2161,7 @@ A: The Lost Generation
 - The Missionary Generation
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The novel One Hundred Years of Solitude, written by Nobel Prize-winning author Gabriel García Márquez, was first published in Spanish. What nationality is Márquez?
+Q: The novel "One Hundred Years of Solitude", written by Nobel Prize-winning author Gabriel García Márquez, was first published in Spanish. What nationality is Márquez?
 A: Colombian
 - Mexican
 - Chilean
@@ -2196,21 +2196,21 @@ A: Joseph Heller
 - George Orwell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The title of Ken Keseys novel One Flew Over the Cuckoos Nest is derived from which of the following?
+Q: The title of Ken Kesey's novel "One Flew Over the Cuckoo's Nest" is derived from which of the following?
 A: a nursery rhyme
 - a country ballad
 - a Shakespearean play
-- a short story by a friend of Keseys
+- a short story by a friend of Kesey's
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the fictional submarine, commanded by Captain Nemo, in the novel Twenty Thousand Leagues Under the Sea?
+Q: What is the name of the fictional submarine, commanded by Captain Nemo, in the novel "Twenty Thousand Leagues Under the Sea"?
 A: Nautilus
 - Gotengo
 - Thundersub
 - Subatilus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the number 451 in the title of Ray Bradburys novel Fahrenheit 451 refer to?
+Q: What does the number 451 in the title of Ray Bradbury's novel "Fahrenheit 451" refer to?
 A: the temperature at which books burn
 - the temperature at which forests will burn
 - the temperature required to melt glass
@@ -2252,56 +2252,56 @@ A: The Flowers of Evil
 - Artificial Paradises
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the poem Childe Roland to the Dark Tower Came that inspired Stephen King to write the first novel in The Drak Tower series?
+Q: Who wrote the poem "Childe Roland to the Dark Tower Came" that inspired Stephen King to write the first novel in The Drak Tower series?
 A: Robert Browning
 - William Shakespeare
 - Bram Stoker
 - WB Yeats
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Stephen Kings novel The Gunslinger was written in five parts and published individually in which of the following?
+Q: Stephen King's novel "The Gunslinger" was written in five parts and published individually in which of the following?
 A: The Magazine of Fantasy and Science Fiction
 - Weird Tales
 - Playboy
 - Realms of Fantasy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In a saloon, the gunslinger from Stephen Kings self-titled novel hears a crowd singing what tune that is well known in our world?
+Q: In a saloon, the gunslinger from Stephen King's self-titled novel hears a crowd singing what tune that is well known in our world?
 A: Hey Jude
 - Rock Around the Clock
-- Oh My Darlin Clementine
+- Oh My Darlin' Clementine
 - Gimme Shelter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Novel The Gunslinger, the gunslinger meets a boy called Jake. What is Jakes actual name?
+Q: In the Novel The Gunslinger, the gunslinger meets a boy called Jake. What is Jake's actual name?
 A: John Chambers
 - Jack Mort
 - Jake Delgado
 - Juan Derer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are Jakes final words to Roland in the novel The Gunslinger?
+Q: What are Jake's final words to Roland in the novel "The Gunslinger"?
 A: Go then, there are other worlds than these.
-- How come I cant have a gun?
+- How come I can't have a gun?
 - Well met, Sir
 - I have forgotten the face of my father
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book The Gunslinger, a gas-pump is found in a tunnel under a mountain and is worshipped as a god. What is the gods name?
+Q: In the book "The Gunslinger", a gas-pump is found in a tunnel under a mountain and is worshipped as a god. What is the god's name?
 A: Amoco
 - Texaco
 - Opec
 - Elf
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where does Roland first meet Jake in the novel The Gunslinger?
+Q: Where does Roland first meet Jake in the novel "The Gunslinger"?
 A: An abandoned way station
 - An abandoned diner
 - An abandoned hospital
 - An abandoned railway station
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Mark Twains birth name?
+Q: What was Mark Twain's birth name?
 A: Samuel L. Clemens
 - Booth Tarkington
 - Samuel Rogers Clinton
@@ -2315,7 +2315,7 @@ A: Missouri and Connecticut
 - Mississippi and Connecticut
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Mark Twains wife?
+Q: What was the name of Mark Twain's wife?
 A: Olivia
 - Amelia
 - Josephine
@@ -2336,21 +2336,21 @@ A: a Mississippi riverboat
 - a Gothic cathedral
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How many of Mark Twains children outlived him?
+Q: How many of Mark Twain's children outlived him?
 A: one
 - three
 - none
 - two
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Mark Twains opinion about slavery?
+Q: What was Mark Twain's opinion about slavery?
 A: He was adamantly against it.
 - Being a southerner, he saw no evil in it.
 - He believed it was a necessary evil
 - He kept his true feelings on the subject to himself.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were Mark Twains favourite animals?
+Q: What were Mark Twain's favourite animals?
 A: Cats
 - Horses
 - Birds
@@ -2451,7 +2451,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which novel has the opening lines, My name was Salmon, like the fish; first name Susie. I was fourteen when I was murdered on December 6, 1963.?
 A: The Lovely Bones
 - All She Ever Really Wanted
-- The Handmaids Tale
+- The Handmaid's Tale
 - Case Histories
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2462,28 +2462,28 @@ A: J. K. Rowling
 - Steven King
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the veterinarians full name in the book All Creatures Great and Small?
+Q: What is the veterinarian's full name in the book "All Creatures Great and Small"?
 A: Dr. James Herriot
 - Dr. James Siegfried
 - Dr. Calvert James
 - Dr. James Tristan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book All Creatures Great and Small, which of Siegfrieds possessions does Tristan keep destroying?
+Q: In the book "All Creatures Great and Small", which of Siegfried's possessions does Tristan keep destroying?
 A: Vehicles
 - Buildings
 - Pig pens
 - Tools
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book All Creatures Great and Small, what was Tristans favorite type of cigarettes?
+Q: In the book "All Creatures Great and Small", what was Tristan's favorite type of cigarettes?
 A: Woodbine
 - Garshaw
 - Duncan
 - Red Rover
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who were William Shakespeares parents?
+Q: Who were William Shakespeare's parents?
 A: John and Mary Shakespeare
 - John and Lyn Shakespeare
 - John and Jane Shakespeare
@@ -2504,14 +2504,14 @@ A: Stratford-upon-Avon
 - Manchester
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What were the names of William Shakespeares three children, two of whom were twins, a boy and a girl?
+Q: What were the names of William Shakespeare's three children, two of whom were twins, a boy and a girl?
 A: Susanna, Hamnet and Judith
 - Ophelia, Harry and Catherine
 - Anne, John and Susan
 - Judith, Hamlet and Juliet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Shakespeares theatre, where his acting company performed?
+Q: What was the name of Shakespeare's theatre, where his acting company performed?
 A: The Globe Theater
 - The Theatre
 - The Oscar Theater
@@ -2539,7 +2539,7 @@ A: Dean Koontz dog
 - Dean Koontz pseudonym
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Dean Koontzs middle name?
+Q: What is Dean Koontz's middle name?
 A: Ray
 - Roy
 - He does not have a middle name.
@@ -2553,7 +2553,7 @@ A: CHiPs
 - All In The Family
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not one of Dean Koontzs pseudonyms?
+Q: Which of these is not one of Dean Koontz's pseudonyms?
 A: Marion Marquart
 - Leonard Chris
 - Leigh Nichols
@@ -2561,13 +2561,13 @@ A: Marion Marquart
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who does Hermione turn into, using the Polyjuice Potion in Harry Potter and the Chamber of Secrets?
-A: Millicent Bullstrodes cat
+A: Millicent Bullstrode's cat
 - She stays herself.
 - Pansy Parkinson
-- Ginny Weasleys dog
+- Ginny Weasley's dog
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the occupation of Hermiones parents in the Harry Potter books?
+Q: What is the occupation of Hermione's parents in the Harry Potter books?
 A: Dentists
 - Waiter/Waitress
 - Doctors
@@ -2582,7 +2582,7 @@ A: She was born in a muggle family.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these statements is NOT true about Harry Potter character Hermione Granger?
-A: She was named after J.K Rowlings best friend.
+A: She was named after J.K Rowling's best friend.
 - Her parents are dentists.
 - She has bushy hair.
 - She passes her O.W.L.s
@@ -2591,21 +2591,21 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In what book does Hermione develop a crush on Gilderoy Lockhart?
 A: Harry Potter and the Chamber of Secrets
 - Harry Potter and the Order of the Phoenix
-- Harry Potter and the Philosophers Stone
+- Harry Potter and the Philosopher's Stone
 - Harry Potter and the Goblet of Fire
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the poem The Rime of the Ancient Mariner, the Ancient Mariner tells his tale to a person he pulls aside from what event?
+Q: In the poem "The Rime of the Ancient Mariner", the Ancient Mariner tells his tale to a person he pulls aside from what event?
 A: A wedding
 - A dance
 - A play
 - A party
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How did the Mariners ship end up in the Antarctic Ocean in the poem The Rime of the Ancient Mariner?
+Q: How did the Mariner's ship end up in the Antarctic Ocean in the poem "The Rime of the Ancient Mariner"?
 A: It was blown south by a storm.
 - They were exploring the Antarctic.
-- The ships compass was broken.
+- The ship's compass was broken.
 - They were shipping supplies to Antarctica.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2623,14 +2623,14 @@ A: He killed the albatross
 - He wounded the seal
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this stanza from the poem The Rime of the Ancient Mariner: Water, water everywhere, And all the boards did shrink, Water, water everywhere, ____________________.
+Q: Finish this stanza from the poem "The Rime of the Ancient Mariner": "Water, water everywhere, And all the boards did shrink, Water, water everywhere, ____________________."
 A: Nor any drop to drink.
 - And then the ship did sink.
 - And boy did that water stink!
 - And the men were on the brink.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What did the crew of the ship in The Rime of the Ancient Mariner put around the Mariners neck to shame him?
+Q: What did the crew of the ship in The Rime of the Ancient Mariner put around the Mariner's neck to shame him?
 A: The albatross
 - A noose
 - A sign that said Kick me
@@ -2658,7 +2658,7 @@ A: Water snakes
 - Schools of fish
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the Mariner do that begins to lift the curse in the poem The Rime of the Ancient Mariner?
+Q: What does the Mariner do that begins to lift the curse in the poem "The Rime of the Ancient Mariner"?
 A: He blesses the water snakes and says a prayer.
 - He swims with the whales.
 - He rides on the back of a dolphin.
@@ -2667,16 +2667,16 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What happens after the Mariner from The Rime of the Ancient Mariner awakes after a blessed sleep?
 A: A storm ravages the ship.
-- A wind blows out of the East..
+- A wind blows out of the East...
 - He eats breakfast.
 - He drinks some sea water.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the English poem The Rime of the Ancient Mariner, which dead crew member helped the Mariner pull on a rope after the crew rose from the dead?
-A: The Mariners nephew
-- The ships cook
+Q: In the English poem "The Rime of the Ancient Mariner", which dead crew member helped the Mariner pull on a rope after the crew rose from the dead?
+A: The Mariner's nephew
+- The ship's cook
 - The captain of the ship
-- The Mariners best friend
+- The Mariner's best friend
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the beginning of Part 6 of The Rime of the Ancient Mariner, who is having a conversation with whom?
@@ -2687,20 +2687,20 @@ A: The First Voice and the Second Voice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where does the wind blow the ship after the conversation in the beginning of Part 6 of The Rime of the Ancient Mariner is over?
-A: Back to the Mariners home country
+A: Back to the Mariner's home country
 - To the North Pole
 - To the South Pole
 - To a strange new country
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was in the boat that rowed nearer the Mariners ship in the harbor at the end of the poem The Rime of the Ancient Mariner?
+Q: Who was in the boat that rowed nearer the Mariner's ship in the harbor at the end of the poem "The Rime of the Ancient Mariner"?
 A: The Pilot, his son, and the Hermit
 - The Pilot and his wife
 - The Pilot, by himself
 - The Pilot, his daughter, and the Hermit
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At the end of the poem The Rime of the Ancient Mariner, the man who the Mariner told his story to does what?
+Q: At the end of the poem "The Rime of the Ancient Mariner", the man who the Mariner told his story to does what?
 A: Goes home, and gets up the next morning wiser than before
 - Goes back to the wedding
 - Goes with the Mariner back to the ship
@@ -2721,22 +2721,22 @@ A: George Sand
 - George Orwell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Known as the “Sage of Concord”, what American Transcendentalist owned the land where Henry David Thoreau built his cabin near Walden Pond in Massachusetts?
+Q: Known as the "Sage of Concord", what American Transcendentalist owned the land where Henry David Thoreau built his cabin near Walden Pond in Massachusetts?
 A: Ralph Waldo Emerson
 - Nathaniel Hawthorne
 - Herman Melville
 - Henry Wadsworth Longfellow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What best-selling American author, born Howard Allen O’Brien, created the vampire Lestat de Lioncourt?
+Q: What best-selling American author, born Howard Allen O'Brien, created the vampire Lestat de Lioncourt?
 A: Anne Rice
 - Dean Koontz
 - Stephen King
 - Stephenie Meyer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Based on Audrey Niffenegger’s novel, this 2009 movie starring Eric Bana and Rachel McAdams chronicles a romance over time between Henry DeTamble and Clare Abshire.
-A: The Time Travelers Wife
+Q: Based on Audrey Niffenegger's novel, this 2009 movie starring Eric Bana and Rachel McAdams chronicles a romance over time between Henry DeTamble and Clare Abshire.
+A: The Time Traveler's Wife
 - Sunshine Cleaning
 - The International
 - Duplicity
@@ -2756,7 +2756,7 @@ A: Ulysses
 - A Portrait of the Artist as a Young Man
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Jacquelyn Mitchard’s novel, which was the first book chosen for Oprah’s Book Club in 1996, was made into a 1999 Michele Pfeiffer and Treat Williams movie.
+Q: This Jacquelyn Mitchard's novel, which was the first book chosen for Oprah's Book Club in 1996, was made into a 1999 Michele Pfeiffer and Treat Williams movie.
 A: The Deep End of the Ocean
 - The Heart of a Woman
 - Song of Solomon
@@ -2772,7 +2772,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which anti-war science fiction novel by Kurt Vonnegut follows the journeys through time of American soldier, Billy Pilgrim, mostly set in Dresden, Germany?
 A: Slaughterhouse Five
-- Cats Cradle
+- Cat's Cradle
 - Mother Night
 - Breakfast of Champions
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2784,21 +2784,21 @@ A: Bodice Rippers
 - Moonlighters
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: With what book did Erica Jong debut in 1973 that introduced the character Isadora Zelda White Strollerman Wing and Isadoras search for emotional and sexual fulfilment?
+Q: With what book did Erica Jong debut in 1973 that introduced the character Isadora Zelda White Strollerman Wing and Isadora's search for emotional and sexual fulfilment?
 A: Fear of Flying
 - J
 - Wings of a Dove
 - Coffee Tea or Me
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the mythical land that is the basis of Piers Anthonys most famous fantasy book series?
+Q: What is the name of the mythical land that is the basis of Piers Anthony's most famous fantasy book series?
 A: Xanth
 - Dinotopia
 - Oz
 - Garran
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the title of Piers Anthonys famous horror novel written in 1990?
+Q: What was the title of Piers Anthony's famous horror novel written in 1990?
 A: Firefly
 - Hasan
 - Ghost of Space
@@ -2826,32 +2826,32 @@ A: Prostho Plus
 - Split Infinity
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Piers Anthonys fantasy land of Xanth looks strikingly similar to what southern state of the USA?
+Q: Piers Anthony's fantasy land of Xanth looks strikingly similar to what southern state of the USA?
 A: Florida
 - Louisiana
 - Georgia
 - Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Piers Anthonys real last name?
+Q: What is Piers Anthony's real last name?
 A: Jacob
 - Martin
 - Rourque
 - Dillingham
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Apart from writing a bestselling horror fiction, he also worked as an acting and business manager of Irvings Lyceum Theatre, London. Who is he?
+Q: Apart from writing a bestselling horror fiction, he also worked as an acting and business manager of Irving's Lyceum Theatre, London. Who is he?
 A: Bram Stoker
 - Nathaniel Hawthorne
 - James Joyce
 - William Hope Hodgson
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This French writers grandmother was an Afro-Caribbean slave who married a white nobleman.
+Q: This French writer's grandmother was an Afro-Caribbean slave who married a white nobleman.
 A: Alexandre Dumas
-- Victor Hugos
-- Jules Vernes
-- Voltaires
+- Victor Hugo's
+- Jules Verne's
+- Voltaire's
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: She wrote her only best-seller novel bedridden, with a broken ankle only for her amusement, keeping it secret from her friends. Who is she?
@@ -2882,7 +2882,7 @@ A: James Joyce
 - William Butler Yeats
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What white whale does Captain Ahab seek in Herman Melvilles novel Moby Dick?
+Q: What white whale does Captain Ahab seek in Herman Melville's novel Moby Dick?
 A: Sperm Whale
 - Blue Whale
 - Pilot Whale
@@ -2896,7 +2896,7 @@ A: The Last of the Mochicans
 - The Last Days of the Saxon Kings
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who penned the childrens story The Old Man of Lochnager?
+Q: Who penned the children's story The Old Man of Lochnager?
 A: Prince Charles
 - Eric Clapton
 - Harold Wilson
@@ -2910,14 +2910,14 @@ A: Lobster
 - Lion
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book The Drawing of the Three, during his battle with the creature on the beach Roland suffers a loss. What is it?
+Q: In the book "The Drawing of the Three", during his battle with the creature on the beach Roland suffers a loss. What is it?
 A: All of these
 - His right middle finger
 - His right index finger
 - Most of his right big toe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the first name of Mary Shelleys character Frankenstein, who creates a humanoid creature by stitching together pieces of human corpses?
+Q: What is the first name of Mary Shelley's character Frankenstein, who creates a humanoid creature by stitching together pieces of human corpses?
 A: Victor
 - Ernest
 - Volfgang
@@ -2945,14 +2945,14 @@ A: Facing the Flag
 - Twenty Thousand Leagues Under the Sea
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: H. G. Wells sci-fi novel The Island of Doctor Moreau focuses on experiments involving which of the following?
+Q: H. G. Wells' sci-fi novel "The Island of Doctor Moreau" focuses on experiments involving which of the following?
 A: vivisection
 - X-rays
 - potions
 - explosives
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these stories is not part of the childrens series The Mad Scientists Club?
+Q: Which of these stories is not part of the children's series "The Mad Scientists Club"?
 A: The Penultimate Peril
 - The Unidentified Flying Man of Mammoth Falls
 - The Voice in the Chimney
@@ -2973,7 +2973,7 @@ A: Griffin
 - Professor Lidenbrock
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who does Dr. Faustus summon, after he sells his soul to the devil for power and knowledge, in the play The Tragical History of Doctor Faustus?
+Q: Who does Dr. Faustus summon, after he sells his soul to the devil for power and knowledge, in the play "The Tragical History of Doctor Faustus"?
 A: Helen of Troy
 - Adam and Eve
 - Achilles
@@ -2994,49 +2994,49 @@ A: Manhattan
 - The Contender
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Wizard and Glass, the gunslingers and Oy disembark from the monorail train at which station?
+Q: In the book "Wizard and Glass", the gunslingers and Oy disembark from the monorail train at which station?
 A: Topeka
 - Tower Heights
 - Hambry
 - Grand Central Station
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the Kansas City baseball team whose stadium the ka-tet pass on their journey in the novel Wizard and Glass?
+Q: What is the name of the Kansas City baseball team whose stadium the ka-tet pass on their journey in the novel "Wizard and Glass"?
 A: Monarchs
 - Royals
 - Twisters
 - Eagles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When Roland first left Gilead in the novel Wizard and Glass, he was accompanied by two of his close friends. What were their names?
+Q: When Roland first left Gilead in the novel "Wizard and Glass", he was accompanied by two of his close friends. What were their names?
 A: Cuthbert Allgood and Alain Johns
 - Cuthbert Allgood and Jamie De Curry
 - Jamie De Curry and Sheemie Ruiz
 - Alain Johns and Sheemie Ruiz
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Wizard and Glass, Roland and his original ka-tet travel to the Barony of Mejis on order of Rolands father. What task had they been instructed to carry out?
+Q: In the book "Wizard and Glass", Roland and his original ka-tet travel to the Barony of Mejis on order of Roland's father. What task had they been instructed to carry out?
 A: Gather information about agents of John Farson and their activities
 - Destroy the oil-fields of Mejis
 - Count how many horses were held within the Barony
-- Capture the Wizards Glass
+- Capture the Wizard's Glass
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During the battle in the book Wizard and Glass, Roland captures the Wizards Glass, a malevolent crystal ball that shows him visions of his future. What colour is the Wizards Glass?
+Q: During the battle in the book "Wizard and Glass", Roland captures the Wizard's Glass, a malevolent crystal ball that shows him visions of his future. What colour is the Wizard's Glass?
 A: Pink
 - No colour at all
 - Black
 - Green
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The author of the best-selling novel, The Call of the Wild, was a war reporter, covering the Russo-Japanese War. Can you guess his name?
+Q: The author of the best-selling novel, "The Call of the Wild", was a war reporter, covering the Russo-Japanese War. Can you guess his name?
 A: Jack London
 - Jonathan Swift
 - O Henry
 - Charles Dickens
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The novel entitled Cosette ou le Temps des Illusions (Cosette or the Time of Illusions), written by Francois Ceresa, is sequel to what Victor Hugo novel?
+Q: The novel entitled "Cosette" ou le Temps des Illusions (Cosette or the Time of Illusions), written by Francois Ceresa, is sequel to what Victor Hugo novel?
 A: Les Miserables
 - Remembrance of Things Past
 - Madame Bovary
@@ -3064,35 +3064,35 @@ A: The Shining
 - Black House
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Romeos last name in Shakespeares play Romeo and Juliet?
+Q: What is Romeo's last name in Shakespeare's play Romeo and Juliet?
 A: Montague
 - Boleyn
 - Capulet
 - Valentine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who did Ralph Nader criticize in his book Unsafe at Any Speed, published in 1965?
+Q: Who did Ralph Nader criticize in his book "Unsafe at Any Speed", published in 1965?
 A: Auto Industry
 - Internet
 - Video Games
 - Olympic Swimmers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why is Joseph K. arrested in Franz Kafkas popular novel, The Trial?
+Q: Why is Joseph K. arrested in Franz Kafka's popular novel, "The Trial"?
 A: The reason is never explained.
 - He was accused of robbing a bank
 - Murder of his step-father
 - Treason
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What novel by Jane Austen was originally titled Elinor and Marianne?
+Q: What novel by Jane Austen was originally titled "Elinor and Marianne"?
 A: Sense and Sensibility
 - Persuasion
 - Emma
 - Pride and Prejudice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the title of Dorothy Parkers first poetry collection?
+Q: What was the title of Dorothy Parker's first poetry collection?
 A: Enough Rope
 - The Fan
 - Resume
@@ -3106,7 +3106,7 @@ A: A Star Is Born
 - Meet The Press
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Dorthy Parkers last film project?
+Q: What was Dorthy Parker's last film project?
 A: The Fan - 1949
 - Ziegfied Follies - 1946
 - A Star Is Born - 1937
@@ -3169,42 +3169,42 @@ A: Inheritance Trilogy
 - Ancient Trilogy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name given to the mysterious disappearance of millions of people worldwide by Nicolae Carpathia in the Christian fiction book Left Behind?
+Q: What is the name given to the mysterious disappearance of millions of people worldwide by Nicolae Carpathia in the Christian fiction book "Left Behind"?
 A: The Vanishings
 - Doomsday
 - The Great Disappearance
 - The Rupture
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Christian-themed novel Left Behind, Cameron Buck Williams is senior writer for which news magazine?
+Q: In the Christian-themed novel "Left Behind", Cameron Buck Williams is senior writer for which news magazine?
 A: Global Weekly
 - Newsweek
 - The World Today
 - Time
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Joshua Todd-Cothran is the head of what financial institution from the novel Left Behind?
+Q: Joshua Todd-Cothran is the head of what financial institution from the novel "Left Behind"?
 A: The London Stock Exchange
 - The World Stock Exchange
 - The London Stock Market
 - The New York Stock Exchange
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: According to Pastor Bruce Barnes from the novel Left Behind, the Tribulation will begin when the Anti-Christ makes a peace treaty between which countries?
+Q: According to Pastor Bruce Barnes from the novel "Left Behind", the Tribulation will begin when the Anti-Christ makes a peace treaty between which countries?
 A: Israel and all of its enemies
 - The United States and the West European countries
 - The United States and Russia
 - Russia and Israel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote these famous lines and in what poem can they be found? “Beauty is truth, truth beauty, That is all ye know on earth, And all ye need to know.
+Q: Who wrote these famous lines and in what poem can they be found? "Beauty is truth, truth beauty, That is all ye know on earth, And all ye need to know."
 A: Keats—Ode on a Grecian Urn
 - Shelly—Ozymandias
 - Keats—Ode to a Nightingale
 - Shelly—To a Skylark
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Lord Byron’s original name?
+Q: What was Lord Byron's original name?
 A: George Gordon
 - Byron Thomas Hood
 - William Byron James
@@ -3218,28 +3218,28 @@ A: The Lake Poets
 - The Country Poets
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the book Running with Scissors?
+Q: Who wrote the book "Running with Scissors"?
 A: Augusten Burroughs
 - David Sedaris
 - William S. Burroughs
 - Ann Coulter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the title of William S. Burroughs semi-autobiographical novel depicting the lifestyle of heroin addicts?
+Q: What is the title of William S. Burroughs' semi-autobiographical novel depicting the lifestyle of heroin addicts?
 A: Junky
 - Requiem for a Dream
 - Crack
 - Sex, Drugs and Cocoa Puffs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This actress, who won an Oscar at the age of 10, wrote a scathing memoir titled A Paper Life.
-A: Tatum ONeal
+Q: This actress, who won an Oscar at the age of 10, wrote a scathing memoir titled "A Paper Life".
+A: Tatum O'Neal
 - Angelica Huston
 - Murial Hemingway
 - Drew Barrymore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Hollywood legends daughter penned the memoir Mommy Dearest?
+Q: Which Hollywood legend's daughter penned the memoir "Mommy Dearest"?
 A: Joan Crawford
 - Judy Garland
 - Katherine Hepburn
@@ -3256,7 +3256,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which novel features the characters King Swishbert and Queen Olympia?
 A: Once upon a Marigold?
 - The Star of Kazan
-- Dragons breath
+- Dragon's breath
 - The Frog Princess
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3304,7 +3304,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Parvana is the protagonist of this Canadian novel.
 A: The Breadwinner
-- The Minstrels Daughter
+- The Minstrel's Daughter
 - Prisoner in the Promised Land
 - Still There Clare
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3317,20 +3317,20 @@ A: Frindle
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Rocky is the best friend of the protagonist in which novel?
-A: Molly Moons Incredible Book of Hypnotism
+A: Molly Moon's Incredible Book of Hypnotism
 - The wall and the wing
 - The Book of Lies
 - Peter the Starcatchers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the collection of stories titled The Canterbury Tales?
+Q: Who wrote the collection of stories titled "The Canterbury Tales"?
 A: Geoffrey Chaucer
 - Edward Spenser
 - Sir Walter Raleigh
 - Christopher Marlowe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the poems titled Epithalamion (a song in celebration of a wedding) and Amoretti?
+Q: Who wrote the poems titled "Epithalamion" (a song in celebration of a wedding) and Amoretti?
 A: Edward Spenser
 - Geoffrey Chaucer
 - Sir Walter Raleigh
@@ -3344,21 +3344,21 @@ A: Christopher Marlowe
 - Sir Walter Raleigh
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What poet wrote Farewell False Love and The Nymphs Reply to the Sheppard?
+Q: What poet wrote Farewell False Love and The Nymph's Reply to the Sheppard?
 A: Sir Walter Raleigh
 - Edward Spenser
 - Christopher Marlowe
 - John Milton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which poet wrote the poems LAllegro and il Penseroso in 1631?
+Q: Which poet wrote the poems L'Allegro and il Penseroso in 1631?
 A: John Milton
 - William Blake
 - Christopher Marlowe
 - Alexander Pope
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the epic poem The Rape of the Lock in 1714?
+Q: Who wrote the epic poem "The Rape of the Lock" in 1714?
 A: Alexander Pope
 - John Milton
 - William Wordsworth
@@ -3379,7 +3379,7 @@ A: Khubla Khan in 1798
 - Ode to the West Wind in 1819
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Ironically, the essay Areopagitica, which dealt with censorship, was banned in England. Who wrote this essay?
+Q: Ironically, the essay "Areopagitica", which dealt with censorship, was banned in England. Who wrote this essay?
 A: John Milton
 - Dr. William Bowlder
 - Phillip Marlowe
@@ -3387,10 +3387,10 @@ A: John Milton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1931 the Province of Hunan, China banned this book.
-A: Alices Adventures in Wonderland
+A: Alice's Adventures in Wonderland
 - 1984
 - Go Ask Alice
-- Alices Restaurant
+- Alice's Restaurant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This famous anti-war novel by Erik Marie Remarque was banned in Nazi Germany.
@@ -3407,14 +3407,14 @@ A: The Union of South Africa
 - The Soviet Union
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the novel Dr. Zhivago which was banned in the Soviet Union until 1988?
+Q: Who wrote the novel "Dr. Zhivago" which was banned in the Soviet Union until 1988?
 A: Boris Pasternak
 - Ivan Gogol
 - William F. Buckley
 - Leon Trotsky
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote Uncle Toms Cabin, a book which was banned in most of the southern United States?
+Q: Who wrote Uncle Tom's Cabin, a book which was banned in most of the southern United States?
 A: Harriet Beecher Stowe
 - Clara Barton
 - Thaddeus Stevens
@@ -3423,19 +3423,19 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Seinfeld, Jerry was accused of having this book overdue at the New York Public Library for over 15 years. It was banned in the USA from the 1930s until the 1950s.
 A: The Tropic of Cancer
-- Lady Chatterleys Lover
+- Lady Chatterley's Lover
 - Moll Flanders
 - O
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This book, which was in part the basis for the play Pippin, was banned in the USA for obscenity.
+Q: This book, which was in part the basis for the play "Pippin", was banned in the USA for obscenity.
 A: Candide
 - O
 - Madame Was Not a Lady
 - Madame Bovary
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the novel The Satanic Verses which was banned in Bangladesh, Iran, Singapore and Indonesia?
+Q: Who wrote the novel "The Satanic Verses" which was banned in Bangladesh, Iran, Singapore and Indonesia?
 A: Salmon Rushdie
 - Sameer Mousheff
 - Kharam Patel
@@ -3450,7 +3450,7 @@ A: The Grapes of Wrath
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This book by D. H. Lawrence was banned in the USA, the UK and Australia.
-A: Lady Chatterleys Lover
+A: Lady Chatterley's Lover
 - The Great Gatsby
 - The Sun Also Rises
 - The Day of the Locust
@@ -3491,7 +3491,7 @@ A: She Walks In Beauty
 - She Was A Phantom Of Delight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In what year did Edgar Allan Poe write the poem The City in the Sea?
+Q: In what year did Edgar Allan Poe write the poem "The City in the Sea"?
 A: 1831
 - Edgar Allan Poe never wrote The City in the Sea
 - 1825
@@ -3519,7 +3519,7 @@ A: Ulysses
 - Calvary Crossing A Ford
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the poem Break, Break, Break?
+Q: Who wrote the poem "Break, Break, Break"?
 A: Alfred, Lord Tennyson
 - Emily Bronte
 - Oliver Wendell Holmes
@@ -3540,8 +3540,8 @@ A: Dramatic works
 - Poems
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Hans Christian Andersens first story which was published in 1822?
-A: The Ghost at Palnatokes Grave
+Q: What was the name of Hans Christian Andersen's first story which was published in 1822?
+A: The Ghost at Palnatoke's Grave
 - The Tinder Box
 - A Journey on Foot from Holmens Canal to the East Point of Amager
 - The Princess and the Pea
@@ -3568,14 +3568,14 @@ A: Thumbelina
 - The Princess and the Pea
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: From which Hans Christian Andersens fairy tale are the characters Kai and Gerda?
+Q: From which Hans Christian Andersen's fairy tale are the characters Kai and Gerda?
 A: The Snow Queen
 - The Steadfast Tin Soldier
 - The Red Shoes
 - The Little Mermaid
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What unforgettable character from the novel David Copperfield by Charles Dickens is believed to be based on Hans Christian Andersens personality and appearance?
+Q: What unforgettable character from the novel "David Copperfield" by Charles Dickens is believed to be based on Hans Christian Andersen's personality and appearance?
 A: Uriah Heep
 - Edward Murdstone
 - David Copperfield
@@ -3596,7 +3596,7 @@ A: The Little Mermaid
 - The Snow Queen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the headstrong and sharp-tongued woman whose feisty spirit is tamed by Petruccio in Shakespeares comedy The Taming of the Shrew?
+Q: Name the headstrong and sharp-tongued woman whose feisty spirit is tamed by Petruccio in Shakespeare's comedy The Taming of the Shrew?
 A: Katherina (Kate)
 - Ophelia
 - Bianca
@@ -3617,14 +3617,14 @@ A: Desdemona
 - Anne
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Shakespearean character is resented by her son for marrying her husbands brother, Claudius?
+Q: What Shakespearean character is resented by her son for marrying her husband's brother, Claudius?
 A: Queen Gertrude
 - Lady Macbeth
 - Elizabeth Woodville
 - Lady Anne Neville
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Having survived a shipwreck, this character from the comedy Twelfth Night poses as a boy, named Cesario, and enters the service of Duke Orsino.
+Q: Having survived a shipwreck, this character from the comedy "Twelfth Night" poses as a boy, named Cesario, and enters the service of Duke Orsino.
 A: Viola
 - Bianca
 - Cordelia
@@ -3638,14 +3638,14 @@ A: Lady Macbeth
 - Isabel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does young Juliet Capulet die in Shakespeares tragedy Romeo and Juliet?
+Q: How does young Juliet Capulet die in Shakespeare's tragedy Romeo and Juliet?
 A: She stabs herself with a dagger.
 - She swallows poison.
 - She drowns herself.
 - She is poisoned by Rosaline.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Shakespearean tragic heroine is advised by her father to lock herself from Hamlets resort?
+Q: What Shakespearean tragic heroine is advised by her father to lock herself from Hamlet's resort?
 A: Ophelia
 - Gertrude
 - Viola
@@ -3659,49 +3659,49 @@ A: Titania - Twelfth Night
 - Lady Capulet - Romeo and Juliet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The priest in the novel Wolves of the Calla has appeared previously in which Stephen King novel?
-A: Salems Lot
+Q: The priest in the novel "Wolves of the Calla" has appeared previously in which Stephen King novel?
+A: Salem's Lot
 - Cujo
 - Pet Sematary
 - Carrie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The crystal ball in the novel Wolves of the Calla is used by Roland and his ka-tet to travel to 1977 to a borough of New York. Which Borough did they travel to?
+Q: The crystal ball in the novel "Wolves of the Calla" is used by Roland and his ka-tet to travel to 1977 to a borough of New York. Which Borough did they travel to?
 A: Manhattan
 - Queens
 - New Jersey
 - Brooklyn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Wolves of the Calla, Roland and the ka-tet team travelled to New York to protect what?
+Q: In the novel "Wolves of the Calla", Roland and the ka-tet team travelled to New York to protect what?
 A: A single red rose growing in a vacant lot
-- Eddies brother, Henry, from a drug dealer
+- Eddie's brother, Henry, from a drug dealer
 - The headquarters of the Tet Corporation
 - Prevent Jake from being killed by Jack Mort
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Susannah begins to undergo yet another change of character in Wolves of the Calla. What is this characters name?
+Q: Susannah begins to undergo yet another change of character in Wolves of the Calla. What is this character's name?
 A: Mia
 - Coral
 - Rhea
 - Susan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When the priest first appeared near Calla Bryn Sturgis in the book Wolves of the Calla, he was found by a religious group. What is their name?
+Q: When the priest first appeared near Calla Bryn Sturgis in the book "Wolves of the Calla", he was found by a religious group. What is their name?
 A: Manni
 - Wolves
 - Taheen
 - Crimson Acolytes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Wolves in the novel The Wolves of the Calla have an arsenal of weapons, including hand-grenades called what?
+Q: The Wolves in the novel "The Wolves of the Calla" have an arsenal of weapons, including hand-grenades called what?
 A: Sneetches
 - Landies
 - Starbombs
 - Loopers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This type of poem is usually a long poem that tells the story of a significant event or a significant persons life.
+Q: This type of poem is usually a long poem that tells the story of a significant event or a significant person's life.
 A: Epic Poetry
 - Hokku
 - Lyric Poetry
@@ -3743,7 +3743,7 @@ A: Haiku
 - Basho
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is a type of Chinese poetry .
+Q: This is a type of Chinese poetry.
 A: Jintishi
 - Rubiyat
 - Hokku
@@ -3764,10 +3764,10 @@ A: Rubiyat
 - Hokku
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which book by Mark Twain does the following phrase appear: Lead us into temptation?
+Q: In which book by Mark Twain does the following phrase appear: "Lead us into temptation"?
 A: The Man That Corrupted Hadleyburg
 - The Prince and the Pauper
-- A Connecticut Yankee in King Arthurs Court
+- A Connecticut Yankee in King Arthur's Court
 - The Mysterious Stranger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3778,21 +3778,21 @@ A: Puddnhead Wilson
 - Life on the Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Mark Twain book is the following quote from: Tom lost his temper. I notice a person most always does that’s got laid out in an argument. He told us to shut up.?
+Q: What Mark Twain book is the following quote from: "Tom lost his temper. I notice a person most always does that's got laid out in an argument. He told us to shut up."?
 A: Tom Sawyer Abroad
 - Innocents Abroad
 - Captain Stormfield Visists Heaven
 - The Adventures of Tom Sawyer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: From which Mark Twain book does the following line come: “I never felt so filled with a blessed peace as I did yesterday - when I learned that Michangelo was dead.?
+Q: From which Mark Twain book does the following line come: "I never felt so filled with a blessed peace as I did yesterday - when I learned that Michangelo was dead."?
 A: The Innocents Abroad
 - The Prince and the Pauper
 - Roughing it
 - Life on the Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What book by Mark Twain is the following excerpt from: If man could be crossed with a cat - it would improve man - but it would deteriorate the cat.?
+Q: What book by Mark Twain is the following excerpt from: "If man could be crossed with a cat - it would improve man - but it would deteriorate the cat."?
 A: The Autobiography of Mark Twain
 - Puddnhead Wilson
 - Life on the Mississippi
@@ -3806,21 +3806,21 @@ A: Pudd nhead Willson
 - The Innocents Abroad
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What book does the following quote come from: You don't know me without you have read a book by the name of The Adventures of Tom Sawyer, but that aint no matter. ?
+Q: What book does the following quote come from: "You don't know me without you have read a book by the name of The Adventures of Tom Sawyer, but that ain't no matter."?
 A: Huckleberry Finn
 - The Gilded Age
 - Letters From the Earth
 - Life on the Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: I came in with Halleys Comet...it will be the greatest disappointment of my life if I don't go out with it. is a quote from what book by Mark Twain?
+Q: "I came in with Halley's Comet...it will be the greatest disappointment of my life if I don't go out with it." is a quote from what book by Mark Twain?
 A: The Autobiography of Mark Twain
 - Tom Sawyer
 - The Gilded Age
 - Letters From the Earth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Mark Twain book is the following line from: All right, then, Ill go to hell!?
+Q: What Mark Twain book is the following line from: "All right, then, I'll go to hell!"?
 A: Huckleberry Finn
 - Life on the Mississippi
 - Captain Stormfield Visits Heaven
@@ -3855,7 +3855,7 @@ A: The Beholders
 - A Supermarket in California
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This poet wrote the poems Moss Gathering and My Papas Waltz in 1948 and Elegy for Jane in 1953.
+Q: This poet wrote the poems Moss Gathering and My Papa's Waltz in 1948 and Elegy for Jane in 1953.
 A: Theodore Roethke
 - Gwendolyn Brooks
 - Robert Hayden
@@ -3890,14 +3890,14 @@ A: The Grapes of Wrath
 - Of Mice and Men
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the sequel to John Steinbecks 1945 book Cannery Row.
+Q: Name the sequel to John Steinbeck's 1945 book "Cannery Row".
 A: Sweet Thursday
 - The Pearl
 - The Wayward Bus
 - East of Eden
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was John Steinbecks first published novel?
+Q: What was John Steinbeck's first published novel?
 A: Cup of Gold
 - Tortilla Flat
 - The Red Pony
@@ -3995,7 +3995,7 @@ A: Heart Attack
 - Natural causes-old age
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the names of Rolands mother and father in The Dark Tower series?
+Q: What are the names of Roland's mother and father in The Dark Tower series?
 A: Gabrielle and Steven
 - Gabrielle and Roland
 - Gillian and Roland
@@ -4004,19 +4004,19 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following Steven King books is not connected to the Dark Tower series?
 A: They are all connected.
-- Salems Lot
+- Salem's Lot
 - The Eye of the Dragon
 - Rose Madder
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the book that contained the short story The Little Sisters of Eluria, a prequel to The Gunslinger?
-A: Everything’s Eventual
+Q: What was the name of the book that contained the short story "The Little Sisters of Eluria", a prequel to The Gunslinger?
+A: Everything's Eventual
 - Nightmares and Dreamscapes
 - Skeleton Crew
 - Different Seasons
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Oscar Wilde is associated with this art movement that began in the late Victorian period and is considered to have ended with Oscar Wildes trial in in 1895.
+Q: Oscar Wilde is associated with this art movement that began in the late Victorian period and is considered to have ended with Oscar Wilde's trial in in 1895.
 A: Aestheticism
 - Art Nouveau
 - Neo-Classicism
@@ -4030,14 +4030,14 @@ A: gross indecency
 - sexual assault
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This literary work, whose preface ends with the sentence, All art is quite useless, is Oscar Wildes only published novel.
+Q: This literary work, whose preface ends with the sentence, All art is quite useless, is Oscar Wilde's only published novel.
 A: The Picture of Dorian Gray
 - A Woman of No Importance
 - The Importance of Being Earnest
 - The Canterville Ghost
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What drama film, starring Scarlett Johansson as Meg Windermere, is based on Oscar Wildes play Lady Windermeres Fan?
+Q: What drama film, starring Scarlett Johansson as Meg Windermere, is based on Oscar Wilde's play "Lady Windermere's Fan"?
 A: A Good Woman
 - The Nanny Diaries
 - The Other Boleyn Girl
@@ -4051,7 +4051,7 @@ A: Salome
 - An Ideal Husband
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: While in prison Oscar Wilde wrote De Profundis, an extended letter in which he expressed his bitter criticism towards this English author, better known as Wildes intimate friend.
+Q: While in prison Oscar Wilde wrote De Profundis, an extended letter in which he expressed his bitter criticism towards this English author, better known as Wilde's intimate friend.
 A: Lord Alfred Douglas
 - Lord Alfred Tennyson
 - Matthew Arnold
@@ -4061,25 +4061,25 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which characters created by Oscar Wilde are not correctly paired with the literary work?
 A: Salome - Simone Grosso, Beatrice
 - The Picture of Dorian Gray - Basil Hallward, Sybil Vane
-- Lady Windermeres Fan - Mrs Erlynne, Lord Darlington
+- Lady Windermere's Fan - Mrs Erlynne, Lord Darlington
 - The Importance of Being Earnest - Gwendolen Fairfax, Algernon (Algy) Moncrieff
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name the witty nobleman who conveys to Dorian Gray his view of indulgent hedonism in one of Oscar Wildes most famous works?
+Q: Name the witty nobleman who conveys to Dorian Gray his view of indulgent hedonism in one of Oscar Wilde's most famous works?
 A: Henry Wotton
 - Basil Hallward
 - Alan Campbell
 - James Vane
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete the following statement made by one of Oscar Wildes characters: Nothing makes one so vain as being told one is ..............
+Q: Complete the following statement made by one of Oscar Wilde's characters: "Nothing makes one so vain as being told one is ..."
 A: a sinner
 - a genius
 - beautiful
 - a good lover
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Stephen Kings novel The Dark Tower, Mordred has the ability to transform himself into what type of creature?
+Q: In Stephen King's novel "The Dark Tower", Mordred has the ability to transform himself into what type of creature?
 A: Spider
 - Wolf
 - Crow
@@ -4095,19 +4095,19 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the final novel of The Dark Tower series, Jake, Roland and Oy travel to Maine in 1999 to do what important task?
 A: Save the life of Stephen King
-- Deliver a rose to Jakes dying mother
+- Deliver a rose to Jake's dying mother
 - Open the Tet Corporation Tower
 - Close a tear between the worlds that was causing strange creatures to enter 1999
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When close to his goal, The Dark Tower, Roland is attacked by Mordred. Who saves Rolands life, but dies in the process?
+Q: When close to his goal, The Dark Tower, Roland is attacked by Mordred. Who saves Roland's life, but dies in the process?
 A: Oy
 - Eddie
 - Jake
 - Susannah
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Shakespearean character usurped the throne by murdering his brother and then married the late kings widow?
+Q: What Shakespearean character usurped the throne by murdering his brother and then married the late king's widow?
 A: Claudius
 - Julius Caesar
 - Polonius
@@ -4121,7 +4121,7 @@ A: King Duncan
 - King Kenneth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This character, often regarded as one of Shakespeares most malevolent villains, is an expert manipulator, who states, I am not what I am.
+Q: This character, often regarded as one of Shakespeare's most malevolent villains, is an expert manipulator, who states, I am not what I am.
 A: Iago
 - Polonius
 - Claudius
@@ -4135,28 +4135,28 @@ A: Shylock
 - Antonio
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This character, who commits a number of villainous acts throughout the course of the play King Lear, is the illegitimate son of the Earl of Gloucester.
+Q: This character, who commits a number of villainous acts throughout the course of the play "King Lear", is the illegitimate son of the Earl of Gloucester.
 A: Edmund
 - Antonio
 - Edgar
 - Philip
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What character from the play Julius Caesar incites the conspiracy against Caesar and plays a leading role in his assassination?
+Q: What character from the play "Julius Caesar" incites the conspiracy against Caesar and plays a leading role in his assassination?
 A: Cassius
 - Brutus
 - Taurus
 - Arviragus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name King Lears brutal son-in-law who gouged out Gloucesters eyes in Shakespeares tragedy King Lear.
+Q: Name King Lear's brutal son-in-law who gouged out Gloucester's eyes in Shakespeare's tragedy King Lear.
 A: Duke of Cornwall
 - Duke of Burgundy
 - Edmund
 - Earl of Kent
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the play Cymbeline, this dishonest Roman soldier tricked Posthumos into believing that he had seduced his wife, Imogen.
+Q: In the play "Cymbeline", this dishonest Roman soldier tricked Posthumos into believing that he had seduced his wife, Imogen.
 A: Iachimo
 - Philario
 - Brutus
@@ -4170,14 +4170,14 @@ A: Much Ado About Nothing
 - Measure for Measure
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why does the group of eco-terrorists, featured in the book Ark Angel, call themselves Force Three?
+Q: Why does the group of eco-terrorists, featured in the book "Ark Angel", call themselves Force Three?
 A: The Earth is the third nearest planet to the sun.
 - It does not say.
 - The group has three main goals.
 - When the group was created, there were three members in it.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Ark Angel, what are the nicknames Alex Rider gives to the four men who break into St. Dominics hospital looking for Paul Drevin?
+Q: In the book "Ark Angel", what are the nicknames Alex Rider gives to the four men who break into St. Dominic's hospital looking for Paul Drevin?
 A: Combat Jacket, Spectacles, Steel Watch, Silver Tooth
 - Canvas Jacket, Spectacles, Steel Watch, Silver Tooth
 - Canvas Jacket, Spectacles, Metal Watch, Silver Tooth
@@ -4191,7 +4191,7 @@ A: Russia and China
 - Europe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Ark Angel, what natural disaster does Alex Rider think would occur if the leader of Force Three was to sneeze?
+Q: In the novel "Ark Angel", what natural disaster does Alex Rider think would occur if the leader of Force Three was to sneeze?
 A: Earthquake
 - Landslide
 - Tsunami
@@ -4199,13 +4199,13 @@ A: Earthquake
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In the sixth book in the Alex Rider series, what were Force Three going to send with the ransom note to Nikolei Drevin in order to show him that they meant business?
-A: One of their captives fingers.
-- One of their captives toes.
+A: One of their captives' fingers.
+- One of their captives' toes.
 - A picture of their captive.
-- A lock of their captives hair.
+- A lock of their captives' hair.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Alexs guardian in the novel Ark Angel?
+Q: What was the name of Alex's guardian in the novel "Ark Angel"?
 A: Jack Starbright
 - Mrs. Jones
 - Alan Blunt
@@ -4219,7 +4219,7 @@ A: Maria
 - Mildred
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During the Peace of Amiens,” fictional adventure series character Hornblower is beached and penniless. How does Hornblower make ends meet during this period?
+Q: During the "Peace of Amiens," fictional adventure series character Hornblower is beached and penniless. How does Hornblower make ends meet during this period?
 A: Playing whist
 - Gambling on horses
 - Prize fighting
@@ -4233,21 +4233,21 @@ A: Trenton, New Jersey
 - San Francisco, California
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the occupation of Janet Evanovichs character Stephanie Plum?
+Q: What is the occupation of Janet Evanovich's character Stephanie Plum?
 A: bounty hunter
 - police officer
 - spy
 - pastry chef
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Stephanie Plum series of novels, what is the name of the plus-sized black woman who sometimes is Stephanies partner?
+Q: In the Stephanie Plum series of novels, what is the name of the plus-sized black woman who sometimes is Stephanie's partner?
 A: Lula
 - Latasha
 - Lila
 - Laila
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Janet Evanovichs series of books, Stephanie Plums relationship with her boyfriend is often overshadowed by her crush on this character.
+Q: In Janet Evanovich's series of books, Stephanie Plum's relationship with her boyfriend is often overshadowed by her crush on this character.
 A: Ranger
 - Vinnie
 - Alex
@@ -4261,7 +4261,7 @@ A: Big Blue
 - Big Betsy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the job of Stephanies boyfriend in the Stephanie Plums series of novels?
+Q: What is the job of Stephanie's boyfriend in the Stephanie Plums series of novels?
 A: a police officer
 - a lifeguard
 - an EMS
@@ -4331,8 +4331,8 @@ A: Creation fo the Orcs
 - Deception of the Elves
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the names of the Three Kindreds of Elves in Toliens fictional universe?
-A: Vanya, Noldor , and Teleri
+Q: What are the names of the Three Kindreds of Elves in Tolien's fictional universe?
+A: Vanya, Noldor, and Teleri
 - Tanya, Ronald, and Valeri
 - Noldor, Baldar, and Teleporn
 - Vanwe, Manwe, and Elwe
@@ -4373,14 +4373,14 @@ A: Oy
 - Aye
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the Dark Towere series of books, Eddie Dean mysteriously resembles which one of Rolands dead friends?
+Q: In the Dark Towere series of books, Eddie Dean mysteriously resembles which one of Roland's dead friends?
 A: Cuthbert Allgood
 - Alain Johns
 - Jamie de Curry
 - Randall Flagg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Rolands first love in The Dark Tower?
+Q: What is the name of Roland's first love in The Dark Tower?
 A: Susan Delgado
 - Mia
 - Detta Walker
@@ -4422,7 +4422,7 @@ A: The Gunslinger Born
 - The Last Gunslinger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the beginning of the novel Twilight, Isabella moved from Phoenix, Arizona to what city?
+Q: In the beginning of the novel "Twilight", Isabella moved from Phoenix, Arizona to what city?
 A: Forks, Washington
 - Baton Rouge, Louisiana
 - Miami, Florida
@@ -4436,7 +4436,7 @@ A: Eclipse
 - New Moon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Catcher in the Rye follows Holden Caulfields experiences in this city in the days following his expulsion from a fictional school in Pennsylvania.
+Q: The Catcher in the Rye follows Holden Caulfield's experiences in this city in the days following his expulsion from a fictional school in Pennsylvania.
 A: New York City
 - Philadelphia
 - Boston
@@ -4450,7 +4450,7 @@ A: phony
 - junk
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The protagonist of what movie is programmed to buy the novel The Catcher in the Rye whenever he sees it?
+Q: The protagonist of what movie is programmed to buy the novel "The Catcher in the Rye" whenever he sees it?
 A: Conspiracy Theory
 - Gattaca
 - The Fifth Element
@@ -4464,21 +4464,21 @@ A: John Lennon
 - Yoko Ono
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was written on Allies left-handed baseball glove, one of the most significant symbols in the novel The Catcher in the Rye?
+Q: What was written on Allie's left-handed baseball glove, one of the most significant symbols in the novel "The Catcher in the Rye"?
 A: poems
 - the name of his first girlfriend
 - the titles of his favourite books
 - the names of his siblings
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: J. D. Salingers novel The Catcher in the Rye opens in the week before this major holiday.
+Q: J. D. Salinger's novel "The Catcher in the Rye" opens in the week before this major holiday.
 A: Christmas
 - Thanksgiving Day
 - Memorial Day
 - Easter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was Nero Wolfes right-hand man?
+Q: Who was Nero Wolfe's right-hand man?
 A: Archie Goodwin
 - Theodore Horstmann
 - Fritz Brenner
@@ -4499,14 +4499,14 @@ A: Yellow
 - Blue
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Nero Wolfes fictional chef who lived in the basement of Wolfes brownstone and also served as majordomo and butler?
+Q: What was the name of Nero Wolfe's fictional chef who lived in the basement of Wolfe's brownstone and also served as majordomo and butler?
 A: Fritz Brenner
 - Nathaniel Parker
 - Archie Goodwin
 - Theodore Horstmann
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the newspaperman who helped fictional detective Nero Wolfe on occasion, and was one of the regular poker players.
+Q: Who was the newspaperman who helped fictional detective Nero Wolfe on occasion, and was one of the regular poker players?
 A: Lon Cohen
 - Nathaniel Parker
 - Saul Panzer
@@ -4520,21 +4520,21 @@ A: Purley Stebbins
 - Orrie Cather
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Nero Wolfes hobby, which he engaged in for four hours each day?
+Q: What was Nero Wolfe's hobby, which he engaged in for four hours each day?
 A: Raising orchids
 - Writing detective stories
 - Collecting stamps
 - Building intricate models
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the love interest of Nero Wolfes right-hand man?
+Q: Who was the love interest of Nero Wolfe's right-hand man?
 A: Lily Rowan
 - Carla Lovchen
 - Sally Colt
 - Del Bonner
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Nero Wolfes nemesis?
+Q: What was the name of Nero Wolfe's nemesis?
 A: Arnold Zeck
 - Anson Street
 - Albert Hall
@@ -4556,7 +4556,7 @@ A: Cramer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which short story is listed with the WRONG author?
-A: The Devils Advocate-John Grisham
+A: The Devil's Advocate-John Grisham
 - The Devil and Daniel Webster-Stephen Vincent Benet
 - The Spinoza of Market Street-Isaac Bashevis Singer
 - Babylon Reconstructed-F. Scott Fitzgerald
@@ -4566,7 +4566,7 @@ Q: What is the essential element of a short story?
 A: A short period of time is covered.
 - The description of scenery is used to paint a complete picture.
 - They open with a historic scene.
-- The complete description of the main characters psyche is used to set the scene.
+- The complete description of the main character's psyche is used to set the scene.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which term refers to a prose fiction work that is longer than a short story but shorter than a novel?
@@ -4584,7 +4584,7 @@ A: The Man Without a Country-E. E. Hale
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which short story ids listed with the WRONG author?
-A: A Man Called Horse-Louis LAmour
+A: A Man Called Horse-Louis L'Amour
 - Love in Old Clothes-H. C. Bunner
 - The Little Countess-Enrico Castlenuovo
 - The Attack on the Mill-Emile Zola
@@ -4597,7 +4597,7 @@ A: The Gift of Cochise-Leo G. Carroll
 - Dubliners-James Joyce
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is The Western Star from Agatha Christies short story The Adventure of The Western Star?
+Q: What is The Western Star from Agatha Christie's short story "The Adventure of The Western Star"?
 A: A jewel
 - A ship
 - A stage play
@@ -4606,47 +4606,47 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who is the murderer in Agatha Christies The Tragedy at Marsdon Manor?
 A: The widow of the dead man
-- The lover of the dead mans wife
+- The lover of the dead man's wife
 - It is a suicide
 - The brother of the dead man
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does Mr Bleibner die in Agatha Christies short story The Adventure of the Egyptian Tomb?
+Q: How does Mr Bleibner die in Agatha Christie's short story "The Adventure of the Egyptian Tomb"?
 A: Blood poisoning
 - Killed by a demon
 - Heart failure
 - Head trauma
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does Miss Violet Marsh have to do in order to inherit her Uncle Andrews possessions in Agatha Christies story The Case of the Missing Will?
+Q: What does Miss Violet Marsh have to do in order to inherit her Uncle Andrew's possessions in Agatha Christie's story The Case of the Missing Will?
 A: Prove her wits
 - Cut her long beautiful hair
 - Live as a beggar for one month
 - Remain unmarried for the rest of her life
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who killed the French Deputy Paul Deroulard in Agatha Christies short story The Chocolate Box?
+Q: Who killed the French Deputy Paul Deroulard in Agatha Christie's short story "The Chocolate Box"?
 A: His mother
 - His cousin
 - His wife
 - His doctor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What type of poison does Mrs. Merrowdene use in Agatha Christies short story Accident?
+Q: What type of poison does Mrs. Merrowdene use in Agatha Christie's short story "Accident"?
 A: Arsenic
 - Mouse poison
 - Lead
 - Atropine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the blue geranium mean according to the fortuneteller in Agatha Christies exciting short story The Blue Geranium?
+Q: What does the blue geranium mean according to the fortuneteller in Agatha Christie's exciting short story "The Blue Geranium"?
 A: Death
 - Adultery
 - Danger
 - Warning
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What word was written with a capital letter in the middle of a sentence in the letter from some Georgine in Agatha Christies story The Four Suspects?
+Q: What word was written with a capital letter in the middle of a sentence in the letter from some Georgine in Agatha Christie's story The Four Suspects?
 A: Honesty
 - Love
 - Again
@@ -4661,83 +4661,83 @@ A: Foxglove
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What work by Alexandre Dumas, Sr. inspired Hercules Poirot how to solve the case in The Augean Stables?
-A: The Queens Necklace
+A: The Queen's Necklace
 - The Gold Thieves
 - The Black Tulip
-- The Regents Daughter
+- The Regent's Daughter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who wrote the novel The Grapes of Wrath?
+Q: Who wrote the novel "The Grapes of Wrath"?
 A: John Steinbeck
 - John Ford
 - William Faulkner
 - Ernest Hemingway
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the main family in the novel The Grapes of Wrath and in the movie adaptation?
+Q: What is the name of the main family in the novel "The Grapes of Wrath" and in the movie adaptation?
 A: Joad
 - Galati
 - Darwell
 - Adams
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where do the main characters travel in the novel The Grapes of Wrath?
+Q: Where do the main characters travel in the novel "The Grapes of Wrath"?
 A: From Oklahoma to California
 - From rural Mississippi to Texas
 - From Chicago, Illinois to San Joaquin, California
 - From New York to Texas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these words best describes the attitudes of the novel The Grapes of Wrath?
+Q: Which of these words best describes the attitudes of the novel "The Grapes of Wrath"?
 A: Pro-labor
 - Pro-big business
 - Anti-union
 - Anti-American
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the original movie The Grapes of Wrath, the part of Jim Casey, the ex-minister is played by an actor with this last name.
+Q: In the original movie "The Grapes of Wrath", the part of Jim Casey, the ex-minister is played by an actor with this last name.
 A: Carradine
 - Fonda
 - Alda
 - Douglas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of the characters in the novel and movie The Grapes of Wrath had this unusual name.
+Q: One of the characters in the novel and movie "The Grapes of Wrath" had this unusual name.
 A: Rose of Sharon
 - Chicago Louie
 - Tainia
 - Brooklyn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What animal is used in the novel The Grapes of Wrath to symbolize the familys problems?
+Q: What animal is used in the novel "The Grapes of Wrath" to symbolize the family's problems?
 A: Turtle
 - Wolf
 - Dog
 - Horse
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What two objects are used in the novel The Grapes of Wrath to symbolize evil?
+Q: What two objects are used in the novel "The Grapes of Wrath" to symbolize evil?
 A: the tractor and the slot machine
 - the car and the bank
 - the telephone and the gun
 - the gun and the tractor
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Find the correct statement about the original movie The Grapes of Wrath.
+Q: Find the correct statement about the original movie "The Grapes of Wrath".
 A: The director refused to let anyone use makeup for the movie.
 - The character of Nick Adams was played by Robert J. Douglas.
 - The producer had to raise $5,000,000 to make this movie.
 - Frank Galatai was portrayed by Robert J. Douglas.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following banned the movie The Grapes of Wrath?
+Q: Which of the following banned the movie "The Grapes of Wrath"?
 A: Josef Stalin
 - Nikita Khrushchev
 - Charles de Gaulle
 - Adolf Hitler
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these performers did not write a song based on the novel The Grapes of Wrath?
+Q: Which of these performers did not write a song based on the novel "The Grapes of Wrath"?
 A: Bob Dylan
 - Woody Guthrie
 - Kris Kristofferson
@@ -4779,14 +4779,14 @@ A: Robert Frost
 - Wallace Stevens
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Pulitzer Prize-winning work, written in Cuba by Ernest Hemingway, was also an important factor in Hemingways selection for the 1954 Nobel Prize in Literature.
+Q: This Pulitzer Prize-winning work, written in Cuba by Ernest Hemingway, was also an important factor in Hemingway's selection for the 1954 Nobel Prize in Literature.
 A: The Old Man and the Sea
 - Fiesta
 - A Farewell to Arms
 - For Whom the Bell Tolls
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What Gus Van Sant movie mentions a fictional Pulitzer Prize-winning novel, titled Avalon Landing?
+Q: What Gus Van Sant movie mentions a fictional Pulitzer Prize-winning novel, titled "Avalon Landing"?
 A: Finding Forrester
 - My Own Private Idaho
 - Psycho
@@ -4800,7 +4800,7 @@ A: Wynton Marsalis
 - Miles Davis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who portrays Joseph Pulitzer, the founder of the Pulitzer Prize, in the 1992 Disney film musical, Newsies?
+Q: Who portrays Joseph Pulitzer, the founder of the Pulitzer Prize, in the 1992 Disney film musical, "Newsies"?
 A: Robert Duvall
 - Sean Connery
 - Christian Bale
@@ -4821,28 +4821,28 @@ A: Will
 - Moxie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book The Subtle Knife what is the name of the city Lyra finds herself in, in the new world?
+Q: In the book "The Subtle Knife" what is the name of the city Lyra finds herself in, in the new world?
 A: CittGazze
 - Oxford
 - Bolvanger
 - Aeshthaer
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book, The Subtle Knife by Phillip Pullman, who is Will Parrys father?
+Q: In the book, "The Subtle Knife" by Phillip Pullman, who is Will Parry's father?
 A: Stanislaus Grumman
 - Lord Asriel
 - Lee Scoresby
 - Sir Walter
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the alethiometer tell Lyra she must do, in the book The Subtle Knife?
+Q: What does the alethiometer tell Lyra she must do, in the book "The Subtle Knife"?
 A: Help Will find his father
 - Find Lord Asriel
 - Search for a scholar who knows about dust
 - Find The Subtle Knife
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In The Subtle Knife” Angelica’s younger brother is Paolo. Who is her older brother?
+Q: In "The Subtle Knife" Angelica's younger brother is Paolo. Who is her older brother?
 A: Tullio
 - Will
 - Oliver Payne
@@ -4877,28 +4877,28 @@ A: New York City
 - Boston
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Tales of a Fourth Grade Nothing, what was the name of the turtle Peter got at Jimmy Fargos birthday party?
+Q: In Tales of a Fourth Grade Nothing, what was the name of the turtle Peter got at Jimmy Fargo's birthday party?
 A: Dribble
 - Buster
 - Pickle
 - speedy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Tales of a Fourth Grade Nothing, what big account did Peters father lose because of Fudge?
+Q: In the book "Tales of a Fourth Grade Nothing", what big account did Peter's father lose because of Fudge?
 A: Juicy-O
 - Jelly-Yum
 - Juice-Pop
 - Jell-O
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Fudges real name in the novel Tales of a Fourth Grade Nothing?
+Q: What is Fudge's real name in the novel "Tales of a Fourth Grade Nothing"?
 A: Farley Drexel Hatcher
 - Frank Oslow Hatcher
 - Franklin Osmond Hatcher
 - Bartholomew Isaac Hatcher
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What did Fudge do to Peters turtle in the book Tales of a Fourth Grade Nothing?
+Q: What did Fudge do to Peter's turtle in the book "Tales of a Fourth Grade Nothing"?
 A: He swallowed it.
 - He dropped it out of the window.
 - He hit it with a hammer.
@@ -4922,123 +4922,123 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Who said there was a missing four-year-old in the building?
 A: a security guard
 - a fisherman
-- Peter and Fudges father
+- Peter and Fudge's father
 - a waitress
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What did Fudges father dump on top of his head in the book Tales of a Fourth Grade Nothing?
+Q: What did Fudge's father dump on top of his head in the book "Tales of a Fourth Grade Nothing"?
 A: cornflakes
 - chowder
 - cheerios
 - chips
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the protagonists occupation in the novel, The Mezzanine?
+Q: What is the protagonist's occupation in the novel, "The Mezzanine"?
 A: Office Worker
 - Food Services Employee
 - Courier
 - Statistician
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When does the action in the novel, The Mezzanine take place?
-A: During the protagonists lunch hour
+Q: When does the action in the novel, "The Mezzanine" take place?
+A: During the protagonist's lunch hour
 - During the 10 A.M. coffee break
 - Spring of 1987
-- During the protagonists morning commute to work
+- During the protagonist's morning commute to work
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where does most of the action in the novel The Mezzanine take place?
-A: In the protagonists mind
+Q: Where does most of the action in the novel "The Mezzanine" take place?
+A: In the protagonist's mind
 - In line at the office supply store.
 - On a park bench outside the office.
 - On the escalator in the Mezzanine.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following does not happen with the protagonist in the novel, The Mezzanine?
+Q: Which of the following does not happen with the protagonist in the novel, "The Mezzanine"?
 A: He eats a hamburger
 - He rides an escalator.
 - He buys shoelaces at CVS.
 - He sits on a park bench across from the office.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Why does the protagonist buy new shoelaces in the novel, The Mezzanine?
+Q: Why does the protagonist buy new shoelaces in the novel, "The Mezzanine"?
 A: He broke one earlier that morning.
 - He did it on impulse.
-- Hes buying them for a co-worker.
+- He's buying them for a co-worker.
 - His wife asked him to.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What object in the mens room does the author discuss in great detail in the novel The Mezzanine?
+Q: What object in the men's room does the author discuss in great detail in the novel "The Mezzanine"?
 A: The hand drying air machine.
 - The toilet handle.
 - The faucets on the sink.
 - The mirror above the sink.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who tells Buck about Tsions family being murdered in the novel Nicolae?
+Q: Who tells Buck about Tsion's family being murdered in the novel "Nicolae"?
 A: Chaim
 - Rayford
 - Hattie
 - Nicolae
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: During the Wrath of the Lamb, how does Tsion get separated from Buck in the novel Nicolae?
+Q: During the Wrath of the Lamb, how does Tsion get separated from Buck in the novel "Nicolae"?
 A: The shelter Tsion is hiding in is caved in
 - Buck is arrested
 - Tsion is arrested
 - Buck gets lost looking for his wife
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Nicolae, where is Amanda during The Wrath of the Lamb?
+Q: In the novel "Nicolae", where is Amanda during The Wrath of the Lamb?
 A: She is flying back to New Babylon when the wrath of the lamb occurs
 - She is on a train when the wrath of the lamb occurs
 - She is on a ship when the wrath of the lamb occurs
 - She is on the ground when the wrath of the lamb occurs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Among the new characters introduced in the novel Nicolae is Mac Macullum. What is Macs job?
+Q: Among the new characters introduced in the novel "Nicolae" is Mac Macullum. What is Mac's job?
 A: He is First Officer of the Condor 216
 - He is Minister of Propaganda for Nicolae Carpathia
 - He is a military advisor
 - He is employed as a peace keeper
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: As the novel Nicolae ends, which 2 members of the Tribulation Force are unaccounted for?
+Q: As the novel "Nicolae" ends, which 2 members of the Tribulation Force are unaccounted for?
 A: Chloe and Amanda
 - Amanda and Buck
 - Chloe and Rayford
 - Chloe and Buck
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who are Dr. Malones new friends in The Amber Spyglass?
+Q: Who are Dr. Malone's new friends in The Amber Spyglass?
 A: Mulefa
 - Gallevespians
 - Tualapi
 - Consistorial Court
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What role will Dr. Malone play in Lyras destiny, in The Amber Spyglass?
+Q: What role will Dr. Malone play in Lyra's destiny, in The Amber Spyglass?
 A: The Serpent
 - Adam
 - Eve
 - God
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who are Lyra and Wills new guardians in The Amber Spyglass?
+Q: Who are Lyra and Will's new guardians in The Amber Spyglass?
 A: Chevalier Tialys and Lady Salmakia
 - Dr. Malone and Father Gomez
 - Serafina Pekkala and Ruta Skadi
 - Iorek Byrnisen and Lee Scoresby
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How does Lyra betray Pantalaimon in the book The Amber Spyglass?
+Q: How does Lyra betray Pantalaimon in the book "The Amber Spyglass"?
 A: She travels to the land of the dead without him.
 - She gives him to Mrs. Coulter to fight Lord Asriel.
 - She gives him to Lord Asriel to fight Metatron.
 - She has him severed from her.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which character of the book The Amber Spyglass sacrifices his/her life to save Lyra?
+Q: Which character of the book "The Amber Spyglass" sacrifices his/her life to save Lyra?
 A: Both Lord Asriel and Mrs. Coulter
 - Lord Asriel
 - Neither of them
@@ -5052,7 +5052,7 @@ A: With Stories of Love
 - With Stories of Knowledge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which character of the novel The Amber Spyglass calls Lyra to the Land of the Dead?
+Q: Which character of the novel "The Amber Spyglass" calls Lyra to the Land of the Dead?
 A: Roger
 - John Parry
 - Lee Scoresby
@@ -5073,7 +5073,7 @@ A: They open a door to a new world for the dead to escape.
 - They destroy the boatsmen to the land of the dead.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the price the dead must pay for the Harpys guidance in The Amber Spyglass?
+Q: What is the price the dead must pay for the Harpy's guidance in The Amber Spyglass?
 A: True stories of their life
 - A kiss
 - Two silver pieces; one for each eye
@@ -5094,77 +5094,77 @@ A: A pine marten
 - A hummingbird
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the code name of the former head of the British Secret Service, who died of a heart attack a year prior to the events outlined in the book Tinker, Tailor, Soldier, Spy?
+Q: What was the code name of the former head of the British Secret Service, who died of a heart attack a year prior to the events outlined in the book "Tinker, Tailor, Soldier, Spy"?
 A: Control
 - Chief
 - M
 - C
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the phrase Tinker, Tailor, Soldier, Spy refer to in the novel of the same name?
+Q: What does the phrase "Tinker, Tailor, Soldier, Spy" refer to in the novel of the same name?
 A: code names for the British Intelligence Officers suspected of being the traitor
 - a pass phrase used to identify friendly agents.
 - an encryption key used to decipher intelligence material
 - names of safe-houses used by the British Secret Service.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is wrong with Meggies mother in the novel Inkspell?
+Q: What is wrong with Meggie's mother in the novel "Inkspell"?
 A: She became mute.
 - She cannot hear.
 - She is mentally disable.
 - She is retarted.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Meggies mothers name in the book Inkspell?
+Q: What is Meggie's mother's name in the book "Inkspell"?
 A: Resa
 - Diane
 - Sally
 - Jenny
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Inkspell, what animal always goes around with the black prince?
+Q: In the novel "Inkspell", what animal always goes around with the black prince?
 A: A bear
 - A tiger
 - A dog
 - A snake
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book Inkspell, whose house do Meggie and her parents live in?
-A: Elinors house
+Q: In the book "Inkspell", whose house do Meggie and her parents live in?
+A: Elinor's house
 - A house that they own
-- Meggies aunts house
-- Meggies uncles house
+- Meggie's aunt's house
+- Meggie's uncle's house
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does Farid secretly call Orpheus in the book Inkspell?
+Q: What does Farid secretly call Orpheus in the book "Inkspell"?
 A: Cheeseface
 - Moonhead
 - Junkface
 - Fatty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Capricorns mothers name in the book Inkspell?
+Q: What is Capricorn's mother's name in the book "Inkspell"?
 A: Mortola
 - Julie
 - Tori
 - Meggie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the famous tight rope walker described in the novel Inkspell?
+Q: What is the name of the famous tight rope walker described in the novel "Inkspell"?
 A: Cloud-Dancer
 - Sheer-Pearl
 - Billy
 - Ravenclaw
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does Inkspell character Dustfinger call Meggies father?
+Q: What does Inkspell character Dustfinger call Meggie's father?
 A: Silvertongue
 - Smelly
 - Killertongue
 - Bigfoot
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the author of the novel Inkspell?
+Q: Who is the author of the novel "Inkspell"?
 A: Cornelia Funke
 - Frank Baum
 - Judy Blume
@@ -5206,14 +5206,14 @@ A: Alexandre Dumas, Sr.
 - Alexandre Chatrian
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the reason for Jules Vernes permanent limp with his left leg?
+Q: What was the reason for Jules Verne's permanent limp with his left leg?
 A: He was shot.
 - He tripped in his cat and broke his leg.
 - He fell down a staircase.
 - He was born with it.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Jules Vernes publisher, Pierre-Jules Hetzel suggested that Verne make what kind of major changes in all of his works?
+Q: Jules Verne's publisher, Pierre-Jules Hetzel suggested that Verne make what kind of major changes in all of his works?
 A: Introducing a more optimistic tone
 - Employing more female characters
 - Using shorter sentences.
@@ -5238,7 +5238,7 @@ Q: What do the initials T. S. stand for in the name of the famous poet T. S. Eli
 A: Thomas Stearns
 - Tory Saunders
 - Terry Stephens
-- Theodore Sallings
+- Theodore Salling's
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: T. S. Eliot attended this prestigious Ivy League college, editing its literary magazine with Pulitzer- winning poet Conrad Aiken.
@@ -5251,7 +5251,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: In April 1915, T. S. Eliot met Vivienne Haigh-Wood, a governess in Cambridge. They were married on 26 June 1915. Where were they married?
 A: In a local register office
 - At the Eliot family church outside of Boston
-- At Eliots family home in St. Louis
+- At Eliot's family home in St. Louis
 - At a church in Oxford
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -5262,14 +5262,14 @@ A: The Love Song of J. Alfred Prufrock
 - The Cocktail Party
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In his book Lies and the Lying Liars Who Tell Them, Al Franken refers to this radio talk show host as a Big Fat Idiot.
+Q: In his book "Lies and the Lying Liars Who Tell Them", Al Franken refers to this radio talk show host as a Big Fat Idiot.
 A: Rush Limbaugh
 - Sean Hannity
 - Ed Schultz
-- Bill OReilly
+- Bill O'Reilly
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In his book Lies and the Lying Liars Who Tell Them, Franken writes that these two words are Bill OReillys answer to any intelligent liberal comment.
+Q: In his book "Lies and the Lying Liars Who Tell Them", Franken writes that these two words are Bill O'Reillys answer to any intelligent liberal comment.
 A: shut up
 - wrong again
 - dream on
@@ -5297,7 +5297,7 @@ A: New Hope Village Church
 - New Beginnings Church
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who coined the name Tribulation Force for the group portrayed in the second book of the series Left Behind?
+Q: Who coined the name Tribulation Force for the group portrayed in the second book of the series "Left Behind"?
 A: Chloe
 - Rayford
 - Bruce
@@ -5312,9 +5312,9 @@ A: Nicolae
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What stunning announcement does Hattie make near the end of Tribulation Force?
-A: She is pregnant with Nicolaes child.
+A: She is pregnant with Nicolae's child.
 - Her and Nicolae are getting married.
-- She is pregnant with Rayfords child.
+- She is pregnant with Rayford's child.
 - She is becoming a Christian.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -5325,7 +5325,7 @@ A: Bruce
 - Rayford
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Dick Franciss profession before he became a writer?
+Q: What was Dick Francis's profession before he became a writer?
 A: Jockey
 - Pharmacist
 - Bookmaker
@@ -5353,14 +5353,14 @@ A: He has only one hand.
 - He is blind.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Only two Dick Francis characters appear as the protagonist of more than one book. Sid Halley is one of them. Who is the other?
+Q: Only two Dick Francis' characters appear as the protagonist of more than one book. Sid Halley is one of them. Who is the other?
 A: Kit Fielding
 - William Derry
 - David Cleveland
 - Andrew Douglas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the profession of Charles Todd in the novel In the Frame?
+Q: What is the profession of Charles Todd in the novel "In the Frame"?
 A: Painter
 - Pilot
 - Architect
@@ -5381,7 +5381,7 @@ A: His horse fell.
 - It wasn't held that year.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the popular rumor that circulated about Dick Franciss books?
+Q: What was the popular rumor that circulated about Dick Francis's books?
 A: His wife wrote them.
 - He paid a ghostwriter to write them.
 - His son wrote them.
@@ -5395,21 +5395,21 @@ A: He began collaborating with his younger son Felix.
 - None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel The Clique, what school do the members of the Pretty Committee go to?
+Q: In the novel "The Clique", what school do the members of the Pretty Committee go to?
 A: OCD
 - DDR
 - WHMS
 - CCD
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is the Pretty Committees second in command in the book The Clique?
+Q: Who is the Pretty Committee's second in command in the book "The Clique"?
 A: Dylan
 - None of these
 - Massie
 - Alicia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who comes back with Alicia from Spain in Lisi Harrisons The Clique?
+Q: Who comes back with Alicia from Spain in Lisi Harrison's The Clique?
 A: Nina
 - Spencer
 - None of these
@@ -5465,11 +5465,11 @@ A: Pip
 - Wilkins Micawber
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This pragmatic and opportunistic literary hero is attracted by the pretty and coquettish Scarlett OHara.
+Q: This pragmatic and opportunistic literary hero is attracted by the pretty and coquettish Scarlett O'Hara.
 A: Rhett Butler
 - Oliver Mellors
 - Angel Clare
-- Gerald O’Hara
+- Gerald O'Hara
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This literary character, depicted by the Victorian writer Thomas Hardy, escapes with Tess, the woman he loves, although she had committed a murder.
@@ -5479,7 +5479,7 @@ A: Angel Clare
 - Alec dUrberville
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel ‘A Study In Scarlet’, the word ‘RACHE’ is written in blood on the wall of a deserted house beside a dead body. Name the literary detective who investigates the case.
+Q: In the novel "A Study In Scarlet", the word 'RACHE' is written in blood on the wall of a deserted house beside a dead body. Name the literary detective who investigates the case.
 A: Sherlock Holmes
 - Drury Lane
 - Hercule Poirot
@@ -5488,47 +5488,47 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In this famous play Claudius murders his brother, the King of Denmark, and marries the widowed Queen Gertrude.
 A: Hamlet
-- ‘The Merchant of Venice’
+- 'The Merchant of Venice'
 - King Lear
-- ‘The Tempest’
+- 'The Tempest'
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In this bestseller, based on a real case and written by Joe McGinnis, Jeffrey MacDonald is accused of killing his pregnant wife and two young daughters.
-A: ‘Fatal Vision’
-- ‘Red Harvest’
-- ‘The Thin Man’
-- ‘The Big Knockover’
+A: 'Fatal Vision'
+- 'Red Harvest'
+- 'The Thin Man'
+- 'The Big Knockover'
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of Jacks werewolf friend in the novel The Talisman?
+Q: What is the name of Jack's werewolf friend in the novel "The Talisman"?
 A: Wolf
 - Mike
 - Harry
 - Jojo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was one of Randall Flaggs nicknames in Stephen Kings novel The Stand?
+Q: What was one of Randall Flagg's nicknames in Stephen King's novel The Stand?
 A: the walking dude
 - the running man
 - Mutimbo
 - el diablo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Stephen Kings novel The Girl Who Loved Tom Gordon, what position did Tom Gordon play for the Boston Red Sox?
+Q: In Stephen King's novel "The Girl Who Loved Tom Gordon", what position did Tom Gordon play for the Boston Red Sox?
 A: relief picher
 - shortstop
 - catcher
 - right field
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Dolores Claiborne, what is the name of Dolores Claibornes daughter?
+Q: In the novel "Dolores Claiborne", what is the name of Dolores Claiborne's daughter?
 A: Selena St. George
 - Selena Claiborne
 - Crystal Claiborne
 - Anita Claiborne
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the mouse in the book The Green Mile?
+Q: What is the name of the mouse in the book "The Green Mile"?
 A: Mr. Jingles
 - Mr. Mousie
 - Mr. Bojangles
@@ -5542,7 +5542,7 @@ A: First
 - Third
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Is Wormtongue really sad when he sees the army of Uruk-Hai in the book, Lord of the Rings: The Two Towers?
+Q: Is Wormtongue really sad when he sees the army of Uruk-Hai in the book, "Lord of the Rings: The Two Towers"?
 A: Not in the least
 - Maybe
 - Yes
@@ -5605,7 +5605,7 @@ A: H.P. Lovecraft
 - C.J. Cherryh
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Devils Dictionary
+Q: The Devil's Dictionary
 A: Ambrose Bierce
 - Stephen King
 - Beelzebub
@@ -5621,26 +5621,26 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one of these plays by English poet and playwright William Shakespeare is not a comedy?
 A: Macbeth
-- A Midsummer Nights Dream
-- Loves Labours Lost
+- A Midsummer Night's Dream
+- Love's Labour's Lost
 - As You Like It
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one of these poems was written by American Modernist poet T. S. Eliot and describes his feeling of depression and pessimism about society after World War I?
 A: The Hollow Men
 - Childe Harold
-- The Times They Are a-Changin
+- The Times They Are a-Changin'
 - The Road Not Taken
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This American poet, born in 1874, won the Pulitzer Prize four times and recited his poem The Gift Outright at the inauguration of U.S. President John F. Kennedy.
+Q: This American poet, born in 1874, won the Pulitzer Prize four times and recited his poem "The Gift Outright" at the inauguration of U.S. President John F. Kennedy.
 A: Robert Frost
 - Robert Nesta Marley
 - Robert Louis Stevenson
 - Robert Burns
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Anglo-Scottish poet, author of Childe Harolds Pilgrimage, died in Greece where he participated in the fight for the countrys independence?
+Q: Which Anglo-Scottish poet, author of "Childe Harold's Pilgrimage", died in Greece where he participated in the fight for the country's independence?
 A: George Gordon Byron
 - Oscar Wilde
 - William Blake
@@ -5649,26 +5649,26 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which famous work by American poet Henry W. Longfellow was based on the legends of the Ojibway Indians?
 A: The Song of Hiawatha
-- Paul Reveres Ride
+- Paul Revere's Ride
 - The Evening Star
 - Evangeline
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which Norwegian band used William Blakes influential poem The Marriage of Heaven and Hell as lyrics for their 1998 album Themes from William Blakes The Marriage of Heaven and Hell?
+Q: Which Norwegian band used William Blake's influential poem The Marriage of Heaven and Hell as lyrics for their 1998 album "Themes from William Blake's The Marriage of Heaven and Hell"?
 A: Ulver
 - Immortal
 - Isengard
 - Dimmu Borgir
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which one of these poems from Walt Whitmans masterpiece collection Leaves of Grass was dedicated to U.S. President Abraham Lincoln?
+Q: Which one of these poems from Walt Whitman's masterpiece collection Leaves of Grass was dedicated to U.S. President Abraham Lincoln?
 A: O Captain! My Captain!
 - Out of the Cradle Endlessly Rocking
 - Song of Myself
 - I Sing the Body Electric
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The title of the 2004 movie Eternal Sunshine of the Spotless Mind was taken from the poem Eloisa to Abelard written by which English poet?
+Q: The title of the 2004 movie "Eternal Sunshine of the Spotless Mind" was taken from the poem "Eloisa to Abelard" written by which English poet?
 A: Alexander Pope
 - Percy Bysshe Shelley
 - Edgar Allan Poe
@@ -5684,7 +5684,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which novel does the evil Injun Joe appear?
 A: The Adventures of Tom Sawyer
-- A Connecticut Yankee in King Arthurs Court
+- A Connecticut Yankee in King Arthur's Court
 - The Man That Corrupted Hadleyburg
 - Letters From the Earth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5704,7 +5704,7 @@ A: The Celebrated Jumping Frog of Calaveras County
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Sir Boss is the protagonist of which novel?
-A: A Connecticut Yankee in King Arthurs Court
+A: A Connecticut Yankee in King Arthur's Court
 - Letters from the Earth
 - Roughing It
 - The Prince and the Pauper
@@ -5717,7 +5717,7 @@ A: The Adventures of Tom Sawyer
 - Huckleberry Finn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which novel did Mark Twain- Special Travelling Correspondent of the Alta appear?
+Q: In which novel did Mark Twain - Special Travelling Correspondent of the Alta appear?
 A: The Innocents Abroad
 - Life on the Mississippi
 - The Damned Human Race
@@ -5731,9 +5731,9 @@ A: Roughing It
 - The Gilded Age
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which novel do the Duke and the King do their best to swindle god-fearin folk?
+Q: In which novel do the Duke and the King do their best to swindle god-fearin' folk?
 A: Huckleberry Finn
-- A Connecticut Yankee in King Arthurs Court
+- A Connecticut Yankee in King Arthur's Court
 - A Tramp Abroad
 - The Mysterious Stranger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -5787,98 +5787,98 @@ A: Galway Kinnel
 - James Tate
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Twilight, Bellas dad Charlie buys her an old Chevy truck as a homecoming gift. What colour is it?
+Q: In the novel "Twilight", Bella's dad Charlie buys her an old Chevy truck as a homecoming gift. What colour is it?
 A: Red
 - Blue
 - Silver
 - Black
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Though it is girls choice, who asks Bella to the spring dance in the book Twilight?
+Q: Though it is girl's choice, who asks Bella to the spring dance in the book "Twilight"?
 A: All of these
 - Tyler Crowley
 - Mike Newton
 - Eric Yorkie
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Bella, the protagonist of the novel Twilight, is tracked by a vampire intent on killing her. What is his name?
+Q: Bella, the protagonist of the novel "Twilight", is tracked by a vampire intent on killing her. What is his name?
 A: James
 - Laurent
 - George
 - John
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In chapter 6 of the novel Twilight, Mike Newton organises a beach trip to this beach.
+Q: In chapter 6 of the novel "Twilight", Mike Newton organises a beach trip to this beach.
 A: First Beach
 - Forks Beach
 - Forrest Beach
 - La Push Beach
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Twilight, Carlisle found Edward whilst working in a hospital in Chicago. What was Edward dying of?
+Q: In the novel "Twilight", Carlisle found Edward whilst working in a hospital in Chicago. What was Edward dying of?
 A: Spanish Influenza
 - Tuberculosis
 - Typhoid Fever
 - Scarlet Fever
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What game do the Cullens play in the thunderstorm in the novel Twilight?
+Q: What game do the Cullens play in the thunderstorm in the novel "Twilight"?
 A: Baseball
 - Basketball
 - Football
 - Cricket
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel Twilight, who accompanied Bella, when she went to Phoenix to try escape the tracker?
+Q: In the novel "Twilight", who accompanied Bella, when she went to Phoenix to try escape the tracker?
 A: Alice and Jasper
 - Esme and Carlisle
 - Edward and Carlisle
 - Rosalie and Emmett
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of this poem by Edna St. Vincent Millay: My candle burns at both ends; It will not last the night; But ah, my foes, and oh, my friends- It gives a lovely light!?
+Q: What is the name of this poem by Edna St. Vincent Millay: My candle burns at both ends; It will not last the night; But ah, my foes, and oh, my friends - It gives a lovely light!?
 A: First Fig
 - Candlelight
 - Friends and Foes
 - Before Morning
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the full name of Bastian, the main character in the book The Neverending Story?
+Q: What is the full name of Bastian, the main character in the book "The Neverending Story"?
 A: None of these
 - Bastian Burrthar Buc
 - Bastian Benlazar Buz
 - Bastian Balzazar Bux
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Atreyu, one of the characters in the book The Neverending Story, is what kind of warrior?
+Q: Atreyu, one of the characters in the book "The Neverending Story", is what kind of warrior?
 A: Greenskin warrior
 - Orangeskin warrior
 - Blueskin warrior
 - Purpleskin warrior
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is Ygramuls secrete in the fantasy novel, The Neverending Story?
+Q: What is Ygramuls secrete in the fantasy novel, "The Neverending Story"?
 A: It has magic poison.
 - It is afraid of fire.
-- It is an elfs servant.
+- It is an elf's servant.
 - If direct sunlight hits it, it dies.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of dragon is Falkor in Michael Endes novel The Neverending Story?
+Q: What kind of dragon is Falkor in Michael Ende's novel The Neverending Story?
 A: A Luck dragon
 - A Holy dragon
 - A Mystic dragon
 - A Moon-light dragon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where did Atreyus horse die in the fantasy novel, The Neverending Story?
+Q: Where did Atreyu's horse die in the fantasy novel, "The Neverending Story"?
 A: in the Swamps of Sadness
 - in the Swamp of Misfortune
 - None of these
 - in the Swamp of Death
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book The Neverending Story, what kind of creature is Engywook?
+Q: In the book "The Neverending Story", what kind of creature is Engywook?
 A: Gnome
 - Goblin
 - Elf
@@ -5899,7 +5899,7 @@ A: The Call of the Wild
 - The Sea-Wolf
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The life of which character, depicted by Jack London, resembles very much the authors life?
+Q: The life of which character, depicted by Jack London, resembles very much the author's life?
 A: Martin Eden
 - Dick Forrest
 - Humphrey van Weyden
@@ -5934,11 +5934,11 @@ A: To Build a Fire
 - In the Forests of North
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following novels played a decisive role in Jack Londons life according to his own words, and turned him to literature when he was only eight years old?
-A: Ouidas Signa
-- Henry Adamss Democracy
+Q: Which of the following novels played a decisive role in Jack London's life according to his own words, and turned him to literature when he was only eight years old?
+A: Ouida's Signa
+- Henry Adams's Democracy
 - John Esten Cookes The Youth of Jefferson
-- Louisa May Alcotts Little Men
+- Louisa May Alcott's Little Men
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The main story in The Little Lady of the Big House (1916) by Jack London focuses on what?
@@ -5969,7 +5969,7 @@ A: Mordred
 - Galahad
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Jake and Father Callahan travel to New York of 1999 and store the Wizards Glass known as Black Thirteen in a deposit box under which famous building?
+Q: Jake and Father Callahan travel to New York of 1999 and store the Wizard's Glass known as Black Thirteen in a deposit box under which famous building?
 A: World Trade Center
 - Chrysler Building
 - Empire State Building
@@ -5984,7 +5984,7 @@ A: Calvin Tower, a bookstore owner
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: While in Maine, Roland and Eddie hear that they are near the home of the author Stephen King, a name that interests them because of the link with which book in their possession?
-A: Salems Lot
+A: Salem's Lot
 - The Stand
 - Desperation
 - Hearts in Atlantis
@@ -5997,7 +5997,7 @@ A: A bullet
 - A pendulum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: While he has Stephen King hypnotised, Roland implants an instruction in the authors mind, what is it?
+Q: While he has Stephen King hypnotised, Roland implants an instruction in the author's mind, what is it?
 A: To continue writing the Dark Tower series of novels
 - To collect a package from a location in New York City
 - To write an epic poem about Susan Delgado
@@ -6018,7 +6018,7 @@ A: Massachusetts
 - Virginia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Edgar Allan Poes first poem to be published?
+Q: What was Edgar Allan Poe's first poem to be published?
 A: The Raven
 - Eldorado
 - The Haunted Palace
@@ -6032,7 +6032,7 @@ A: US Army
 - Coast Guard
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was Edgar Allan Poes only completed novel?
+Q: What was Edgar Allan Poe's only completed novel?
 A: The Narrative of Arthur Gordon Pym of Nantucket
 - The Balloon Hoax
 - Eureka: A Pose Poem
@@ -6046,21 +6046,21 @@ A: I Carry Your Heart With Me
 - The City In The Sea
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of Edgar Allan Poes last book to be published?
+Q: What was the name of Edgar Allan Poe's last book to be published?
 A: Eureka
 - The Masque of the Red Death
 - The Pit and the Pendulum
 - Berenice
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the main characters daemon in the novel The Golden Compass?
+Q: What is the name of the main character's daemon in the novel "The Golden Compass"?
 A: Pantalaimon
 - Prantolemon
 - Prentaleman
 - Pancedelamon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the mysterious substance that is being researched in the North by Lord Asriel in Phillip Pullmans book The Golden Compass?
+Q: What is the mysterious substance that is being researched in the North by Lord Asriel in Phillip Pullman's book "The Golden Compass"?
 A: Dust
 - Fairy Blood
 - Smoke
@@ -6074,28 +6074,28 @@ A: Mrs. Coulter
 - Mr. Scoresby
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the book The Golden Compass, who is the main characters best friend that turns up missing?
+Q: In the book "The Golden Compass", who is the main character's best friend that turns up missing?
 A: Roger
 - Tony
 - Iorek
 - Billy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In The Golden Compass, what is Lyras daemons favorite form to sleep in?
+Q: In The Golden Compass, what is Lyra's daemon's favorite form to sleep in?
 A: Ermine
 - Canary
 - Tiny Lion
 - Moth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel The Golden Compass, what do the storytellers call those on the General Oblation Board?
+Q: In the novel "The Golden Compass", what do the storytellers call those on the General Oblation Board?
 A: Gobblers
 - The Skraelings
 - Panserbjorne
 - Oblates
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who is Lyras uncle in Philip Pullmans novel The Golden Compass?
+Q: Who is Lyra's uncle in Philip Pullman's novel "The Golden Compass"?
 A: Lord Asriel
 - The Librarian
 - Tony Makarios
@@ -6109,21 +6109,21 @@ A: Liverpool
 - Chester
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Clive Barkers book Weaveworld, what is the name of the magical world which lies woven within a rug?
+Q: In Clive Barker's book "Weaveworld", what is the name of the magical world which lies woven within a rug?
 A: The Fugue
 - The Scourge
 - The Kingdom
 - The Ararat
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The novel Weaveworld was made into a comic series in 1991, published by which comic house?
+Q: The novel "Weaveworld" was made into a comic series in 1991, published by which comic house?
 A: Epic Comics
 - Marvel Comics
 - Crossgen Comics
 - D C Comics
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of the magic sea in the book The Great and Secret Show?
+Q: What is the name of the magic sea in the book "The Great and Secret Show"?
 A: Quiddity
 - Ataraxia
 - Aquaratine
@@ -6166,10 +6166,10 @@ A: Samuel Vimes
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which one of these is not a guild from the fictional city of Ankh-Morpork?
-A: Sewer Workers Guild
+A: Sewer Workers' Guild
 - Seamstresses Guild
-- Assassins Guild
-- Fools Guild
+- Assassin's Guild
+- Fool's Guild
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Cohen the Barbarian, the greatest hero that Discworld has ever produced, is about 90 years old. He thinks that which one of these is not one of the greatest things in life?
@@ -6179,28 +6179,28 @@ A: A lovely bit of music
 - Soft lavatory paper
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What popular musical was parodied by Terry Pratchetts 18th Discworld book, Maskerade?
+Q: What popular musical was parodied by Terry Pratchett's 18th Discworld book, Maskerade?
 A: The Phantom of the Opera
 - Oklahoma
 - Cats
 - The Sound of Music
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Discworld, the fictional planet on which Terry Pratchetts famous series of novels is set, is carried on the back of four great space elephants. What are the elephants standing on?
+Q: Discworld, the fictional planet on which Terry Pratchett's famous series of novels is set, is carried on the back of four great space elephants. What are the elephants standing on?
 A: ATuin, the star turtle
 - Four space mice
 - Nothing
 - The Milky Way
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What pen name did Isaac Asimov use for his science fiction series for teenagers titled Lucky Starr?
+Q: What pen name did Isaac Asimov use for his science fiction series for teenagers titled "Lucky Starr"?
 A: Paul French
 - Ivan Efremov
 - Richard Philips
 - John Riverside
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Isaac Asimov and these other two writers were considered the Big Three science-fiction writers during Asimovs lifetime.
+Q: Isaac Asimov and these other two writers were considered the Big Three science-fiction writers during Asimov's lifetime.
 A: Robert A. Heinlein and Arthur C. Clarke
 - Robert Heinlein and Frank Herbert
 - H. G. Wells and Arthur C Clarke
@@ -6228,7 +6228,7 @@ A: cyberspace
 - psychohistory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the name of the first science fiction short story Isaac Asimov wrote?
+Q: What was the name of the first science fiction short story "Isaac Asimov" wrote?
 A: Cosmic Corkscrew
 - Robbie
 - Liar!
@@ -6263,7 +6263,7 @@ A: Terence David John Pratchett
 - Terrance Dewar John Pratchett
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the title of Terry Pratchetts first published work, a short story printed in his school magazine?
+Q: What was the title of Terry Pratchett's first published work, a short story printed in his school magazine?
 A: The Hades Business
 - Night Dweller
 - Mort
@@ -6277,14 +6277,14 @@ A: The Unadulterated Cat
 - Equal Rites
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is fantasy writer Terry Pratchetts astrological sign?
+Q: What is fantasy writer Terry Pratchett's astrological sign?
 A: Taurus
 - Sagittarius
 - Libra
 - Leo
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In Terry Pratchetts Discworld series, the lines of what character are usually typed in capital letters?
+Q: In Terry Pratchett's Discworld series, the lines of what character are usually typed in capital letters?
 A: Death
 - Samuel Vimes
 - Magrat Garlick
@@ -6298,35 +6298,35 @@ A: 1998
 - 2001
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these four books of Terry Pratchetts Discworld series was published first?
+Q: Which of these four books of Terry Pratchett's Discworld series was published first?
 A: The Colour of Magic
 - Soul Music
 - Pyramids
 - Reaper Man
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which British artist worked on the UK covers of Terry Pratchetts books of the Discworld series until 2001?
+Q: Which British artist worked on the UK covers of Terry Pratchett's books of the Discworld series until 2001?
 A: Josh Kirby
 - Frank Frazetta
 - Harry Clarke
 - Norman Rockwell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of writer Terry Pratchetts daughter, born in 1976?
+Q: What is the name of writer Terry Pratchett's daughter, born in 1976?
 A: Rhianna
 - Mariah
 - Joan
 - Dorothy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How did Bilbo Baggins come across the One Ring in the novel The Fellowship of the Ring?
-A: When he gets lost in the goblins cave, he finds it in the dirt.
+Q: How did Bilbo Baggins come across the One Ring in the novel "The Fellowship of the Ring"?
+A: When he gets lost in the goblins' cave, he finds it in the dirt.
 - Gollum gives it to him after their riddles.
 - Thorin Oakenshield gave it to him as a gift after the Battle of Five Armies.
-- He found it in the dragons lair during his journey.
+- He found it in the dragon's lair during his journey.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which elf did the Hobbits talk to on their way to Bree in the novel The Fellowship of the Ring?
+Q: Which elf did the Hobbits talk to on their way to Bree in the novel "The Fellowship of the Ring"?
 A: Gildor
 - Glorfindel
 - Finarfin
@@ -6354,7 +6354,7 @@ A: A wooden box with a silver rune
 - A dagger
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Thorne Smiths Topper series consists of how many novels?
+Q: Thorne Smith's Topper series consists of how many novels?
 A: Three
 - Four
 - Five
@@ -6368,14 +6368,14 @@ A: A banker
 - An accountant
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these best describes the plot line of the novel Turnabout by Thorne Smith?
-A: The husband and wifes bodies are magically interchanged.
+Q: Which of these best describes the plot line of the novel "Turnabout" by Thorne Smith?
+A: The husband and wife's bodies are magically interchanged.
 - A voodoo witch places a curse on a vain young man.
 - A skeleton is returned to life.
 - A 17th century witch is transported to the 20th Century.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel The Glorious Pool by Thorne Smith, what happens to the middle-aged man, his wife, and his mistress?
+Q: In the novel "The Glorious Pool" by Thorne Smith, what happens to the middle-aged man, his wife, and his mistress?
 A: They become young again.
 - They are made invisible by an alien.
 - They are turned into a lion, a monkey and a donkey.
@@ -6389,14 +6389,14 @@ A: The Night Life of the Gods
 - Skin and Bones
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the novel The Bishops Jaegers by Thorne Smith, what are the jaegers?
+Q: In the novel "The Bishop's Jaegers" by Thorne Smith, what are the jaegers?
 A: Underwear
 - Animals
 - Paintings
 - Communion wafers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is the most accurate description of plot line of Thorne Smiths novel Passionate Witch?
+Q: Which of these is the most accurate description of plot line of Thorne Smith's novel "Passionate Witch"?
 A: A 17th Century witch is transported into the 20th Century.
 - A witch is reborn as a man who seeks revenge on those who killed him.
 - A curse by a witch follows a elderly couple through life.
@@ -6424,18 +6424,18 @@ A: Skin and Bones
 - Did She Fall?
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: From what Shakespeare play did Aldous Huxley derive the title of his famous novel, Brave New World?
+Q: From what Shakespeare play did Aldous Huxley derive the title of his famous novel, "Brave New World"?
 A: The Tempest
 - Richard III
-- The Winters Tale
-- A Midsummer Nights Dream
+- The Winter's Tale
+- A Midsummer Night's Dream
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The popular Globe Theatre was owned by actors in what famous playing company of the Elizabethan age?
-A: Lord Chamberlains Men
-- Shakespeares Troupe
+A: Lord Chamberlain's Men
+- Shakespeare's Troupe
 - The Burbage Players
-- King Jamess Merry Men
+- King James's Merry Men
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Shakespeare died on April 23, 1616. What other famous author died on the same day?
@@ -6445,7 +6445,7 @@ A: Miguel de Cervantes Saavedra
 - Christopher Marlowe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What character from the play Hamlet made famous the line, Something is rotten in the state of Denmark!?
+Q: What character from the play "Hamlet" made famous the line, Something is rotten in the state of Denmark!?
 A: Marcellus
 - Horatio
 - Ophelia
@@ -6453,7 +6453,7 @@ A: Marcellus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which Shakespeare comedy contains the following lesser known characters: Quince, Snug, Snout, Flute, Bottom, and Starveling?
-A: A Midsummer Nights Dream
+A: A Midsummer Night's Dream
 - As You Like It
 - Much Ado About Nothing
 - The Tempest
@@ -6474,13 +6474,13 @@ A: Hamlet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The famous Wedding March is incorporated in the music that German composer Felix Mendelssohn wrote in 1842 for what Shakespeare play?
-A: A Midsummer Nights Dream
+A: A Midsummer Night's Dream
 - Romeo and Juliet
 - King Lear
 - Much Ado About Nothing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What English poet wrote the poem In the Bleak Midwinter in which Snow had fallen, snow on snow, Snow on snow?
+Q: What English poet wrote the poem "In the Bleak Midwinter" in which Snow had fallen, snow on snow, Snow on snow?
 A: Christina Rossetti
 - Elizabeth Barret Browning
 - Robert Browning
@@ -6489,7 +6489,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Name the play by William Shakespeare in which the character Sir Andrew Aguecheek appears.
 A: Twelfth Night
-- Alls Well That Ends Well
+- All's Well That Ends Well
 - The Taming of the Shrew
 - Much Ado about Nothing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -6505,7 +6505,7 @@ Q: Shylock is a character depicted in this Shakespearean play.
 A: The Merchant of Venice
 - The Taming of the Shrew
 - The Two Noble Kinsmen
-- Loves Labours Lost
+- Love's Labour's Lost
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Angelo is a character from this famous play by William Shakespeare.
@@ -6517,7 +6517,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Iago is the antagonist of which play by William Shakespeare?
 A: Othello
-- A Midsummer Nights Dream
+- A Midsummer Night's Dream
 - The Comedy of Errors
 - Hamlet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.

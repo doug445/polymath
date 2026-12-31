@@ -1,7 +1,7 @@
 # category: Geography (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, missing apostrophes, quote marks and other signs put back in automatically, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
 
 # level: easy
 
@@ -278,7 +278,7 @@ A: Both are indigenous only to Australia.
 - Both are incapable of walking backwards.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the former name of the city of Istanbul ?
+Q: What was the former name of the city of Istanbul?
 A: Constantinople
 - Persia
 - Zaire
@@ -369,14 +369,14 @@ A: Baikal
 - Huron
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This water body, which is South Americas largest freshwater lake, is the highest commercially navigable lake.
+Q: This water body, which is South America's largest freshwater lake, is the highest commercially navigable lake.
 A: Titicaca
 - Nyasa
 - Nicaragua
 - Michigan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This country has more than 60% of worlds lakes due to its special drainage system.
+Q: This country has more than 60% of world's lakes due to its special drainage system.
 A: Canada
 - Australia
 - Russia
@@ -530,7 +530,7 @@ A: Hercules
 - Zeus
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the biggest extinct volcano in Ecuador, situated in the Andes mountain.
+Q: What is the biggest extinct volcano in Ecuador, situated in the Andes mountain?
 A: Chimborazo
 - Ojos Del Salado
 - Llullaillaco
@@ -635,7 +635,7 @@ A: Greenland
 - Madagascar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is the largest island in the Mediterranean Sea, famous for one of the worlds most active volcanoes - Etna.
+Q: This is the largest island in the Mediterranean Sea, famous for one of the world's most active volcanoes - Etna.
 A: Sicily
 - Crete
 - Sardinia
@@ -722,7 +722,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: While driving or walking down Kings Cross Road and Farringdon Road in London few people are aware that unseen beneath them runs which river?
 A: River Fleet
 - River Thames
-- River Avon (Shakespeares Avon)
+- River Avon (Shakespeare's Avon)
 - River Rhodda
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -737,7 +737,7 @@ Q: The Great Pavement, a hidden, unknown to most tourists and seldom-displayed t
 A: Westminster Abbey
 - Buckingham Palace
 - Tate Gallery
-- St Jamess Palace
+- St James's Palace
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The famous department store Harrods that occupies an entire block is located on which road in London?
@@ -747,7 +747,7 @@ A: Brompton Road
 - Fleet Street
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This famous writer, whose house was at 17 Gough Square in London, said: When a man is tired of London, he is tired of life, for there is in London all life can afford.
+Q: This famous writer, whose house was at 17 Gough Square in London, said: "When a man is tired of London, he is tired of life, for there is in London all life can afford."
 A: Dr Samuel Johnson
 - Charles Dickens
 - Thomas Chestre
@@ -782,7 +782,7 @@ A: Salt Lake Valley
 - Las Vegas Valley
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Shenandoah Valley in western Virginia derives its name from a Native American expression meaning what?
+Q: The Shenandoah Valley in western "Virginia" derives its name from a Native American expression meaning what?
 A: Beautiful Daughter of the Stars
 - Beautiful Daughter of the Fields
 - Beautiful Mother of the Fruits
@@ -814,7 +814,7 @@ Q: Which one of these statements is true about The Bronx, NY?
 A: The only borough that is not an island
 - The only borough with a zoo
 - The only borough that has no colleges
-- The highest borough above sea level .
+- The highest borough above sea level.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1643, a Native American uprising killed this unauthorized Puritan preacher of a dissident church discussion group, and pioneer in Rhode Island and the Bronx.
@@ -929,9 +929,9 @@ A: Austria
 - The Netherlands
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which countrys capital city is considered de facto capital of the European Union?
-A: Belgiums
-- UKs
+Q: Which country's capital city is considered de facto capital of the European Union?
+A: Belgium's
+- UK's
 - Hollands
 - Frances
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -950,7 +950,7 @@ A: Cyprus
 - Bulgaria
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which countrys first president was Václav Havel, a writer and dramatist?
+Q: Which country's first president was Václav Havel, a writer and dramatist?
 A: Czech Republic
 - Hungary
 - Poland
@@ -1041,9 +1041,9 @@ A: Poland
 - Germany
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where is the European Unions westernmost point not counting overseas territories?
-A: In Portugals Azores islands
-- In Spains Canary islands
+Q: Where is the European Union's westernmost point not counting overseas territories?
+A: In Portugal's Azores islands
+- In Spain's Canary islands
 - In Iceland
 - In Ireland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -1076,7 +1076,7 @@ A: Switzerland
 - Austria
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In which country is the European Union’s biggest lake located?
+Q: In which country is the European Union's biggest lake located?
 A: In Sweden
 - In Finland
 - In Poland
@@ -1167,7 +1167,7 @@ A: Vistula (Poland)
 - Illinois (Illinois)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the location of the worlds largest particle physics laboratory, established in 1954?
+Q: What is the location of the world's largest particle physics laboratory, established in 1954?
 A: In neither of them
 - In the EU
 - Both have laboratories of equal size.
@@ -1272,7 +1272,7 @@ A: First In Flight
 - Tarheel State
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: North Carolina has been well represented on the American Idol TV series Which contestant from the state became Americas Idol in 2004?
+Q: North Carolina has been well represented on the American Idol TV series "Which" contestant from the state became America's Idol in 2004?
 A: Fantasia Barrino
 - Kerrier Ann Pickler
 - Clay Aiken
@@ -1335,7 +1335,7 @@ A: Argentina
 - Suriname
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Near what sea was the ancient city of Troy located ?
+Q: Near what sea was the ancient city of Troy located?
 A: Aegean
 - Mediterranean
 - Ionian
@@ -1377,7 +1377,7 @@ A: Ethiopia
 - Gabon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Asias most densely populated country which has about three million people and an area of less than 250 square miles (402 km²).
+Q: Name Asia's most densely populated country which has about three million people and an area of less than 250 square miles (402 km²).
 A: Singapore
 - Hokkaido
 - Taiwan
@@ -1405,11 +1405,11 @@ A: Essenes
 - Sarafai
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: To which countrys territory does the Dead Sea belong?
+Q: To which country's territory does the Dead Sea belong?
 A: Israel and Jordan share ownership
 - Egypt and Israel share ownership
-- Israels territory
-- Saudi Arabias territory
+- Israel's territory
+- Saudi Arabia's territory
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What body of water feeds the Dead Sea?
@@ -1429,8 +1429,8 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What was the name of the great fortification built in 37-31 BC by Roman king Herod I on a high hill above the Dead Sea?
 A: Masada
 - Kadesh-Barnea
-- Herods Citadel
-- Vespasians Citadel
+- Herod's Citadel
+- Vespasian's Citadel
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What famous California prison was home to Charles Manson?
@@ -1447,7 +1447,7 @@ A: Sing Sing
 - Attica
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Nelsons Column, built to commemorate Admiral Horatio Nelsons death, is a monument in this famous London square.
+Q: Nelson's Column, built to commemorate Admiral Horatio Nelson's death, is a monument in this famous London square.
 A: Trafalgar Square
 - Soho Square
 - Leicester Square
@@ -1472,13 +1472,13 @@ Q: What iconic world landmark, sometimes called the Crossroads of the World, was
 A: Times Square
 - Grosvenor Square
 - Madison Square
-- St Jamess Square
+- St James's Square
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What famous square is located in Vatican City, the papal enclave within Rome?
-A: St. Peters Square
+A: St. Peter's Square
 - Campo dei Fiori
-- St. Pauls Square
+- St. Paul's Square
 - Piazza San Marco
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -1496,7 +1496,7 @@ A: Azadi Square - Karachi
 - Leicester Square - London
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Piazza San Marco (St Marks Square), which Napoleon allegedly called The drawing room of Europe, is the principal square of this Italian city.
+Q: Piazza San Marco (St Mark's Square), which Napoleon allegedly called The drawing room of Europe, is the principal square of this Italian city.
 A: Venice
 - Florence
 - Rome
@@ -1636,14 +1636,14 @@ A: The Arctic Ocean
 - The Southern Ocean
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What portion of the Earth’s surface do oceans cover?
+Q: What portion of the Earth's surface do oceans cover?
 A: More than two thirds
 - One third
 - Half of it
 - One fourth
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Marianas Trench, the deepest location on the surface of the Earths crust, lies in this ocean.
+Q: The Marianas Trench, the deepest location on the surface of the Earth's crust, lies in this ocean.
 A: The Pacific Ocean
 - The Southern Ocean
 - The Indian Ocean
@@ -1846,7 +1846,7 @@ A: Louisiana
 - North Carolina
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The largest city in what US state hosts Summerfest, or The Worlds Largest Music Festival?
+Q: The largest city in what US state hosts Summerfest, or The World's Largest Music Festival?
 A: Wisconsin
 - New Jersey
 - Kentucky
@@ -1898,7 +1898,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: On December 7, 1941 the Japanese launched a sneak attack on Pearl Harbor. On that day they also launched a similar attack on this American airbase in the Philippines.
 A: Angeles, Pampanga, Philippines
 - Subic Bay, Luzon, Philippines
-- Capas Air Base,Tarlac, Philippines
+- Capas Air Base, Tarlac, Philippines
 - Clark Air Force Base, Pampanga, Philippines
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -2322,7 +2322,7 @@ A: word
 - meaning
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How will you say I Love You in Filipino?
+Q: How will you say "I Love You" in Filipino?
 A: Mahal Kita
 - Ikaw Na Nga
 - Sino Ka
@@ -2442,7 +2442,7 @@ A: March 25th
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which was the seat of colonial government in Maryland until 1708?
-A: St. Mary’s City
+A: St. Mary's City
 - Annapolis
 - Port Tobacco
 - Baltimore
@@ -2455,11 +2455,11 @@ A: The boundary between Maryland and Pennsylvania
 - The boundary between southern colonies and northern colonies
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are Maryland’s two official state nicknames?
-A: “The Old Line State” and “The Free State”
-- “The Crab State” and “Our Chesapeake Heritage”
-- “The Crab State” and “The Old Line State”
-- “The Free State” and “Our Chesapeake Heritage”
+Q: What are Maryland's two official state nicknames?
+A: "The Old Line State" and "The Free State"
+- "The Crab State" and "Our Chesapeake Heritage"
+- "The Crab State" and "The Old Line State"
+- "The Free State" and "Our Chesapeake Heritage"
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Maryland derives its name from its Catholic founders, who named the state after which historic person?
@@ -2567,14 +2567,14 @@ A: Bora Bora
 - Tupai
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The city of Casablanca, which is the setting of the classic 1942 movie, starring Humphrey Bogart and Ingrid Bergman, is located in what African country?
+Q: The city of Casablanca, which is the setting of the classic "1942" movie, starring Humphrey Bogart and Ingrid Bergman, is located in what African country?
 A: Morocco
 - Egypt
 - Tunisia
 - Algeria
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What islands are knows as “The beautiful garland in the Indian Ocean”?
+Q: What islands are knows as "The beautiful garland in the Indian Ocean"?
 A: Maldives Islands
 - Aeolian Islands
 - Pontine Islands
@@ -2609,7 +2609,7 @@ A: Cyprus
 - Lesbos
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This island is one of Indonesias 33 provinces.
+Q: This island is one of Indonesia's 33 provinces.
 A: Bali
 - Java
 - Sumatra
@@ -2772,7 +2772,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where does the Freedom Trail begin and end?
 A: Boston Common, Charlestown Navy Yard
-- Kings Chapel, Bunker Hill Monument
+- King's Chapel, Bunker Hill Monument
 - Trinity Church, Long Wharf
 - Boston Public Gardens, Old North Church
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -2798,7 +2798,7 @@ A: Whirlpool Rapids Bridge
 - Lewiston-Queenston Bridge
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When was the Skylon Tower, Niagaras most famous landmark, built?
+Q: When was the Skylon Tower, Niagara's most famous landmark, built?
 A: in the 1960s
 - in the 1950s
 - in the 1940s
@@ -3059,7 +3059,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these events is regularly performed only in North Korea?
 A: Mass games
-- Senior citizens beauty pageant
+- Senior citizens' beauty pageant
 - Politicians athletics
 - Binoculars football games
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3194,7 +3194,7 @@ Q: What is the popular Norwegian delicacy called Smalahove made from?
 A: Lamb head
 - Pork intestines
 - Fish liver
-- Chicken popes nose
+- Chicken pope's nose
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of the following is present on the national flag of Norway?
@@ -3214,7 +3214,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Which of these statements is true about Madagascar?
 A: None of these
 - It is slightly smaller than France.
-- It is the worlds 56th-largest country in terms of area.
+- It is the world's 56th-largest country in terms of area.
 - It is the fifth largest island in the world.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -3295,7 +3295,7 @@ A: The white-and-blue colouring
 - The arched doors
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the biggest Greek island ?
+Q: What is the biggest Greek island?
 A: Crete
 - Rhodes
 - Cyprus
@@ -3659,7 +3659,7 @@ A: French and Malagasy
 - English and Malagasy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Madagascar is the worlds largest producer and exporter of what product?
+Q: Madagascar is the world's largest producer and exporter of what product?
 A: Vanilla
 - Sugarcane
 - Tapioca
@@ -3764,7 +3764,7 @@ A: Cairo
 - Ismailia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What animal is depicted on Egypts national emblem, which is featured on the national flag of Egypt, adopted in 1984?
+Q: What animal is depicted on Egypt's national emblem, which is featured on the national flag of Egypt, adopted in 1984?
 A: Eagle
 - Bear
 - Jackal
@@ -3829,7 +3829,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the official name of Luxembourg?
 A: Grand Duchy of Luxembourg
-- The Peoples Republic of Luxembourg
+- The People's Republic of Luxembourg
 - The Luxembourg Democratic Republic
 - The Kingdom of Luxembourg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
@@ -3894,7 +3894,7 @@ Q: What does the name of the Iguazu Falls, located in South America, mean in Eng
 A: Big water
 - Way to heaven
 - River storm
-- Devils waterfall
+- Devil's waterfall
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what country is Gocta Waterfall located?
@@ -3984,7 +3984,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: What is the highest point in the state of Illinois?
 A: Charles Mound
 - Lincoln Mound
-- Devils Mound
+- Devil's Mound
 - Mount Vernon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4037,7 +4037,7 @@ A: South Africa
 - Southwest Asia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Rangipo Desert in the central part of New Zealands North Island, does not have its barren and lifeless appearance because of the lack of rain, but rather, due to which of these?
+Q: Rangipo Desert in the central part of New Zealand's North Island, does not have its barren and lifeless appearance because of the lack of rain, but rather, due to which of these?
 A: Soil structure
 - Intense use of pesticides
 - Constant powerful winds
@@ -4051,21 +4051,21 @@ A: Japan
 - Jamaica
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following oceans is the worlds largest?
+Q: Which of the following oceans is the world's largest?
 A: Pacific Ocean
 - Indian Ocean
 - Arctic Ocean
 - Atlantic Ocean
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following countries is the worlds smallest continent, and can also be considered an island since it is surrounded by water?
+Q: Which of the following countries is the world's smallest continent, and can also be considered an island since it is surrounded by water?
 A: Australia
 - India
 - Africa
 - Madagascar
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This is the worlds smallest independent state with a population in 2007 of approximately 821.
+Q: This is the world's smallest independent state with a population in 2007 of approximately 821.
 A: Vatican City
 - Monaco
 - San Marino
@@ -4082,7 +4082,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 Q: Where was the late medieval kingdom of Aragon situated?
 A: Eastern Spain, major islands on the Mediterranean Sea and southern Italy
 - Ireland and parts of Scotland
-- Tolkiens fiction
+- Tolkien's fiction
 - Syria, Turkey and northern Iraq
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -4135,70 +4135,70 @@ A: Across South Africa
 - Minor British isles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this Irish saying: A tune is more lasting than the song of birds. And a word is more lasting than ________.
+Q: Finish this Irish saying: "A tune is more lasting than the song of birds. And a word is more lasting than ________."
 A: the wealth of the world
-- an old mans teeth
-- a maidens beauty
+- an old man's teeth
+- a maiden's beauty
 - a bottle of whiskey
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word in this Irish saying: Every dog is _____ at his own house door.?
+Q: What is the missing word in this Irish saying: "Every dog is _____ at his own house door."?
 A: bold
 - asleep
 - lonely
 - fearful
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this Irish saying: The whole world cannot make a ________ out of a donkey.
+Q: Complete this Irish saying: "The whole world cannot make a ________ out of a donkey."
 A: race horse
 - poet
 - nobleman
 - artist
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish the following Irish saying: However long the day it ends with _______.
+Q: Finish the following Irish saying: "However long the day it ends with _______."
 A: night
 - some bread
 - a lullaby
 - a bang
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete this Irish saying: Don't let your ______ cut your throat.
+Q: Complete this Irish saying: "Don't let your ______ cut your throat."
 A: tongue
 - jealousy
 - mother-in-law
 - stale bread
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the missing word in this Irish saying: ______ is the poor mans doctor.?
+Q: What is the missing word in this Irish saying: "______ is the poor man's doctor."?
 A: Death
 - An apple
 - Socialism
 - Over-the-counter medication
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Complete the following Irish saying: If you want ______, always carry the back tooth of a horse with you.
+Q: Complete the following Irish saying: "If you want ______, always carry the back tooth of a horse with you."
 A: money
 - to go swimming
 - beauty
 - to be the life of the party
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this Irish saying: If someone is sick turn his bed so that it faces _________.
+Q: Finish this Irish saying: "If someone is sick turn his bed so that it faces _________."
 A: north
 - the TV
 - the wall
 - a window
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this Irish saying: The far off hills are _______.
+Q: Finish this Irish saying: "The far off hills are _______."
 A: the greenest
 - covered with clouds
 - alive with the sound of music
 - the farthest away
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Finish this Irish saying: Often has the likely failed and the unlikely _________.
+Q: Finish this Irish saying: "Often has the likely failed and the unlikely _________."
 A: succeeded
 - failed too
 - wrote a novel about the failure
@@ -4275,14 +4275,14 @@ A: Ecuador
 - Yemen
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Zimbabwes capital which is an independent city equivalent to a province.
+Q: Name Zimbabwe's capital which is an independent city equivalent to a province.
 A: Harare
 - Cairo
 - Rome
 - Tunis
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Name Moroccos capital that is also the capital of the Rabat-Salé-Zemmour-Zaer region.
+Q: Name Morocco's capital that is also the capital of the Rabat-Salé-Zemmour-Zaer region.
 A: Rabat
 - Casablanca
 - Pretoria
@@ -4296,7 +4296,7 @@ A: Brazzaville
 - Libreville
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What port on the Atlantic Ocean is the capital and largest city of Guinea.
+Q: What port on the Atlantic Ocean is the capital and largest city of Guinea?
 A: Conakry
 - Baku
 - Dhaka
@@ -4310,7 +4310,7 @@ A: Tripoli
 - Nouakchott
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This city is Kenyas capital and the most populous city in East Africa.
+Q: This city is Kenya's capital and the most populous city in East Africa.
 A: Nairobi
 - Cape Town
 - Port Louis
@@ -4345,7 +4345,7 @@ A: Boris Yeltsin
 - Vladimir Putin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who commissioned the St. Basils Cathedral?
+Q: Who commissioned the St. Basil's Cathedral?
 A: Ivan the Terrible
 - Ivan the Marvelous
 - Ivan the Ultimate
@@ -4401,7 +4401,7 @@ A: Oklahoma
 - Mississippi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When René-Robert Cavelier, Sieur de La Salle (Yikes!) claimed the territory he named it La Louisiane, which means....
+Q: When René-Robert Cavelier, Sieur de La Salle (Yikes!) claimed the territory he named it La Louisiane, which means...
 A: Land of Louis or The Lousiana.
 - Land of Lords or Land of the Lords.
 - Land of France or Long Live France.
@@ -4613,7 +4613,7 @@ N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What does the Indonesian name of the Mount Merapi volcano, Gunung Merapi, mean in English?
 A: Mountain of Fire
-- Gods Wrath
+- God's Wrath
 - Cursed Mountain
 - Hell Mountain
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.

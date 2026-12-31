@@ -1,7 +1,7 @@
 # category: Mythology (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -54,7 +54,7 @@ A: Odin
 - Balder
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of the following is NOT a god in Norse Mythology.
+Q: Which of the following is NOT a god in Norse Mythology?
 A: Jens
 - Loki
 - Tyr
@@ -152,7 +152,7 @@ A: Bull
 - Horse
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What immense structure is referred to in Norse Mythology as the Yggdrasil.
+Q: What immense structure is referred to in Norse Mythology as the Yggdrasil?
 A: Tree
 - Mountain
 - Temple
@@ -215,7 +215,7 @@ A: Eris
 - Artemis
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Who is a minor god that is protector and creator of various arts, such as cheese making and bee keeping.
+Q: Who is a minor god that is protector and creator of various arts, such as cheese making and bee keeping?
 A: Aristaeus
 - Autonoe
 - Carme

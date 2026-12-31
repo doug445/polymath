@@ -1,7 +1,7 @@
 # category: Science (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, small errors in the punctuation corrected, and dated and duplicate questions left out.
 
 # level: hard
 
@@ -47,7 +47,7 @@ A: UY Scuti
 - RW Cephei
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the molecular formula of the active component of chili peppers(Capsaicin)?
+Q: What is the molecular formula of the active component of chili peppers (Capsaicin)?
 A: C18H27NO3
 - C21H23NO3
 - C6H4Cl2
@@ -387,7 +387,7 @@ Q: Which of the following is considered classical conditioning?
 A: Pavlov's dog experiments
 - Skinner box experiment
 - Schrödinger's cat experiment
-- Harlow’s monkey experiments
+- Harlow's monkey experiments
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which is not a type of neuron?
@@ -523,7 +523,7 @@ A: Drop-slide
 - Temblor
 N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the atomic number of Uranium
+Q: What is the atomic number of Uranium?
 A: 92
 - 235
 - 17
@@ -824,7 +824,7 @@ A: V = I*R
 - V = I / R
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of the following is the term for "surgical complications resulting from surgical sponges left inside the patient's body?
+Q: Which of the following is the term for "surgical complications resulting from surgical sponges left inside the patient's body"?
 A: Gossypiboma
 - Gongoozler
 - Jentacular
@@ -1302,7 +1302,7 @@ A: Jupiter
 - Mars
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which gas forms about 78% of the Earth’s atmosphere?
+Q: Which gas forms about 78% of the Earth's atmosphere?
 A: Nitrogen
 - Oxygen
 - Argon
@@ -1428,7 +1428,7 @@ A: Mitochondria
 - Nucleus
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: 71% of the Earth's surface is made up of
+Q: 71% of the Earth's surface is made up of...
 A: Water
 - Deserts
 - Continents
@@ -1610,7 +1610,7 @@ A: Kelvin
 - Rankine
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the hottest planet in the solar system
+Q: What is the hottest planet in the solar system?
 A: Venus
 - Jupiter
 - Mercury
