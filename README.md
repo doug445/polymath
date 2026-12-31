@@ -4,16 +4,18 @@ Trivia for up to eight, over the internet, or for you alone, hard or easier. You
 
 ![A question in Polymath](docs/question.png)
 
-There are 40,794 questions in 52 categories. The host chooses between two kinds of game:
+There are 40,782 questions in 52 categories. The host chooses between two kinds of game:
 
-- **Hard trivia:** 3,638 questions, namely Polymath's own and the harder ones from Open Trivia DB.
-- **Easier trivia:** 37,211 questions, namely the easy ones from Open Trivia DB, and OpenTriviaQA.
+- **Hard trivia:** 5,228 questions, namely Polymath's own, the harder ones from Open Trivia DB, and the hard sports questions from OpenTriviaQA.
+- **Easier trivia:** 35,554 questions, namely the easy ones from Open Trivia DB, and OpenTriviaQA without its hard sports questions.
+
+**Sports are in both.** The hard game has 1,812 sports questions for those who follow sports, and the easier game has 321 that most people have a chance at. We sorted them one by one. Both kinds of game start with a sports category on the board, and you can add the others: Sports (easier only), Sports (OTDB) and Sports (OTQA).
 
 They come from three places:
 
-- **500 written for Polymath,** in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are challenging, except for sports, which is easy on purpose. Every answer comes with a note on the why, and every question lists the source it was checked against. A new game starts with these eight.
-- **4,482 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them, and rated how hard they are. They have no explanations, and we have not checked the answers.
-- **35,812 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so some are harder than you would expect. We have not checked the answers, and many of the texts lack their apostrophes.
+- **500 written for Polymath,** in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are challenging, except for sports: those are easy on purpose, and belong to the easier game. Every answer comes with a note on the why, and every question lists the source it was checked against. A new hard game starts with the first seven, and Sports (OTDB).
+- **4,481 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them, and rated how hard they are. They have no explanations, and we have not checked the answers.
+- **35,801 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so except for sports, which we sorted, some are harder than you would expect. We have not checked the answers, and many of the texts lack their apostrophes.
 
 Questions that you add yourself, or have Claude write, are in both kinds of game.
 

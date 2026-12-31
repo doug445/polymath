@@ -1,7 +1,7 @@
 # category: Sports (OTDB)
 # Questions from Open Trivia DB, https://opentdb.com, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, and dated and duplicate questions left out.
+# Changed: converted to Polymath's format, dated, wrong and duplicate questions left out, and sorted by how hard the questions are.
 
 # level: hard
 
@@ -26,13 +26,6 @@ A: Arizona Cardinals
 - New York Giants
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is “The Sport of Kings”?
-A: Horse Racing
-- Chess
-- Jousting
-- Fencing
-N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which NBA player won Most Valuable Player for the 1999-2000 season?
 A: Shaquille O'Neal
 - Allen Iverson
@@ -46,13 +39,6 @@ A: Ohio State Buckeyes
 - Clemson Tigers
 - Wisconsin Badgers
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which of these European cities was the first to host the modern Summer Olympic Games three times?
-A: London
-- Paris
-- Athens
-- Rome
-N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which NBA player has the most games played over the course of their career?
 A: Robert Parish
@@ -138,13 +124,6 @@ A: Boston Bruins
 - Toronto Maple Leafs
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What cricketing term denotes a batsman being dismissed with a score of zero?
-A: Duck
-- Bye
-- Beamer
-- Carry
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: What was Sir Donald Bradman's batting average in test matches?
 A: 99.94
 - 100
@@ -220,13 +199,6 @@ A: James Rodríguez
 - Thomas Müller
 - Lionel Messi
 - Neymar
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which sport is NOT traditionally played during the Mongolian Naadam festival?
-A: American Football
-- Wrestling
-- Archery
-- Horse-Racing
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which of these NHL teams have never moved since their inception?
@@ -432,25 +404,11 @@ A: Cleveland Cavaliers
 - Oklahoma City Thunders
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which football manager won more trophies than any other during his tenure at English football club Manchester United?
-A: Sir Alex Ferguson
-- David Moyes
-- Louis van Gaal
-- José Mourinho
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: At which bridge does the annual Oxford and Cambridge boat race start?
 A: Putney
 - Hammersmith
 - Vauxhall
 - Battersea
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What country hosted the 2014 Winter Olympics?
-A: Russia
-- Canada
-- United States
-- Germany
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which player "kung-fu kicked" a Crystal Palace fan in January 1995?
@@ -465,13 +423,6 @@ A: Chile
 - Argentina
 - Brazil
 - Colombia
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: In what country were the 2014 Winter Olympics held in the town of Sochi?
-A: Russia
-- South Korea
-- Norway
-- Canada
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Who won the 1998 Daytona 500?
@@ -502,26 +453,12 @@ A: Golden State Warriors
 - Atlanta Hawks
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Edson Arantes do Nascimento is the full name of which legendary football player?
-A: Pelé
-- Romário
-- Zico
-- Ronaldinho
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which German sportswear company's logo is the 'Formstripe'?
 A: Puma
 - Nike
 - Adidas
 - Reebok
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What tool lends it's name to a last-stone advantage in an end in Curling?
-A: Hammer
-- Wrench
-- Drill
-- Screwdriver
-N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: What is Tiger Woods' all-time best career golf-score?
 A: 61
@@ -605,20 +542,6 @@ A: Cafu
 - Ronaldo
 - Kaká
 - Roberto Carlos
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the highest belt you can get in Taekwondo?
-A: Black
-- White
-- Red
-- Green
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country did Kabaddi, a contact sport involving tackling, originate from?
-A: India
-- Australia
-- Turkey
-- Cambodia
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: The F1 season of 1994 is remembered for what tragic event?
@@ -726,28 +649,12 @@ A: Michael Schumacher
 - Mika Häkkinen
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which country is hosting the 2022 FIFA World Cup?
-A: Qatar
-- Uganda
-- Vietnam
-- Bolivia
-N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: What is the nickname of Northampton town's rugby union club?
 A: Saints
 - Harlequins
 - Saracens
 - Wasps
 N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-# level: both
-
-Q: Which country hosted the 2018 FIFA World Cup?
-A: Russia
-- Germany
-- United States
-- Saudi Arabia
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Who won the 2017 Formula One World Drivers' Championship?
 A: Lewis Hamilton
@@ -763,20 +670,6 @@ A: 1-7
 - 2-6
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which player holds the NHL record of 2,857 points?
-A: Wayne Gretzky
-- Mario Lemieux
-- Sidney Crosby
-- Gordie Howe
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?
-A: 4
-- 1
-- 2
-- 3
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which city did the former NHL team "The Nordiques" originiate from?
 A: Quebec City
 - Houston
@@ -784,39 +677,11 @@ A: Quebec City
 - New York
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which African American is in part responsible for integrating Major League baseball?
-A: Jackie Robinson
-- Curt Flood
-- Roy Campanella
-- Satchell Paige
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: "Stadium of Light" is the home stadium for which soccer team?
 A: Sunderland FC
 - Barcelona FC
 - Paris Saints-Germain
 - Manchester United
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country produced football players such as Cafu, Roberto Carlos and Pelé?
-A: Brazil
-- Argentina
-- Portugal
-- Spain
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?
-A: 7 - 1
-- 0 - 1
-- 3 - 4
-- 16 - 0
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which NFL team plays for New England?
-A: Patriots
-- Chiefs
-- Dolphins
-- 49ers
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which English football club has the nickname 'The Foxes'?
@@ -847,27 +712,6 @@ A: Nico Rosberg
 - Kimi Raikkonen
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which driver has been the Formula 1 world champion for a record 7 times?
-A: Michael Schumacher
-- Ayrton Senna
-- Fernando Alonso
-- Jim Clark
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country hosted the 2020 Summer Olympics?
-A: Japan
-- China
-- Australia
-- Germany
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which country hosted the 2022 FIFA World Cup?
-A: Qatar
-- USA
-- Japan
-- Switzerland
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which team has won the most Stanley Cups in the NHL?
 A: Montreal Canadians
 - Chicago Blackhawks
@@ -882,25 +726,11 @@ A: France
 - England
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How many soccer players should be on the field at the same time?
-A: 22
-- 20
-- 24
-- 26
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which wrestler won the 2019 Men’s Royal Rumble?
 A: Seth Rollins
 - Braun Strowman
 - AJ Styles
 - Andrade
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the most common type of pitch thrown by pitchers in baseball?
-A: Fastball
-- Slowball
-- Screwball
-- Palmball
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: What year did the New Orleans Saints win the Super Bowl?
@@ -959,13 +789,6 @@ A: Calgary Flames
 - Vancouver Canucks
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: What is the name of Manchester United's home stadium?
-A: Old Trafford
-- Anfield
-- City of Manchester Stadium
-- St James Park
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: When was the FC Schalke 04 founded?
 A: 1904
 - 1909
@@ -994,20 +817,6 @@ A: Leicester City
 - Manchester United
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: How many players are there in an association football/soccer team?
-A: 11
-- 10
-- 9
-- 8
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?
-A: Mike Tyson
-- Roy Jones Jr.
-- Evander Holyfield
-- Lennox Lewis
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Who won the 2015 Formula 1 World Championship?
 A: Lewis Hamilton
 - Nico Rosberg
@@ -1029,46 +838,11 @@ A: Portugal
 - Switzerland
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: In what sport is a "shuttlecock" used?
-A: Badminton
-- Table Tennis
-- Rugby
-- Cricket
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: The UEFA Champions League is an annual club football competition featuring clubs from which continent?
-A: Europe
-- South America
-- Africa
-- Asia
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: Which team won 2014 FIFA World Cup in Brazil?
 A: Germany
 - Argentina
 - Brazil
 - Netherlands
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What sport features the terms love, deuce, match and volley?
-A: Tennis
-- Cricket
-- Basketball
-- Curling
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: In bowling, what is the term used for getting three consecutive strikes?
-A: Turkey
-- Flamingo
-- Birdie
-- Eagle
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
-Q: What is the name of the "tool" used to hit the white ball in snooker or billiards?
-A: Cue
-- Racquet
-- Bat
-- Mallet
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: Which two teams played in Super Bowl XLII?
@@ -1092,13 +866,6 @@ A: 2009
 - 2006
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: Which of the following sports is not part of the triathlon?
-A: Horse-Riding
-- Cycling
-- Swimming
-- Running
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: This Canadian television sportscaster is known for his "Hockey Night in Canada" role, a commentary show during hockey games.
 A: Don Cherry
 - Don McKellar
@@ -1106,18 +873,244 @@ A: Don Cherry
 - Donald Sutherland
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
-Q: The Los Angeles Dodgers were originally from what U.S. city?
-A: Brooklyn
-- Las Vegas
-- Boston
-- Seattle
-N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
-
 Q: What team won the 2016 MLS Cup?
 A: Seattle Sounders
 - Colorado Rapids
 - Toronto FC
 - Montreal Impact
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+# level: easy
+
+Q: What is “The Sport of Kings”?
+A: Horse Racing
+- Chess
+- Jousting
+- Fencing
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of these European cities was the first to host the modern Summer Olympic Games three times?
+A: London
+- Paris
+- Athens
+- Rome
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What cricketing term denotes a batsman being dismissed with a score of zero?
+A: Duck
+- Bye
+- Beamer
+- Carry
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which sport is NOT traditionally played during the Mongolian Naadam festival?
+A: American Football
+- Wrestling
+- Archery
+- Horse-Racing
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which football manager won more trophies than any other during his tenure at English football club Manchester United?
+A: Sir Alex Ferguson
+- David Moyes
+- Louis van Gaal
+- José Mourinho
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What country hosted the 2014 Winter Olympics?
+A: Russia
+- Canada
+- United States
+- Germany
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what country were the 2014 Winter Olympics held in the town of Sochi?
+A: Russia
+- South Korea
+- Norway
+- Canada
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Edson Arantes do Nascimento is the full name of which legendary football player?
+A: Pelé
+- Romário
+- Zico
+- Ronaldinho
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What tool lends it's name to a last-stone advantage in an end in Curling?
+A: Hammer
+- Wrench
+- Drill
+- Screwdriver
+N: Rated hard. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the highest belt you can get in Taekwondo?
+A: Black
+- White
+- Red
+- Green
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country did Kabaddi, a contact sport involving tackling, originate from?
+A: India
+- Australia
+- Turkey
+- Cambodia
+N: Rated medium. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country hosted the 2018 FIFA World Cup?
+A: Russia
+- Germany
+- United States
+- Saudi Arabia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which player holds the NHL record of 2,857 points?
+A: Wayne Gretzky
+- Mario Lemieux
+- Sidney Crosby
+- Gordie Howe
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?
+A: 4
+- 1
+- 2
+- 3
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which African American is in part responsible for integrating Major League baseball?
+A: Jackie Robinson
+- Curt Flood
+- Roy Campanella
+- Satchell Paige
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country produced football players such as Cafu, Roberto Carlos and Pelé?
+A: Brazil
+- Argentina
+- Portugal
+- Spain
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What was the final score of the Germany vs. Brazil 2014 FIFA World Cup match?
+A: 7 - 1
+- 0 - 1
+- 3 - 4
+- 16 - 0
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which NFL team plays for New England?
+A: Patriots
+- Chiefs
+- Dolphins
+- 49ers
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which driver has been the Formula 1 world champion for a record 7 times?
+A: Michael Schumacher
+- Ayrton Senna
+- Fernando Alonso
+- Jim Clark
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country hosted the 2020 Summer Olympics?
+A: Japan
+- China
+- Australia
+- Germany
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which country hosted the 2022 FIFA World Cup?
+A: Qatar
+- USA
+- Japan
+- Switzerland
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many soccer players should be on the field at the same time?
+A: 22
+- 20
+- 24
+- 26
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the most common type of pitch thrown by pitchers in baseball?
+A: Fastball
+- Slowball
+- Screwball
+- Palmball
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of Manchester United's home stadium?
+A: Old Trafford
+- Anfield
+- City of Manchester Stadium
+- St James Park
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: How many players are there in an association football/soccer team?
+A: 11
+- 10
+- 9
+- 8
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which boxer was banned for taking a bite out of Evander Holyfield's ear in 1997?
+A: Mike Tyson
+- Roy Jones Jr.
+- Evander Holyfield
+- Lennox Lewis
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In what sport is a "shuttlecock" used?
+A: Badminton
+- Table Tennis
+- Rugby
+- Cricket
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The UEFA Champions League is an annual club football competition featuring clubs from which continent?
+A: Europe
+- South America
+- Africa
+- Asia
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What sport features the terms love, deuce, match and volley?
+A: Tennis
+- Cricket
+- Basketball
+- Curling
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: In bowling, what is the term used for getting three consecutive strikes?
+A: Turkey
+- Flamingo
+- Birdie
+- Eagle
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: What is the name of the "tool" used to hit the white ball in snooker or billiards?
+A: Cue
+- Racquet
+- Bat
+- Mallet
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: Which of the following sports is not part of the triathlon?
+A: Horse-Riding
+- Cycling
+- Swimming
+- Running
+N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
+
+Q: The Los Angeles Dodgers were originally from what U.S. city?
+A: Brooklyn
+- Las Vegas
+- Boston
+- Seattle
 N: Rated easy. From Open Trivia DB (opentdb.com), CC BY-SA 4.0.
 
 Q: What team did England beat to win in the 1966 World Cup final?

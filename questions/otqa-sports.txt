@@ -1,23 +1,9 @@
 # category: Sports (OTQA)
 # Questions from OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors.
 # Licence: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
-# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from.
+# Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept: none that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from. Some that were wrong or not about sport are left out too, and the rest is sorted by how hard the questions are.
 
-# level: easy
-
-Q: What science did Aristotle define as ‘the knowledge of immaterial being’?
-A: Metaphysics
-- Psychology
-- Logic
-- Philosophy
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which WWF group does this theme music belong to?
-A: D-Generation X
-- Nation of Domination
-- Legion of Doom
-- Hart Foundation
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+# level: hard
 
 Q: What position is former Major League Baseball player, Rollie Fingers famous for playing?
 A: Pitcher
@@ -115,13 +101,6 @@ A: Spud Webb
 - Kobe Bryant
 - Vince Carter
 - Tracy McGrady
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: He retired with the NBAs highest scoring average (30.1 points per game).
-A: Michael Jordan
-- Jarmaine ONeal
-- Shaquille ONeal
-- Dwyane Wade
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Karl Malone received the award Most Valuable Player in 1996-97. What team did he play for?
@@ -229,13 +208,6 @@ A: Cleveland Cavaliers
 - Houston Rockets
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Arguably the most famous NBA team. Michael Jordan played for this team.
-A: Chicago Bulls
-- Miami Heat
-- Utah Jazz
-- Sacramento Kings
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which division do the Sacramento Kings play in?
 A: Pacific Division of the Western Conference
 - Southwest Division of the Western Conference
@@ -262,13 +234,6 @@ A: Pistons
 - Knicks
 - Warriors
 - Lakers
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these people founded the World Wrestling Entertainment, Inc?
-A: Vincent McMahon
-- Hulk Hogan
-- Shane McHamon
-- Ric Flair
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In professional wrestling, the high side thrust kick, often used by Shawn Michaels as a finishing move, is also known by what name?
@@ -311,13 +276,6 @@ A: Harvey Martin
 - Tony Dorsett
 - Duane Thomas
 - Michael Irvin
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Chicago Bulls drafted this player in 1984, who is probably the best in the NBA ever. He played his final game on April 16, 2003.
-A: Michael Jordan
-- Shaquille ONeal
-- Magic Johnson
-- Kevin Garnett
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: He was selected by the Phoenix Suns in the first round (15th pick overall) of the 1996 NBA Draft. In 2005 he was awarded MVP (most valuable player).
@@ -404,13 +362,6 @@ A: Boston
 - Milwaukee
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where were the Dodgers playing before they moved to L.A.?
-A: Brooklyn, NY
-- Newark, NJ
-- Sacramento, CA
-- Washington, DC
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What was the original home to the NFL Rams?
 A: Cleveland, OH
 - Cincinnati, OH
@@ -430,13 +381,6 @@ A: Rochester, NY
 - Washington, DC
 - Pittsburgh, PA
 - Louisville, KY
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Where did the San Francisco Giants play before San Francisco?
-A: New York, NY
-- Washington, DC
-- Buffalo, NY
-- Atlanta, GA
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This team won the 1994 NCAA Division I-A national football championship. The motto of the team is: Not the victory but the action. Not the goal but the game. In the deed the glory.
@@ -481,25 +425,11 @@ A: USC
 - Yale
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This team, nicknamed The Hurricanes, won three NCAA Football Titles in the 1980s.
-A: Miami
-- Oklahoma
-- Penn State
-- Notre Dame
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: This team, led by head coach James Tressel, won the 2002 NCAA championship, beating Miami in overtime.
 A: Ohio State
 - USC
 - LSU
 - Miami
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which is the nickname of North Carolina and of the University of North Carolina at Chapel Hill?
-A: Tar Heels
-- Hoyas
-- Buckeyes
-- Bruins
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which American university has chosen the spider as its official mascot?
@@ -514,13 +444,6 @@ A: Boston College
 - University of Arizona
 - University of Philadelphia
 - Yale
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the nickname of the University of Tennessees teams?
-A: Volunteers
-- Hokies
-- Terrapins
-- Crimsom Tide
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Boilermakers is the nickname of which American university?
@@ -556,13 +479,6 @@ A: The 1958 Championship Game
 - The 1983 Championship Game
 - The 1974 Championship Game
 - The 1990 Championship Game
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In the 1967 NFL Championship Game Green Bay beat Dallas 21-17. Which nickname is attached to this game?
-A: The Ice Bowl
-- The Long Fourth-Quarter Game
-- The One -Quarter Game
-- The First Super Bowl
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which NFL team won their 12th Championship in 1997?
@@ -726,25 +642,11 @@ A: Purdue
 - Stanford
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which college has the team nicknamed The Sooners?
-A: Oklahoma
-- San Diego State
-- Purdue
-- Florida
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which college football team set the record for most consecutive wins, eventually losing to Notre Dame?
 A: Oklahoma
 - USC
 - Nebraska
 - Army
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which three teams are eligible to win The Commanders Trophy ?
-A: Army, Navy and Air Force
-- Indiana, Purdue and Ball state.
-- UCLA, USC and Stanford
-- Harvard, Yale, and Princeton
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which former football quarterback, inducted into the Pro Football Hall of Fame in 1977, was the MVP of the first two Super Bowls?
@@ -773,20 +675,6 @@ A: Steve Young
 - Jim Kelly
 - Bobby Layne
 - Norm Van Brocklin
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which versatile athlete, inducted into the Pro Football Hall of Fame in 1963, won Olympic gold medals in the pentathlon and decathlon?
-A: Jim Thorpe
-- Kirk Gibson
-- Bo Jackson
-- Jim Brown
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This legendary Green Bay Packers head coach, inducted into the Pro Football Hall of Fame in 1971, had the following maxim: Winning isn't everything; its the only thing.
-A: Vince Lombardi
-- Chuck Noll
-- Tom Landry
-- Bill Parcells
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This retired cornerback, who played college football at Grambling University, was inducted into the Pro Football Hall of Fame on July 28, 1984.
@@ -857,13 +745,6 @@ A: James J. Braddock
 - Jack Dempsey
 - Jess Willard
 - Max Baer
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who was the only undefeated boxing heavyweight champ, later killed in an airplane accident?
-A: Rocky Marciano
-- Floyd Patterson
-- Ezzard Charles
-- Leon Spinks
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: From whom did Muhammad Ali get the championship the first time?
@@ -971,13 +852,6 @@ A: Mel Stottlemyre
 - Rube Walker
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This baseball player and American national icon was known as The Sultan of Swat.
-A: Babe Ruth
-- Christy Mathewson
-- Lou Gehrig
-- Cy Young
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which multiple MVP winner was called the Georgia Peach?
 A: Ty Cobb
 - Walter Johnson
@@ -1039,34 +913,6 @@ A: Ivan Rodriguez
 - Rusty Greer
 - Alfonso Soriano
 - Doug Mirabelli
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Dating back to 776 B.C., the ancient Olympic Games were held in the valley of Olympia in southwestern Greece, to honor this god.
-A: Zeus
-- Poseidon
-- Hermes
-- Apollo
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This person, widely regarded as the founder of the modern Olympic Games, presented his ideas of reviving the Olympics at a 1894 congress, held in Paris.
-A: Pierre de Coubertin
-- Father Henri Martin Didon
-- Harold Abrahams
-- Gaston Doumergue
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The parade of the nations is part of the opening ceremony of the Olympic Games. Since the1928 Summer Olympics, which nation traditionally leads the parade?
-A: Greece
-- The first country in alphabetical order
-- The country with the most medals from the last Olympics
-- The host country
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: During these Summer Olympics, 11 members of the Israeli team were taken hostage and later killed by Palestinian terrorists.
-A: Munich 1972
-- Barcelona 1992
-- Montreal 1976
-- Los Angeles 1984
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This animal, possessing qualities such as resistance, strength and liveliness, was the first Olympic animal mascot, chosen for the1972 Munich Olympic games.
@@ -1172,13 +1018,6 @@ A: Mariners
 - Red Sox
 - Braves
 - Cardinals
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Ernie Banks, known as Mr. Cub, started his career with which team?
-A: Cubs
-- Pirates
-- Giants
-- Dodgers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which of these teams did Alex Rodriguez start his career with?
@@ -1440,13 +1279,6 @@ A: The Mets
 - The Pirates
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following is the nickname of The Atlanta Braves?
-A: The Bravos
-- The Georgians
-- The Peaches
-- Teds Boys
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: This player was the first catcher in the history of professional baseball to play close to the batter.
 A: Charles Zimmer
 - Willard Hershberger
@@ -1510,13 +1342,6 @@ A: Mike Piazza was the first catcher to hit 50 homers and 200 hits in a season
 - Clint Courtney was the first catcher to wear an oversized mitt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This football player turned actor appeared in four Rocky movies playing boxer Apollo Creed.
-A: Carl Weathers
-- Fred Williamson
-- Carl Williamson
-- Fred Weathers
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which team won Super Bowl III in 1969?
 A: Jets
 - Colts
@@ -1550,34 +1375,6 @@ A: Broncos
 - Steelers
 - Packers
 - Seahawks
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Pool, also known as pocket billiards, is the most popular variation of billiards in which country?
-A: United States
-- United Kingdom
-- Germany
-- Australia
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these variations of the game of billiards uses the biggest playing tables?
-A: Snooker
-- Straight Pool
-- Carom Billiards
-- Rotation
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In most variations of the game of billiards, chalk is applied on what?
-A: The cue tip
-- The table
-- None of these
-- The players hands
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Eight ball, a popular type of pool in United States and United Kingdom, is played with this number of balls (excluding the cue ball).
-A: Fifteen
-- Nine
-- Sixteen
-- Eight
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: World Confederation of Billiard Sports (WCBS), the international governing centre of billiards, snooker, and pool, is headquartered in what country?
@@ -1811,20 +1608,6 @@ A: Jeff Hardy, Matt Hardy, Lita
 - Matt Hardy, Lita, Shannon Moore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is George Herman Ruths nickname?
-A: Babe
-- Magic
-- Oh Yeah
-- The Splendid Splinter
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Guess the nickname of Henry Aaron, who played with the Braves and Brewers.
-A: Hammerin Hank
-- Bustem Hank
-- Hit em Where They Aint Hank
-- Sluggen Hank
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What was the nickname of Walter Johnson, one of the top pitchers of his era?
 A: Big Train
 - Wonderful Walter
@@ -1837,20 +1620,6 @@ A: Three Fingers
 - Black and Blue Brown
 - Music Mordecai
 - Whizzer
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Guess the nickname of Ty Cobb, who Won the Triple Crown in 1909.
-A: The Georgia Peach
-- Georgia On My Mind
-- Kernal Cobb
-- Corn on the Cobb
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: His name is Lawrence Peter Berra but most people know him by this nickname.
-A: Yogi
-- Pudge
-- Stumpy
-- Bump
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Carlton Fisk was best known by what nickname?
@@ -1872,13 +1641,6 @@ A: Mr. October
 - Cool Reggie
 - Billys Headache
 - Mr. Mouth
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Carl Michael Yastrzemski, who played his entire career with the Boston Red Sox, was best known for what nickname?
-A: Yaz
-- King
-- Rovin Carl
-- Mr. April
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which auto racing driver became the 2005 Nextel Cup Champion?
@@ -2042,34 +1804,6 @@ A: Orlando Cepeda
 - Jocko Thomas
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: One of these is an unusual hazard on the golf course.
-A: Ice
-- Water
-- Sand
-- Trees
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Golf originated in this country.
-A: Scotland
-- Ireland
-- England
-- Wales
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Legend of Bagger Vance (2000) is a popular Hollywood production, depicting the story of a fictional golf player who had lost his swing and found it again. Who played his role?
-A: Matt Damon
-- Will Smith
-- Dustin Hoffman
-- Brad Pitt
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The putting green refers to this.
-A: The area around the actual hole
-- The area where the ball is first hit (starting position)
-- The area around water hazards like ponds, lakes, etc.
-- The area around sand traps
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: The Atlanta Braves traded Doyle Alexander to the Detroit Tigers on August 12, 1987, for which player?
 A: John Smoltz
 - Tom Glavine
@@ -2182,13 +1916,6 @@ A: Atlanta Falcons
 - Charlotte Bobcats
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The Kentucky Derby takes place yearly in Louisville, on which day?
-A: First Saturday in May
-- Fourth of July
-- Any day chosen by the owners
-- Midsummers Eve
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What is the distance, covered by the Kentucky Derby?
 A: Mile and one quarter
 - Mile and one sixteenth
@@ -2196,39 +1923,11 @@ A: Mile and one quarter
 - Mile and a half
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The thoroughbred horses that run at the Kentucky Derby must be at what age?
-A: Three years old
-- Two years old
-- Any age
-- Yearlings
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Kentucky Derby is held at which racetrack?
-A: Churchill Downs
-- Santa Anita
-- Aqueduct
-- Saratoga
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What other name was given to the Kentucky Derby?
-A: The Run for the Roses
-- The Run for Glory
-- The Fastest Two Minutes in Sport
-- The Kentucky Speed Trial
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: How many horses are allowed to run in the Kentucky Derby?
 A: 20
 - 15
 - 18
 - Unlimited number
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The award for the top pitcher in each of the two major leagues is named after which Hall of Fame pitcher?
-A: Cy Young
-- Don Drysdale
-- Tom Seaver
-- None Of These
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which Hall of Fame pitcher was best known as Dizzy?
@@ -2252,27 +1951,6 @@ A: Kansas City
 - Cincinnati
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1996, this golf player, known as The Golden Bear, became the first person in the history of the PGA to win the same Senior PGA Tour event four times.
-A: Jack Nicklaus
-- Jesper Parnevik
-- Ben Hogan
-- Tiger Woods
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In golf, this type of shot is the first shot played from a teeing ground and is usually made with a driver.
-A: tee shot
-- chip
-- bunker shot
-- flop
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What NFL teams logo is a horseshoe?
-A: Colts
-- Bears
-- Ravens
-- Falcons
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What NFL football team won the first two Super Bowls in a row?
 A: Green Bay Packers
 - Atlanta Falcons
@@ -2285,13 +1963,6 @@ A: New England Patriots
 - New York Jets
 - The Green Bay Packers
 - Carolina Panthers
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What NFL football team has a lightening bolt logo?
-A: San Diego Chargers
-- Atlanta Falcons
-- New York Giants
-- St. Louis Rams
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who played quarterback for the New York Jets from 2000-2008?
@@ -2322,32 +1993,11 @@ A: St. Louis Rams
 - Atlanta Falcons
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This former professional ice hokey player, known as The Great One, is widely accepted as the greatest player to ever play the game of hockey.
-A: Wayne Gretzky
-- Bobby Orr
-- Paul Kariya
-- Mike Modano
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who was the last hockey player to be cut from the 1980 USA Olympic team by coach Herb Brooks, and what college team did he play for?
 A: Ralph Cox - UNH
 - Ralph Ocallahan - UNH
 - Ralph Ocallahan - BU
 - Ralph Cox - BU
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What was the first Asian city to host the Olympics, in 1964?
-A: Tokyo
-- Seoul
-- Nagano
-- Sapporo
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which city hosted the first modern Olympiad in 1896?
-A: Athens
-- Rome
-- Paris
-- Moscow
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where were the winter Olympics held in 1960, the first time the host country won the gold medal in ice hockey?
@@ -2378,60 +2028,11 @@ A: Japan
 - United States
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: When were the Olympics held south of the equator?
-A: 1956 and 2000
-- Never
-- 1996 and 2000
-- 1952 and 2004
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which city has been chosen to host the 2012 Olympics, thus becoming the first three-time Olympic host city?
-A: London
-- Paris
-- Innsbruck
-- Los Angeles
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What city was awarded the 1920 Olympics to honor the suffering that had been inflicted on the Belgian people during World War I?
 A: Antwerp
 - Charleroi
 - Gent
 - Brussels
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What city hosted the first womens Olympic marathon in 1984?
-A: Los Angeles
-- Rome
-- Barcelona
-- Montreal
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In which city did a 2002 figure skating judging scandal result in the awarding of two Olympic gold medals?
-A: Salt Lake City
-- Lillehammer
-- Calgary
-- Innsbruck
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which citys retractable dome stadium wasn't completed in time for the 1976 Olympics due to a construction strike?
-A: Montreal
-- Munich
-- Seoul
-- Moscow
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In which city did a bomb explode during the 1996 Olympics, resulting in two deaths?
-A: Atlanta
-- Munich
-- Nagano
-- Moscow
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What 1968 Olympic citys altitude was responsible for many track and field records being broken because of the rarefied air?
-A: Mexico City
-- Helsinki
-- Rome
-- Denver
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In what city did the same skier win all three Olympic alpine events for the first time in history, in 1956?
@@ -2462,32 +2063,11 @@ A: Helsinki
 - Rome
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where were the summer Olympics held in 1992, when a black African woman won a gold medal for the first time?
-A: Barcelona
-- Los Angeles
-- Amsterdam
-- Sydney
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: The 1960 Summer Olympics, the first to be fully covered by television, were held in which city?
 A: Rome
 - Grenoble
 - Tokyo
 - Innsbruck
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What city hosted the Olympics in 1994, only two years after the previous games were held?
-A: Lillehammer
-- Atlanta
-- Albertville
-- Barcelona
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Where is professional wrestler Dave Finlay from?
-A: Ireland
-- Atlanta, Georgia
-- Omaha, Nebraska
-- North Carolina
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the real name of WWE superstar Viscera?
@@ -2721,13 +2301,6 @@ A: Hakeem Olajuwon
 - Dino Meneghin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Gheorghe Mureşan, one of the tallest players to ever play in the NBA, was born in this country.
-A: Romania
-- Uganda
-- Nigeria
-- Sudan
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which player was the center at UCLA when the Bruins won 88 straight games?
 A: Bill Walton
 - Dave Cowens
@@ -2840,27 +2413,6 @@ A: Played along with professional players
 - Taught golf for money
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: There are four major types of golf clubs. Which of the following pairs (club type - common shot) is wrong?
-A: Lob Wedges - Low shots
-- Woods - Long shots
-- Putters - Shots on the green
-- Irons - Precise shots
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: I started playing for the national team of Brazil in 1999 and I joined the Barcelona soccer team in 2003? Who am I?
-A: Ronaldhino
-- David Beckham
-- Zidane
-- Jaime Moreno
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: My real name is Edson Arantes do Nascimento and I scored 77 goals in 92 appearances with my national team. Who am I?
-A: Pele
-- Zidane
-- None of these
-- Lucio
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: I played for the national team of West Germany from 1965-1977. I went on to become national team manager and led our team to the World Cup finals in 1990 and 1986. Who am I?
 A: Franz Beckenbauer
 - Johan Cruyff
@@ -2868,32 +2420,11 @@ A: Franz Beckenbauer
 - Marco Van Basten
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 2003, I joined the soccer club Real Madrid. Bend it like _______ is a movie title that makes reference to my name. Who am I?
-A: David Beckham
-- Alfredo Di Stefano
-- Zico
-- Ronaldo
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: I have a move named after me and I was born on April 25, 1947. I played for the Ajax Juniors at 10. Who am I?
 A: Johan Cruyff
 - Babe Ruth
 - Landon Donovan
 - Terrel Owens
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: I was born on October 30th 1960 and in 1982 I was transferred to Barcelona for a record £5.000.000 as a transfer fee. Who am I?
-A: Diego Maradona
-- Alecko Eskandarian
-- Jaime Moreno
-- Julio Roberts
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: I played for the French national team but I was ejected from the 2006 World Cup Final for headbutting an Italian player. Who am I?
-A: Zinedine Zidane
-- Terry Henry
-- None of these
-- David Trezeguet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: I was born crippled and the operation that let me walk left me with a distorted leg. Yet, I managed to win two World Cup titles. Who am I?
@@ -2992,13 +2523,6 @@ A: Adam Vinatieri
 - George Blanda
 - Gary Anderson
 - Tom Dempsey
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This quarterback played his college ball at Louisville and his pro ball for Philadelphia. In a game against the Bears, he scored 15 points.
-A: David Akers
-- George Blanda
-- Adam Vinatierri
-- Lou Groza
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Istanbul is the home city of the most powerful Turkish soccer teams. Which of the following teams is not based in Istanbul?
@@ -3218,13 +2742,6 @@ A: Mike Timlin and Curt Schilling
 - Curt Schilling and Ramiro Mendoza
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What astronomical event was visible the night the Red Sox completed the World Series sweep against the Cardinals?
-A: Lunar eclipse
-- Hale-Bopp comet
-- Aurora Borealis
-- Perseid meteor shower
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who was the winning pitcher in the clinching games of all three 2004 postseason series?
 A: Derek Lowe
 - Keith Foulke
@@ -3307,20 +2824,6 @@ A: Luis Aparicio
 - Ted Williams
 - Carl Yastrzemski
 - Bobby Doerr
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Touchdown! A Conestoga wagon pulled by two white ponies named Sooner and Boomer race around Owen Field. Who has scored a touchdown?
-A: University of Oklahoma
-- Sanford
-- University of Colorado
-- Texas A M
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What university are you visiting when, at the end of the game, the fans begin to sing Take Me Home, Country Roads
-A: West Virginia University
-- University of North Carolina
-- Virginia Tech
-- University of Virginia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which university mascot made the April 28, 1997 cover of Sports Illustrated?
@@ -3596,34 +3099,6 @@ A: Ken Schrader
 - Kyle Petty
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first man to win 8 gold medals at a single Olympics?
-A: Michael Phelps (USA, swimming)
-- Carl Lewis (USA, track and field)
-- Alexander Dityatin (USSR, gymnastics)
-- Usain Bolt (Jamaica, track and field)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of the following tennis players was the World number one player for the most number of consecutive weeks?
-A: Roger Federer (Switzerland)
-- Ivan Lendl (Czechoslovakia and USA)
-- Jimmy Connors (USA)
-- Pete Sampras (USA)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which cyclist was diagnosed with testicle cancer, but recovered and won the prestigious Tour de France race for a record breaking 7 consecutive years?
-A: Lance Armstrong (USA)
-- Eddy Merckx (Belgium)
-- Miguel Indurain (Spain)
-- Bernard Hinault (France)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who won the most Formula 1 Championships in the period 1985-2008?
-A: Michael Schumacher (Germany)
-- Fernando Alonso (Spain)
-- Ayrton Senna (Brazil)
-- Lewis Hamilton (UK)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which team won every competition they could between 2003-2007, including an Olympic Gold, 2 World Championships and 6 World League cups?
 A: Brazil, volleyball - men
 - Germany, soccer - men
@@ -3650,20 +3125,6 @@ A: Sébastien Loeb (France)
 - Carlos Sainz (Spain)
 - Juha Kankkunen (Finland)
 - Colin McRae (UK)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which alpine skier is known as Herminator?
-A: Herman Maier (Austria)
-- Bode Miller (USA)
-- Alberto Tomba (Italy)
-- Pirmin Zurbriggen (Switzerland)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Athletes from which country took all gold medals in table tennis in the Olympic Games in 2000, 2004 and 2008?
-A: China
-- USA
-- Poland
-- Singapore
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which fact is true about the two baseball players named Goose?
@@ -3937,27 +3398,6 @@ A: The USA
 - Greece
 - Australia
 - France
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Members of which Olympic team were taken hostage by the terrorist group Black September during the 1972 Munich games?
-A: Israel
-- Ethiopia
-- United States of America
-- Canada
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Olympic Flame was introduced in 1928 and carrying it in a relay in the lead-up to each game began in 1936. Where in Greece is the flame lit at the start of the relay?
-A: Olympia
-- Rhodes
-- Olympus
-- Athens
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Olympic motto Citius, Altius, Fortius embodies the spirit of the Olympic movement. What is the English translation of these Latin words?
-A: Swifter, Higher, Stronger
-- Quicker, Shorter, Better
-- Faster, Taller, Tougher
-- Bigger, Better, Cleaner
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1913, this young athlete became the first American-born golfer to win the US Open.
@@ -4254,13 +3694,6 @@ A: Jimmy Rollins
 - Miguel Tejada
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first man to run a mile in under 4 minutes?
-A: Roger Bannister
-- Bill Hayes
-- Jim Thorpe
-- Marcel Coe
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: When was the first intercollegiate basketball game played?
 A: January 18, 1896
 - January 18, 1907
@@ -4429,88 +3862,11 @@ A: Budweiser
 - Coca-Cola
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Detroit is the capital of the US automotive industry. The Detroit basketball team is named after what car parts?
-A: Pistons
-- Cylinders
-- Wheels
-- Brakes
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: London football clubs usually bear the name of the district their stadium is located in. Which of these teams is not based in London?
-A: Aston Villa
-- Chelsea
-- Tottenham
-- Fulham
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which team is known as All Blacks?
-A: New Zealand, rugby
-- Zimbabwe, football
-- USA, basketball
-- Pakistan, cricket
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Philadelphia 76ers are a basketball team. What does 76 represent?
-A: 1776, the year the Declaration of Independence was signed
-- The age of Danny Biasone when he founded the team
-- 1976, the year in which the club was established
-- The amount of money (in thousands) the teams founders had
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Many Spanish sport clubs are named Real. What does it mean in Spanish?
-A: Royal
-- Soccer
-- Sport
-- Real
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: African national football teams usually have a nickname. Which countrys footballers are known as Bafana, Bafana (The Boys)?
 A: South Africa
 - Cameroon
 - Ghana
 - Nigeria
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The nickname Dream Team is most often associated with which team?
-A: USA, basketball
-- Brazil, volleyball
-- India, cricket
-- Germany, football
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Celtic and The Rangers are rival clubs from which city?
-A: Glasgow
-- Boston
-- New York
-- Arlington (Texas)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which city is home of Panathinaikos Sport Club?
-A: Athens
-- Pana City (Illinois)
-- Palo Alto
-- San Antonio
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which Canadian club dominated the NHL during the 1980s?
-A: Edmonton Oilers
-- Montreal Benzins
-- Ottawa Diesels
-- Calgary Gasolines
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Bayern is a top German football team located in Munich. What is the meaning of its name?
-A: It is the German name of Bavaria, the region Munich is capital of.
-- It is an adjective form of Bayer, a German pharmaceutical company.
-- It commemorates Johann Bayer, a German astronomer.
-- It means Beer Drinkers in local dialect.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: National teams of which country are known in most sports as squadra azzura (blue team)?
-A: Italy
-- France
-- Spain
-- Greece
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which two teams played in the first NBA game in 1946?
@@ -4779,53 +4135,11 @@ A: Hot Diggerty Dog
 - The Perfect Storm
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This precision sport, played on ice with polished heavy stones, is especially well established in Canada.
-A: Curling
-- Skeleton
-- Skibob
-- Luge
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This winter sport, which traces its origins to an exercise for Norwegian soldiers, combines cross-country skiing and rifle shooting.
-A: Biathlon
-- Nordic combined
-- Skeleton
-- Duathlon
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: In the sport of figure skating, what is the term for a jump which includes a one-half extra rotation, generally considered to be the hardest one?
 A: Axel
 - Salchow
 - Flip
 - Lutz
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This sport, one of the fastest in the world, is the official national winter sport of Canada.
-A: Ice hockey
-- Curling
-- Bobsleigh
-- Biathlon
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This most popular skiing style, offered by many resorts, is used for recreation among both professionals and non-professionals.
-A: Alpine skiing
-- Cross country skiing
-- Freestyle skiing
-- Skijoring
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This winter sport is the second fastest non-motorized sport on Earth, after speed skydiving.
-A: Speed skiing
-- Speed skating
-- Freestyle skiing
-- Bobsleigh
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In dogsled racing, a timed competition of teams consisting of a number of sleddogs and a dog driver, what is the name of the short neckline snapped to each dog’s collar?
-A: neckline
-- shock cord
-- gangline
-- tugline
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which team did the Mets beat to win the NL pennant and reach the World Series?
@@ -4849,20 +4163,6 @@ A: Pato
 - Hapkido
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Canyoning is the extreme sport of travelling down canyons, using which of the following techniques?
-A: All of these
-- Jumping
-- Abseiling
-- Scrambling and climbing
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of the following sports is a fictional one and exists only in the imaginary world of a popular US science fiction movie?
-A: Podracing
-- Air Racing
-- Ringo
-- Cyclocross
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Pole vaulting, an athletics jumping discipline event, in which competitors use a long, flexible pole to leap over a bar, is under what number in the decathlon order?
 A: Eight
 - Three
@@ -4884,20 +4184,6 @@ A: Air racing
 - Motocross
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Parkour, a relatively new sport of physical strength and agility, is usually practised in what kind of surroundings?
-A: Urban areas
-- Fields
-- Deserts
-- Mountain regions
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Bocce, a sport that developed into its present form in Italy, is classified as what type of sports activity?
-A: Target sport
-- Strength sport
-- Winter sport
-- Combat sport
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Floorball, a type of team sport popular in Sweden, Finland and Switzerland, is similar to which of these popular sports?
 A: Ice hockey
 - Badminton
@@ -4910,13 +4196,6 @@ A: Touching the net with hair
 - Touching the net with foot
 - Touching the net with a part of ones clothing
 - None of these
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Boules is a collective name for a number of games played with what type of balls?
-A: Metal balls
-- Rubber balls
-- Wooden balls
-- Dotted balls
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who managed the Reds to the World Series victory in 1975?
@@ -5157,27 +4436,6 @@ A: Ryan Newman
 - Jeff Gordon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does NASCAR stand for?
-A: National Association for Stock Car Auto Racing
-- National Association for Street Car Auto Racing
-- National Alliance for Sports Car Auto Racing
-- Non Athletic Sport Centered Around Rednecks
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Why do NASCAR cars turn left?
-A: For safety reasons
-- It brings good luck.
-- people think its better going left than right
-- Richard Petty wanted it that way.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Where did NASCAR start?
-A: Daytona Beach
-- Bristol Beach
-- Indiana Beach
-- Talladega Beach
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which of these NFL quarterbacks retired in 2009 as the record holder for most passing yards gained in a career?
 A: Brett Farve
 - Fran Tarkenton
@@ -5351,13 +4609,6 @@ A: Lady Tyger Trimiar
 - Hector de la Concha
 - Harvey Katowicz
 - Ray Boom Boom Mancini
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: After many unsuccessful tries, this man in black, also known as The Intimidator, finally won The Daytona 500 in 1998 which was also the track we lost him at.
-A: Dale Earnhardt
-- Denny Hamlin
-- Cale Yarborough
-- Dale Earnhardt Jr.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the nickname of Ryan Newman, the winner of the 50th annual Daytona 500, who also has a degree in vehicle structure engineering from Purdue University?
@@ -5584,13 +4835,6 @@ A: Fred Dryer
 - Doug English
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which basketball league was the first to institute a three-point shot?
-A: NCAA
-- ABA
-- ABL
-- NBA
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who was the first Major Leaguer to hit 500 homeruns in his career?
 A: Babe Ruth
 - Jimmie Foxx
@@ -5659,27 +4903,6 @@ A: St. Louis or New York
 - St. Louis or Chicago
 - Chicago or Cincinnati
 - Cincinnati or New York
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In soccer, what happens to a goalkeeper who goes outside of his penalty box?
-A: He is allowed to, but he cannot touch the ball with his hands.
-- He is allowed only if his team is defending.
-- He gets a red card.
-- His team is penalized by a free kick.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What object is tossed into the air in the Olympic event Hammer Throw?
-A: An iron ball attached to a wire
-- A screw driver
-- A hammer
-- A chain saw
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In butterfly swimming, how must the athlete finish the race to have a valid result?
-A: By touching the pools ending wall with both hands simultaneously
-- By stepping out of the pool
-- By touching the pools ending wall with his/her feet
-- By touching the pools ending wall with with one hand only
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In high jump, how must the bar be attacked for a valid result?
@@ -5785,20 +5008,6 @@ A: 1st base
 - 2nd base
 - 3rd base
 - shortstop
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The St. Louis Cardinals play at what stadium?
-A: Busch Stadium
-- Wrigley Field
-- Tropicana Field
-- Coors Field
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the birthplace of St. Louis Cardinals outfielder, So Taguchi?
-A: Hyogo Prefecture
-- Santa Fe
-- Los Angles
-- Carson City
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which first baseman was drafted by the St. Louis Cardinals in 1999?
@@ -6032,13 +5241,6 @@ A: New Jersey
 - Georgia
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which team do the Jets share their stadium with?
-A: Giants
-- Bills
-- Patriots
-- Dolphins
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: This football player, known as the Jets all-time leading rusher, announced his retirement in July 2007.
 A: Curtis Martin
 - Phillip Jackson
@@ -6128,13 +5330,6 @@ A: Joe Namath
 - Jerry Rome
 - Kenny Stabler
 - Mike Ditka
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This player scored the famous hand of god goal at the 1986 World Cup.
-A: Diego Maradonna
-- Pele
-- David Beckham
-- Paolo Rossi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This country scored one of soccer World Cups biggest upsets when it defeated Brazil at the 1950 World Cup in Brazil
@@ -6347,13 +5542,6 @@ A: All of these
 - Quadruple toe-triple toe-double loop
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This person is considered the most important man in the world of golf. Without him, PGA Tour events get very low TV ratings.
-A: Tiger Woods
-- Jim Collins
-- Jack Nicklaus
-- Arnold Palmer
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who was the President of Entertainment and Sports Programming Network (ESPN) in 2008?
 A: George Bodenheimer
 - Peter Ubberofft
@@ -6382,13 +5570,6 @@ A: Eric Grubman
 - Dale Earnhardt, Jr.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This person was a great basketball player, a poor outfielder, and a minority stockholder in the Charlotte Bobcats of the NBA. Who is he?
-A: Michael Jordan
-- Del Rice
-- Deion Sanders
-- Bo Jackson
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: When he was made the Commissioner of the NHL in 1993, he was asked to bring it back to popularity in the USA. Who is this person?
 A: Gary Bettman
 - Gordie Howe
@@ -6410,32 +5591,11 @@ A: Rooney
 - Belicheck
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This person was one of the first great skateboarders and a video game icon.
-A: Tony Hawk
-- Tom Condon
-- John Walsh
-- Sid Crosby
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who is the owner of the Denver Broncos?
 A: Pat Bowlen
 - Jon Litner
 - Coin Baden
 - Kevin Plank
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The presence of two members of this sports family raises the TV ratings at tennis tournaments even when they are not winning.
-A: Williams
-- Clooney
-- Sharpe
-- Nastasee
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This sportsman has been a great NHL player and head coach and part-owner of the Phoenix Coyotes.
-A: Wayne Gretzky
-- Bobby Hull
-- Scotty Bowman
-- Gordie Howe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This American businessman is one of the founders of Home Depot and owner of the NFL Atlanta Falcons.
@@ -6711,25 +5871,11 @@ A: Put barrel plug in
 - Load in the paintballs
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In paintball, which term refers to the tank that holds the paintballs?
-A: Hopper
-- Dopper
-- Holding tank
-- Holding tube
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What type of paint is used in most .68 calibre paintballs?
 A: Latex
 - Anti-climb paint
 - Acrylic paints
 - Watercolors
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What happens with a paintball if put in water for 24 hours or more?
-A: It expands
-- It contracts
-- It explodes
-- Nothing
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In paintball, you perform a Safe Velocity Test by means of what device?
@@ -6739,25 +5885,11 @@ A: Velocity chronograph
 - Velocity tester
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the sign CGA on paintball gas tanks stand for?
-A: Compressed Gas Association
-- Compact Gas Association
-- Compressed Gasoline Alignment
-- Compact Gas Assertion
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: In paintball markers, tubes that hold extra paintballs while in a battle are called what?
 A: Speedloaders
 - Ballholders
 - Their is no such tanks.
 - Extraloaders
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the most common gas used in paintball guns propellants?
-A: Carbon dioxide
-- Air
-- Nitrogen
-- Nitrous oxide
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In which promotion did the Honky Tonk Man begin his career?
@@ -6788,25 +5920,11 @@ A: Kerri Strug
 - Dominique Moceanu
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Hurling is an exciting game of Gaelic origin. What is a hurley?
-A: The stick used to hit the ball
-- The net used in the game
-- The uniform worn by players
-- The ball that is hit by the stick
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Mike Marshall and John Slatberger invented this sport in 1972.
 A: Footbag
 - Orienteering
 - Seven-man baseball
 - Frisbee
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This game is played on an icy, low friction surface. It is sort of a combination of bowling, shuffle board, and house sweeping.
-A: Curling
-- Hurling
-- Whirling
-- Knurling
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1961Ludwig von Bersuda was looking for a game that would also be a good conditioning sport. What sport did he invent?
@@ -6851,25 +5969,11 @@ A: Being the first set of twins to compete for USA in Gymnastics
 - They did not make history in 2000, as did not start competing until 2001
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In 1984, who became the first American ever to win the all-around title at the Olympics?
-A: Mary Lou Retton
-- Paul Hamm
-- Bret Conor
-- Carly Patterson
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which of the following gymnasts was not on the 2004 US Olympic Gymnastics team?
 A: Shannon Miller
 - Paul Hamm
 - Carly Patterson
 - Blaine Wilson
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who was the first gymnast ever to score a perfect 10.0?
-A: Nadia Comaneci
-- Mary Lou Retton
-- Cathy Rigby
-- Shannon Miller
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Ayrton Senna died on May 1st, 1994 while racing in the San Marino Grand Prix at Imola for Williams. What team did Ayrton Senna start his Formula One career with?
@@ -7103,13 +6207,6 @@ A: Ryan Perrilloux
 - Jeremy Bunting
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the name of LSUs mascot?
-A: Mike the Tiger
-- Mike the Rabbit
-- Michael the Lion
-- Tiger
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who did LSU hire as Defensive Coordinator before the start of the 2005 season?
 A: Bo Pelini
 - Stacy Searels
@@ -7201,25 +6298,11 @@ A: up to 59.0 kg
 - up to 47.6 kg
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What was the nickname of Mike Tyson?
-A: Iron Mike
-- Mike the Punisher
-- Mike the Unbeatable
-- Mike the Machine
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Where did professional boxing start in 1891?
 A: England
 - Germany
 - Russia
 - USA
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is a rabbit punch in boxing?
-A: A punch to the back of the neck
-- A hit with a head
-- A punch with the inside of the glove
-- A punch to the lower back
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the nationality of the World Boxing Organization heavyweight champion Ruslan Chagaev?
@@ -7229,25 +6312,11 @@ A: Uzbekistani
 - Ukrainian
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What boxer was crowned Sportsman of the Century by Sports Illustrated and the BBC in 1999?
-A: Muhammad Ali
-- Rocky Marciano
-- Mike Tyson
-- Sugar Ray Leonard
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which famous soccer player was born under the name Luis Nazario de Lima in a suburb of Rio de Janeiro?
 A: Ronaldo
 - Ronaldhino
 - Rivaldo
 - Kaka
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which great soccer player is famous for his “Hand of God goal against England in 1986 FIFA World Cup quarter-final?
-A: Maradona
-- Pele
-- Zidane
-- Messi
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This Dutch soccer legend that played for Ajax is one of the few players named European Footballer of the Year three times.
@@ -7276,13 +6345,6 @@ A: Franz Beckenbauer
 - Lev Yashin
 - Ferenc Puskas
 - Michael Balack
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these soccer players is popular not only on the soccerfield, but in the fashion circles, too?
-A: David Beckham
-- Pele
-- Lev Yashin
-- Maradona
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which great soccer goalkeeper was nicknamed „The black spider”?
@@ -7705,13 +6767,6 @@ A: USA
 - Romania
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first gymnast in Olympic history to score a perfect 10?
-A: Nadia Comaneci (Romania)
-- Olga Korbut (USSR)
-- Svetlana Boguinskaya (Russia)
-- Mary Lou Retton (USA)
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which of these former gymnasts won the most medals in the Olympics?
 A: Larissa Latynina (Russia)
 - Olga Korbut (Soviet Union)
@@ -7738,13 +6793,6 @@ A: China
 - USA
 - Japan
 - Russia
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: On what surface is the Wimbledon tournament played?
-A: grass
-- clay
-- hard
-- carpet
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What are the official colors of the Wimbledon tournament?
@@ -7922,13 +6970,6 @@ A: Minnesota
 - Missouri
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What team was formed by Abe Saperstein?
-A: Harlem Globetrotters
-- New York Liberty
-- Washington generals
-- Boston Celtics
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who was the first college coach of a five-man basketball team?
 A: Amos Alonzo Stagg
 - Duke Maas
@@ -8069,13 +7110,6 @@ A: Michael Phelps Way
 - Phelps Drive
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The sport of noodling has become very popular in the USA. What does it involve?
-A: Catching catfish barehanded
-- Pushing an enormous plastic ball into your opponents goal
-- Outdoor bowling on ice
-- A form of mixed martial arts with no rules
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Eddie Feigner, Cat Osterman, and Lisa Fernandez became well known for practicing this sport.
 A: Softball
 - Canopying
@@ -8116,13 +7150,6 @@ A: Frankie Frisch
 - Mickey Mantle
 - Eddie Murray
 - Rogers Hornsby
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who built the tennis court that is in the Hampton Court in England?
-A: King Henry VIII
-- Winston Churchill
-- Christopher Wren
-- Ben Franklin
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Find the incorrect statement about sportsman Yuichiro Miura.
@@ -8209,13 +7236,6 @@ A: Northeastern India
 - Central Peru
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Zorbing is a sport that was developed in the 1990s. What is a zorb?
-A: A large, clear plastic ball
-- A ten-foot wall on which large amounts of velcro are mounted
-- A tandem skydiving rig which can be easily undone
-- A long, plastic sheet that has very little friction when wet
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Vale-tudo has become a very popular international sport. What other term refers to this sport?
 A: Mixed martial arts
 - Snowboarding
@@ -8291,13 +7311,6 @@ A: Mt. Holyoke, Massachusetts
 - Mexico City
 - Charleston, South Carolina
 - Moscow
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who was the director of first martial arts movie to win an Oscar?
-A: Ang Lee
-- Koki Mitani
-- Zho Yeng
-- Akira Kurosawa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the last name of the great shortstop whose nickname was Little Louie?
@@ -8741,13 +7754,6 @@ A: James B. Connolly
 - Jim Thorpe
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Tommie Smith won the 200-meter dash in the 1968 Olympics. In that same year, John Carlos came in third in that event. Why were Carlos and Smith banned from the Olympic Games?
-A: They made a political gesture on the medal stage.
-- They refused to accept the medals.
-- They tested positive for steroids.
-- They refused to take a blood test.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Herman Blix, John Weissmuller, Clarence Crabbe, and Glenn Morris were all Americans who won Olympic medals. What else did they have in common?
 A: They all became actors and played the same part in different movies.
 - They were all given special medals by President Herbert Hoover.
@@ -8788,34 +7794,6 @@ A: Two brothers came in 1-2 in the Alpine Slalom.
 - The USA won no gold medals.
 - American figure skaters came in 1-2.
 - Russia lead with 112 gold medals.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What does the abbreviation L.B.W stand for in cricket?
-A: Leg Before Wicket
-- Luck Beyond Wonder
-- Lost Behind Winner
-- Last Ball Went
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What word refers to the match officials in a cricket match?
-A: Umpire
-- Referee
-- Sir
-- Line Judge
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What slang term is applied to a batsmans score of 0 in cricket?
-A: Duck
-- Turkey
-- Quail
-- Goose
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the name of the bi-annual Cricket Series played between England and Australia?
-A: The Ashes
-- Churchill Trophy
-- The Bradman Series
-- Admirals Cup
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which Brazilian team signed a contract with soccer legend Edson Arantes do Nascimento, Pelé, when he was just 15 years old?
@@ -8916,13 +7894,6 @@ A: Table tennis
 - Gymnastics
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first player to score over 1000 goals in soccer?
-A: Pele
-- David Beckham
-- Johann De Gruyff
-- Rinaldo
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who was he first man to win the tennis Grand Slam?
 A: Don Budge
 - Spencer W. Gore
@@ -8944,25 +7915,11 @@ A: Sheffield, England
 - Munich, Germany
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the 1960s the Brunswick Sporting Goods Company made a Snurfer, water ski with a rope in the front. This toy led to the development of which of the following?
-A: Snowboarding
-- Halfpipe skiing
-- Skateboarding
-- Inline Skating
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: In 1874 Major Clopton Wingfield revolutionized this sport.
 A: Tennis
 - Rugby
 - Cricket
 - Soccer
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This sport, which evolved from the medieval sports of caid and cnapean, is played with either 13 or 15 players. (There are two modern variants.)
-A: Rugby
-- Soccer
-- Croquet
-- Curling
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first NHL player to score 50 goals in a season?
@@ -9112,13 +8069,6 @@ A: Wushu
 - Hung Fut
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does the term Kung Fu refer to, apart from Chinese martial arts?
-A: Individual accomplishment or skill
-- Sense of superiority
-- Physical strength
-- Knowledge
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who is believed to have introduced martial arts in China?
 A: The Yellow Emperor
 - The First Emperor Qin Shi Huangdi
@@ -9131,13 +8081,6 @@ A: Eagle Claw
 - Wing Chun
 - Five Ancestors
 - Dragon
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the meaning of the concept of Chi, that plays a crucial role in the basic training of a student in Kung Fu?
-A: Breath
-- Stance
-- Heart
-- Body
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In Chinese martial arts, the series of movements that are combined so they can be practiced as one set of movements are grouped in how many general types?
@@ -9175,13 +8118,6 @@ A: Wing Chun
 - Duan Quan
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of the following refers to the mechanics that work on the go kart?
-A: Pit Crew
-- Timers
-- Secret Agents
-- Handy Men
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: A go kart will go faster but handle worse, if you do which of the following?
 A: Go up on the air pressure in the tires
 - Crash
@@ -9189,32 +8125,11 @@ A: Go up on the air pressure in the tires
 - Cut a whole in the front of the go kart
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What does WKA stand for?
-A: World Karting Association
-- Witfield Karting Association
-- World Kangaroo Association
-- Willowbrook Kart Alignment
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: On what part of a kart can you place a shield to improve aerodynamics?
 A: steering column
 - wheels
 - bar
 - motor
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What country hosted the 2000 Summer Olympics, also known as the Games of the New Millennium, and officially called the Games of the XXVII Olympiad?
-A: Australia
-- China
-- Greece
-- United States
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The 1896 Summer Olympics, or the Games of the I Olympiad, were hosted by this European country.
-A: Greece
-- Germany
-- Sweden
-- France
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What country hosted the 1992 Summer Olympic Games, officially called the Games of the XXV Olympiad?
@@ -9264,13 +8179,6 @@ A: The Netherlands
 - Argentina
 - South Korea
 - Spain
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The 1980 Summer Olympics, officially known as the Games of the XXII Olympiad, were held in this country.
-A: The Soviet Union
-- Australia
-- Finland
-- Italy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What school did Miami lose to in the 1992 Sugar Bowl, halting their efforts of winning back-to-back national titles?
@@ -9357,13 +8265,6 @@ A: Davey Johnson
 - Boog Powell
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What are the main animals used in a rodeo?
-A: horses and cattle
-- horses and buffalo
-- horses and goats
-- cattle and pigs
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: The image of a bucking horse and rider is a registered trademark of which state?
 A: Wyoming
 - Texas
@@ -9376,13 +8277,6 @@ A: Missouri
 - Michigan
 - Montana
 - Mississippi
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In the U.S. the largest number of rodeos are held on which weekend?
-A: 4th of July
-- Veterans Day
-- Labor Day
-- Memorial Day
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where is the PRCA Wrangler National Finals Rodeo held ?
@@ -9609,27 +8503,6 @@ A: Bears
 - Eagles
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which golf course is commonly referred to as the home of golf?
-A: St. Andrews
-- Royal Birkdale
-- Turnberry
-- Pebble Beach
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What do golfers Adam Scott, Greg Norman and Geoff Ogilvy have in common?
-A: They were all born in Australia.
-- They have never won majors championships.
-- They were all born in New Zealand.
-- They were all born in 1980.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: A golf player hits the ball from the tee onto the green and in the hole all in one shot. What is this called?
-A: Hole-in-one
-- Birdie
-- Holed
-- Bogey
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Football player Edison Arantes do Nascimento, known as Pele, was nicknamed after which of the following?
 A: A football player
 - A meal
@@ -9649,13 +8522,6 @@ A: Algerian
 - Moroccan
 - Egyptian
 - South African
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: For what U.S. football team did David Beckham start playing in 2007?
-A: Los Angeles Galaxy
-- New York Red Bulls
-- Columbus Crew
-- D.C. United
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of injury put the end of Marco van Bastens career in 1995?
@@ -9705,13 +8571,6 @@ A: Paul Morphy
 - Paul Keres
 - Emmanuel Lasker
 - Mikhail Botvinnik
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This chess player, famous for his Anti-Semitism and his reclusiveness, became the first American to win the official world chess championship.
-A: Bobby Fischer
-- Paul Morphy
-- Frank Marshall
-- William Steinitz
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which famous artist also went to try his hand at chess?
@@ -9782,13 +8641,6 @@ A: Donte Stallworth
 - Joe Thomas
 - Brady Quinn
 - Braylon Edwards
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Shaun Rodgers, who joined the Cleveland Browns in 2008, plays what position?
-A: LB
-- Wr and QB
-- Wr
-- Wr, Db
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What NCAA Mens Basketball team has won the most National Titles from 1939-2009?
@@ -9882,13 +8734,6 @@ A: Rod Woodson
 - Jack Youngblood
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This Hall of Famer played corner back for New England from 1972-1986 and for Oakland from 1983-1989. He played his college ball at Arizona State.
-A: Mike Haynes
-- Adalius Thomas
-- Willie Wood
-- Mike Woodson
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: This defensive back played for San Francisco from 1961-1976. He was All-Pro four times. His brother was a great decathlon athlete and one of Robert Kennedys bodyguards.
 A: Jimmy Johnson
 - Rod Woodson
@@ -9917,25 +8762,11 @@ A: Cale Yarborough
 - Jeff Gordon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What type of engine uses a combustion chamber that is shaped like half a sphere?
-A: Hemi
-- DECT-8
-- V-Tech
-- V-12
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: On July 2, 2008 the NHRA ruled that Top Fuel and Funny Car races can not be longer than 1000 feet. This ruling was spurred by the accidental racetrack death of this driver.
 A: Scott Kalitta
 - Robert Hight
 - Red Brundige
 - John Maintrop
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What race is often referred to as The Grand Prix of Endurance?
-A: 24 Hours of Le Mans
-- The Grand prix of Monaco
-- The Indianapolis 500
-- The Milan Grand Prix
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Bill France, Sr. is usually considered the founder of NASCAR. Which race course did Bill France Sr. and Bill France Jr. promote?
@@ -9985,13 +8816,6 @@ A: Indianapolis, Indiana
 - Jackson, Mississippi
 - Bristol, Tennessee
 - Charlotte, North Carolina
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Tracy Chapmans song Fast Car became an international hit when she performed it at the 70th Birthday Tribute to this famous man.
-A: Nelson Mandela
-- Paul Newman
-- Paul Simon
-- Richard Petty, Sr.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first female driver at the Indianapolis 500?
@@ -10113,25 +8937,11 @@ A: Bjoern Einar Romoeren
 - Roar Ljøkelsøy
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which statement is true about the British ski jumper Eddie Eagle Edwards?
-A: He was unfit for the sport, had no financial support, but yet kept on jumping.
-- He was actually a woman after a sex-change operation.
-- He was the first black man in the sport.
-- He has won the most medals at the Olympics.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which hill is called the Mecca of ski jumping?
 A: Holmenkollen in Oslo, Norway
 - Letalnica in Planica, Slovenia
 - Bergisel in Innsbruck, Austria
 - Okurayama in Sapporr, Japan
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the nationality of Adam Małysz, one of the greatest stars of ski jumping?
-A: Polish
-- Finnish
-- German
-- Norwegian
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who was the first Soviet Union pair to win the Winter Olympics?
@@ -10204,13 +9014,6 @@ A: Jerk line
 - Spare rope
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the purpose of the piece of rope used by a calf roper?
-A: It is used to tie the calf.
-- It makes the horse stop.
-- It makes the horse back up.
-- None of these
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which word refers to the bull doggers partner in the rodeo discipline known as steer wrestling?
 A: Hazer
 - Header
@@ -10225,13 +9028,6 @@ A: 5 seconds
 - Disqualification
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: How must the calf be caught in the event known as calf roping?
-A: With rope only
-- By tripping it up
-- None of these
-- By two feet
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which of these is considered the most common foul in timed roping rodeo events?
 A: Breaking the barrier
 - Improper roping
@@ -10244,13 +9040,6 @@ A: Two
 - There is no restriction.
 - Three
 - One
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the primary role of a bullfighter in the rodeo event bull riding?
-A: Protect the rider from harm
-- None of these
-- Tease the bull
-- Entertain the audience
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What New York Mets slugger won Rookie of the Year in 1983?
@@ -10281,20 +9070,6 @@ A: It never happened.
 - Mike Piazza
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which country won the most medals at the 2012 Summer Olympic Games?
-A: USA
-- China
-- Great Britain
-- Russia
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these disciplines was included for the first time in the Olympic program at the 2012 Summer Olympics?
-A: womens boxing
-- womens weightlifting
-- mens rhythmic gymnastics
-- womens judo
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which of the following female swimmers did not set a world record at the 2012 Summer Olympics?
 A: Elizabeth Beisel
 - Missy Franklin
@@ -10323,25 +9098,11 @@ A: trampolining
 - They all became Olympic disciplines in the same year.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: In the 2012 Summer Olympics, this athlete won four gold and two silver medals, making him the most decorated Olympic athlete for the third Olympics in a row.
-A: Michael Phelps
-- Usain Bolt
-- Missy Franklin
-- Mo Farah
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which mens national team is NOT correctly matched with the sport in which they won a gold medal in the 2012 Summer Olympics?
 A: Brazil - indoor volleyball
 - France - Handball
 - The USA - basketball
 - Football - Mexico
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What member of the British royal family won a silver medal in the 2012 Summer Olympics?
-A: Zara Phillips
-- Prince Edward
-- Prince William
-- Prince Harry
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Some of the swimming events at the 2012 Olympic Games were held in this venue, which also hosts a race every Christmas morning for the Peter Pan Cup.
@@ -10393,13 +9154,6 @@ A: Jerod Mayo
 - Terry Glenn
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Who was the first Super Bowl MVP for the New England Patriots?
-A: Tom Brady
-- Drew Bledsoe
-- Randy Moss
-- Deion Branch
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What team did Kobe Bryant get drafted by in 1996?
 A: Hornets
 - LA Lakers
@@ -10421,13 +9175,6 @@ A: Brandy Norwood
 - Jessica Alba
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is Kobe Bryants nickname?
-A: Black Mamba
-- Beef
-- The Kid
-- Jellybean
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What name was given to the London 2012 Olympic Games Opening Ceremony that took place on 27 July 2012?
 A: Isles of Wonder
 - Beautiful Olympics
@@ -10435,32 +9182,11 @@ A: Isles of Wonder
 - Isles of Inspiration
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Danny Boyle, the artistic director of 2012 Summer Olympics Opening Ceremony, won an Academy Award for which of the following movies?
-A: Slumdog Millionaire
-- Shallow Grave
-- 28 Days Later
-- Trainspotting
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: On July 27 2012, Queen Elizabeth II opened the Olympic Games for the second time in her reign. When was the first time she opened the Olympic Games?
 A: Montreal, Canada 1976
 - Munich, West Germany 1972
 - Sidney, Australia 2000
 - Rome, Italy 1960
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who played James Bond in the BBC short film, Happy and Glorious, which stars Queen Elizabeth II as herself?
-A: Daniel Craig
-- Timothy Dalton
-- Pierce Brosnan
-- None of these
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What team led the Parade of Nations at the 2012 Summer Olympic Games Opening Ceremony?
-A: the team of Greece
-- the team of Afghanistan
-- the team of Great Britain
-- the team of China
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the slogan of the 2012 Summer Olympic Games?
@@ -10475,27 +9201,6 @@ A: Eclipse by Pink Floyd
 - Another Brick in the Wall by Pink Floyd
 - Beautiful Day by U2
 - Rolling in the Deep by Adele
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: A segment of the London 2012 Opening Ceremony paid tribute to the victims of this terrorist attack.
-A: the 2005 London Bombings
-- All of these
-- the 1972 Munich Massacre
-- the 18 July 2012 terrorist attack on Israeli tourists in Bourgas, Bulgaria
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Paul McCartney closed the opening ceremony of the 2012 Summer Olympics singing this song and inviting the audience to join in on the coda.
-A: Hey Jude
-- Let It Be
-- Yesterday
-- Live and Let Die
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Why did Jeff Hardy got suspended for 60 days in May 2008?
-A: For illegal drug use
-- Not showing for a match
-- He has never been suspended.
-- None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is Jeff Hardys favorite sport besides wrestling?
@@ -10645,20 +9350,6 @@ A: Washington DC
 - Boston
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What city does the Fire MLS team play in?
-A: Chicago
-- Houston
-- Seattle
-- New York
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In what city is the Sounders team based?
-A: Seattle
-- Los Angeles
-- Miami
-- Philadelphia
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: The Union is an American professional soccer team based in this city.
 A: Philadelphia
 - New York
@@ -10806,13 +9497,6 @@ A: Villarreal
 - Chelsea
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What is the nickname of the Arsenal F.C. English football club?
-A: The Gunners
-- The Rifles
-- The Revolvers
-- The Spikes
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which Italian football team is known by the nickname Il Grifone, or The Griffin?
 A: Genoa
 - Inter
@@ -10853,20 +9537,6 @@ A: Spassky
 - Berlitz
 - Karpov
 - Kasparov
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: On a radio show in Budapest, Hungary in 1999, Bobby Fischer described himself as a victim of which of the following?
-A: An international Jewish conspiracy
-- Assassination attempts by the CIA
-- Child abuse
-- A black magic curse
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In 1988 Bobby Fischer filed a U.S. patent for what?
-A: a digital chess clock
-- a type of laptop computer
-- a rechargeable battery
-- a software program
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Why was Bobby Fischer detained at Narita international airport in Narita, Japan in 2004?
@@ -10918,32 +9588,11 @@ A: He was a boxer.
 - He was a physical therapist.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Pilates coordinates your movements with which of the following?
-A: your breathing
-- your partners movements
-- your balance
-- your strength
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Joseph Pilates used this term to refer to the muscle group comprised of the abs, buttocks, lower back and hips. All the energy begins in this group and flows outward.
 A: The Powerhouse
 - The Shell
 - The Panel
 - The Engine
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these is not a reported benefit of Pilates?
-A: Decreased appetite
-- Improved flexibility
-- Improved Posture
-- Decreased back pain
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Though not necessary, there are several pieces of apparatus that can be used in a Pilates work out. Which of these is not used in Pilates?
-A: Balance Beam
-- Floor mat
-- Large exercise balls
-- Resistance Bands
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Who is known as the father Missouri Tiger Basketball?
@@ -10995,25 +9644,11 @@ A: Two
 - Four
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: At the beginning of his professional golf career, Tiger Woods signed a contract with this sports equipment giant.
-A: Nike
-- Adidas
-- Puma
-- Kappa
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: How is Tiger Woods playing style often described?
 A: Cautious
 - Aggressive
 - Energetic
 - Confident
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What were the initial aims of The Tiger Woods Foundation?
-A: Helping disadvantaged children
-- Helping erase poverty and hunger in Africa
-- Helping AIDS patients
-- Helping save endangered animals
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the title of the book written by Tiger Woods in 2001?
@@ -11030,25 +9665,11 @@ A: He had a tumor.
 - He had rhinoplasty.
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Football player Diego Maradona was born on October 30, 1960 in this country.
-A: Argentina
-- Portugal
-- Colombia
-- Brazil
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What Italian football player turned out to be the first-born son of football star Diego Armando Maradona?
 A: Diego Sinagra
 - Diego Anjel
 - Diego Aguero
 - Diego Christiano
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What was the reason for Diego Maradonas fading health after the end of his professional football career?
-A: Drug addiction
-- All of these
-- Hereditary ailments
-- HIV infection
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What type of surgery did football star Diego Maradona undergo on March 6, 2005?
@@ -11072,25 +9693,11 @@ A: Barcelona
 - Sevilla
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What interesting name was given to the goal scored by Diego Maradona in 1986 at the FIFA World Cup quarter-final in Mexico between Argentina and England?
-A: Hand of God
-- Head of Jesus
-- Hand of an angel
-- Arm of St. Paul
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What institution was founded on October 30, 1998 in the city of Rosario, Santa Fe, Argentina in honor of football legend Diego Maradona?
 A: Church of Maradona
 - All of these
 - Bureau of Maradona
 - University of Maradona
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Diego Maradona became friends with this political leader and even tattooed hit portrait on his left leg.
-A: Fidel Castro
-- George H. W. Bush
-- Mikhail Gorbachev
-- Lech Walesa
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: In 1890 MIZZOU played its first football game against whom?
@@ -11147,13 +9754,6 @@ A: red and black stripes
 - all white
 - green and yellow
 - all black
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who acquired soccer club A.C. Milan in 1986?
-A: Silvio Berlusconi
-- Benito Craxi
-- Joy Damato
-- Tinto Brass
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This football player, who spent his entire career with Serie A club A.C. Milan, has been acknowledged as one of the greatest defenders ever to play the game.
@@ -11338,34 +9938,6 @@ A: Puerto Rican
 - Mexican
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What gas is the most abundant gas in the atmospheric air we breathe every day?
-A: Nitrogen
-- Carbon Dioxide
-- Helium
-- Oxygen
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: If you blow up a balloon to a volume of one liter of air at the surface, and then take the balloon down to a depth of 10 meters, what will happen?
-A: The balloon will decrease in volume to 1/2 liter.
-- The balloon will completely collapse.
-- The balloon will blow up.
-- The balloon will increase in volume to 2 liters.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Under what circumstances is it okay to touch underwater creatures?
-A: Under no circumstances should you touch underwater creatures.
-- You can touch underwater creatures if you are not wearing gloves.
-- You can touch underwater creatures if you are wearing gloves.
-- You can touch underwater creatures if they are not dangerous.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: If you are at 10 meters of depth, and fill a balloon with one liter of air from the cylinder, and then ascend to the surface, what will happen to the balloon?
-A: The balloon will expand to a volume of 2 liters, and possibly burst.
-- The balloon will shrink to a volume of 1/3 liter.
-- The balloon will shrink to a volume of 1/2 liter.
-- The balloon will expand to a volume of 1 1/2 liters, and possibly burst.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: If you are diving and begin to choke, what should you do?
 A: Cough into the regulator.
 - Hold your breath and swim to the surface immediately.
@@ -11378,20 +9950,6 @@ A: To prevent mask squeeze
 - To increase your visibility
 - To keep water from going up your nose
 - To allow you to breathe through your nose
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: When you are breathing compressed air at depth, a certain amount of the air gets dissolved in the tissues of your body. When you ascend, what happens to this dissolved air?
-A: It comes out of solution, forming gas bubbles in your tissues.
-- Nothing
-- It passes into your urine, whence it is excreted when you go to the bathroom.
-- It moves into your brain, causing you to become delirious.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What does the abbreviation SCUBA stand for?
-A: Self-Contained Underwater Breathing Apparatus
-- Swimming Confined to Underwater Breathable Air
-- Swimming Continuously Underwater Breathing Air
-- Swimming Confidently Underwater Breathing Air
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: When Utah first broke the BCS, they played against this team in this BCS Bowl Game.
@@ -11429,25 +9987,11 @@ A: Alabama
 - Oregon
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What medicinal properties do Calendula plants, commonly known as pot marigold, possess?
-A: Anti-inflammatory
-- All of these
-- Aphrodisiac
-- Laxative
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What city did the Kansas City As move to?
 A: Oakland
 - St. Louis
 - Chicago
 - Philadelphia
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In the 1958 season, the Brooklyn Dodgers moved to what city?
-A: Los Angeles
-- Tampa
-- Chicago
-- Nashville
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Where did the Boston Braves move to?
@@ -11469,20 +10013,6 @@ A: Kansas City
 - Oakland
 - St. Louis
 - Las Vegas
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which city did the New York Giants move to?
-A: San Francisco
-- San Diego
-- Seattle
-- Tampa
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: The Milwaukee Braves left town to move where?
-A: Atlanta
-- Boston
-- Nashville
-- None of these
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What city did the Seattle Pilots move to?
@@ -11510,13 +10040,6 @@ Q: In which of the Grand Slam tournaments are matches played on clay courts?
 A: Roland Garros
 - Australian Open
 - Wimbledon
-- US Open
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which is the oldest and most prestigious event in the sport of tennis?
-A: Wimbledon
-- Australian Open
-- French Open
 - US Open
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
@@ -11574,13 +10097,6 @@ A: Mike Tice
 - John Gruden
 - Marty Schottenheimer
 - Norv Turner
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Sir Purr is the mascot of what NFL football team?
-A: The Panthers
-- The Falcons
-- The saints
-- The Bucks
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Which football tight end said Im a f*****g soldier. in a an interview, after a game against the University of Tennessee?
@@ -11665,13 +10181,6 @@ A: Jay Hanna
 - Peter Paul
 - Marvin Edward
 - Henry Haymaker
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This diminutive second baseman, known as Nellie Fox, led the Chicago White Sox into the World Series in 1959 against the Dodgers.
-A: Jacob Nelson
-- Samuel Sheridan
-- Mordecai Abraham
-- Frank James
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This player was caught stealing a total of 335 bases in his major league career.
@@ -11819,13 +10328,6 @@ A: Bill Mazeroski
 - Pete Rose
 - Jackie Robinson
 - Joe Morgan
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which second baseman was known for breaking the color barrier?
-A: Jackie Robinson
-- Nellie Fox
-- Joe Morgan
-- Johnny Evers
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: This second baseman was in the middle of the Tinker to _______ to Chance double play combination.
@@ -12045,20 +10547,6 @@ A: William Arthur Cummings
 - Denton True Young
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: It is generally accepted that the phrase red herring, which has been in popular parlance for many years, is derived from which sport?
-A: Fox hunting
-- Fencing
-- Golf
-- Bowling
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What distinction does Masanori Murakami hold?
-A: The first Japanese-born major league baseball player.
-- The first player to steal a base in the Olympics.
-- The first player to hit a home run in an international competition.
-- The first player to hit a home run in the Olympics.
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who has the highest ranking in an NFL game?
 A: The Referee
 - The Backfield Judge
@@ -12220,13 +10708,6 @@ A: Zaire
 - Egypt
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What name was given to the tactic that Muhammad Ali used to defeat George Foreman?
-A: Rope a Dope
-- Run and Hide
-- Rope and Hope
-- Hope and Pray
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Who won the fight referred to as The Thrilla in Manila?
 A: Ali won by a technical knock out after 14 rounds.
 - Ali won on points
@@ -12337,20 +10818,6 @@ A: Walter Johnson
 - Christy Mathewson
 - Cy Young
 - Red Ruffing
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which country was represented by the highest number of athletes at the Olympic Games of 2008?
-A: China
-- USA
-- India
-- Russia
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who became the fastest man by setting a world record of 9.69s at the 2008 Olympics 100m run?
-A: Usain Bolt (Jamaica)
-- Asafa Powell (Jamaica)
-- Richard Thompson (Trinidad Tobago)
-- Walter Dix (USA)
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Athletes representing which discipline were the first to compete during the 2008 Olympic Games?
@@ -12472,13 +10939,6 @@ A: Anheuser-Busch
 - Colgate-Palmolive
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This basketball player, drafted by the Cleveland Cavaliers in 2003, is famous for doing commercials for Sprite, Nike, and Upper Deck.
-A: LeBron James
-- Kellen Winslow III
-- Brad Daugherty
-- Bob Lemon
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: In 1986 he became Executive Director of the Major League Baseball Players Association.
 A: Donald Fehr
 - Marvin Miller
@@ -12514,13 +10974,6 @@ A: Tampa Bay Buccaneers and Manchester United
 - Tampa Bay (Devil) Rays and New Orleans Saints
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: The 2008 owner of the Seattle Seahawks and Portland Trailblazers was a co-founder of this company.
-A: Microsoft
-- ESPN
-- Lockheed
-- Nike
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: This prominent sports agent has represented some of the highest-paid baseball players, including Manny Ramirez, Mark Teixeira, and Andruw Jones.
 A: Scott Boras
 - Leigh Steinberg
@@ -12540,13 +10993,6 @@ A: Sidney Crosby
 - Tiger Woods
 - LaDamien Tomlinson
 - Evan Longoria
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: He has been a fine Super Bowl-winning NFL coach, a football commentator and a video game icon.
-A: John Madden
-- Buell Gallagher
-- Frank Caliendo
-- Terrell Owens
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: He was a bellhop, an aerobics instructor and an amateur boxer. In 1992 he began the UFC for mixed martial arts.
@@ -12647,39 +11093,11 @@ A: Mail Drop
 - Skater Forum
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Which of these is not one of the colors for the Atlanta Braves team uniforms?
-A: Green
-- Blue
-- White
-- Red
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What was the previous name of the Chicago Cubs?
 A: Chicago Colts
 - Chicago Red Stockings
 - Chicago Dolphins
 - Chicago Bears
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these became the Red Soxs home ballpark in 1912?
-A: Fenway Park
-- Wrigley Fields
-- PNC Park
-- National Park
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Who broke Hank Aarons career home run record?
-A: Barry Bonds
-- Larry Bonds
-- Binny Jane
-- Boe Jinards
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What baseball team was founded in Manhattan in 1960?
-A: New York Mets
-- New York Rockies
-- New York Brewers
-- New York Cardinals
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What is the cap insignia of the Los Angeles Dodgers?
@@ -12759,13 +11177,6 @@ A: Dennis Johnson
 - Wes Unseld
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Where did karate originally begin?
-A: Japan
-- Malaysia
-- Indonesia
-- China
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: In the karate terminology, what does kata mean?
 A: Form
 - Position
@@ -12780,13 +11191,6 @@ A: Gichin Funakoshi
 - Ano Itosou
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: Karate had a major influence on what other country also known for its martial art?
-A: Korea
-- Russia
-- India
-- Thailand
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: Which was the first US state in which karate was taught?
 A: Hawaii
 - Louisiana
@@ -12799,13 +11203,6 @@ A: Kokoro
 - Kumite
 - Sapporo
 - Tadashi
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: Which of these cyclists has the most Tour De France wins?
-A: Lance Armstrong
-- Jacques Anquetil
-- Eddie Merckx
-- Bernard Hinault
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: What golfer won his 18th major championship in 1986?
@@ -12974,13 +11371,6 @@ A: Bing Crosby
 - Frank Sinatra
 - Bob Hope
 - Dean Martin
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: This song by Sister Sledge was the anthem of the 1979 World Champion Pittsburgh Pirates.
-A: We Are Family!
-- Reach Your Peak!
-- Easy Street!
-- Blockbuster Boy!
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: The Pittsburgh Pirates moved from Three Rivers Stadium to this ball park at the start of the 2001 season.
@@ -13249,20 +11639,6 @@ A: United States
 - Switzerland
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: What kind of handlebar would you normally find on a road bike?
-A: Drop handlebar
-- Straight handlebar
-- Crooked handlebar
-- Fallen handlebar
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: What is the name of the mechanism at the bottom of pro-cyclists shoes?
-A: Cleats
-- Beat
-- Sleet
-- Fleats
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: What world famous trail is located near Moab, Utah?
 A: Slickrock Bike Trail
 - White Rim Trail
@@ -13389,32 +11765,11 @@ A: Toronto - Nationals
 - Long Island - Machine
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
-Q: This player started practicing tennis at the age of 12, choosing the sport over football. He has been given the Prince of Asturias Award for Sports.
-A: Rafael Nadal
-- Carlos Moya
-- Juan Carlos Ferrero
-- Tommy Robredo
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
 Q: A variation of which of these sports is called Killer?
 A: Pool
 - Aerobatics
 - Kickboxing
 - Windsurfing
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In what country did the disc dog sport, commonly known as frisbee dog, originate?
-A: United States
-- China
-- Australia
-- Scotland
-N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
-
-Q: In what type of environment is the sport called parkour most often practiced?
-A: In urban areas
-- In an open bare field
-- In swimming pools
-- In a gym
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: To what other popular sport is the game called korfball similar?
@@ -13457,6 +11812,1576 @@ A: Motorcycle sport
 - Running marathon
 - None of these
 - Martial art
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+# level: easy
+
+Q: He retired with the NBAs highest scoring average (30.1 points per game).
+A: Michael Jordan
+- Jarmaine ONeal
+- Shaquille ONeal
+- Dwyane Wade
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Arguably the most famous NBA team. Michael Jordan played for this team.
+A: Chicago Bulls
+- Miami Heat
+- Utah Jazz
+- Sacramento Kings
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these people founded the World Wrestling Entertainment, Inc?
+A: Vincent McMahon
+- Hulk Hogan
+- Shane McHamon
+- Ric Flair
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Chicago Bulls drafted this player in 1984, who is probably the best in the NBA ever. He played his final game on April 16, 2003.
+A: Michael Jordan
+- Shaquille ONeal
+- Magic Johnson
+- Kevin Garnett
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where were the Dodgers playing before they moved to L.A.?
+A: Brooklyn, NY
+- Newark, NJ
+- Sacramento, CA
+- Washington, DC
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where did the San Francisco Giants play before San Francisco?
+A: New York, NY
+- Washington, DC
+- Buffalo, NY
+- Atlanta, GA
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This team, nicknamed The Hurricanes, won three NCAA Football Titles in the 1980s.
+A: Miami
+- Oklahoma
+- Penn State
+- Notre Dame
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is the nickname of North Carolina and of the University of North Carolina at Chapel Hill?
+A: Tar Heels
+- Hoyas
+- Buckeyes
+- Bruins
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the nickname of the University of Tennessees teams?
+A: Volunteers
+- Hokies
+- Terrapins
+- Crimsom Tide
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the 1967 NFL Championship Game Green Bay beat Dallas 21-17. Which nickname is attached to this game?
+A: The Ice Bowl
+- The Long Fourth-Quarter Game
+- The One -Quarter Game
+- The First Super Bowl
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which college has the team nicknamed The Sooners?
+A: Oklahoma
+- San Diego State
+- Purdue
+- Florida
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which three teams are eligible to win The Commanders Trophy ?
+A: Army, Navy and Air Force
+- Indiana, Purdue and Ball state.
+- UCLA, USC and Stanford
+- Harvard, Yale, and Princeton
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which versatile athlete, inducted into the Pro Football Hall of Fame in 1963, won Olympic gold medals in the pentathlon and decathlon?
+A: Jim Thorpe
+- Kirk Gibson
+- Bo Jackson
+- Jim Brown
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This legendary Green Bay Packers head coach, inducted into the Pro Football Hall of Fame in 1971, had the following maxim: Winning isn't everything; its the only thing.
+A: Vince Lombardi
+- Chuck Noll
+- Tom Landry
+- Bill Parcells
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the only undefeated boxing heavyweight champ, later killed in an airplane accident?
+A: Rocky Marciano
+- Floyd Patterson
+- Ezzard Charles
+- Leon Spinks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This baseball player and American national icon was known as The Sultan of Swat.
+A: Babe Ruth
+- Christy Mathewson
+- Lou Gehrig
+- Cy Young
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Dating back to 776 B.C., the ancient Olympic Games were held in the valley of Olympia in southwestern Greece, to honor this god.
+A: Zeus
+- Poseidon
+- Hermes
+- Apollo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This person, widely regarded as the founder of the modern Olympic Games, presented his ideas of reviving the Olympics at a 1894 congress, held in Paris.
+A: Pierre de Coubertin
+- Father Henri Martin Didon
+- Harold Abrahams
+- Gaston Doumergue
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The parade of the nations is part of the opening ceremony of the Olympic Games. Since the1928 Summer Olympics, which nation traditionally leads the parade?
+A: Greece
+- The first country in alphabetical order
+- The country with the most medals from the last Olympics
+- The host country
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: During these Summer Olympics, 11 members of the Israeli team were taken hostage and later killed by Palestinian terrorists.
+A: Munich 1972
+- Barcelona 1992
+- Montreal 1976
+- Los Angeles 1984
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Ernie Banks, known as Mr. Cub, started his career with which team?
+A: Cubs
+- Pirates
+- Giants
+- Dodgers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following is the nickname of The Atlanta Braves?
+A: The Bravos
+- The Georgians
+- The Peaches
+- Teds Boys
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This football player turned actor appeared in four Rocky movies playing boxer Apollo Creed.
+A: Carl Weathers
+- Fred Williamson
+- Carl Williamson
+- Fred Weathers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pool, also known as pocket billiards, is the most popular variation of billiards in which country?
+A: United States
+- United Kingdom
+- Germany
+- Australia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these variations of the game of billiards uses the biggest playing tables?
+A: Snooker
+- Straight Pool
+- Carom Billiards
+- Rotation
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In most variations of the game of billiards, chalk is applied on what?
+A: The cue tip
+- The table
+- None of these
+- The players hands
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Eight ball, a popular type of pool in United States and United Kingdom, is played with this number of balls (excluding the cue ball).
+A: Fifteen
+- Nine
+- Sixteen
+- Eight
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is George Herman Ruths nickname?
+A: Babe
+- Magic
+- Oh Yeah
+- The Splendid Splinter
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Guess the nickname of Henry Aaron, who played with the Braves and Brewers.
+A: Hammerin Hank
+- Bustem Hank
+- Hit em Where They Aint Hank
+- Sluggen Hank
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Guess the nickname of Ty Cobb, who Won the Triple Crown in 1909.
+A: The Georgia Peach
+- Georgia On My Mind
+- Kernal Cobb
+- Corn on the Cobb
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: His name is Lawrence Peter Berra but most people know him by this nickname.
+A: Yogi
+- Pudge
+- Stumpy
+- Bump
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Carl Michael Yastrzemski, who played his entire career with the Boston Red Sox, was best known for what nickname?
+A: Yaz
+- King
+- Rovin Carl
+- Mr. April
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: One of these is an unusual hazard on the golf course.
+A: Ice
+- Water
+- Sand
+- Trees
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Golf originated in this country.
+A: Scotland
+- Ireland
+- England
+- Wales
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Legend of Bagger Vance (2000) is a popular Hollywood production, depicting the story of a fictional golf player who had lost his swing and found it again. Who played his role?
+A: Matt Damon
+- Will Smith
+- Dustin Hoffman
+- Brad Pitt
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The putting green refers to this.
+A: The area around the actual hole
+- The area where the ball is first hit (starting position)
+- The area around water hazards like ponds, lakes, etc.
+- The area around sand traps
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Kentucky Derby takes place yearly in Louisville, on which day?
+A: First Saturday in May
+- Fourth of July
+- Any day chosen by the owners
+- Midsummers Eve
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The thoroughbred horses that run at the Kentucky Derby must be at what age?
+A: Three years old
+- Two years old
+- Any age
+- Yearlings
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Kentucky Derby is held at which racetrack?
+A: Churchill Downs
+- Santa Anita
+- Aqueduct
+- Saratoga
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What other name was given to the Kentucky Derby?
+A: The Run for the Roses
+- The Run for Glory
+- The Fastest Two Minutes in Sport
+- The Kentucky Speed Trial
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The award for the top pitcher in each of the two major leagues is named after which Hall of Fame pitcher?
+A: Cy Young
+- Don Drysdale
+- Tom Seaver
+- None Of These
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1996, this golf player, known as The Golden Bear, became the first person in the history of the PGA to win the same Senior PGA Tour event four times.
+A: Jack Nicklaus
+- Jesper Parnevik
+- Ben Hogan
+- Tiger Woods
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In golf, this type of shot is the first shot played from a teeing ground and is usually made with a driver.
+A: tee shot
+- chip
+- bunker shot
+- flop
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What NFL teams logo is a horseshoe?
+A: Colts
+- Bears
+- Ravens
+- Falcons
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What NFL football team has a lightening bolt logo?
+A: San Diego Chargers
+- Atlanta Falcons
+- New York Giants
+- St. Louis Rams
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This former professional ice hokey player, known as The Great One, is widely accepted as the greatest player to ever play the game of hockey.
+A: Wayne Gretzky
+- Bobby Orr
+- Paul Kariya
+- Mike Modano
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the first Asian city to host the Olympics, in 1964?
+A: Tokyo
+- Seoul
+- Nagano
+- Sapporo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which city hosted the first modern Olympiad in 1896?
+A: Athens
+- Rome
+- Paris
+- Moscow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When were the Olympics held south of the equator?
+A: 1956 and 2000
+- Never
+- 1996 and 2000
+- 1952 and 2004
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which city has been chosen to host the 2012 Olympics, thus becoming the first three-time Olympic host city?
+A: London
+- Paris
+- Innsbruck
+- Los Angeles
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What city hosted the first womens Olympic marathon in 1984?
+A: Los Angeles
+- Rome
+- Barcelona
+- Montreal
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which city did a 2002 figure skating judging scandal result in the awarding of two Olympic gold medals?
+A: Salt Lake City
+- Lillehammer
+- Calgary
+- Innsbruck
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which citys retractable dome stadium wasn't completed in time for the 1976 Olympics due to a construction strike?
+A: Montreal
+- Munich
+- Seoul
+- Moscow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In which city did a bomb explode during the 1996 Olympics, resulting in two deaths?
+A: Atlanta
+- Munich
+- Nagano
+- Moscow
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What 1968 Olympic citys altitude was responsible for many track and field records being broken because of the rarefied air?
+A: Mexico City
+- Helsinki
+- Rome
+- Denver
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where were the summer Olympics held in 1992, when a black African woman won a gold medal for the first time?
+A: Barcelona
+- Los Angeles
+- Amsterdam
+- Sydney
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What city hosted the Olympics in 1994, only two years after the previous games were held?
+A: Lillehammer
+- Atlanta
+- Albertville
+- Barcelona
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where is professional wrestler Dave Finlay from?
+A: Ireland
+- Atlanta, Georgia
+- Omaha, Nebraska
+- North Carolina
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Gheorghe Mureşan, one of the tallest players to ever play in the NBA, was born in this country.
+A: Romania
+- Uganda
+- Nigeria
+- Sudan
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: There are four major types of golf clubs. Which of the following pairs (club type - common shot) is wrong?
+A: Lob Wedges - Low shots
+- Woods - Long shots
+- Putters - Shots on the green
+- Irons - Precise shots
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: I started playing for the national team of Brazil in 1999 and I joined the Barcelona soccer team in 2003? Who am I?
+A: Ronaldhino
+- David Beckham
+- Zidane
+- Jaime Moreno
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: My real name is Edson Arantes do Nascimento and I scored 77 goals in 92 appearances with my national team. Who am I?
+A: Pele
+- Zidane
+- None of these
+- Lucio
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 2003, I joined the soccer club Real Madrid. Bend it like _______ is a movie title that makes reference to my name. Who am I?
+A: David Beckham
+- Alfredo Di Stefano
+- Zico
+- Ronaldo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: I was born on October 30th 1960 and in 1982 I was transferred to Barcelona for a record £5.000.000 as a transfer fee. Who am I?
+A: Diego Maradona
+- Alecko Eskandarian
+- Jaime Moreno
+- Julio Roberts
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: I played for the French national team but I was ejected from the 2006 World Cup Final for headbutting an Italian player. Who am I?
+A: Zinedine Zidane
+- Terry Henry
+- None of these
+- David Trezeguet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What astronomical event was visible the night the Red Sox completed the World Series sweep against the Cardinals?
+A: Lunar eclipse
+- Hale-Bopp comet
+- Aurora Borealis
+- Perseid meteor shower
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Touchdown! A Conestoga wagon pulled by two white ponies named Sooner and Boomer race around Owen Field. Who has scored a touchdown?
+A: University of Oklahoma
+- Sanford
+- University of Colorado
+- Texas A M
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What university are you visiting when, at the end of the game, the fans begin to sing Take Me Home, Country Roads
+A: West Virginia University
+- University of North Carolina
+- Virginia Tech
+- University of Virginia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first man to win 8 gold medals at a single Olympics?
+A: Michael Phelps (USA, swimming)
+- Carl Lewis (USA, track and field)
+- Alexander Dityatin (USSR, gymnastics)
+- Usain Bolt (Jamaica, track and field)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following tennis players was the World number one player for the most number of consecutive weeks?
+A: Roger Federer (Switzerland)
+- Ivan Lendl (Czechoslovakia and USA)
+- Jimmy Connors (USA)
+- Pete Sampras (USA)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which cyclist was diagnosed with testicle cancer, but recovered and won the prestigious Tour de France race for a record breaking 7 consecutive years?
+A: Lance Armstrong (USA)
+- Eddy Merckx (Belgium)
+- Miguel Indurain (Spain)
+- Bernard Hinault (France)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who won the most Formula 1 Championships in the period 1985-2008?
+A: Michael Schumacher (Germany)
+- Fernando Alonso (Spain)
+- Ayrton Senna (Brazil)
+- Lewis Hamilton (UK)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which alpine skier is known as Herminator?
+A: Herman Maier (Austria)
+- Bode Miller (USA)
+- Alberto Tomba (Italy)
+- Pirmin Zurbriggen (Switzerland)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Athletes from which country took all gold medals in table tennis in the Olympic Games in 2000, 2004 and 2008?
+A: China
+- USA
+- Poland
+- Singapore
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Members of which Olympic team were taken hostage by the terrorist group Black September during the 1972 Munich games?
+A: Israel
+- Ethiopia
+- United States of America
+- Canada
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Olympic Flame was introduced in 1928 and carrying it in a relay in the lead-up to each game began in 1936. Where in Greece is the flame lit at the start of the relay?
+A: Olympia
+- Rhodes
+- Olympus
+- Athens
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Olympic motto Citius, Altius, Fortius embodies the spirit of the Olympic movement. What is the English translation of these Latin words?
+A: Swifter, Higher, Stronger
+- Quicker, Shorter, Better
+- Faster, Taller, Tougher
+- Bigger, Better, Cleaner
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first man to run a mile in under 4 minutes?
+A: Roger Bannister
+- Bill Hayes
+- Jim Thorpe
+- Marcel Coe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Detroit is the capital of the US automotive industry. The Detroit basketball team is named after what car parts?
+A: Pistons
+- Cylinders
+- Wheels
+- Brakes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: London football clubs usually bear the name of the district their stadium is located in. Which of these teams is not based in London?
+A: Aston Villa
+- Chelsea
+- Tottenham
+- Fulham
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which team is known as All Blacks?
+A: New Zealand, rugby
+- Zimbabwe, football
+- USA, basketball
+- Pakistan, cricket
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Philadelphia 76ers are a basketball team. What does 76 represent?
+A: 1776, the year the Declaration of Independence was signed
+- The age of Danny Biasone when he founded the team
+- 1976, the year in which the club was established
+- The amount of money (in thousands) the teams founders had
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Many Spanish sport clubs are named Real. What does it mean in Spanish?
+A: Royal
+- Soccer
+- Sport
+- Real
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The nickname Dream Team is most often associated with which team?
+A: USA, basketball
+- Brazil, volleyball
+- India, cricket
+- Germany, football
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Celtic and The Rangers are rival clubs from which city?
+A: Glasgow
+- Boston
+- New York
+- Arlington (Texas)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which city is home of Panathinaikos Sport Club?
+A: Athens
+- Pana City (Illinois)
+- Palo Alto
+- San Antonio
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which Canadian club dominated the NHL during the 1980s?
+A: Edmonton Oilers
+- Montreal Benzins
+- Ottawa Diesels
+- Calgary Gasolines
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Bayern is a top German football team located in Munich. What is the meaning of its name?
+A: It is the German name of Bavaria, the region Munich is capital of.
+- It is an adjective form of Bayer, a German pharmaceutical company.
+- It commemorates Johann Bayer, a German astronomer.
+- It means Beer Drinkers in local dialect.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: National teams of which country are known in most sports as squadra azzura (blue team)?
+A: Italy
+- France
+- Spain
+- Greece
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This precision sport, played on ice with polished heavy stones, is especially well established in Canada.
+A: Curling
+- Skeleton
+- Skibob
+- Luge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This winter sport, which traces its origins to an exercise for Norwegian soldiers, combines cross-country skiing and rifle shooting.
+A: Biathlon
+- Nordic combined
+- Skeleton
+- Duathlon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sport, one of the fastest in the world, is the official national winter sport of Canada.
+A: Ice hockey
+- Curling
+- Bobsleigh
+- Biathlon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This most popular skiing style, offered by many resorts, is used for recreation among both professionals and non-professionals.
+A: Alpine skiing
+- Cross country skiing
+- Freestyle skiing
+- Skijoring
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This winter sport is the second fastest non-motorized sport on Earth, after speed skydiving.
+A: Speed skiing
+- Speed skating
+- Freestyle skiing
+- Bobsleigh
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Canyoning is the extreme sport of travelling down canyons, using which of the following techniques?
+A: All of these
+- Jumping
+- Abseiling
+- Scrambling and climbing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following sports is a fictional one and exists only in the imaginary world of a popular US science fiction movie?
+A: Podracing
+- Air Racing
+- Ringo
+- Cyclocross
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Parkour, a relatively new sport of physical strength and agility, is usually practised in what kind of surroundings?
+A: Urban areas
+- Fields
+- Deserts
+- Mountain regions
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Bocce, a sport that developed into its present form in Italy, is classified as what type of sports activity?
+A: Target sport
+- Strength sport
+- Winter sport
+- Combat sport
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Boules is a collective name for a number of games played with what type of balls?
+A: Metal balls
+- Rubber balls
+- Wooden balls
+- Dotted balls
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does NASCAR stand for?
+A: National Association for Stock Car Auto Racing
+- National Association for Street Car Auto Racing
+- National Alliance for Sports Car Auto Racing
+- Non Athletic Sport Centered Around Rednecks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why do NASCAR cars turn left?
+A: For safety reasons
+- It brings good luck.
+- people think its better going left than right
+- Richard Petty wanted it that way.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where did NASCAR start?
+A: Daytona Beach
+- Bristol Beach
+- Indiana Beach
+- Talladega Beach
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: After many unsuccessful tries, this man in black, also known as The Intimidator, finally won The Daytona 500 in 1998 which was also the track we lost him at.
+A: Dale Earnhardt
+- Denny Hamlin
+- Cale Yarborough
+- Dale Earnhardt Jr.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In soccer, what happens to a goalkeeper who goes outside of his penalty box?
+A: He is allowed to, but he cannot touch the ball with his hands.
+- He is allowed only if his team is defending.
+- He gets a red card.
+- His team is penalized by a free kick.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What object is tossed into the air in the Olympic event Hammer Throw?
+A: An iron ball attached to a wire
+- A screw driver
+- A hammer
+- A chain saw
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In butterfly swimming, how must the athlete finish the race to have a valid result?
+A: By touching the pools ending wall with both hands simultaneously
+- By stepping out of the pool
+- By touching the pools ending wall with his/her feet
+- By touching the pools ending wall with with one hand only
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The St. Louis Cardinals play at what stadium?
+A: Busch Stadium
+- Wrigley Field
+- Tropicana Field
+- Coors Field
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the birthplace of St. Louis Cardinals outfielder, So Taguchi?
+A: Hyogo Prefecture
+- Santa Fe
+- Los Angles
+- Carson City
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which team do the Jets share their stadium with?
+A: Giants
+- Bills
+- Patriots
+- Dolphins
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This player scored the famous hand of god goal at the 1986 World Cup.
+A: Diego Maradonna
+- Pele
+- David Beckham
+- Paolo Rossi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This person is considered the most important man in the world of golf. Without him, PGA Tour events get very low TV ratings.
+A: Tiger Woods
+- Jim Collins
+- Jack Nicklaus
+- Arnold Palmer
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This person was a great basketball player, a poor outfielder, and a minority stockholder in the Charlotte Bobcats of the NBA. Who is he?
+A: Michael Jordan
+- Del Rice
+- Deion Sanders
+- Bo Jackson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This person was one of the first great skateboarders and a video game icon.
+A: Tony Hawk
+- Tom Condon
+- John Walsh
+- Sid Crosby
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The presence of two members of this sports family raises the TV ratings at tennis tournaments even when they are not winning.
+A: Williams
+- Clooney
+- Sharpe
+- Nastasee
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sportsman has been a great NHL player and head coach and part-owner of the Phoenix Coyotes.
+A: Wayne Gretzky
+- Bobby Hull
+- Scotty Bowman
+- Gordie Howe
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In paintball, which term refers to the tank that holds the paintballs?
+A: Hopper
+- Dopper
+- Holding tank
+- Holding tube
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What happens with a paintball if put in water for 24 hours or more?
+A: It expands
+- It contracts
+- It explodes
+- Nothing
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the sign CGA on paintball gas tanks stand for?
+A: Compressed Gas Association
+- Compact Gas Association
+- Compressed Gasoline Alignment
+- Compact Gas Assertion
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the most common gas used in paintball guns propellants?
+A: Carbon dioxide
+- Air
+- Nitrogen
+- Nitrous oxide
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Hurling is an exciting game of Gaelic origin. What is a hurley?
+A: The stick used to hit the ball
+- The net used in the game
+- The uniform worn by players
+- The ball that is hit by the stick
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This game is played on an icy, low friction surface. It is sort of a combination of bowling, shuffle board, and house sweeping.
+A: Curling
+- Hurling
+- Whirling
+- Knurling
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1984, who became the first American ever to win the all-around title at the Olympics?
+A: Mary Lou Retton
+- Paul Hamm
+- Bret Conor
+- Carly Patterson
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first gymnast ever to score a perfect 10.0?
+A: Nadia Comaneci
+- Mary Lou Retton
+- Cathy Rigby
+- Shannon Miller
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of LSUs mascot?
+A: Mike the Tiger
+- Mike the Rabbit
+- Michael the Lion
+- Tiger
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the nickname of Mike Tyson?
+A: Iron Mike
+- Mike the Punisher
+- Mike the Unbeatable
+- Mike the Machine
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is a rabbit punch in boxing?
+A: A punch to the back of the neck
+- A hit with a head
+- A punch with the inside of the glove
+- A punch to the lower back
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What boxer was crowned Sportsman of the Century by Sports Illustrated and the BBC in 1999?
+A: Muhammad Ali
+- Rocky Marciano
+- Mike Tyson
+- Sugar Ray Leonard
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which great soccer player is famous for his “Hand of God goal against England in 1986 FIFA World Cup quarter-final?
+A: Maradona
+- Pele
+- Zidane
+- Messi
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these soccer players is popular not only on the soccerfield, but in the fashion circles, too?
+A: David Beckham
+- Pele
+- Lev Yashin
+- Maradona
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first gymnast in Olympic history to score a perfect 10?
+A: Nadia Comaneci (Romania)
+- Olga Korbut (USSR)
+- Svetlana Boguinskaya (Russia)
+- Mary Lou Retton (USA)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On what surface is the Wimbledon tournament played?
+A: grass
+- clay
+- hard
+- carpet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What team was formed by Abe Saperstein?
+A: Harlem Globetrotters
+- New York Liberty
+- Washington generals
+- Boston Celtics
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The sport of noodling has become very popular in the USA. What does it involve?
+A: Catching catfish barehanded
+- Pushing an enormous plastic ball into your opponents goal
+- Outdoor bowling on ice
+- A form of mixed martial arts with no rules
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who built the tennis court that is in the Hampton Court in England?
+A: King Henry VIII
+- Winston Churchill
+- Christopher Wren
+- Ben Franklin
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Zorbing is a sport that was developed in the 1990s. What is a zorb?
+A: A large, clear plastic ball
+- A ten-foot wall on which large amounts of velcro are mounted
+- A tandem skydiving rig which can be easily undone
+- A long, plastic sheet that has very little friction when wet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the director of first martial arts movie to win an Oscar?
+A: Ang Lee
+- Koki Mitani
+- Zho Yeng
+- Akira Kurosawa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Tommie Smith won the 200-meter dash in the 1968 Olympics. In that same year, John Carlos came in third in that event. Why were Carlos and Smith banned from the Olympic Games?
+A: They made a political gesture on the medal stage.
+- They refused to accept the medals.
+- They tested positive for steroids.
+- They refused to take a blood test.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the abbreviation L.B.W stand for in cricket?
+A: Leg Before Wicket
+- Luck Beyond Wonder
+- Lost Behind Winner
+- Last Ball Went
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What word refers to the match officials in a cricket match?
+A: Umpire
+- Referee
+- Sir
+- Line Judge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What slang term is applied to a batsmans score of 0 in cricket?
+A: Duck
+- Turkey
+- Quail
+- Goose
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the bi-annual Cricket Series played between England and Australia?
+A: The Ashes
+- Churchill Trophy
+- The Bradman Series
+- Admirals Cup
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first player to score over 1000 goals in soccer?
+A: Pele
+- David Beckham
+- Johann De Gruyff
+- Rinaldo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the 1960s the Brunswick Sporting Goods Company made a Snurfer, water ski with a rope in the front. This toy led to the development of which of the following?
+A: Snowboarding
+- Halfpipe skiing
+- Skateboarding
+- Inline Skating
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This sport, which evolved from the medieval sports of caid and cnapean, is played with either 13 or 15 players. (There are two modern variants.)
+A: Rugby
+- Soccer
+- Croquet
+- Curling
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the term Kung Fu refer to, apart from Chinese martial arts?
+A: Individual accomplishment or skill
+- Sense of superiority
+- Physical strength
+- Knowledge
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the meaning of the concept of Chi, that plays a crucial role in the basic training of a student in Kung Fu?
+A: Breath
+- Stance
+- Heart
+- Body
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of the following refers to the mechanics that work on the go kart?
+A: Pit Crew
+- Timers
+- Secret Agents
+- Handy Men
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does WKA stand for?
+A: World Karting Association
+- Witfield Karting Association
+- World Kangaroo Association
+- Willowbrook Kart Alignment
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What country hosted the 2000 Summer Olympics, also known as the Games of the New Millennium, and officially called the Games of the XXVII Olympiad?
+A: Australia
+- China
+- Greece
+- United States
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The 1896 Summer Olympics, or the Games of the I Olympiad, were hosted by this European country.
+A: Greece
+- Germany
+- Sweden
+- France
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The 1980 Summer Olympics, officially known as the Games of the XXII Olympiad, were held in this country.
+A: The Soviet Union
+- Australia
+- Finland
+- Italy
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What are the main animals used in a rodeo?
+A: horses and cattle
+- horses and buffalo
+- horses and goats
+- cattle and pigs
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the U.S. the largest number of rodeos are held on which weekend?
+A: 4th of July
+- Veterans Day
+- Labor Day
+- Memorial Day
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which golf course is commonly referred to as the home of golf?
+A: St. Andrews
+- Royal Birkdale
+- Turnberry
+- Pebble Beach
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What do golfers Adam Scott, Greg Norman and Geoff Ogilvy have in common?
+A: They were all born in Australia.
+- They have never won majors championships.
+- They were all born in New Zealand.
+- They were all born in 1980.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A golf player hits the ball from the tee onto the green and in the hole all in one shot. What is this called?
+A: Hole-in-one
+- Birdie
+- Holed
+- Bogey
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: For what U.S. football team did David Beckham start playing in 2007?
+A: Los Angeles Galaxy
+- New York Red Bulls
+- Columbus Crew
+- D.C. United
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This chess player, famous for his Anti-Semitism and his reclusiveness, became the first American to win the official world chess championship.
+A: Bobby Fischer
+- Paul Morphy
+- Frank Marshall
+- William Steinitz
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What type of engine uses a combustion chamber that is shaped like half a sphere?
+A: Hemi
+- DECT-8
+- V-Tech
+- V-12
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What race is often referred to as The Grand Prix of Endurance?
+A: 24 Hours of Le Mans
+- The Grand prix of Monaco
+- The Indianapolis 500
+- The Milan Grand Prix
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which statement is true about the British ski jumper Eddie Eagle Edwards?
+A: He was unfit for the sport, had no financial support, but yet kept on jumping.
+- He was actually a woman after a sex-change operation.
+- He was the first black man in the sport.
+- He has won the most medals at the Olympics.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the nationality of Adam Małysz, one of the greatest stars of ski jumping?
+A: Polish
+- Finnish
+- German
+- Norwegian
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the purpose of the piece of rope used by a calf roper?
+A: It is used to tie the calf.
+- It makes the horse stop.
+- It makes the horse back up.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: How must the calf be caught in the event known as calf roping?
+A: With rope only
+- By tripping it up
+- None of these
+- By two feet
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the primary role of a bullfighter in the rodeo event bull riding?
+A: Protect the rider from harm
+- None of these
+- Tease the bull
+- Entertain the audience
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which country won the most medals at the 2012 Summer Olympic Games?
+A: USA
+- China
+- Great Britain
+- Russia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these disciplines was included for the first time in the Olympic program at the 2012 Summer Olympics?
+A: womens boxing
+- womens weightlifting
+- mens rhythmic gymnastics
+- womens judo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the 2012 Summer Olympics, this athlete won four gold and two silver medals, making him the most decorated Olympic athlete for the third Olympics in a row.
+A: Michael Phelps
+- Usain Bolt
+- Missy Franklin
+- Mo Farah
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What member of the British royal family won a silver medal in the 2012 Summer Olympics?
+A: Zara Phillips
+- Prince Edward
+- Prince William
+- Prince Harry
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who was the first Super Bowl MVP for the New England Patriots?
+A: Tom Brady
+- Drew Bledsoe
+- Randy Moss
+- Deion Branch
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is Kobe Bryants nickname?
+A: Black Mamba
+- Beef
+- The Kid
+- Jellybean
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Danny Boyle, the artistic director of 2012 Summer Olympics Opening Ceremony, won an Academy Award for which of the following movies?
+A: Slumdog Millionaire
+- Shallow Grave
+- 28 Days Later
+- Trainspotting
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who played James Bond in the BBC short film, Happy and Glorious, which stars Queen Elizabeth II as herself?
+A: Daniel Craig
+- Timothy Dalton
+- Pierce Brosnan
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What team led the Parade of Nations at the 2012 Summer Olympic Games Opening Ceremony?
+A: the team of Greece
+- the team of Afghanistan
+- the team of Great Britain
+- the team of China
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: A segment of the London 2012 Opening Ceremony paid tribute to the victims of this terrorist attack.
+A: the 2005 London Bombings
+- All of these
+- the 1972 Munich Massacre
+- the 18 July 2012 terrorist attack on Israeli tourists in Bourgas, Bulgaria
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Paul McCartney closed the opening ceremony of the 2012 Summer Olympics singing this song and inviting the audience to join in on the coda.
+A: Hey Jude
+- Let It Be
+- Yesterday
+- Live and Let Die
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Why did Jeff Hardy got suspended for 60 days in May 2008?
+A: For illegal drug use
+- Not showing for a match
+- He has never been suspended.
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What city does the Fire MLS team play in?
+A: Chicago
+- Houston
+- Seattle
+- New York
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what city is the Sounders team based?
+A: Seattle
+- Los Angeles
+- Miami
+- Philadelphia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the nickname of the Arsenal F.C. English football club?
+A: The Gunners
+- The Rifles
+- The Revolvers
+- The Spikes
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: On a radio show in Budapest, Hungary in 1999, Bobby Fischer described himself as a victim of which of the following?
+A: An international Jewish conspiracy
+- Assassination attempts by the CIA
+- Child abuse
+- A black magic curse
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In 1988 Bobby Fischer filed a U.S. patent for what?
+A: a digital chess clock
+- a type of laptop computer
+- a rechargeable battery
+- a software program
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Pilates coordinates your movements with which of the following?
+A: your breathing
+- your partners movements
+- your balance
+- your strength
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not a reported benefit of Pilates?
+A: Decreased appetite
+- Improved flexibility
+- Improved Posture
+- Decreased back pain
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Though not necessary, there are several pieces of apparatus that can be used in a Pilates work out. Which of these is not used in Pilates?
+A: Balance Beam
+- Floor mat
+- Large exercise balls
+- Resistance Bands
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: At the beginning of his professional golf career, Tiger Woods signed a contract with this sports equipment giant.
+A: Nike
+- Adidas
+- Puma
+- Kappa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What were the initial aims of The Tiger Woods Foundation?
+A: Helping disadvantaged children
+- Helping erase poverty and hunger in Africa
+- Helping AIDS patients
+- Helping save endangered animals
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Football player Diego Maradona was born on October 30, 1960 in this country.
+A: Argentina
+- Portugal
+- Colombia
+- Brazil
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What was the reason for Diego Maradonas fading health after the end of his professional football career?
+A: Drug addiction
+- All of these
+- Hereditary ailments
+- HIV infection
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What interesting name was given to the goal scored by Diego Maradona in 1986 at the FIFA World Cup quarter-final in Mexico between Argentina and England?
+A: Hand of God
+- Head of Jesus
+- Hand of an angel
+- Arm of St. Paul
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Diego Maradona became friends with this political leader and even tattooed hit portrait on his left leg.
+A: Fidel Castro
+- George H. W. Bush
+- Mikhail Gorbachev
+- Lech Walesa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who acquired soccer club A.C. Milan in 1986?
+A: Silvio Berlusconi
+- Benito Craxi
+- Joy Damato
+- Tinto Brass
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If you blow up a balloon to a volume of one liter of air at the surface, and then take the balloon down to a depth of 10 meters, what will happen?
+A: The balloon will decrease in volume to 1/2 liter.
+- The balloon will completely collapse.
+- The balloon will blow up.
+- The balloon will increase in volume to 2 liters.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Under what circumstances is it okay to touch underwater creatures?
+A: Under no circumstances should you touch underwater creatures.
+- You can touch underwater creatures if you are not wearing gloves.
+- You can touch underwater creatures if you are wearing gloves.
+- You can touch underwater creatures if they are not dangerous.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: If you are at 10 meters of depth, and fill a balloon with one liter of air from the cylinder, and then ascend to the surface, what will happen to the balloon?
+A: The balloon will expand to a volume of 2 liters, and possibly burst.
+- The balloon will shrink to a volume of 1/3 liter.
+- The balloon will shrink to a volume of 1/2 liter.
+- The balloon will expand to a volume of 1 1/2 liters, and possibly burst.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: When you are breathing compressed air at depth, a certain amount of the air gets dissolved in the tissues of your body. When you ascend, what happens to this dissolved air?
+A: It comes out of solution, forming gas bubbles in your tissues.
+- Nothing
+- It passes into your urine, whence it is excreted when you go to the bathroom.
+- It moves into your brain, causing you to become delirious.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What does the abbreviation SCUBA stand for?
+A: Self-Contained Underwater Breathing Apparatus
+- Swimming Confined to Underwater Breathable Air
+- Swimming Continuously Underwater Breathing Air
+- Swimming Confidently Underwater Breathing Air
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In the 1958 season, the Brooklyn Dodgers moved to what city?
+A: Los Angeles
+- Tampa
+- Chicago
+- Nashville
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which city did the New York Giants move to?
+A: San Francisco
+- San Diego
+- Seattle
+- Tampa
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The Milwaukee Braves left town to move where?
+A: Atlanta
+- Boston
+- Nashville
+- None of these
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which is the oldest and most prestigious event in the sport of tennis?
+A: Wimbledon
+- Australian Open
+- French Open
+- US Open
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Sir Purr is the mascot of what NFL football team?
+A: The Panthers
+- The Falcons
+- The saints
+- The Bucks
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This diminutive second baseman, known as Nellie Fox, led the Chicago White Sox into the World Series in 1959 against the Dodgers.
+A: Jacob Nelson
+- Samuel Sheridan
+- Mordecai Abraham
+- Frank James
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which second baseman was known for breaking the color barrier?
+A: Jackie Robinson
+- Nellie Fox
+- Joe Morgan
+- Johnny Evers
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: It is generally accepted that the phrase red herring, which has been in popular parlance for many years, is derived from which sport?
+A: Fox hunting
+- Fencing
+- Golf
+- Bowling
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What distinction does Masanori Murakami hold?
+A: The first Japanese-born major league baseball player.
+- The first player to steal a base in the Olympics.
+- The first player to hit a home run in an international competition.
+- The first player to hit a home run in the Olympics.
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What name was given to the tactic that Muhammad Ali used to defeat George Foreman?
+A: Rope a Dope
+- Run and Hide
+- Rope and Hope
+- Hope and Pray
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which country was represented by the highest number of athletes at the Olympic Games of 2008?
+A: China
+- USA
+- India
+- Russia
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who became the fastest man by setting a world record of 9.69s at the 2008 Olympics 100m run?
+A: Usain Bolt (Jamaica)
+- Asafa Powell (Jamaica)
+- Richard Thompson (Trinidad Tobago)
+- Walter Dix (USA)
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This basketball player, drafted by the Cleveland Cavaliers in 2003, is famous for doing commercials for Sprite, Nike, and Upper Deck.
+A: LeBron James
+- Kellen Winslow III
+- Brad Daugherty
+- Bob Lemon
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: The 2008 owner of the Seattle Seahawks and Portland Trailblazers was a co-founder of this company.
+A: Microsoft
+- ESPN
+- Lockheed
+- Nike
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: He has been a fine Super Bowl-winning NFL coach, a football commentator and a video game icon.
+A: John Madden
+- Buell Gallagher
+- Frank Caliendo
+- Terrell Owens
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these is not one of the colors for the Atlanta Braves team uniforms?
+A: Green
+- Blue
+- White
+- Red
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Which of these became the Red Soxs home ballpark in 1912?
+A: Fenway Park
+- Wrigley Fields
+- PNC Park
+- National Park
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Who broke Hank Aarons career home run record?
+A: Barry Bonds
+- Larry Bonds
+- Binny Jane
+- Boe Jinards
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What baseball team was founded in Manhattan in 1960?
+A: New York Mets
+- New York Rockies
+- New York Brewers
+- New York Cardinals
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Where did karate originally begin?
+A: Japan
+- Malaysia
+- Indonesia
+- China
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: Karate had a major influence on what other country also known for its martial art?
+A: Korea
+- Russia
+- India
+- Thailand
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This song by Sister Sledge was the anthem of the 1979 World Champion Pittsburgh Pirates.
+A: We Are Family!
+- Reach Your Peak!
+- Easy Street!
+- Blockbuster Boy!
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What kind of handlebar would you normally find on a road bike?
+A: Drop handlebar
+- Straight handlebar
+- Crooked handlebar
+- Fallen handlebar
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: What is the name of the mechanism at the bottom of pro-cyclists shoes?
+A: Cleats
+- Beat
+- Sleet
+- Fleats
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: This player started practicing tennis at the age of 12, choosing the sport over football. He has been given the Prince of Asturias Award for Sports.
+A: Rafael Nadal
+- Carlos Moya
+- Juan Carlos Ferrero
+- Tommy Robredo
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what country did the disc dog sport, commonly known as frisbee dog, originate?
+A: United States
+- China
+- Australia
+- Scotland
+N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
+
+Q: In what type of environment is the sport called parkour most often practiced?
+A: In urban areas
+- In an open bare field
+- In swimming pools
+- In a gym
 N: From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0.
 
 Q: Elements of which sport does the game called pickleball include?

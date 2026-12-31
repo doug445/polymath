@@ -57,12 +57,17 @@ func TestBuiltinQuestions(t *testing.T) {
 		}
 	}
 	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
-	if total != 40794 || len(l.topics) != 52 || hard != 3638 || easy != 37211 {
-		t.Errorf("%d questions in %d categories, %d hard and %d easy, but the README says 40,794 in 52, 3,638 and 37,211", total, len(l.topics), hard, easy)
+	if total != 40782 || len(l.topics) != 52 || hard != 5228 || easy != 35554 {
+		t.Errorf("%d questions in %d categories, %d hard and %d easy, but the README says 40,782 in 52, 5,228 and 35,554", total, len(l.topics), hard, easy)
 	}
-	for _, name := range easyBoard {
-		if _, tp := l.find(name); tp == nil {
-			t.Error("no category", name)
+	for easy, board := range map[bool][]string{false: hardBoard, true: easyBoard} {
+		if len(board) != boardSize {
+			t.Errorf("a game starts with %d categories", len(board))
+		}
+		for _, name := range board {
+			if _, tp := l.find(name); tp == nil || tp.count(easy) < 20 {
+				t.Error("no category, or too few questions:", name)
+			}
 		}
 	}
 	files, _ := fs.Glob(builtin, "questions/*.txt")
@@ -259,7 +264,7 @@ func TestBoardAndWriting(t *testing.T) {
 	if !last().Writing || states[1].News != "" || states[1].Library != nil {
 		t.Fatal("only the host should see the work on the library")
 	}
-	g.act(0, ps[0], action{T: "board", Cat: 7})
+	g.act(0, ps[0], action{T: "board", Cat: g.board[7]})
 	g.act(0, ps[0], action{T: "start"})
 	if g.phase != phaseLobby {
 		t.Fatal("started with seven categories")

@@ -148,23 +148,26 @@ type game struct {
 	idleFor    time.Duration // how long for somebody who does not react
 }
 
-// easyBoard is what the easier game starts with: half from each source.
-var easyBoard = []string{"General (OTDB)", "Film (OTDB)", "Geography (OTDB)", "Science (OTDB)",
-	"Animals (OTQA)", "Music (OTQA)", "Television (OTQA)", "For Kids (OTQA)"}
+// What the two kinds of game start with. Our own questions are hard, except for
+// those about sports.
+var (
+	hardBoard = []string{"History", "Science", "Politics", "Art & Music", "Literature", "Geography", "Ideas", "Sports (OTDB)"}
+	easyBoard = []string{"General (OTDB)", "Film (OTDB)", "Geography (OTDB)", "Science (OTDB)",
+		"Animals (OTQA)", "Music (OTQA)", "Sports", "For Kids (OTQA)"}
+)
 
 func newGame(l *library, r *records) *game {
 	g := &game{lib: l, records: r, phase: phaseLobby, rounds: 16, secs: 30, first: rand.IntN(2),
 		revealTime: 60 * time.Second, holdFor: 20 * time.Second, idleFor: 90 * time.Second}
-	for i, t := range l.topics {
-		if len(g.board) < boardSize && t.count(false) >= minQuestions {
-			g.board = append(g.board, i)
+	board := func(names []string, easy bool) (topics []int) {
+		for _, name := range names {
+			if i, t := l.find(name); t != nil && t.count(easy) >= minQuestions {
+				topics = append(topics, i)
+			}
 		}
+		return topics
 	}
-	for _, name := range easyBoard {
-		if i, t := l.find(name); t != nil && t.count(true) >= minQuestions {
-			g.other = append(g.other, i)
-		}
-	}
+	g.board, g.other = board(hardBoard, false), board(easyBoard, true)
 	return g
 }
 

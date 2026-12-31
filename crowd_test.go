@@ -295,7 +295,7 @@ func TestLevels(t *testing.T) {
 		t.Fatal("the guest switched the difficulty")
 	}
 	p.do(0, action{T: "config", Rounds: 8, Secs: 0})
-	if !has("My own") || !has("History") || has("Movies (OTQA)") {
+	if !has("My own") || !has("History") || has("Movies (OTQA)") || has("Sports") || !slices.Equal(p.saw(0).Categories, hardBoard) {
 		t.Fatal("wrong categories in the hard game")
 	}
 	hard := p.saw(0).Categories
