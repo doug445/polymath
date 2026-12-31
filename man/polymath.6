@@ -1,0 +1,220 @@
+.\" Polymath - https://github.com/doug445/polymath
+.\" Copyright (c) 2026 William MacKinnon <spilled-bowline0j@icloud.com>
+.\" SPDX-License-Identifier: MIT
+.TH POLYMATH 6 2026-12-31 "Polymath" "Games Manual"
+.SH NAME
+polymath \- trivia game for up to eight over the internet, or for you alone
+.SH SYNOPSIS
+.B polymath
+.RB [ \-lan ]
+.RB [ \-no\-window ]
+.RB [ host " | " solo ]
+.br
+.B polymath
+.RB [ \-lan ]
+.RB [ \-no\-window ]
+.B join
+.I link
+.br
+.B polymath check
+.I file
+.RI [ output ]
+.br
+.B polymath \-version
+.br
+.B polymath \-help
+.SH DESCRIPTION
+.B polymath
+is a trivia game with a window of its own.
+Players take turns choosing a category, and everybody answers the same question.
+Friends join with the app, or in a browser without installing anything.
+Nobody needs an account, an open port or a change to the firewall.
+.PP
+Without a command it opens the start screen.
+Click on a friend's name there, and they click on yours: it does not matter who
+is first, and the two programs decide where the game runs.
+With somebody new, type their player name under
+.BR "Find my friend" .
+.PP
+The program itself keeps running in the terminal while you play.
+To quit, press Ctrl+C there.
+With Chromium, Chrome, Brave or Edge, closing the game window quits too, except
+while you host: then the game goes on for the others, and the terminal shows the
+address to open it again.
+.SH UPDATES
+When there is a new version, the start screen says so.
+Click on
+.B "Update now"
+there: Polymath downloads the new version, checks it, and starts it in place of
+the old one.
+It installs nothing by itself.
+.PP
+To know about it, Polymath asks GitHub for the number of the latest version when
+the start screen opens, and every six hours after that, but not with
+.BR \-lan .
+A program that you built from the source does not ask either.
+.SH COMMANDS
+.TP
+.B host
+Host a game right away and print the invite link.
+The link is the same for every game.
+Whoever has it can join you, so treat it like a key.
+.TP
+.B solo
+Play alone.
+This needs no internet.
+.TP
+.BI join " link"
+Join the game behind this link right away.
+Put it in quotes, because it contains a
+.BR # .
+.TP
+.BI check " file \fR[\fPoutput\fR]\fP"
+Check a file with your own questions, and say what is wrong with it.
+It can be a spreadsheet or a text file; see
+.BR polymath\-questions (5).
+With
+.IR output ,
+also save the questions there as a text file.
+An existing file is not replaced.
+.SH OPTIONS
+Options go before the command.
+They work with one dash or two.
+.TP
+.B \-lan
+Invite over the local network instead of the internet.
+The link then works only on that network, and not in later games.
+.TP
+.B \-no\-window
+Do not open a window, and only print the addresses.
+Open the one called
+.I Your window
+in a browser on this computer.
+.TP
+.B \-version
+Print the version and quit.
+.TP
+.B \-help
+Print a summary of the commands and options, and quit.
+.SH KEYS
+.TP
+.BR A " to " D
+Choose an answer.
+.TP
+.B T
+Buy a tip for 30 points: it takes away two wrong answers.
+.TP
+.B Enter
+Go on.
+.TP
+.B M
+Turn the sound effects off or on.
+.TP
+.B N
+Turn the music off or on.
+.SH SCORING
+A right answer is worth 100 points, plus up to 50 for speed if there is a time
+limit, plus 50 if you chose the category and somebody else is playing.
+Your first right answer in a category fills its wedge, and all eight wedges add 200.
+.SH QUESTIONS
+The host chooses between hard and easier questions, and which eight categories
+are in play.
+Claude can write new ones for the host, which needs a sign-in; see
+.BR ENVIRONMENT .
+You can also write your own:
+.BR polymath\-questions (5)
+describes the files.
+.SH ENVIRONMENT
+.TP
+.B ANTHROPIC_API_KEY
+The key for questions that Claude writes, billed to your Claude Console account.
+Signing in with
+.B "ant auth login"
+works too.
+Everything else in the game works without either.
+.TP
+.B XDG_CONFIG_HOME
+On Linux, where Polymath's folder goes, instead of
+.IR ~/.config .
+.SH FILES
+Everything that Polymath saves is in one folder.
+Updates leave it alone; copy it to move to another computer.
+.TP
+.I ~/.config/polymath/
+The folder on Linux.
+.TP
+.I ~/Library/Application Support/polymath/
+The folder on macOS.
+.PP
+In it are:
+.TP
+.I me.json
+Your name, your friends, and the code in your link.
+Delete it while Polymath is not running to make the old links stop working.
+That also forgets the name and the friends.
+.TP
+.I records.json
+Everybody's stats in the games that ran on this computer.
+.TP
+.I seen.json
+Which questions have been asked, so that they do not come back too soon.
+.TP
+.I known.json
+Which questions you have had, so that friends do not send back what you deleted.
+.TP
+.I questions/
+The questions that were added, with one file for each time that some were.
+.TP
+.I window/
+The browser's files for the game window.
+.PP
+On a Mac, the program is
+.I /Applications/Polymath.app/Contents/Helpers/polymath
+inside the app.
+Opened from Applications, it has a window of its own.
+Started from a terminal, it uses Chromium, Chrome, Brave or Edge if it finds one,
+and otherwise your default browser, as on Linux.
+.SH EXIT STATUS
+.TP
+.B 0
+The game ended normally, also with Ctrl+C.
+.TP
+.B 1
+It could not start, for example because the link is not right, or
+.B check
+found a mistake.
+.TP
+.B 2
+The command or an option is wrong.
+.SH EXAMPLES
+Play alone:
+.PP
+.RS 4
+.B polymath solo
+.RE
+.PP
+Join a friend:
+.PP
+.RS 4
+.B "polymath join \(aqhttps://doug445.github.io/polymath/#YOURFRIENDSCODE\(aq"
+.RE
+.PP
+Host on your own network, without internet:
+.PP
+.RS 4
+.B "polymath \-lan host"
+.RE
+.SH BUGS
+Found a wrong answer, or something that does not work?
+Please open an issue at
+.IR \%https://github.com/doug445/polymath/issues .
+.SH AUTHOR
+William MacKinnon.
+The program is under the MIT license.
+The questions in the categories marked (OTDB) and (OTQA) come from others and are
+under CC BY-SA 4.0.
+.SH SEE ALSO
+.BR polymath\-questions (5)
+.PP
+Website:
+.I \%https://doug445.github.io/polymath/

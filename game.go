@@ -149,7 +149,7 @@ type game struct {
 }
 
 // What the two kinds of game start with. Our own questions are hard, except for
-// those about sports.
+// those about sports and half of those about the US government.
 var (
 	hardBoard = []string{"History", "Science", "Politics", "Art & Music", "Literature", "Geography", "Ideas", "Sports (OTDB)"}
 	easyBoard = []string{"General (OTDB)", "Film (OTDB)", "Geography (OTDB)", "Science (OTDB)",

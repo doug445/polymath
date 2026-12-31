@@ -1,0 +1,46 @@
+name: Send in questions
+description: You wrote a category of your own, or more questions for one that exists.
+title: "Questions: "
+labels: [questions]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! If you have not made a file yet, start with the [template](https://github.com/doug445/polymath/raw/main/contribute/polymath-questions.ods). [This page](https://github.com/doug445/polymath/blob/main/CONTRIBUTING.md) explains how.
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: Trains
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Your file
+      description: Drag the spreadsheet (.ods) into this box, and wait until the upload is done.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Your name in the credits
+      description: As it should appear, such as your real name, your GitHub name, or "anonymous". This is public.
+    validations:
+      required: true
+  - type: textarea
+    id: remarks
+    attributes:
+      label: Anything we should know?
+      description: For example questions that you are not sure about, or whether an AI helped.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send it
+      options:
+        - label: I wrote these questions in my own words, and did not copy them from somewhere else.
+          required: true
+        - label: I checked every answer against the source that I give for it.
+          required: true
+        - label: They may be published under Polymath's MIT license.
+          required: true

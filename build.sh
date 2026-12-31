@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the Windows and Linux downloads into dist/. Needs Go 1.27 or newer.
+# Builds the Windows and Linux downloads into dist/, and adds the manual pages. Needs Go 1.27 or newer.
 # The .dmg needs a Mac: see mac/build.sh.
 # Usage: ./build.sh [version]
 #
@@ -50,5 +50,6 @@ From OpenTriviaQA, https://github.com/uberspot/OpenTriviaQA, by its contributors
 License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
 Changed: converted to Polymath's format, some apostrophes restored, and only part of the questions kept.
 EOT
+cp man/* dist/
 (cd dist && sha256sum -- * >SHA256SUMS)
 ls -l dist

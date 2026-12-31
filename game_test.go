@@ -57,8 +57,8 @@ func TestBuiltinQuestions(t *testing.T) {
 		}
 	}
 	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
-	if total != 40782 || len(l.topics) != 52 || hard != 5228 || easy != 35554 {
-		t.Errorf("%d questions in %d categories, %d hard and %d easy, but the README says 40,782 in 52, 5,228 and 35,554", total, len(l.topics), hard, easy)
+	if total != 41282 || len(l.topics) != 53 || hard != 5478 || easy != 35804 {
+		t.Errorf("%d questions in %d categories, %d hard and %d easy, but the README says 41,282 in 53, 5,478 and 35,804", total, len(l.topics), hard, easy)
 	}
 	for easy, board := range map[bool][]string{false: hardBoard, true: easyBoard} {
 		if len(board) != boardSize {
@@ -276,7 +276,7 @@ func TestBoardAndWriting(t *testing.T) {
 		}
 		time.Sleep(5 * time.Millisecond)
 	}
-	if v := last(); v.NewsBad || v.Library[len(v.Library)-1] != (topicView{jazz, "Jazz", 6, -1}) || len(asked) != 2 || len(asked[0].Categories) != 8 ||
+	if v := last(); v.NewsBad || v.Library[len(v.Library)-1] != (topicView{jazz, "Jazz", 6, -1}) || len(asked) != 2 || len(asked[0].Categories) != 9 ||
 		asked[0].Topic != "jazz" || asked[0].Category != "" || asked[0].Count != 10 || asked[1].Category != "Jazz" || len(asked[1].Have) != 3 {
 		t.Fatalf("library %+v, news %q, order %+v", v.Library, v.News, asked)
 	}

@@ -4,16 +4,18 @@ Trivia for up to eight, over the internet, or for you alone, hard or easier. You
 
 ![A question in Polymath](docs/question.png)
 
-There are 40,782 questions in 52 categories. The host chooses between two kinds of game:
+There are 41,282 questions in 53 categories. The host chooses between two kinds of game:
 
-- **Hard trivia:** 5,228 questions, namely Polymath's own, the harder ones from Open Trivia DB, and the hard sports questions from OpenTriviaQA.
-- **Easier trivia:** 35,554 questions, namely the easy ones from Open Trivia DB, and OpenTriviaQA without its hard sports questions.
+- **Hard trivia:** 5,478 questions, namely Polymath's own, the harder ones from Open Trivia DB, and the hard sports questions from OpenTriviaQA.
+- **Easier trivia:** 35,804 questions, namely the easy ones from Open Trivia DB, OpenTriviaQA without its hard sports questions, and Polymath's own easier ones.
 
 **Sports are in both.** The hard game has 1,812 sports questions for those who follow sports, and the easier game has 321 that most people have a chance at. We sorted them one by one. Both kinds of game start with a sports category on the board, and you can add the others: Sports (easier only), Sports (OTDB) and Sports (OTQA).
 
+**US Government has 500 questions,** 250 for each kind of game: the Constitution, law, Congress, the president, departments and agencies, what the federal government does, the military, and history. It is not on the board at the start, so choose it in the lobby.
+
 They come from three places:
 
-- **500 written for Polymath,** in eight categories: history, science, politics, art and music, literature, geography, ideas, and sports. They are challenging, except for sports: those are easy on purpose, and belong to the easier game. Every answer comes with a note on the why, and every question lists the source it was checked against. A new hard game starts with the first seven, and Sports (OTDB).
+- **1,000 written for Polymath,** in nine categories: history, science, politics, art and music, literature, geography, ideas, sports, and US government. They are challenging, except for sports, which is easy on purpose and belongs to the easier game, and US government, which is in both. Every answer comes with a note on the why, and every question lists the source it was checked against. A new hard game starts with the first seven, and Sports (OTDB).
 - **4,481 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them, and rated how hard they are. They have no explanations, and we have not checked the answers.
 - **35,801 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so except for sports, which we sorted, some are harder than you would expect. We have not checked the answers, and many of the texts lack their apostrophes.
 
@@ -39,6 +41,15 @@ For macOS 13 or newer, on Apple silicon and Intel.
 
 The music needs macOS 15.4 or newer. Everything else works without.
 
+To use Polymath from the terminal as well, and to read its manual with `man polymath`, paste this once. Updates keep it:
+
+```sh
+sudo mkdir -p /usr/local/bin /usr/local/share/man/man5 /usr/local/share/man/man6
+sudo ln -sf /Applications/Polymath.app/Contents/Helpers/polymath /usr/local/bin/
+sudo ln -sf /Applications/Polymath.app/Contents/Resources/man/man6/polymath.6 /usr/local/share/man/man6/
+sudo ln -sf /Applications/Polymath.app/Contents/Resources/man/man5/polymath-questions.5 /usr/local/share/man/man5/
+```
+
 ### Linux
 
 This installs Polymath, or updates it:
@@ -47,7 +58,7 @@ This installs Polymath, or updates it:
 curl -fsSL https://raw.githubusercontent.com/doug445/polymath/main/install.sh | sh
 ```
 
-[The script](install.sh) finds out whether your computer is x86 or ARM (64-bit), downloads the right program, checks it, puts it in `~/.local/bin`, and adds it to your applications menu. It does not need root. If `polymath` would not work as a command yet, it adds that folder to your `PATH`.
+[The script](install.sh) finds out whether your computer is x86 or ARM (64-bit), downloads the right program, checks it, puts it in `~/.local/bin`, and adds it to your applications menu. It also installs the manual: `man polymath`, and `man polymath-questions` about question files of your own. It does not need root. If `polymath` would not work as a command yet, it adds that folder to your `PATH`.
 
 The game looks best with Chromium, Chrome, Brave or Edge, where it gets a window of its own. Without them, it opens in your default browser.
 
@@ -58,7 +69,14 @@ install -Dm 755 ~/Downloads/polymath-linux-x64 ~/.local/bin/polymath     # x86
 install -Dm 755 ~/Downloads/polymath-linux-arm64 ~/.local/bin/polymath   # ARM
 ```
 
-To uninstall, delete `~/.local/bin/polymath`, `~/.local/share/applications/polymath.desktop` and `~/.local/share/icons/hicolor/scalable/apps/polymath.svg`.
+The manual is in `polymath.6` and `polymath-questions.5`:
+
+```sh
+install -Dm 644 ~/Downloads/polymath.6 ~/.local/share/man/man6/polymath.6
+install -Dm 644 ~/Downloads/polymath-questions.5 ~/.local/share/man/man5/polymath-questions.5
+```
+
+To uninstall, delete `~/.local/bin/polymath`, `~/.local/share/applications/polymath.desktop`, `~/.local/share/icons/hicolor/scalable/apps/polymath.svg`, `~/.local/share/man/man6/polymath.6` and `~/.local/share/man/man5/polymath-questions.5`.
 
 ## Play
 
@@ -67,7 +85,6 @@ Start Polymath from the menu, or on Linux type `polymath`. Then choose one of th
 - **Play alone:** no internet needed. `polymath solo` goes straight there.
 - **Play with** a friend you have played with before. The button turns green when they have Polymath open.
 - **Find my friend:** type the player name of somebody new.
-- **Play alone.**
 
 **Both of you just click on each other.** Nobody has to host, and it does not matter who is first. If your friend has not clicked yet, but has Polymath open, they are told that you want to play and have to click only once. The two programs decide between them where the game runs. Whoever sees the button **Start the game** then clicks it.
 
@@ -87,9 +104,15 @@ You need no account, no open port and no firewall change.
 
 **To quit** on Windows and Linux, close the console window that stays open next to the game, or press Ctrl+C in it. That is the program itself. While you host, closing only the game window leaves it running. On a Mac, there is just the game window: close it, or press Cmd+Q.
 
-Without internet, `polymath -lan host` gives you a link for your own network. See `polymath -help` for the rest.
+Without internet, `polymath -lan host` gives you a link for your own network. See `polymath -help` or `man polymath` for the rest.
 
 ## Updating
+
+When there is a new version, the start screen says so. Click **Update now**: Polymath downloads it, checks it, and starts it in place of the old one. On Windows and Linux it even keeps its window. Nothing is installed until you click.
+
+It asks GitHub for the number of the latest version when it starts, and every six hours after that. With `-lan`, it does not ask.
+
+Version 2.2.0 and older cannot do this yet. For those, or if an update does not work, do it by hand:
 
 - **Windows:** download the new `polymath-windows.exe` and replace the old one.
 - **macOS:** download the new `.dmg`, drag Polymath onto **Applications**, and choose **Replace**. macOS asks for **Open Anyway** again.
@@ -152,7 +175,11 @@ To turn this off, clear **Swap added questions with friends** on the start scree
 
 ### Written by you
 
-Put a text file in the `questions` folder inside [Polymath's folder](#updating) and start the game again. A new name makes a new category, and an existing name adds to that one. A category needs three questions to be playable. The right answer goes first; the game shuffles them.
+**In a spreadsheet:** fill in [this template](https://github.com/doug445/polymath/raw/main/contribute/polymath-questions.ods) with LibreOffice, Excel or Google Sheets. It explains itself. Save it as OpenDocument (`.ods`) in the `questions` folder inside [Polymath's folder](#updating), and start the game again. If something is wrong with it, `polymath check FILE` says in which row.
+
+Would others like your category too? [Send it in](#contributing).
+
+**In a text file:** put it in the same folder. A new name makes a new category, and an existing name adds to that one. A category needs three questions to be playable. The right answer goes first; the game shuffles them.
 
 ```
 # category: Jazz
@@ -171,6 +198,22 @@ Your questions are in both the hard and the easier game. To have some in only on
 The `S:` line says where the facts come from. It is optional, and the game does not show it.
 
 Found a wrong answer in the built-in questions, (OTDB) and (OTQA) ones included? They are in [`questions/`](questions). Please open an issue.
+
+## Contributing
+
+**Write a category, and play it with everybody.** You need no programming:
+
+1. **Fill in [the spreadsheet template](https://github.com/doug445/polymath/raw/main/contribute/polymath-questions.ods).** One row is one question.
+2. **Try it.** Put the file in your own `questions` folder and play it with friends.
+3. **[Send it in](https://github.com/doug445/polymath/issues/new?template=questions.yml)** with the form on GitHub.
+
+We check every question against its source. Those that pass come with the next version, and you are thanked by name below, in the notes of that version, and in the file with your questions. [CONTRIBUTING.md](CONTRIBUTING.md) has the details, and what makes a good question.
+
+### Credits
+
+These people wrote questions for Polymath:
+
+- *The first name here could be yours.*
 
 ## How it works
 

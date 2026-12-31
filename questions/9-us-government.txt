@@ -1,0 +1,4005 @@
+# category: US Government
+
+# level: hard
+
+Q: Which of these has no official part in amending the US Constitution?
+A: The president
+- The Senate
+- The archivist of the United States
+- The state legislatures
+N: The Supreme Court confirmed this in Hollingsworth v. Virginia in 1798. The archivist's part is to administer the ratification process.
+S: https://en.wikipedia.org/wiki/Article_Five_of_the_United_States_Constitution
+
+Q: With which words did the three-fifths clause of 1787 refer to enslaved people?
+A: 'All other Persons'
+- 'Those bound to Service'
+- 'Persons of Color'
+- 'Laborers for Life'
+N: Those 'bound to Service for a Term of Years', such as indentured servants, were counted in full, like free people.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What did the 24th Amendment ban in federal elections in 1964?
+A: Poll taxes
+- Literacy tests
+- Whites-only primaries
+- Property requirements
+N: It covers primaries as well as general elections for president, senators and representatives.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: Which crime does the US Constitution itself define?
+A: Treason
+- Bribery
+- Piracy
+- Counterfeiting
+N: A conviction takes two witnesses to the same open act, or a confession in open court. The other three are named, but not defined.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Which state refused to send anyone to the Constitutional Convention of 1787?
+A: Rhode Island
+- New Hampshire
+- Georgia
+- North Carolina
+N: Its leaders suspected a plot to overthrow the government. In March 1788 its voters turned the Constitution down by about 10 to 1.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Which delegate said he would sooner chop off his right hand than sign the Constitution as it stood?
+A: George Mason
+- Patrick Henry
+- John Dickinson
+- Roger Sherman
+N: One of his complaints was that it had no bill of rights. Elbridge Gerry and Edmund Randolph did not sign either.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Which politician stayed away from the Constitutional Convention because he 'smelt a rat'?
+A: Patrick Henry
+- Samuel Adams
+- John Hancock
+- George Clinton
+N: He feared a powerful central government that would undermine the state legislatures.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Who gave the US Constitution most of its final wording in September 1787?
+A: Gouverneur Morris
+- Alexander Hamilton
+- James Madison
+- James Wilson
+N: He was the chief architect of the Committee of Style. He later wrote that it was the work of 'the Fingers which wrote this letter'.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Why did small states dislike the Virginia Plan of 1787?
+A: It based both houses of Congress on population
+- It kept a single house with one vote for each state
+- It let Virginia name the first president
+- It made them pay the large states' war debts
+N: William Paterson of New Jersey answered with a plan of his own on June 15, 1787.
+S: https://en.wikipedia.org/wiki/Connecticut_Compromise
+
+Q: How long did Alexander Hamilton want the head of the government to serve, in his plan of 1787?
+A: For life, during good behavior
+- For one term of seven years
+- For four years, with one reelection
+- For as long as Congress wished
+N: He called the British government 'the best in the world'. His speech was polished, but it won no following.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: How did supporters of the Constitution win the close vote in Massachusetts in 1788?
+A: They agreed to recommend amendments
+- They promised to host the capital there
+- They offered the state a third senator
+- They struck out the slave trade clause
+N: John Hancock, who presided, had stayed in bed with gout while he could not make up his mind. Six more states asked for the same thing later.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: What did James Madison answer to critics who said the US was too large to be a republic?
+A: Many competing groups make oppression harder
+- Montesquieu had favored large republics
+- The largest states could be split into smaller ones
+- A strong president could hold it together
+N: The critics could point to Montesquieu, who had scorned the idea of a republic spread over a large territory.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: How did an amendment proposed in 1789 come to be ratified in 1992?
+A: A student found it was still open and campaigned
+- The Supreme Court ordered the states to vote on it
+- Its lost papers turned up in an archive
+- Congress passed it a second time
+N: Gregory Watson had claimed in a paper for a government class in 1982 that this was possible. The paper earned him a C.
+S: https://en.wikipedia.org/wiki/Twenty-seventh_Amendment_to_the_United_States_Constitution
+
+Q: Congress sent the states an amendment in 1924 that too few of them approved. What was it about?
+A: Child labor
+- Lynching
+- Divorce
+- Radio broadcasts
+N: It would have let Congress limit, regulate and prohibit the work of people under eighteen.
+S: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+
+Q: An amendment proposed in 1810 would have taken citizenship from Americans who did what?
+A: Accepted a foreign title of nobility
+- Married a foreigner
+- Lived abroad for more than ten years
+- Traded with an enemy in wartime
+N: It was never ratified by enough states. Congress has sent out thirty-three amendments, and six of them failed to join the Constitution.
+S: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+
+Q: What would the Corwin Amendment, which Congress proposed in 1861, have protected?
+A: Slavery in the states
+- The right to leave the Union
+- The freedom of the press in wartime
+- The property of Union loyalists
+N: Its text did not name what it protected, but spoke of the states' 'domestic institutions'.
+S: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+
+Q: What can no amendment take away from a state, unless that state agrees?
+A: Its equal vote in the Senate
+- Its votes in the Electoral College
+- Its right to keep a militia
+- Its power to tax its residents
+N: Two other shields in Article V ran out in 1808: they covered the import of slaves and the way direct taxes were shared out.
+S: https://en.wikipedia.org/wiki/Article_Five_of_the_United_States_Constitution
+
+Q: How was the 21st Amendment ratified, unlike the twenty before it?
+A: By conventions in the states
+- By a national referendum
+- By the state governors
+- By the state supreme courts
+N: It stands out in another way too: it is the only amendment that repeals an earlier one.
+S: https://en.wikipedia.org/wiki/Twenty-first_Amendment_to_the_United_States_Constitution
+
+Q: How many of the 13 states had to ratify the US Constitution before it could take effect?
+A: Nine
+- Seven
+- Eleven
+- Thirteen
+N: It would then bind only the states that had ratified it. The Articles of Confederation, by contrast, had needed every state.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Which fear was the Ninth Amendment meant to calm?
+A: That rights left off the list would be denied
+- That judges would serve for life
+- That states would ignore the laws made by Congress
+- That Congress would set up a church
+N: It has rarely played a part in court, and until the 1980s many legal scholars called it 'forgotten' or 'irrelevant'.
+S: https://en.wikipedia.org/wiki/Ninth_Amendment_to_the_United_States_Constitution
+
+Q: When does the Constitution allow the writ of habeas corpus to be suspended?
+A: In a rebellion or invasion
+- In any war that Congress declares
+- In a deadly epidemic
+- In a financial crisis
+N: Even then, the public safety must require it. The rule stands in Article I, just before the ban on ex post facto laws.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Which clause makes each US state respect the court judgments of the others?
+A: The Full Faith and Credit Clause
+- The Supremacy Clause
+- The Necessary and Proper Clause
+- The Guarantee Clause
+N: It opens Article IV. Two clauses later comes the duty to hand over fugitives to the state they fled from.
+S: https://en.wikipedia.org/wiki/Article_Four_of_the_United_States_Constitution
+
+Q: What does the Constitution say about how long copyrights and patents may last?
+A: Only for limited times
+- At most 14 years
+- For the life of the author
+- As long as a fee is paid
+N: The clause gives the reason for these rights as well: 'To promote the Progress of Science and useful Arts'.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: For which purpose may Congress not set aside money for more than two years at a time?
+A: The army
+- The navy
+- The post office
+- The federal courts
+N: The next line of the Constitution, about providing and maintaining a navy, has no such limit.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What does the 11th Amendment shield a US state from?
+A: Federal suits by citizens of other states
+- Taxes on its own bonds and buildings
+- The loss of land to a new state
+- Federal troops during local riots
+N: It extends to the states a kind of sovereign immunity. Its ratification in 1795 made it the first amendment after the Bill of Rights.
+S: https://en.wikipedia.org/wiki/Constitution_of_the_United_States
+
+Q: Why did a plan to let the Confederation Congress tax imports fail in 1782?
+A: One state alone could veto it
+- Britain threatened a new war
+- The army refused to collect it
+- General Washington opposed it
+N: That time it was Rhode Island that said no. When a second attempt was made in 1785, New York disapproved.
+S: https://en.wikipedia.org/wiki/Constitutional_Convention_(United_States)
+
+Q: Which parts of a national government were missing under the Articles of Confederation?
+A: An executive and courts
+- A congress and an army
+- A treasury and a congress
+- A foreign service and an army
+N: All 13 states had to agree to change the Articles, so the states never managed to repair them.
+S: https://en.wikipedia.org/wiki/Constitutional_Convention_(United_States)
+
+Q: What does a bill of attainder do, which the US Constitution forbids?
+A: It declares someone guilty without a trial
+- It takes land for public use without payment
+- It makes an old act a crime after the fact
+- It cancels debts owed to foreigners
+N: It is an act of a legislature. Kings of England found it a convenient way to convict people and seize their property.
+S: https://en.wikipedia.org/wiki/Bill_of_attainder
+
+Q: How is Medicaid run, unlike Medicare?
+A: By the states, within federal rules
+- By private insurers, without public money
+- By counties, under a Supreme Court order
+- By Congress, through a joint committee
+N: States do not have to take part, but all of them have since 1982.
+S: https://en.wikipedia.org/wiki/Medicaid
+
+Q: How did Congress push the states in 1984 to stop selling alcohol to people under 21?
+A: It threatened to cut their highway money
+- It put a high tax on young buyers
+- It banned alcohol on interstate roads
+- It sent federal agents into the bars
+N: Puerto Rico and the Virgin Islands kept 18 as their limit and accepted the loss. The Supreme Court upheld the law in 1987.
+S: https://en.wikipedia.org/wiki/National_Minimum_Drinking_Age_Act
+
+Q: How did the Morrill Act of 1862 pay for new state colleges?
+A: It gave the states federal land to sell
+- It taxed cotton exported from the South
+- It lent money from the gold reserve
+- It let colleges run public lotteries
+N: A state's share depended on how many members it had in Congress. James Buchanan had vetoed an earlier version.
+S: https://en.wikipedia.org/wiki/Morrill_Land-Grant_Acts
+
+Q: In which state does the federal government own about 80 percent of the land?
+A: Nevada
+- Alaska
+- Montana
+- New Mexico
+N: In Connecticut and Iowa, the federal share is only about 0.3 percent.
+S: https://en.wikipedia.org/wiki/Federal_lands
+
+Q: Which legal term describes the standing of Native American tribes within the US?
+A: Domestic dependent nations
+- Associated free states
+- Unincorporated territories
+- Sovereign foreign powers
+N: They govern themselves, but the US uses its own legal system to define how they relate to it and to the states.
+S: https://en.wikipedia.org/wiki/Tribal_sovereignty_in_the_United_States
+
+Q: What did Congress stop doing with Native American tribes in 1871?
+A: Making treaties
+- Buying land
+- Paying pensions
+- Opening boarding schools
+N: The change came in a spending law, the Indian Appropriations Act, and Native Americans strongly opposed it.
+S: https://en.wikipedia.org/wiki/Tribal_sovereignty_in_the_United_States
+
+Q: On which power of Congress do the federal laws against drugs rest?
+A: Regulating interstate commerce
+- Protecting public morals
+- Punishing piracy at sea
+- Granting patents on medicines
+N: In Gonzales v. Raich (2005) that was enough even for marijuana grown for personal use and never sold or taken across a state line.
+S: https://en.wikipedia.org/wiki/Commerce_Clause
+
+Q: What did Alexander Hamilton defend in 1791 by pointing to the Necessary and Proper Clause?
+A: A national bank
+- A standing army
+- A tax on whiskey
+- A treaty with Britain
+N: James Madison argued that Congress had no authority for it. The Supreme Court took Hamilton's side in McCulloch v. Maryland in 1819.
+S: https://en.wikipedia.org/wiki/Necessary_and_Proper_Clause
+
+Q: Which practice of the Nixon administration led Congress to pass its budget law of 1974?
+A: Refusing to spend approved money
+- Borrowing in secret from foreign banks
+- Raising taxes without a vote
+- Printing money to pay for the war
+N: The word for it is impoundment. Thomas Jefferson had done it too, when he left $50,000 for navy gunboats unspent.
+S: https://en.wikipedia.org/wiki/Impoundment_of_appropriated_funds
+
+Q: How did the US government get permission to borrow before the debt limit system began in 1917?
+A: Congress approved each debt separately
+- The president signed a yearly order
+- Each loan needed the consent of the states
+- The Treasury needed no permission at all
+N: The change came in the Second Liberty Bond Act. It gave the government more flexibility to pay for World War I.
+S: https://en.wikipedia.org/wiki/United_States_debt_ceiling
+
+Q: What did the Northwest Ordinance of 1787 promise the new states to be made from the territory?
+A: Equal standing with the original states
+- Freedom from federal taxes for ten years
+- A veto over the sale of public land
+- The right to keep existing treaties
+N: A future state needed 60,000 people. Ohio came first, in 1803.
+S: https://en.wikipedia.org/wiki/Northwest_Ordinance
+
+Q: Who could become a US citizen under the first naturalization law, of 1790?
+A: Free white persons
+- Anyone who owned land
+- Any Christian adult
+- Veterans of the Revolution only
+N: An applicant needed only two years in the country, but had to convince a court of his 'good character' and swear to support the Constitution.
+S: https://en.wikipedia.org/wiki/Naturalization_Act_of_1790
+
+Q: What did US hospitals have to do in 1966 to be paid by Medicare?
+A: End racial segregation
+- Become public property
+- Publish their prices
+- Stay open day and night
+N: Thousands of waiting rooms and hospital floors were integrated as a result.
+S: https://en.wikipedia.org/wiki/Medicare_(United_States)
+
+Q: What does the US Administrative Procedure Act of 1946 mainly control?
+A: How agencies make regulations
+- How judges are appointed
+- How Congress counts its votes
+- How states run their prisons
+N: It also gives federal courts oversight of what agencies do. Senator Pat McCarran called it 'a bill of rights' for people affected by them.
+S: https://en.wikipedia.org/wiki/Administrative_Procedure_Act
+
+Q: Whose consent may US states need before they make a compact with each other?
+A: That of Congress
+- That of the Supreme Court
+- That of the attorney general
+- That of all the other states
+N: The first compacts mostly settled boundary disputes. Since the 20th century, some have run shared ports and public transport.
+S: https://en.wikipedia.org/wiki/Interstate_compact
+
+Q: Which kind of tax does the Constitution forbid Congress to impose?
+A: A tax on exports
+- A tax on imports
+- A tax on alcohol
+- A tax on inheritances
+N: States that lived on exports feared that such a tax would hit them harder than the others.
+S: https://en.wikipedia.org/wiki/Taxing_and_Spending_Clause
+
+Q: What does the Congressional Review Act of 1996 make easier for Congress?
+A: Overturning new agency rules
+- Removing federal judges
+- Rejecting trade treaties
+- Auditing the president's staff
+N: An agency may not bring back a rule in much the same form afterward, unless a new law allows it.
+S: https://en.wikipedia.org/wiki/Congressional_Review_Act
+
+Q: Which form of government must the US guarantee to every state, under Article IV?
+A: A republican one
+- A parliamentary one
+- A federal one
+- A two-chamber one
+N: The Constitution does not define the term. The Supreme Court had to deal with it after the Dorr Rebellion in Rhode Island in the 1840s.
+S: https://en.wikipedia.org/wiki/Article_Four_of_the_United_States_Constitution
+
+Q: Which dessert stands for a federalism in which state and national duties are blended?
+A: Marble cake
+- Layer cake
+- Apple pie
+- Fruit salad
+N: Another image for it is a picket fence. In this system, federal grants gave Washington more control over how money was used.
+S: https://en.wikipedia.org/wiki/Federalism_in_the_United_States
+
+Q: What makes some US federal spending 'mandatory'?
+A: It needs no yearly spending bill
+- It was ordered by a court
+- It is written into the Constitution
+- It was approved by two thirds of Congress
+N: Most of it goes to programs such as Social Security, Medicare and Medicaid. The salaries of federal judges belong to it too.
+S: https://en.wikipedia.org/wiki/United_States_budget_process
+
+Q: Besides Congress, who must agree before a new state is carved out of an existing one?
+A: The existing state's legislature
+- The Supreme Court
+- Three quarters of the states
+- The voters of the whole country
+N: The rule let eastern states with western claims have a say. It was later applied when Maine left Massachusetts.
+S: https://en.wikipedia.org/wiki/Article_Four_of_the_United_States_Constitution
+
+Q: Why have gaps in federal funding closed government offices only since 1980?
+A: The attorney general read an old law strictly
+- The Constitution was amended to require it
+- Congress abolished its emergency fund
+- Federal workers won the right to strike
+N: Before that, agencies kept working and cut back on what was not essential, in the belief that Congress did not want them to close.
+S: https://en.wikipedia.org/wiki/Government_shutdowns_in_the_United_States
+
+Q: Why did the Supreme Court not order Madison to hand over Marbury's commission in 1803, though it found that he had a right to it?
+A: The law letting Marbury sue there first was unconstitutional
+- The commission had never been signed or sealed by President Adams
+- A secretary of state could never be brought before a court
+- The Senate had not confirmed Marbury's appointment
+N: The outgoing secretary of state who had failed to deliver the commission was John Marshall, who wrote the opinion as chief justice.
+S: https://en.wikipedia.org/wiki/Marbury_v._Madison
+
+Q: What had Maryland done that brought it before the Supreme Court in McCulloch v. Maryland (1819)?
+A: It taxed a bank set up by Congress
+- It printed its own paper money
+- It refused to return escaped slaves
+- It gave a steamboat company a monopoly
+N: John Marshall wrote that 'the power to tax involves the power to destroy'. McCulloch was a cashier at the Baltimore branch.
+S: https://en.wikipedia.org/wiki/McCulloch_v._Maryland
+
+Q: Which kind of business was at the center of Gibbons v. Ogden, the 1824 case that gave Congress broad power over interstate commerce?
+A: Steamboats
+- Railroads
+- Slave trading
+- Banking
+N: Ogden held a license under a New York monopoly, while Gibbons ran his boat between New Jersey and New York under a federal license.
+S: https://en.wikipedia.org/wiki/Gibbons_v._Ogden
+
+Q: Which justice wrote, alone in dissent in Plessy v. Ferguson, that the US Constitution 'is color-blind'?
+A: John Marshall Harlan
+- Oliver Wendell Holmes
+- Louis Brandeis
+- Roger Taney
+N: He predicted that the ruling would become as infamous as the Dred Scott decision of 1857.
+S: https://en.wikipedia.org/wiki/Plessy_v._Ferguson
+
+Q: What must a public official prove to win a libel suit since New York Times v. Sullivan (1964), besides that the statement was false?
+A: That the publisher knew it was false or did not care
+- That the false statement had cost the official an election
+- That the article was printed on the front page
+- That the publisher refused to print a correction
+N: The case was about an advertisement by supporters of Martin Luther King Jr. with small errors about the police in Montgomery.
+S: https://en.wikipedia.org/wiki/New_York_Times_Co._v._Sullivan
+
+Q: What did the farmer Roscoe Filburn do that led to a famous 1942 Supreme Court ruling on interstate commerce?
+A: He grew extra wheat to feed his own animals
+- He sold his milk below the legal minimum price
+- He hired children to pick his cotton
+- He shipped untested beef across state lines
+N: The court reasoned that one farmer hardly matters, but that thousands doing the same would affect the national market.
+S: https://en.wikipedia.org/wiki/Wickard_v._Filburn
+
+Q: How many justices must agree before the US Supreme Court takes a case for review by a writ of certiorari?
+A: Four
+- Three
+- Five
+- Six
+N: A minority of the nine can therefore put a case on the docket. To hear it, at least six justices must take part.
+S: https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States
+
+Q: What usually happens when a federal court of appeals hears a case 'en banc'?
+A: All its judges take part instead of three
+- It meets in secret without any lawyers
+- It decides on the papers without a hearing
+- It sits together with the Supreme Court
+N: The term is French and means 'on the bench'. The largest appeals courts may use only part of their judges for it.
+S: https://www.uscourts.gov/glossary
+
+Q: What is special about a plea of 'nolo contendere'?
+A: The accused takes the sentence without admitting guilt
+- The accused admits guilt in return for immunity
+- The accused claims to have been insane
+- The accused refuses to accept the authority of the court
+N: It is also called 'no contest'. The sentence can be just as severe as after a guilty plea.
+S: https://www.uscourts.gov/glossary
+
+Q: What does a writ of habeas corpus force the authorities to do?
+A: Justify holding a prisoner
+- Return property seized in a search
+- Hand evidence over to the defense
+- Move a trial to another district
+N: The name is Latin for 'you have the body'. State prisoners can also ask federal judges for this writ.
+S: https://www.uscourts.gov/glossary
+
+Q: What happens during 'voir dire' in an American court?
+A: Possible jurors are questioned
+- Witnesses are sworn in
+- The verdict is read aloud
+- Evidence is shown to the defense
+N: The phrase is French for 'to speak the truth'. The aim is a jury that will decide the case fairly.
+S: https://www.uscourts.gov/glossary
+
+Q: Which of these US courts was created under Article I of the Constitution, so that its judges do not serve for life?
+A: The Tax Court
+- The Supreme Court
+- The Court of International Trade
+- The Second Circuit Court of Appeals
+N: Bankruptcy courts and the Court of Federal Claims belong to the same group.
+S: https://en.wikipedia.org/wiki/Federal_judiciary_of_the_United_States
+
+Q: On which power of Congress was the Sherman Antitrust Act of 1890 based?
+A: Regulating interstate commerce
+- Collecting taxes and duties
+- Granting patents and copyrights
+- Coining money
+N: It was named for Senator John Sherman of Ohio, who had also been secretary of the treasury.
+S: https://www.archives.gov/milestone-documents/sherman-anti-trust-act
+
+Q: Which right did the Wagner Act of 1935 guarantee to most workers in private companies?
+A: To form unions and bargain together
+- To receive a federal minimum wage
+- To retire with a full pension at age 65
+- To take paid leave when sick
+N: The law also set up a board that runs union elections and looks into unfair labor practices.
+S: https://www.archives.gov/milestone-documents/national-labor-relations-act
+
+Q: What did the Supreme Court forbid state courts to use in Mapp v. Ohio in 1961?
+A: Evidence found in illegal searches
+- Confessions made without a lawyer present
+- Testimony from paid informers
+- Results of lie detector tests
+N: Dollree Mapp of Cleveland had refused to let officers in without a warrant. Federal courts had followed this rule since 1914.
+S: https://en.wikipedia.org/wiki/Mapp_v._Ohio
+
+Q: Where had the FBI placed the listening device that the Supreme Court ruled on in Katz v. United States (1967)?
+A: On a public phone booth
+- Under a hotel bed
+- In a parked car
+- Inside a law office
+N: Charles Katz had been passing on bets. The court said that the Fourth Amendment 'protects people, not places'.
+S: https://en.wikipedia.org/wiki/Katz_v._United_States
+
+Q: What did the Supreme Court decide in Baker v. Carr, the 1962 case from Tennessee?
+A: Federal courts may hear cases about voting districts
+- Public schools may not lead pupils in prayer
+- States must pay for lawyers of the poor
+- Cities may not ban peaceful marches
+N: Tennessee had not redrawn its legislative districts since 1901, although its constitution called for it every ten years.
+S: https://en.wikipedia.org/wiki/Baker_v._Carr
+
+Q: When may the government punish speech that calls for breaking the law, according to Brandenburg v. Ohio (1969)?
+A: When it is meant and likely to cause immediate crime
+- When most of the listeners would find it deeply offensive
+- When it is broadcast on radio or television
+- When it calls for the overthrow of the government
+N: The man whose conviction the court threw out was a leader of the Ku Klux Klan who had spoken at a filmed rally.
+S: https://en.wikipedia.org/wiki/Brandenburg_v._Ohio
+
+Q: What could public schools no longer force pupils to do after West Virginia v. Barnette, decided during World War II?
+A: Salute the flag
+- Pray in class
+- Drill with rifles
+- Study German
+N: The case was brought by Jehovah's Witnesses. The court had decided the other way only a few years earlier.
+S: https://en.wikipedia.org/wiki/West_Virginia_State_Board_of_Education_v._Barnette
+
+Q: Which industry did President Truman try to take over in 1952, until the Supreme Court ruled that he lacked the power?
+A: Steel
+- Railroads
+- Coal
+- Oil
+N: A strike threatened to cut off supplies for the Korean War. He gave the plants back to their owners at once.
+S: https://en.wikipedia.org/wiki/Youngstown_Sheet_%26_Tube_Co._v._Sawyer
+
+Q: What did the Supreme Court uphold in Korematsu v. United States in 1944?
+A: Keeping Japanese Americans out of West Coast areas
+- Censoring letters from soldiers abroad
+- Trying German spies before military courts
+- Drafting men with religious objections
+N: The exclusion led to their internment in camps. Fred Korematsu was 23 when he refused to leave his home in California. Three justices dissented.
+S: https://en.wikipedia.org/wiki/Korematsu_v._United_States
+
+Q: Who added the ban on sex discrimination to the bill that became the Civil Rights Act of 1964?
+A: A Southern congressman who opposed the bill
+- A justice of the Supreme Court
+- The first woman to serve in the Senate
+- Lyndon Johnson himself, in a late change to it
+N: Historians still debate whether Howard W. Smith of Virginia hoped to sink the bill or wanted women to be protected too.
+S: https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964
+
+Q: Which power of Congress did the Supreme Court cite in 1964 when it let the Civil Rights Act apply to a private motel in Atlanta?
+A: Regulating commerce between the states
+- Spending money for the general welfare of all
+- Making rules for immigration
+- Establishing post roads
+N: The motel owner had claimed, among other things, that the law took away his property without due process.
+S: https://en.wikipedia.org/wiki/Civil_Rights_Act_of_1964
+
+Q: What did activists do at the US Capitol in 1990 to push for the Americans with Disabilities Act?
+A: They left their wheelchairs and crawled up the steps
+- They chained themselves to senators' desks
+- They blocked every entrance with parked buses
+- They went on hunger strike under the dome
+N: There were 83 steps to climb. The protest is remembered as the 'Capitol Crawl'.
+S: https://en.wikipedia.org/wiki/Americans_with_Disabilities_Act_of_1990
+
+Q: Against whom was the RICO Act of 1970 mainly aimed?
+A: Organized crime
+- Foreign spies
+- Polluting companies
+- Draft resisters
+N: The first two letters stand for 'racketeer influenced'. It has since been used against many other kinds of groups.
+S: https://en.wikipedia.org/wiki/Racketeer_Influenced_and_Corrupt_Organizations_Act
+
+Q: How are the federal laws in the United States Code arranged?
+A: By subject, in numbered titles
+- By date, starting with the oldest
+- By the president who signed them
+- By the committee that wrote them
+N: One act can end up scattered over several places. An office of the House of Representatives maintains the code.
+S: https://en.wikipedia.org/wiki/United_States_Code
+
+Q: Where does the US government publish proposed agency rules and presidential executive orders?
+A: In the Federal Register
+- In the Congressional Record
+- In the United States Code
+- In the United States Reports
+N: It comes out daily and also carries notices from the agencies.
+S: https://www.law.cornell.edu/wex/federal_register
+
+Q: Which justice used the words 'clear and present danger' to describe the limits of free speech in 1919?
+A: Oliver Wendell Holmes Jr.
+- John Marshall
+- Earl Warren
+- Felix Frankfurter
+N: The case was about flyers that urged men to resist the draft in World War I. The convictions were upheld.
+S: https://en.wikipedia.org/wiki/Schenck_v._United_States
+
+Q: Who was Samuel Worcester, whose case led the Supreme Court in 1832 to rule on the rights of the Cherokee Nation?
+A: A missionary who lived among the Cherokee
+- A Cherokee chief who refused to move
+- A Georgia farmer who claimed Cherokee land
+- A US general sent to remove the Cherokee
+N: Georgia required white men to have a state license to live on Native land. His case helped found the idea of tribal sovereignty.
+S: https://en.wikipedia.org/wiki/Worcester_v._Georgia
+
+Q: Which attorney general, a grandnephew of a French emperor, created the force of agents that became the FBI?
+A: Charles Bonaparte
+- A. Mitchell Palmer
+- Harlan Fiske Stone
+- Robert Kennedy
+N: He served under Theodore Roosevelt. Before that, the Justice Department had borrowed Secret Service men for its investigations.
+S: https://www.fbi.gov/history/brief-history
+
+Q: What did US marshals offer wanted fugitives in Washington in 1985 as bait to arrest them?
+A: Free tickets to a football game
+- Free rooms in a downtown hotel
+- A prize from a radio show
+- A share of a lottery jackpot
+N: The sting was called Operation Flagship and was run together with the local police.
+S: https://en.wikipedia.org/wiki/United_States_Marshals_Service
+
+Q: How did Speaker Thomas Brackett Reed end the trick of blocking House business through a 'disappearing quorum'?
+A: He counted silent members in the room as present
+- He sent officers to arrest the members who had left
+- He let absent members vote through a colleague
+- He lowered the quorum to a third of the House
+N: Until then, the minority could sit in the chamber, refuse to vote, and make the result invalid for lack of a quorum. His opponents called him 'Czar Reed'.
+S: https://en.wikipedia.org/wiki/Speaker_of_the_United_States_House_of_Representatives
+
+Q: In 1910 the House rebelled against Speaker Joseph Cannon. Which of these powers did it take away from him?
+A: Naming the members of committees
+- Voting on bills like other members
+- Ruling on points of order
+- Choosing who may speak next
+N: Democrats joined with dissatisfied Republicans to do it. Cannon had also headed the Rules Committee, and he lost that chair too.
+S: https://en.wikipedia.org/wiki/Speaker_of_the_United_States_House_of_Representatives
+
+Q: What does a successful discharge petition do in the US House?
+A: It brings a bill to the floor without the committee's consent
+- It removes a member who has been convicted of a serious crime
+- It ends the debate on a bill and forces an immediate vote
+- It cancels a bill that the House has already passed by mistake
+N: Success is rare, because an absolute majority of the House must sign. Signatures were secret until 1993, when the House made every step public.
+S: https://en.wikipedia.org/wiki/Discharge_petition
+
+Q: How did the Senate's 'two-track' system of the 1970s make filibusters less painful?
+A: Other business could go on while one bill was blocked
+- Each party received its own hours for making speeches
+- Senators could send in their speeches in writing
+- Long speeches were moved to a separate committee room
+N: It was introduced under Majority Leader Mike Mansfield and Majority Whip Robert Byrd, after a series of filibusters over civil-rights legislation in the 1960s.
+S: https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate
+
+Q: What led the Senate to adopt its first cloture rule in 1917, so that debate could be cut off?
+A: A few senators had blocked a bill to arm ships
+- Southern senators had blocked a bill against lynching
+- One senator had held the floor against the income tax
+- A long debate had delayed the declaration of war
+N: President Wilson urged the change. The first cloture vote, in 1919, ended debate on the Treaty of Versailles, which the Senate then rejected against his wishes.
+S: https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate
+
+Q: The word 'filibuster' comes, through Spanish, from a Dutch word for what kind of person?
+A: A pirate
+- A preacher
+- A beggar
+- A windmill keeper
+N: In the 1930s Senator Huey Long of Louisiana recited Shakespeare and read out recipes for 'pot-likkers' during one of his.
+S: https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate
+
+Q: What does the Byrd rule keep out of budget reconciliation bills in the US Senate?
+A: Policy changes that have little to do with the budget
+- Tax cuts that both of the parties do not support
+- Amendments that the House has not yet considered
+- Spending on building projects in a senator's home state
+N: It also bars changes to Social Security. Reconciliation bills matter because debate on them is limited to twenty hours, so they cannot be filibustered.
+S: https://en.wikipedia.org/wiki/Reconciliation_(United_States_Congress)
+
+Q: Why did Congress fail to give the states new numbers of House seats after the 1920 census?
+A: Growing cities would have gained power
+- The census papers had burned in a fire
+- The Supreme Court had stopped the count
+- The First World War had delayed the census
+N: Detroit had doubled in population but still had just two representatives. A law of 1929 at last made reapportionment follow every census.
+S: https://en.wikipedia.org/wiki/Reapportionment_Act_of_1929
+
+Q: How does Puerto Rico's resident commissioner in the US House differ from the delegates of the other territories?
+A: The commissioner's term is four years, not two
+- The commissioner may vote on the final passage of bills
+- The commissioner is appointed by the governor, not elected
+- The commissioner may not introduce any bills
+N: Like the delegates, the commissioner may take part in debates. All other members of the House face the voters every two years.
+S: https://en.wikipedia.org/wiki/United_States_House_of_Representatives
+
+Q: What is the 'hopper' in the US House of Representatives?
+A: The box in which members place new bills
+- The cart that carries bills over to the Senate
+- The list of members who wish to speak
+- The room where visitors wait for a hearing
+N: It is on the clerk's desk. A bill placed there gets a number and goes to a committee, which studies it closely.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: Which senator does the US Senate by custom choose as its president pro tempore?
+A: The longest-serving senator of the majority party
+- The oldest senator, whatever the party
+- The leader of the majority party
+- The senator from the state with the largest population
+N: The title is Latin for 'president for a time'. In practice, junior senators often take the chair and run the debates.
+S: https://en.wikipedia.org/wiki/United_States_Senate
+
+Q: What do senators traditionally do to the desk they use in the US Senate chamber?
+A: Write their name inside its drawer
+- Carve their state's seal on the lid
+- Nail a coin under the seat
+- Paint it in their party's color
+N: Forty-eight of the desks date back to 1819, when the chamber was rebuilt after the British had burned Washington.
+S: https://en.wikipedia.org/wiki/United_States_Senate
+
+Q: What happens to the ceremonial mace of the US House when a member becomes unruly?
+A: An officer holds it up before the offender
+- The speaker strikes the desk with it three times
+- It is carried out, which ends the day's sitting
+- It is laid on the offender's desk until he says sorry
+N: The sergeant at arms does this on the speaker's order. It happened in Philadelphia in 1798 when Matthew Lyon and Roger Griswold fought.
+S: https://en.wikipedia.org/wiki/Mace_of_the_United_States_House_of_Representatives
+
+Q: Why does the Statue of Freedom on the US Capitol wear a helmet, and not the cap that its sculptor planned?
+A: Jefferson Davis objected to a symbol of freed slaves
+- Congress wanted to honor the soldiers of the Civil War
+- Visitors complained that the cap looked too French
+- Lightning melted the cap soon after it was put up
+N: He was the secretary of war in charge of the Capitol's construction, and later became president of the Confederacy. The helmet has an eagle's head and feathers.
+S: https://en.wikipedia.org/wiki/Statue_of_Freedom
+
+Q: What was National Statuary Hall in the US Capitol used for before it was filled with statues?
+A: Meetings of the House of Representatives
+- Sessions of the Supreme Court
+- The reading room of the Library of Congress
+- Meetings of the Senate
+N: The curved ceiling made annoying echoes, and neither draperies nor new seating helped. The House finally moved to a new chamber in 1857.
+S: https://en.wikipedia.org/wiki/National_Statuary_Hall
+
+Q: Whose tomb was the Crypt beneath the US Capitol's Rotunda meant to hold?
+A: George Washington
+- Benjamin Franklin
+- Pierre L'Enfant
+- Abraham Lincoln
+N: A ringed opening in the Rotunda floor was meant to give a view of the tomb. The Crypt now holds exhibits on the history of the building.
+S: https://en.wikipedia.org/wiki/United_States_Capitol
+
+Q: What did the US Senate's Church Committee investigate in 1975?
+A: Abuses by the CIA, the FBI and the NSA
+- Political campaigns run by churches
+- The break-in at the Watergate building
+- Bribes that arms makers had paid to foreign leaders
+N: It was named for its chairman, Senator Frank Church of Idaho, and led to a permanent Senate committee on intelligence.
+S: https://en.wikipedia.org/wiki/Church_Committee
+
+Q: Which future US president made his name by leading a Senate committee that hunted for waste in war production?
+A: Harry S. Truman
+- Lyndon B. Johnson
+- Richard Nixon
+- John F. Kennedy
+N: The committee was set up in 1941 with only $15,000. It saved an estimated 10 to 15 billion dollars, and every one of its reports was unanimous.
+S: https://en.wikipedia.org/wiki/Truman_Committee
+
+Q: Why is the Rules Committee of the US House nicknamed the 'traffic cop of Congress'?
+A: It sets when and how a bill is debated on the floor
+- It fines members who arrive late for a vote
+- It decides which of the committee chairs must step down
+- It keeps lobbyists away from the House chamber
+N: Its 'special rules' limit the time for debate and the amendments allowed. Other committees deal with a policy area, such as farming or taxes.
+S: https://en.wikipedia.org/wiki/United_States_House_Committee_on_Rules
+
+Q: How did opponents try to keep Hiram Revels, the first Black member of Congress, out of the Senate in 1870?
+A: They said he had not been a citizen for nine years
+- They said he had been born outside the country
+- They said a minister could not hold public office
+- They said he had fought for the Confederacy in the war
+N: They argued that no Black man was a citizen before the 14th Amendment of 1868. Revels, born free, had voted in Ohio before the Civil War, and he was seated.
+S: https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels
+
+Q: Who acts as the prosecutor when the US Senate holds an impeachment trial?
+A: Members of the House of Representatives
+- The attorney general of the United States
+- Senators from the Judiciary Committee
+- A lawyer named by the chief justice
+N: They are called 'managers'. There is no appeal against the Senate's verdict.
+S: https://www.senate.gov/about/powers-procedures/impeachment.htm
+
+Q: What may members of the US Congress do before their speeches are printed in the Congressional Record?
+A: Change them and add to them
+- Have them set to music
+- Delete the speeches of opponents
+- Sell them to a newspaper first
+N: For years, the Record even held speeches that nobody had given. A different typeface is used for words that were not spoken.
+S: https://en.wikipedia.org/wiki/Congressional_Record
+
+Q: Why does the speaker of the US House give the clerk a secret list of members?
+A: They would step in if the speaker's office fell vacant
+- They are under investigation for breaking the rules
+- They may read the files of the intelligence services
+- They would be taken to a secret shelter during an attack
+N: The rule dates from 2003, after the attacks of September 11. The names become known only when they are needed.
+S: https://en.wikipedia.org/wiki/Speaker_of_the_United_States_House_of_Representatives
+
+Q: Before women often won US House seats on their own, what was a common way for a woman to enter Congress?
+A: Taking the seat of her husband after he died
+- Being named by the president to a women's seat
+- Swapping seats with a member of the state house
+- Winning a lottery among party volunteers
+N: It is known as the 'widow's succession'. Carol Moseley Braun became the first woman of color in the Senate in 1993.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: What does the 'franking privilege' let members of the US Congress do?
+A: Send official mail without paying postage
+- Speak freely without fear of being sued
+- Eat free of charge in the Capitol's dining rooms
+- Skip the security checks at airports
+N: It is not meant for electioneering, but critics say that mail sent during campaigns often comes close to that.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: Why did Congress set up the Congressional Budget Office in 1974?
+A: To rely less on the president's budget figures
+- To print the money that Congress had approved
+- To check the tax returns of its own members
+- To take over the work of the Treasury
+N: Congress was fighting with President Nixon over the power of the purse. The office estimates what bills would cost, but it does not say how to vote.
+S: https://en.wikipedia.org/wiki/Congressional_Budget_Office
+
+Q: Which senator criticized fellow Republican Joseph McCarthy in the 'Declaration of Conscience' of 1950?
+A: Margaret Chase Smith
+- Robert A. Taft
+- William F. Knowland
+- Arthur Vandenberg
+N: She represented Maine and was the first woman to serve in both houses of Congress. A single red rose was part of her outfit every day.
+S: https://en.wikipedia.org/wiki/Margaret_Chase_Smith
+
+Q: What was the subject of the first bill that a US president vetoed, in 1792?
+A: How House seats were shared by the states
+- How the members of Congress were to be paid
+- How a national bank would be set up
+- How the tax on whiskey was collected
+N: George Washington objected that the bill gave eight states more than one representative per 30,000 residents, against the Constitution.
+S: https://en.wikipedia.org/wiki/Veto_power_in_the_United_States
+
+Q: Which president was the first to have a veto overridden by Congress?
+A: John Tyler
+- Andrew Jackson
+- Andrew Johnson
+- Franklin Pierce
+N: It happened in 1845. The veto had been used very rarely until Andrew Jackson, who vetoed 12 bills.
+S: https://en.wikipedia.org/wiki/Veto_power_in_the_United_States
+
+Q: What was unusual about the way Calvin Coolidge became president after the death of Warren Harding in 1923?
+A: His own father administered the oath
+- He took the oath over the telephone
+- He took the oath on board a warship
+- His wife administered the oath
+N: He was visiting his family home in Vermont when the news came. His father could do it because he was a notary public.
+S: https://en.wikipedia.org/wiki/Oath_of_office_of_the_president_of_the_United_States
+
+Q: John Quincy Adams did not swear his presidential oath on a Bible. What did he use?
+A: A book of law
+- A copy of the Declaration of Independence
+- A speech by George Washington
+- His father's sword
+N: He meant to swear on the Constitution. Theodore Roosevelt did not use a Bible in 1901 either.
+S: https://en.wikipedia.org/wiki/Oath_of_office_of_the_president_of_the_United_States
+
+Q: Who led in both the popular vote and the electoral vote in 1824 but was not chosen as president by the House?
+A: Andrew Jackson
+- Henry Clay
+- William Crawford
+- John C. Calhoun
+N: The House chose John Quincy Adams, who then made Henry Clay his secretary of state. Jackson's supporters called it a 'corrupt bargain'.
+S: https://en.wikipedia.org/wiki/1824_United_States_presidential_election
+
+Q: Which candidate won more than half of the popular vote in his election and still lost the presidency?
+A: Samuel J. Tilden
+- Grover Cleveland
+- Andrew Jackson
+- Al Gore
+N: A commission set up by Congress gave all of the disputed electoral votes of 1876 to Rutherford B. Hayes, in a strict party-line vote.
+S: https://en.wikipedia.org/wiki/1876_United_States_presidential_election
+
+Q: Under the law in force from 1886 to 1947, who would act as president if there was no president or vice president?
+A: The secretary of state
+- The speaker of the House
+- The president pro tempore of the Senate
+- The chief justice
+N: Harry Truman had this changed. He thought that a president should not be able to appoint his own successor, and that an elected official should come first.
+S: https://en.wikipedia.org/wiki/United_States_presidential_line_of_succession
+
+Q: Why did Thomas Jefferson send his annual message to Congress in writing and not deliver it as a speech?
+A: A speech seemed too much like a king's
+- Congress had refused to give him a date
+- He expected loud protests from his opponents
+- The Capitol had no room that was large enough
+N: The written messages were read out by a clerk. This lasted until 1913, when Woodrow Wilson went back to speaking in person.
+S: https://en.wikipedia.org/wiki/State_of_the_Union
+
+Q: Why was John Adams, the first vice president, not part of George Washington's cabinet?
+A: His office was seen as part of the legislature
+- The first cabinet had no room for another member
+- He had asked to be left out of it
+- He was representing the US in London
+N: The vice president was thought of mainly as president of the Senate. The first cabinet had only four advisers, among them Jefferson and Hamilton.
+S: https://en.wikipedia.org/wiki/Cabinet_of_the_United_States
+
+Q: Whose unofficial circle of advisers was mocked by his opponents as the 'Kitchen Cabinet'?
+A: Andrew Jackson's
+- Abraham Lincoln's
+- Ulysses S. Grant's
+- Woodrow Wilson's
+N: It stood in contrast to the official cabinet, the 'parlor cabinet'. Two of its members, Francis Preston Blair and Amos Kendall, were newspapermen.
+S: https://en.wikipedia.org/wiki/Kitchen_Cabinet
+
+Q: Who is the only US president who did not issue anything that can be described as an executive order?
+A: William Henry Harrison
+- John Adams
+- Zachary Taylor
+- James A. Garfield
+N: George Washington issued the first in June 1789. It was addressed to the heads of the federal departments.
+S: https://en.wikipedia.org/wiki/Executive_order
+
+Q: What did Franklin D. Roosevelt forbid Americans to hoard, by an executive order in the Great Depression?
+A: Gold coins and bullion
+- Gasoline and rubber tires
+- Wheat and flour
+- Foreign currency and bonds
+N: The order, number 6102, also covered gold certificates. Another famous order of his, 9066, was used to remove Japanese Americans from their homes.
+S: https://en.wikipedia.org/wiki/Executive_order
+
+Q: Which president had the first Oval Office built?
+A: William Howard Taft
+- Theodore Roosevelt
+- Woodrow Wilson
+- Franklin D. Roosevelt
+N: Theodore Roosevelt had moved the staff into the new West Wing in 1902, but his own office there was rectangular.
+S: https://en.wikipedia.org/wiki/West_Wing
+
+Q: Which official name did Theodore Roosevelt replace when he made 'The White House' the formal name in 1901?
+A: Executive Mansion
+- Federal House
+- Washington House
+- Presidential Palace
+N: He did it by executive order. One guess about the origin of the name is White House Plantation, the Virginia home of Martha Washington.
+S: https://en.wikipedia.org/wiki/White_House
+
+Q: Who was the first vice president to be given an office in the West Wing of the White House?
+A: Walter Mondale
+- Richard Nixon
+- Lyndon B. Johnson
+- Nelson Rockefeller
+N: Until 1961 vice presidents had their offices on Capitol Hill. Lyndon B. Johnson then got one near the White House, in the Old Executive Office Building.
+S: https://en.wikipedia.org/wiki/Vice_President_of_the_United_States
+
+Q: Who may not serve as a member of the Electoral College under the US Constitution?
+A: A sitting member of the House or Senate
+- A sitting governor of a state
+- The national chairman of a political party
+- Anybody who was born abroad
+N: The ban also covers everyone who holds 'an Office of Trust or Profit under the United States', so federal officials are excluded too.
+S: https://en.wikipedia.org/wiki/United_States_Electoral_College
+
+Q: If no candidate for vice president wins a majority of electoral votes, who makes the choice?
+A: The Senate, from the top two candidates
+- The House, from the top three candidates
+- The new president, with Senate approval
+- The electors, in a second round of voting
+N: It has happened once: after the election of 1836 the Senate chose Richard Mentor Johnson on the first ballot.
+S: https://en.wikipedia.org/wiki/United_States_Electoral_College
+
+Q: What did Gerald Ford carry in his wallet to justify the most disputed pardon of his presidency?
+A: A court's words that accepting a pardon admits guilt
+- A letter from the pardoned man saying sorry
+- A poll in which most Americans agreed with him
+- A doctor's note about the pardoned man's health
+N: The words came from the Supreme Court case Burdick v. United States. Ford's press secretary, Jerald terHorst, had resigned in protest over the pardon.
+S: https://en.wikipedia.org/wiki/Pardon_of_Richard_Nixon
+
+Q: Who received the first high-profile pardons by a US president, granted by George Washington?
+A: Leaders of the Whiskey Rebellion
+- Leaders of Shays' Rebellion
+- Colonists who had fought for the king
+- Officers who had helped Benedict Arnold
+N: Much later, in 1977, Jimmy Carter used the same power for men who had dodged the draft in the Vietnam era, on his second day in office.
+S: https://en.wikipedia.org/wiki/Federal_pardons_in_the_United_States
+
+Q: Which outgoing president held a last cabinet meeting instead of going to his successor's inauguration?
+A: Andrew Johnson
+- John Adams
+- Martin Van Buren
+- James Buchanan
+N: The successor was Ulysses S. Grant. John Adams and John Quincy Adams also stayed away from their successors' ceremonies, but they had left town.
+S: https://en.wikipedia.org/wiki/United_States_presidential_inauguration
+
+Q: Why did the House of Representatives have to decide the US presidential election of 1800?
+A: Jefferson was tied with his own running mate
+- Three candidates had split the electoral votes
+- Two states had sent in rival lists of electors
+- Adams had died before the electors met
+N: Each elector then cast two votes without saying which was for president. The Twelfth Amendment ended that system before the next election.
+S: https://en.wikipedia.org/wiki/1800_United_States_presidential_election
+
+Q: The 'Resolute desk' used by many presidents was made from the wood of what?
+A: A British ship that explored the Arctic
+- A US frigate that fought in the War of 1812
+- An oak tree that grew at Mount Vernon
+- The roof of the first White House
+N: Queen Victoria gave it to Rutherford B. Hayes in 1880. The panel that closes the kneehole was only added in 1945.
+S: https://en.wikipedia.org/wiki/Resolute_desk
+
+Q: What did Theodore Roosevelt add to the Monroe Doctrine in 1904?
+A: A right for the US to intervene in Latin America
+- A promise to leave Latin America alone in future
+- An offer to share the Panama Canal with Britain
+- A ban on Asian settlers in the Americas
+N: The aim was to keep out European creditors who might use force to collect debts. The claim provoked outrage across Latin America.
+S: https://en.wikipedia.org/wiki/Monroe_Doctrine
+
+Q: Why, according to a White House historian, did Sarah Polk want 'Hail to the Chief' played for her husband?
+A: Nobody noticed when he entered a room
+- He was always late for his receptions
+- He had asked for a song about Tennessee
+- He was nearly blind and needed a signal
+N: James K. Polk was 'not an impressive figure', William Seale wrote. Julia Tyler, the first lady before her, had already asked for the tune.
+S: https://en.wikipedia.org/wiki/Hail_to_the_Chief
+
+Q: Which two dangers did George Washington warn about in his Farewell Address?
+A: Political parties and permanent alliances
+- Foreign immigrants and high taxes
+- Slavery and war with the western tribes
+- Paper money and too powerful a Supreme Court
+N: Alexander Hamilton wrote most of the text, but the ideas came from Washington. The US Senate has kept up a tradition of reading it.
+S: https://en.wikipedia.org/wiki/George_Washington%27s_Farewell_Address
+
+Q: What did the Brownlow Committee, set up under Franklin D. Roosevelt, propose that was created in 1939?
+A: The Executive Office of the President
+- The cabinet post of defense secretary
+- The Joint Chiefs of Staff
+- The Federal Reserve Board
+N: Before that, Roosevelt had to pay his 'brain trust' of advisers by giving them vacant posts in the departments.
+S: https://en.wikipedia.org/wiki/Executive_Office_of_the_President_of_the_United_States
+
+Q: What was remarkable about the men whom Abraham Lincoln chose for his first cabinet?
+A: They included his main rivals for the nomination
+- None of them had held a public office before
+- Most of them had been generals in the Mexican War
+- They all came from states that he had lost
+N: One of them was William Seward, his secretary of state. Lincoln even asked him to look over his inaugural address before he gave it.
+S: https://en.wikipedia.org/wiki/Presidency_of_Abraham_Lincoln
+
+Q: Why did George Washington refuse to give the House of Representatives the papers on the Jay Treaty?
+A: Treaties were a matter for the Senate alone
+- The papers had been lost at sea
+- The British had asked him to keep them secret
+- The treaty had not been signed yet
+N: He did give the papers to the Senate. The dispute, from 1796, is an early example of what is now called executive privilege.
+S: https://en.wikipedia.org/wiki/Executive_privilege
+
+Q: Which danger did President Eisenhower, a former general, warn about in his farewell address of 1961?
+A: The military-industrial complex
+- A missile gap with the Soviets
+- The cost of a race to the Moon
+- The weakness of the NATO allies
+N: People who had expected an old soldier's farewell, like Douglas MacArthur's, were surprised by it.
+S: https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address
+
+Q: What was the main argument for creating the US Department of the Interior in 1849?
+A: Bureaus sat in departments they had little to do with
+- States could no longer manage their own public lands
+- Congress wanted one head for all federal police forces
+- The army had asked to be relieved of guarding forests
+N: Treasury Secretary Robert J. Walker made the case: the Land Office was in his own department and the Patent Office was under State.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Interior
+
+Q: Which US department was responsible for Indian affairs before the Department of the Interior was created in 1849?
+A: War
+- State
+- Treasury
+- Navy
+N: The new department also took over the General Land Office from the Treasury and the Patent Office from State.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Interior
+
+Q: Which of these tasks did Congress give to the US State Department in 1789?
+A: Running the Mint
+- Delivering the mail
+- Collecting customs duties
+- Paying army pensions
+N: It was also put in charge of the census and the Great Seal. It has lost most of these domestic duties, but it still keeps the seal.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_State
+
+Q: To whom must a US president who wants to resign deliver the written decision?
+A: The secretary of state
+- The chief justice
+- The vice president
+- The speaker of the House
+N: The same officer keeps the Great Seal of the United States, another domestic duty left over from the early days of the department.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_State
+
+Q: Whom did the new US Department of Justice prosecute by the hundreds in its first years, the early 1870s?
+A: Members of the Ku Klux Klan
+- Owners of railroad monopolies
+- Officers of the Confederate army
+- Employers of children in mines
+N: Attorney General Amos Akerman led the effort under President Grant, and violence in the South fell sharply.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Justice
+
+Q: Which office did Congress create along with the Department of Justice in 1870, to handle its cases before the US Supreme Court?
+A: Solicitor general
+- Attorney general
+- Inspector general
+- Judge advocate general
+N: Benjamin H. Bristow was the first to hold the post. The same law stopped the government from hiring private lawyers.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Justice
+
+Q: Why did many early US attorneys general also run a private law practice?
+A: They were paid less than other cabinet members
+- The law required them to stay active at the bar
+- The government had no cases of its own to argue
+- They held office only while Congress was meeting
+N: There was no Department of Justice to run yet. Even Lincoln's attorney general, Edward Bates, had a staff of just six.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Justice
+
+Q: What did the Rogers Act of 1924 give the US State Department?
+A: A professional Foreign Service entered by examination
+- A code-breaking office that read foreign telegrams
+- A police force to guard American embassies abroad
+- A power to sign trade deals without the Senate
+N: It merged two separate careers, the diplomats and the consuls, and based promotion on merit.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_State
+
+Q: Which new US department did Abraham Lincoln call the 'people's department'?
+A: Agriculture
+- Interior
+- Labor
+- Justice
+N: About half of Americans lived from farming. The department started in 1862 with eight employees and no seat in the cabinet.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture
+
+Q: Which two US cabinet departments began in 1903 as a single one?
+A: Commerce and Labor
+- Health and Education
+- Interior and Agriculture
+- Housing and Transportation
+N: They were split in 1913, on Taft's last day as president. Lyndon Johnson later asked Congress to think about joining them again.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Labor
+
+Q: What had Oveta Culp Hobby led before she became the first US secretary of health, education, and welfare in 1953?
+A: The Women's Army Corps
+- The American Red Cross
+- The League of Women Voters
+- The Girl Scouts of the USA
+N: She was also editor and publisher of the Houston Post. Her department was the first new one in the cabinet for 40 years.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Health_and_Human_Services
+
+Q: James Schlesinger became the first US secretary of energy in 1977. Which cabinet post had he held before?
+A: Secretary of defense
+- Secretary of state
+- Secretary of commerce
+- Secretary of the interior
+N: He had held it under Nixon and Ford, during the Vietnam War. Jimmy Carter then picked him to start the new department.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Energy
+
+Q: Which US treasury secretary served under Harding, Coolidge and Hoover and gave his art collection to found a national museum?
+A: Andrew Mellon
+- Henry Morgenthau
+- William Gibbs McAdoo
+- Carter Glass
+N: The National Gallery of Art opened in 1941, after his death. He had offered it while the government was pursuing him over his taxes.
+S: https://en.wikipedia.org/wiki/Andrew_Mellon
+
+Q: Which US secretary of state is said to have objected to codebreaking with 'Gentlemen do not read each other's mail'?
+A: Henry L. Stimson
+- Charles Evans Hughes
+- Cordell Hull
+- Frank B. Kellogg
+N: By World War II, when he was secretary of war, he seems to have changed his mind.
+S: https://en.wikipedia.org/wiki/Henry_L._Stimson
+
+Q: Which US secretary of state won the Nobel Peace Prize in 1945 for his part in founding the United Nations?
+A: Cordell Hull
+- Dean Acheson
+- George Marshall
+- Edward Stettinius
+N: He had led the State Department for more than eleven years. President Roosevelt himself nominated him.
+S: https://en.wikipedia.org/wiki/Cordell_Hull
+
+Q: Who became the first African American member of a US cabinet, in 1966?
+A: Robert C. Weaver
+- Ralph Bunche
+- Thurgood Marshall
+- Andrew Young
+N: He was the first secretary of housing and urban development. Under Franklin Roosevelt he had belonged to the informal 'Black Cabinet'.
+S: https://en.wikipedia.org/wiki/Robert_C._Weaver
+
+Q: The US Weather Bureau moved to the Department of Commerce in 1940. Which department had it belonged to?
+A: Agriculture
+- Interior
+- Navy
+- Treasury
+N: It is now the National Weather Service. In the same year Commerce also took in the Civil Aeronautics Authority.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Commerce
+
+Q: The Human Genome Project grew out of an initiative by which of these US departments?
+A: Energy
+- Agriculture
+- Commerce
+- Veterans Affairs
+N: The department also pays for more physical science than any other federal agency, most of it done at its national laboratories.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Energy
+
+Q: Which of these agencies does NOT belong to the US Department of the Interior?
+A: Forest Service
+- Bureau of Land Management
+- Fish and Wildlife Service
+- National Park Service
+N: It is part of the Department of Agriculture, which therefore manages most of the federal public land that Interior does not.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Interior
+
+Q: Which US office collected and distributed new seeds and plants for farmers before there was a Department of Agriculture?
+A: The Patent Office
+- The Post Office
+- The Land Office
+- The Army Quartermaster
+N: Commissioner Henry Ellsworth started it in the 1830s, and in 1839 Congress gave his office an Agricultural Division.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture
+
+Q: Which department designs, tests and produces the nuclear weapons of the US?
+A: Energy
+- The Air Force
+- Homeland Security
+- The Navy
+N: Its National Nuclear Security Administration does the work. The story goes back to the Manhattan Project and the Atomic Energy Commission.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Energy
+
+Q: What limit did Congress put on later FBI directors after one man had run the bureau for 48 years?
+A: A term of ten years
+- A retirement age of 65
+- A ban on ever joining a party
+- A yearly vote of confidence
+N: The law came after the death of J. Edgar Hoover. A president can still remove a director before the term is over.
+S: https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation
+
+Q: Why did Congress in 1908 forbid the Justice Department to borrow Secret Service agents, just before the FBI's forerunner was created?
+A: It feared the growth of a secret police
+- It wanted them to guard the president
+- It thought they were badly trained
+- It had found many of them were corrupt
+N: The attorney general then hired his own investigators, some of them Secret Service veterans, and told Congress about it in December.
+S: https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation
+
+Q: Who was given the task of counting the American people for the first US census in 1790?
+A: Federal marshals
+- Local postmasters
+- Customs officers
+- Parish priests
+N: They kept the job until 1840. Individual answers are kept secret for 72 years, because by then most of those counted have died.
+S: https://en.wikipedia.org/wiki/United_States_Census_Bureau
+
+Q: NASA wanted civilians as its first astronauts. Where did President Eisenhower tell it to look instead?
+A: In the military
+- In the airlines
+- In the universities
+- In the aircraft industry
+N: The Mercury Seven were three Air Force pilots, three Navy aviators and one Marine.
+S: https://en.wikipedia.org/wiki/NASA
+
+Q: What pushed Congress to pass the US Food, Drug, and Cosmetic Act of 1938 after years of delay?
+A: A medicine with a toxic solvent killed over 100 people
+- A novel exposed the filth of the Chicago meat industry
+- A sleeping pill caused birth defects in many babies
+- A batch of polio vaccine gave children the disease
+N: The product was called Elixir Sulfanilamide, and nobody had tested its solvent.
+S: https://en.wikipedia.org/wiki/Food_and_Drug_Administration
+
+Q: Which of these did the FDA allow a US company to sell as a medical device on prescription in 2004?
+A: Live maggots
+- Spider webs
+- Honey bees
+- Pond snails
+N: They were the first living organism that the agency allowed to be made and sold as a medical device.
+S: https://en.wikipedia.org/wiki/Food_and_Drug_Administration
+
+Q: Why was Atlanta chosen in 1946 as the home of the agency that became the CDC?
+A: Malaria was common in the South
+- The army had left empty hospitals there
+- It was the president's home state
+- A yellow fever outbreak had just hit it
+N: The agency grew out of a wartime program against malaria. A Coca-Cola chairman, Robert Woodruff, supported it because he knew the disease from his hunting trips.
+S: https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention
+
+Q: To which US department did the Secret Service belong until 2003?
+A: Treasury
+- Justice
+- Interior
+- State
+N: It then moved to the new Department of Homeland Security. The old home made sense, because the first job of the service was about money.
+S: https://en.wikipedia.org/wiki/United_States_Secret_Service
+
+Q: Why is NOAA said to have ended up in the Commerce Department and not in Interior in 1970?
+A: Nixon was angry with his interior secretary
+- Fishing companies had lobbied against Interior
+- Interior did not want to run a fleet of ships
+- Commerce had offered to pay for new satellites
+N: Walter Hickel had written a letter asking the president to listen to the protesters against the Vietnam War.
+S: https://en.wikipedia.org/wiki/National_Oceanic_and_Atmospheric_Administration
+
+Q: Which wealthy Wall Street veteran did Franklin D. Roosevelt make the first head of the Securities and Exchange Commission?
+A: Joseph P. Kennedy
+- Bernard Baruch
+- J. P. Morgan Jr.
+- Andrew Mellon
+N: His experience on Wall Street was one of the reasons for the choice. He wanted to end insider trading and win back the trust of investors.
+S: https://en.wikipedia.org/wiki/U.S._Securities_and_Exchange_Commission
+
+Q: Where do the profits of the US Federal Reserve Banks go after their costs and dividends are paid?
+A: To the US Treasury
+- To the big commercial banks
+- To the fifty states
+- To the FDIC's insurance fund
+N: In 2015 this came to more than 97 billion dollars. The member banks get only a small dividend.
+S: https://en.wikipedia.org/wiki/Federal_Reserve
+
+Q: Which financial crisis was the main reason for the creation of the Federal Reserve?
+A: The Panic of 1907
+- The Panic of 1873
+- The Panic of 1837
+- The Wall Street crash of 1929
+N: The act passed in 1913. The design was a compromise between private control and government regulation of banking.
+S: https://en.wikipedia.org/wiki/Federal_Reserve
+
+Q: What helped bring about the law of 1970 that turned the US Post Office Department into the independent Postal Service?
+A: A strike by more than 200,000 postal workers
+- A Supreme Court ruling on junk mail
+- A bribery scandal around the postmaster general
+- A plan to sell the mail to private companies
+N: It started in New York City over low pay, and spread across the country.
+S: https://en.wikipedia.org/wiki/United_States_Postal_Service
+
+Q: Which US official has the authority to declare that enough states have ratified a constitutional amendment?
+A: The archivist of the United States
+- The chief justice of the United States
+- The clerk of the House of Representatives
+- The attorney general of the United States
+N: The same official's agency also examines the documents of the Electoral College.
+S: https://en.wikipedia.org/wiki/National_Archives_and_Records_Administration
+
+Q: Which of these is formally not a part of any of the three branches of the US government?
+A: The Smithsonian Institution
+- The Library of Congress
+- The National Archives
+- The National Park Service
+N: Congress set it up in 1846 as a trust, run by a Board of Regents and a secretary.
+S: https://en.wikipedia.org/wiki/Smithsonian_Institution
+
+Q: What can the US National Transportation Safety Board NOT do after it has investigated a plane crash?
+A: Force anybody to follow its advice
+- Name the probable cause of the crash
+- Publish its findings for everybody
+- Suggest new rules for the airlines
+N: It was fully separated from the Department of Transportation in 1975, so that it could also criticize the aviation agency there.
+S: https://en.wikipedia.org/wiki/National_Transportation_Safety_Board
+
+Q: How did the American public learn in 1952 that President Truman had created the National Security Agency?
+A: It did not learn of it at the time
+- From his farewell address on television
+- From a Soviet protest at the UN
+- From a vote on its budget in Congress
+N: Truman's order was itself a classified document. It gave a new name and wider powers to the Armed Forces Security Agency.
+S: https://en.wikipedia.org/wiki/National_Security_Agency
+
+Q: How did the War Powers Resolution of 1973 become law?
+A: Congress overrode Richard Nixon's veto
+- Gerald Ford signed it on his first day in office
+- The Supreme Court ordered Congress to pass it
+- Lyndon B. Johnson had asked for it as he retired
+N: The law was prompted by news of secret bombings of Cambodia. It demands a report to Congress within 48 hours when troops are sent into action.
+S: https://en.wikipedia.org/wiki/War_Powers_Resolution
+
+Q: What was odd about the American victory at New Orleans in January 1815?
+A: A peace treaty had already been signed
+- The British commander had already gone home
+- The city had already been sold to Spain
+- The American army had already been dissolved
+N: The treaty was signed in Ghent, in Europe, on December 24, 1814, but the news took a long time to reach the armies.
+S: https://www.archives.gov/milestone-documents/treaty-of-ghent
+
+Q: What did Nicholas Trist do in 1848 against the orders of President Polk?
+A: He negotiated the peace treaty with Mexico
+- He led an army into Mexico City
+- He sold weapons to the rebels in California
+- He offered to give Texas back to Mexico
+N: Polk had recalled him in October 1847, but Trist thought that Washington did not understand the situation in Mexico.
+S: https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo
+
+Q: How did the Spanish ambassador help to bring about the war of 1898 between Spain and the US?
+A: He called President McKinley weak in a letter
+- He bought coal for the Spanish navy in Florida
+- He ordered the arrest of American reporters
+- He refused to leave Washington when expelled
+N: Cuban revolutionaries intercepted the letter and gave it to the Hearst press, which published it.
+S: https://www.archives.gov/milestone-documents/de-lome-letter
+
+Q: Which kind of nuclear test was still allowed by the treaty that the US, Britain and the Soviet Union made in 1963?
+A: Tests under the ground
+- Tests under water
+- Tests in outer space
+- Tests in the atmosphere
+N: Tests in the atmosphere had caused growing fear of radioactive fallout. Even the permitted tests were not to spread radioactive debris to other countries.
+S: https://www.archives.gov/milestone-documents/test-ban-treaty
+
+Q: Who was the only member of Congress to vote against war with Japan after Pearl Harbor?
+A: Jeannette Rankin
+- Robert La Follette Jr.
+- Margaret Chase Smith
+- Gerald Nye
+N: She was a pacifist from Montana. The Senate voted for the war without a single vote against it.
+S: https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan
+
+Q: Which battle was fought just before Abraham Lincoln announced his plan to free slaves in the Confederacy?
+A: Antietam
+- Gettysburg
+- Bull Run
+- Shiloh
+N: The announcement of September 1862 did not touch slavery in the loyal border states. By the end of the war almost 200,000 Black men had fought for the Union.
+S: https://www.archives.gov/milestone-documents/emancipation-proclamation
+
+Q: What led NATO to invoke Article 5, its promise of mutual defense, for the first time?
+A: The attacks of September 11, 2001
+- The building of the Berlin Wall
+- The Iraqi invasion of Kuwait
+- The war in Kosovo
+N: NATO troops were then sent to Afghanistan as part of the security force there, known as ISAF.
+S: https://en.wikipedia.org/wiki/NATO
+
+Q: Why is the Tet Offensive of 1968 seen as a turning point although the communist side lost all the ground it took?
+A: It turned many Americans against the war
+- It killed the top American commander
+- It brought China into the war
+- It split South Vietnam in two
+N: The attacks came during the holiday of the lunar new year. Reports in the media made clear to Americans that victory was not near.
+S: https://history.state.gov/milestones/1961-1968/tet
+
+Q: What did Robert Kennedy secretly tell the Soviet ambassador during the Cuban crisis of 1962?
+A: US missiles would soon leave Turkey
+- US troops would soon leave West Berlin
+- The US would give up its base at Guantanamo
+- The US would recognize Fidel Castro
+N: He insisted that this could not be part of any public settlement. The missiles were gone by April 1963.
+S: https://history.state.gov/milestones/1961-1968/cuban-missile-crisis
+
+Q: What work did Mary Edwards Walker do in the Civil War, for which she received the Medal of Honor?
+A: She worked as a surgeon
+- She was a spy in Richmond
+- She carried the flag at Gettysburg
+- She smuggled weapons to Union troops
+N: Her medal was one of 911 that were taken back in 1917, together with Buffalo Bill's. It was restored in 1977, long after her death.
+S: https://en.wikipedia.org/wiki/Medal_of_Honor
+
+Q: How did Lord Cornwallis avoid handing his sword to the victors at Yorktown?
+A: He said he was ill and sent his deputy
+- He escaped to New York by night
+- He broke the sword and buried it
+- He handed it to the French king's envoy
+N: The deputy, Charles O'Hara, offered it first to the French commander and then to Washington. Both refused, and Benjamin Lincoln took it.
+S: https://en.wikipedia.org/wiki/Siege_of_Yorktown
+
+Q: Why did the American victory at Saratoga in 1777 change the course of the Revolutionary War?
+A: It brought a foreign power into the war
+- It drove the British out of New York City
+- It ended the threat from the British navy
+- It led George III to offer independence
+N: One of the heroes was Benedict Arnold, whose leg was broken in the fight. Later he plotted to hand West Point to the British.
+S: https://en.wikipedia.org/wiki/Battles_of_Saratoga
+
+Q: What did the Union gain when Vicksburg surrendered on July 4, 1863?
+A: Control of the Mississippi River
+- Control of the Confederate capital
+- A way to the sea through Georgia
+- The last open port of the South
+N: The Confederacy was cut in two: Arkansas, Texas and part of Louisiana were separated from the rest.
+S: https://en.wikipedia.org/wiki/Siege_of_Vicksburg
+
+Q: Why was Winfield Scott's plan for defeating the Confederacy named after a snake, the anaconda?
+A: It meant to squeeze the South by blockade
+- It meant to strike the South by surprise
+- It meant to send troops through the swamps
+- It meant to attack the South in the summer heat
+N: The name was meant as mockery by generals who wanted a more vigorous war.
+S: https://en.wikipedia.org/wiki/Anaconda_Plan
+
+Q: How did Union soldiers find Robert E. Lee's secret plans before the Battle of Antietam?
+A: Wrapped around some cigars
+- Sewn into a prisoner's coat
+- Inside a hollow tree
+- In a letter to his wife
+N: The paper was Special Order 191. The battle that followed was the bloodiest single day in American history.
+S: https://en.wikipedia.org/wiki/Battle_of_Antietam
+
+Q: How could a man who was drafted into the Union army in 1863 legally avoid serving?
+A: By sending a paid substitute
+- By moving to a western territory
+- By growing food for the army
+- By buying bonds to pay for the war
+N: Of about 169,000 men raised by the Union draft, some 118,000 were substitutes. The draft also led to riots in New York City.
+S: https://en.wikipedia.org/wiki/Conscription_in_the_United_States
+
+Q: How did Harry S. Truman justify sending troops to Korea in 1950 without asking Congress first?
+A: He called it a 'police action'
+- He called it a 'training mission'
+- He called it a 'rescue operation'
+- He called it a 'naval exercise'
+N: The US never formally declared war, and the troops fought under the flag of the United Nations.
+S: https://en.wikipedia.org/wiki/Korean_War
+
+Q: Why did Tripoli declare war on the United States in 1801?
+A: It wanted more tribute from the US
+- It wanted the release of its sailors
+- It had signed an alliance with Britain
+- It wanted to stop American slave ships
+N: The US won with an attack by land and sea. It still paid a ransom for American prisoners in the peace treaty of 1805.
+S: https://history.state.gov/milestones/1801-1829/barbary-wars
+
+Q: What gave the US Navy a great advantage in the Battle of Midway in June 1942?
+A: It had read the enemy's coded messages
+- It had twice as many aircraft carriers
+- It had torpedoes that were guided by radar
+- It had captured a Japanese admiral
+N: To be sure that the Japanese code 'AF' meant Midway, the base there reported a water shortage by radio. Soon a Japanese message said that AF was short of water.
+S: https://en.wikipedia.org/wiki/Battle_of_Midway
+
+Q: Which war did Theodore Roosevelt help to end with peace talks in New Hampshire in 1905?
+A: The Russo-Japanese War
+- The Boer War
+- The First Sino-Japanese War
+- The Greco-Turkish War
+N: The Japanese had asked him to step in. He won the Nobel Peace Prize for his efforts.
+S: https://history.state.gov/milestones/1899-1913/portsmouth-treaty
+
+Q: What is the chairman of the Joint Chiefs of Staff, the highest-ranking US officer, forbidden by law to do?
+A: Command troops in operations
+- Speak to Congress in public
+- Serve under two presidents
+- Come from the Marine Corps
+N: The chairman gives advice to the president and the secretary of defense. Orders go from those two straight to the commanders in the field.
+S: https://en.wikipedia.org/wiki/Chairman_of_the_Joint_Chiefs_of_Staff
+
+Q: Which failure helped to convince Congress to pass the Goldwater-Nichols Act of 1986, which reorganized the US military command?
+A: The Iranian hostage rescue mission
+- The Bay of Pigs invasion
+- The capture of the USS Pueblo
+- The raid on the Son Tay camp
+N: The services had worked badly together there, and again in Grenada in 1983. The act therefore took the service chiefs out of the line of command.
+S: https://en.wikipedia.org/wiki/Goldwater%E2%80%93Nichols_Act
+
+Q: Why was Omar Bradley, the first chairman of the Joint Chiefs of Staff, given a fifth star?
+A: So that MacArthur would not outrank him
+- To thank him for the landings on D-Day
+- To make him equal to Soviet marshals
+- To honor him for the Berlin Airlift
+N: Douglas MacArthur was his subordinate but already had five stars. The fifth star does not come with the job.
+S: https://en.wikipedia.org/wiki/Chairman_of_the_Joint_Chiefs_of_Staff
+
+Q: Which US service academy admits students without a nomination from a member of Congress or another official?
+A: The Coast Guard Academy
+- The Naval Academy
+- The Air Force Academy
+- The Merchant Marine Academy
+N: Its cadets begin with a hard first training period known as 'Swab Summer'.
+S: https://en.wikipedia.org/wiki/United_States_Coast_Guard_Academy
+
+Q: The US Coast Guard trains its cadets on the tall ship Eagle. Where did it get the ship?
+A: From Germany, as a war reparation
+- From Britain, as a gift for its help in war
+- From Spain, as a prize of the war of 1898
+- From Norway, as payment of an old debt
+N: It was built under the Nazis with the name Horst Wessel, and reached the academy in 1946.
+S: https://en.wikipedia.org/wiki/United_States_Coast_Guard_Academy
+
+Q: Who provides the medics and chaplains of the US Marine Corps?
+A: The Navy
+- The Army
+- The Red Cross
+- The Marines train their own
+N: These sailors often wear Marine uniforms, but with Navy insignia.
+S: https://en.wikipedia.org/wiki/United_States_Marine_Corps
+
+Q: In whose honor did a New York militia unit first take the name 'National Guard' in the 1820s?
+A: The Marquis de Lafayette
+- George Washington
+- Alexander Hamilton
+- Andrew Jackson
+N: He had commanded the National Guard of France. On his visit to New York he stepped out of his carriage to shake hands with the officers.
+S: https://en.wikipedia.org/wiki/National_Guard_(United_States)
+
+Q: Which of these National Guards is under the US president even when it has not been called into federal service?
+A: That of the District of Columbia
+- That of Puerto Rico
+- That of Guam
+- That of the Virgin Islands
+N: The other three take their orders from the elected head of their own territory.
+S: https://en.wikipedia.org/wiki/National_Guard_(United_States)
+
+Q: In the first half of the 19th century, the military academy at West Point was above all a school of what?
+A: Engineering
+- Medicine
+- Law
+- Horsemanship
+N: Its graduates built most of the country's early railway lines, bridges, harbors and roads.
+S: https://en.wikipedia.org/wiki/United_States_Military_Academy
+
+Q: Why was the headquarters of the US military designed with five sides?
+A: The first site planned for it had about that shape
+- There was one side for each branch of the forces
+- It was modeled on a star-shaped fort of 1812
+- Five sides gave the shortest outer wall
+N: The site was then changed, because the building might have spoiled the view from Arlington Cemetery, but the shape stayed.
+S: https://en.wikipedia.org/wiki/The_Pentagon
+
+Q: In the 1940s, what made the Pentagon different from every other building in Virginia?
+A: Racial segregation was not enforced in it
+- Women were allowed to work there at night
+- No state or local taxes were collected in it
+- It was cooled by air from the Potomac River
+N: The plans had included separate dining rooms and toilets. President Roosevelt had the 'Whites Only' signs taken down.
+S: https://en.wikipedia.org/wiki/The_Pentagon
+
+Q: What does the Posse Comitatus Act of 1878 restrict in the US?
+A: The use of the army to enforce the law
+- The size of the army in peacetime
+- The stationing of troops outside the country
+- The hiring of private armies by companies
+N: It was a reaction to the occupation of the South after the Civil War. The Coast Guard is not covered, because policing the sea is part of its job.
+S: https://en.wikipedia.org/wiki/Posse_Comitatus_Act
+
+Q: Which of the thirteen colonies sent no delegates to the First Continental Congress in 1774?
+A: Georgia
+- Rhode Island
+- South Carolina
+- New York
+N: Loyalist feeling was strong there. It sent delegates to the Second Continental Congress the following year.
+S: https://en.wikipedia.org/wiki/First_Continental_Congress
+
+Q: What did the Continental Congress do when British troops took Philadelphia in September 1777?
+A: It moved to York in Pennsylvania
+- It fled to Boston by ship
+- It broke up until the war was over
+- It surrendered to General Howe
+N: It was the second flight. In the winter before, Congress had met in a tavern in Baltimore.
+S: https://en.wikipedia.org/wiki/Second_Continental_Congress
+
+Q: What drove the farmers of western Massachusetts who joined Shays's Rebellion in 1786?
+A: Heavy debts and state taxes
+- A federal tax on whiskey
+- Forced army service
+- The spread of slavery
+N: Daniel Shays had left the army unpaid and found himself in court for his own debts.
+S: https://en.wikipedia.org/wiki/Shays%27s_Rebellion
+
+Q: How did George Washington react when farmers in western Pennsylvania rose against the whiskey tax in 1794?
+A: He led an army of militia toward them
+- He had Congress repeal the tax at once
+- He left the matter to the state courts
+- He asked the French navy for help
+N: Few were tried and the two men convicted were pardoned. The tax was repealed in 1802, under Jefferson.
+S: https://en.wikipedia.org/wiki/Whiskey_Rebellion
+
+Q: What did the Northwest Ordinance of 1787 forbid in the territory north of the Ohio River?
+A: Slavery
+- Trade with Canada
+- Private ownership of land
+- The founding of churches
+N: The river became the dividing line between free and slave states from the Appalachians to the Mississippi.
+S: https://en.wikipedia.org/wiki/Northwest_Ordinance
+
+Q: What made the XYZ Affair of 1797-98 a scandal in the United States?
+A: French agents asked American envoys for a bribe
+- British spies copied the plans of a secret warship
+- Three senators sold votes to Spain
+- A treaty was signed with false names
+N: The French foreign minister behind the demands was Talleyrand. The two countries slid into an undeclared war at sea.
+S: https://history.state.gov/milestones/1784-1800/xyz
+
+Q: Why did Thomas Jefferson have doubts about buying Louisiana, although he wanted the land?
+A: The Constitution did not say he could buy territory
+- He feared that it would lead to a new war
+- He thought that the land was useless for farming
+- Congress had forbidden any new public debt
+N: He considered an amendment to settle the matter, but in the end went ahead without one.
+S: https://history.state.gov/milestones/1801-1829/louisiana-purchase
+
+Q: What did Jefferson hope to achieve in 1807 by stopping American trade with all foreign countries?
+A: To hurt Britain's economy
+- To protect young American factories
+- To end the import of slaves
+- To force Spain to sell Florida
+N: The embargo did little harm abroad, was hard to enforce and was hated in New England, which lived on trade.
+S: https://history.state.gov/milestones/1801-1829/napoleonic-wars
+
+Q: Why did George Washington accept the Jay Treaty with Britain, although it was very unpopular?
+A: To keep the country out of a war
+- To win Canada for the United States
+- To repay a loan from London
+- To end the slave trade
+N: John Jay was chief justice when he was sent to negotiate. The Senate approved the treaty by 20 votes to 10.
+S: https://history.state.gov/milestones/1784-1800/jay-treaty
+
+Q: Whom did prosecutors go after under the Sedition Act of 1798?
+A: Editors who criticized the government
+- Farmers who refused to pay taxes
+- Soldiers who deserted the army
+- Merchants who traded with Britain
+N: Anger at the trials helped Thomas Jefferson's party win the election of 1800, after which the acts were repealed or ran out.
+S: https://www.archives.gov/milestone-documents/alien-and-sedition-acts
+
+Q: Which free state entered the Union to balance the slave state Missouri under the compromise of 1820?
+A: Maine
+- Vermont
+- Ohio
+- Iowa
+N: The same law banned slavery in the rest of the Louisiana Territory above a line at 36 degrees 30 minutes north.
+S: https://www.archives.gov/milestone-documents/missouri-compromise
+
+Q: What did the Compromise of 1850 aim to end in the city of Washington?
+A: The slave trade
+- The ownership of slaves
+- Speeches against slavery
+- The hiring out of slaves
+N: Slavery itself stayed legal there. The same package let California in as a free state and tightened the law on escaped slaves.
+S: https://www.archives.gov/milestone-documents/compromise-of-1850
+
+Q: Who was to decide whether slavery would be allowed in Kansas under the Kansas-Nebraska Act of 1854?
+A: The settlers living there
+- The US Supreme Court
+- The president of the United States
+- The neighboring state of Missouri
+N: This idea was called 'popular sovereignty'. Fighting over the question gave the territory the name 'Bleeding Kansas'.
+S: https://www.archives.gov/milestone-documents/kansas-nebraska-act
+
+Q: On what ground did the Supreme Court say in 1857 that Dred Scott could not even bring his case to a federal court?
+A: He was not a citizen, as a descendant of slaves
+- He had waited too many years before he went to court
+- He had never lived in a free state
+- He had not paid the fees of the court
+N: The 13th and 14th Amendments later overturned the ruling, which Chief Justice Roger Taney had read out.
+S: https://www.archives.gov/milestone-documents/dred-scott-v-sandford
+
+Q: What did the US Navy do in 1861 that nearly led to a war with Britain?
+A: It took two Confederates off a British ship
+- It bombarded a British fort in Canada
+- It sank a British warship near Boston
+- It blocked the harbor of Liverpool
+N: James Mason and John Slidell were on their way to win over Britain and France. London sent extra troops to Canada.
+S: https://history.state.gov/milestones/1861-1865/trent-affair
+
+Q: Why did Southern leaders think that Britain would take their side in the Civil War?
+A: British mills needed their cotton
+- Britain still allowed slavery at home
+- Queen Victoria owned land in Virginia
+- Britain wanted to regain New England
+N: Britain declared itself neutral instead. In the end no foreign government recognized the Confederacy.
+S: https://history.state.gov/milestones/1861-1865/confederacy
+
+Q: Where did the Emancipation Proclamation of 1863 leave slavery untouched?
+A: In the loyal border states
+- In South Carolina and Georgia
+- In the cities of the Confederacy
+- On farms with fewer than ten slaves
+N: It also left out parts of the South already held by Union troops. Lincoln had issued it as a military measure.
+S: https://www.archives.gov/milestone-documents/emancipation-proclamation
+
+Q: What did Benjamin Franklin's famous cartoon 'Join, or Die' of 1754 call for?
+A: A union of the colonies
+- Independence from Great Britain
+- An alliance with France
+- An end to the slave trade
+N: It showed the colonies as pieces of a cut snake. The plan of union adopted at Albany that year was never carried out.
+S: https://history.state.gov/milestones/1750-1775/albany-plan
+
+Q: What did Chief Justice Taney say in 1861 that President Lincoln had no power to do?
+A: Suspend the writ of habeas corpus
+- Call up army volunteers
+- Move troops through Maryland
+- Close the harbors of the South
+N: The case began with the arrest of John Merryman, a Maryland planter accused of destroying railroad bridges used by Union troops.
+S: https://en.wikipedia.org/wiki/Ex_parte_Merryman
+
+Q: What did the House of Representatives refuse to discuss under the 'gag rules' of the 1830s and 1840s?
+A: Petitions against slavery
+- Complaints about the president
+- Plans to move the capital
+- Claims by Native nations
+N: Former president John Quincy Adams, by then a congressman, fought the rules as an attack on the right of petition.
+S: https://en.wikipedia.org/wiki/Gag_rule_(United_States)
+
+Q: How did the presidency under the Confederate constitution differ from the US presidency of that time?
+A: A president had a single term of six years
+- A president was chosen by the state governors
+- A president could not veto any laws
+- A president had to be a former general
+N: Much of the text was copied from the US Constitution, but it named slavery openly and protected it.
+S: https://en.wikipedia.org/wiki/Constitution_of_the_Confederate_States
+
+Q: Why did the Reconstruction Acts of 1867 put ten former Confederate states under military rule, but not Tennessee?
+A: It had already ratified the 14th Amendment
+- It was the home state of the president
+- It had never formally declared that it left the Union
+- It had no enslaved people before the war
+N: The other states had to meet new conditions before they were readmitted. President Johnson, himself from Tennessee, vetoed the acts, and Congress overrode him.
+S: https://en.wikipedia.org/wiki/Reconstruction_Acts
+
+Q: Why was the Freedmen's Bureau of 1865 made part of the War Department?
+A: Congress gave it no money of its own
+- Its first task was to recruit soldiers
+- The Constitution did not allow a new agency
+- President Johnson wanted to keep it secret
+N: The Army also had people on the spot in the South. The Bureau was meant to last only one year after the war, but it operated until 1872.
+S: https://en.wikipedia.org/wiki/Freedmen%27s_Bureau
+
+Q: How was the disputed presidential election of 1876 between Hayes and Tilden decided?
+A: By a special commission set up by Congress
+- By a second election in the disputed states
+- By a ruling of the Supreme Court
+- By a vote of all the state governors
+N: It had 15 members and voted 8 to 7 along party lines for Hayes each time. Once in office, he withdrew the last federal troops from the South.
+S: https://en.wikipedia.org/wiki/Compromise_of_1877
+
+Q: Which event broke the resistance to ending the 'spoils system' and led to the Pendleton Act of 1883?
+A: The assassination of President Garfield
+- The impeachment of President Johnson
+- The financial panic of 1873
+- The disputed election of 1876
+N: Chester A. Arthur, who signed the law, had once lost his post at the New York customs house in a fight over patronage.
+S: https://en.wikipedia.org/wiki/Pendleton_Civil_Service_Reform_Act
+
+Q: What complaint led the US Congress to create the Interstate Commerce Commission in 1887?
+A: Railroads charged farmers more than big shippers
+- States charged a tax on goods from other states
+- Steamboat owners ignored the rules on passenger safety
+- Banks refused to lend money to western towns
+N: It made the railroads the first industry under federal regulation. A year earlier the Supreme Court had struck down an attempt by Illinois.
+S: https://www.archives.gov/milestone-documents/interstate-commerce-act
+
+Q: What was a 'trust', such as Standard Oil, which the Sherman Act of 1890 was meant to fight?
+A: A group of companies run by one board of trustees
+- A bank that lent money only to the people who ran it
+- A company that was partly owned by a state
+- A secret club of members of Congress
+N: Stockholders handed over their shares and received certificates in exchange. The law was so loosely worded that it did not even say what a trust was.
+S: https://www.archives.gov/milestone-documents/sherman-anti-trust-act
+
+Q: What did the Dawes Act of 1887 do to the reservations of Native American tribes?
+A: It split shared land into plots for individuals
+- It placed them under the rule of the Army
+- It moved them all west of the Rocky Mountains
+- It gave each of them a seat in the House
+N: The idea was that Native Americans would become farmers and be absorbed into White society. Senator Henry Dawes of Massachusetts was its author.
+S: https://www.archives.gov/milestone-documents/dawes-act
+
+Q: The Wagner Act of 1935 protected the right to form unions. Which of these workers did it leave out?
+A: Farm workers
+- Steel workers
+- Car makers
+- Textile workers
+N: Airline, railroad and government workers were not covered by it either. The law set up the National Labor Relations Board.
+S: https://www.archives.gov/milestone-documents/national-labor-relations-act
+
+Q: What did the US receive in 1940 for giving Britain 50 destroyers, while it was still officially neutral?
+A: Leases on bases in the Caribbean and Newfoundland
+- Gold from the vaults of the Bank of England
+- The secret plans of the first jet engine
+- A promise to give India its independence after the war
+N: The leases were for 99 years. Congress passed the Lend-Lease Act the next year, after two months of debate.
+S: https://www.archives.gov/milestone-documents/lend-lease-act
+
+Q: What did federal law still allow Americans to do during national Prohibition in the 1920s?
+A: Drink alcohol that they already owned
+- Sell beer in restaurants with a license
+- Import wine for a private party
+- Make whiskey for their neighbors
+N: Many people stocked up in the last months of 1919 for that reason. Some states went further and banned even having alcohol.
+S: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+
+Q: Which change of 1913 made national Prohibition easier, because the US government depended less on alcohol taxes?
+A: The federal income tax
+- The Federal Reserve
+- The direct election of senators
+- The opening of the Panama Canal
+N: The driving force was the Anti-Saloon League, whose leader Wayne Wheeler was known as the 'dry boss'.
+S: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+
+Q: What moved President Truman to ask Congress in 1947 for money for Greece and Turkey?
+A: Britain could no longer afford to help them
+- The Soviet Union had invaded both of them
+- The two countries had gone to war over Cyprus
+- The United Nations had asked every member to pay
+N: Greece had a communist-led uprising. The policy he announced became known as the Truman Doctrine.
+S: https://www.archives.gov/milestone-documents/truman-doctrine
+
+Q: Southern Democrats filibustered the Civil Rights Act of 1964. Who brought in enough Republican votes to end it?
+A: Everett Dirksen
+- Barry Goldwater
+- Strom Thurmond
+- Nelson Rockefeller
+N: He was the Senate minority leader, from Illinois. Senator Hubert Humphrey led the bill on the floor, and President Lyndon Johnson signed it hours after it passed.
+S: https://www.archives.gov/milestone-documents/civil-rights-act
+
+Q: Why did President Johnson go to Independence, Missouri, to sign the Medicare law in 1965?
+A: To honor Harry Truman, who had asked for a health plan
+- To open the first hospital that was built under the law
+- To thank the senators who had cast the deciding votes
+- To escape the protests in Washington that summer
+N: Truman had sent Congress a message asking for national health insurance. The signing took place at his presidential library.
+S: https://www.archives.gov/milestone-documents/medicare-and-medicaid-act
+
+Q: Which experience of 1919 first showed Dwight D. Eisenhower how much good highways mattered?
+A: Crossing the country with an Army motor convoy
+- Driving an ambulance to a hospital in France
+- Taking part in a car race around Lake Michigan
+- Working as a truck driver after leaving the Army
+N: In the Second World War he also saw how much the German army gained from the autobahns, the country's fast highways.
+S: https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act
+
+Q: What was the 'Saturday Night Massacre' of 1973 in the US government?
+A: The firing of the Watergate special prosecutor
+- The defeat of many senators in one election
+- The veto of eleven laws in a single evening
+- The closing of military bases across the country
+N: The attorney general resigned rather than do it, his deputy refused as well, and the third in line, Robert Bork, carried out President Nixon's order.
+S: https://en.wikipedia.org/wiki/Watergate_scandal
+
+Q: President Nixon's White House had a secret unit called the 'Plumbers'. What was it meant to stop?
+A: Leaks of secrets to the press
+- Waste of money by the agencies
+- Flooding along the Potomac
+- Money flowing to Cuba
+N: It burgled the office of a psychiatrist to find something against Daniel Ellsberg, who had been his patient.
+S: https://en.wikipedia.org/wiki/Watergate_scandal
+
+Q: What moved Congress to put federal money into science teaching with the National Defense Education Act of 1958?
+A: The Soviet satellite Sputnik
+- The first Soviet atomic bomb
+- The building of the Berlin Wall
+- The end of the Korean War
+N: Everyone who took the money had to declare that they did not believe in overthrowing the government. Professors and many colleges protested.
+S: https://en.wikipedia.org/wiki/National_Defense_Education_Act
+
+Q: What was President Franklin Roosevelt's aim in 1937 when he asked Congress for more seats on the Supreme Court?
+A: To get rulings in favor of his New Deal laws
+- To clear the way for a third term in office
+- To end racial segregation in the schools
+- To give each region of the country a judge
+N: He could have named up to six new justices, one for each justice over 70. Many Democrats, even his own vice president, opposed the plan, and it failed.
+S: https://en.wikipedia.org/wiki/Judicial_Procedures_Reform_Bill_of_1937
+
+Q: What did the thousands of veterans of the 'Bonus Army' demand in Washington in the summer of 1932?
+A: Payment of a bonus that was not due until 1945
+- The same pay for Black and White soldiers
+- Pensions for the widows of fallen soldiers
+- A bonus for the officers who led them in France
+N: President Hoover had the Army under Douglas MacArthur drive them from their camp. In 1936 Congress paid them, over President Roosevelt's veto.
+S: https://en.wikipedia.org/wiki/Bonus_Army
+
+Q: What did the 'Silent Sentinels', led by Alice Paul, do for women's right to vote from 1917?
+A: They picketed the White House with banners
+- They refused to pay their income tax
+- They sat in the Senate gallery with taped mouths
+- They walked in silence from New York to Seattle
+N: Nobody had picketed there before. Nearly 500 of the women were arrested, and some went on hunger strike in jail.
+S: https://en.wikipedia.org/wiki/Silent_Sentinels
+
+# level: easy
+
+Q: With which words does the US Constitution open?
+A: We the People of the United States
+- We hold these truths to be self-evident
+- When in the Course of human events
+- Four score and seven years ago
+N: The same sentence lists what the new government was for, among other things to 'insure domestic Tranquility' and 'promote the general Welfare'.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Which of these rights does the First Amendment not mention?
+A: Trial by jury
+- Peaceful assembly
+- Freedom of the press
+- Petitioning the government
+N: Juries come up a few amendments later: the Sixth deals with criminal cases, and the Seventh with civil suits.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: What does a person who 'takes the Fifth' refuse to do?
+A: Give evidence that could be used against them
+- Swear an oath to tell the truth in court
+- Let the police search their home without a warrant
+- Serve on a jury in a criminal case
+N: The Fifth Amendment also calls for a grand jury in cases of serious crime, and for payment when private property is taken for public use.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: What does the Constitution's ban on 'double jeopardy' protect people from?
+A: Being tried twice for the same offense
+- Being charged with two crimes in one trial
+- Being sentenced to both prison and a fine
+- Being questioned by two police forces
+N: The old text speaks of being put twice 'in jeopardy of life or limb'. It stands in the Fifth Amendment.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: What does the Third Amendment stop the government from doing in peacetime?
+A: Housing soldiers in private homes without consent
+- Drafting citizens into the army without a vote of Congress
+- Taking private land for army bases without payment
+- Trying civilians before military courts
+N: In wartime it can be done, but only 'in a manner to be prescribed by law'.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: Which amendment to the US Constitution abolished slavery?
+A: The 13th
+- The 10th
+- The 16th
+- The 19th
+N: It was ratified in December 1865 and leaves one exception: involuntary servitude 'as a punishment for crime'.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: What did the 26th Amendment, ratified in 1971, do?
+A: It protected the vote from the age of 18
+- It gave women the right to vote
+- It limited presidents to two elections
+- It banned the sale of alcohol
+N: Congress passed it on March 23, 1971, and by July 1 enough states had agreed: that took just 100 days.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: What did the 16th Amendment allow Congress to do more easily?
+A: Tax people's incomes
+- Draft soldiers in peacetime
+- Print paper money
+- Borrow from abroad
+N: Ratified in 1913, it removed the need to divide such a tax among the states according to a census.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: Who chose the US senators of each state before the 17th Amendment of 1913?
+A: The state's legislature
+- The state's governor
+- The House of Representatives
+- The state's voters
+N: The amendment still lets a state empower its governor to fill an empty seat for a time, until the people vote.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: How many amendments make up the Bill of Rights?
+A: Ten
+- Five
+- Seven
+- Thirteen
+N: Congress had sent the states twelve proposals. One of the two left over was finally ratified in 1992 as the 27th Amendment.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: Who presided over the convention that wrote the US Constitution in 1787?
+A: George Washington
+- Thomas Jefferson
+- Benjamin Franklin
+- John Adams
+N: He almost stayed at home: he suffered from rheumatism, mourned a brother and doubted that the meeting would achieve much.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Who was the oldest delegate at the Constitutional Convention of 1787?
+A: Benjamin Franklin
+- George Washington
+- James Madison
+- Alexander Hamilton
+N: He was 81 and crippled by gout. The youngest delegate was Jonathan Dayton of New Jersey, who was 27.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Which of these founders missed the Constitutional Convention because he was abroad?
+A: Thomas Jefferson
+- James Madison
+- Alexander Hamilton
+- Benjamin Franklin
+N: He wrote from Paris that keeping the debates secret was an 'abominable' precedent. John Adams was away on a foreign mission too.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: What does the Constitution call itself, together with federal laws and treaties?
+A: The supreme law of the land
+- The will of a majority of the people
+- The law of nations
+- The charter of liberty
+N: The same sentence tells the judges in every state that they are bound by it, whatever their own state's laws say.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What did the small states win in the Great Compromise of 1787?
+A: As many senators as the large states
+- As many House seats as the large states
+- A veto over new federal taxes
+- The right to leave the Union
+N: In the other chamber, the House of Representatives, seats go by population. The deal is also named after Connecticut or Roger Sherman.
+S: https://en.wikipedia.org/wiki/Connecticut_Compromise
+
+Q: What share of the states must ratify an amendment before it joins the US Constitution?
+A: Three quarters
+- One half
+- Two thirds
+- All of them
+N: Every state's vote weighs the same, no matter how many people live there.
+S: https://en.wikipedia.org/wiki/Article_Five_of_the_United_States_Constitution
+
+Q: What did the Three-Fifths Compromise of 1787 settle?
+A: How enslaved people counted toward a state's seats
+- How many states had to approve the Constitution
+- How many votes in Congress could override a veto
+- How the war debts of the states would be shared
+N: Slave states wanted all of them counted, free states none, since they could not vote. The formula also affected electoral votes and taxes.
+S: https://en.wikipedia.org/wiki/Three-fifths_Compromise
+
+Q: Which of these founders wrote most of the Federalist Papers?
+A: Alexander Hamilton
+- James Madison
+- John Jay
+- George Washington
+N: The essays answered attacks in the New York press signed 'Cato'. Jefferson called them the 'best commentary on the principles of government ever written'.
+S: https://www.archives.gov/founding-docs/more-perfect-union
+
+Q: Which of these rights comes from the Sixth Amendment?
+A: Having a lawyer when accused of a crime
+- Refusing to testify against oneself
+- Keeping and bearing arms
+- Being paid for land the government takes
+N: It also promises an accused person a speedy and public trial, and the chance to confront the witnesses.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: On which date does the US Constitution say a president's term ends?
+A: January 20
+- January 1
+- March 4
+- November 30
+N: It happens at noon. The terms of senators and representatives end earlier, at noon on January 3.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: Which of these does the Constitution forbid the US government to grant?
+A: Titles of nobility
+- Pardons
+- Patents
+- Charters to private banks
+N: Officials also need the consent of Congress before they accept a gift, office or title from a king, prince or foreign state.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What may never be demanded of a person who wants to hold US public office?
+A: Passing a religious test
+- Reaching a minimum age
+- Being a US citizen
+- Swearing or affirming an oath
+N: The same sentence of Article VI does demand a promise from lawmakers, officials and judges: to support the Constitution.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What does the Constitution demand when the government takes private land for public use?
+A: Fair payment to the owner
+- The owner's agreement
+- A vote by the neighbors
+- A similar plot elsewhere
+N: The rule closes the Fifth Amendment, which is better known for the rights of people accused of crimes.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: What could the national Congress not do under the Articles of Confederation?
+A: Collect taxes
+- Declare war
+- Sign treaties
+- Borrow money
+N: It could only ask the states for money, and could not force those that fell behind to pay.
+S: https://en.wikipedia.org/wiki/Constitutional_Convention_(United_States)
+
+Q: What must there be before a judge issues a search warrant, under the Fourth Amendment?
+A: Probable cause
+- Proof beyond doubt
+- A grand jury's vote
+- The suspect's arrest
+N: The warrant must also describe the place to be searched, and the persons or things to be seized.
+S: https://www.archives.gov/founding-docs/bill-of-rights-transcript
+
+Q: Which amendment promises every person 'the equal protection of the laws'?
+A: The 14th
+- The 1st
+- The 2nd
+- The 21st
+N: It was ratified in 1868, soon after the Civil War. Its first sentence deals with who is a citizen.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: The 15th Amendment of 1870 said that citizens may not be denied the vote because of what?
+A: Their race
+- Their sex
+- Their age
+- Their wealth
+N: Its text also names 'color' and 'previous condition of servitude'. Women had to wait for the 19th Amendment, ratified in 1920.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: Which of these phrases comes from the Preamble to the US Constitution?
+A: a more perfect Union
+- a new birth of freedom
+- the pursuit of Happiness
+- with liberty and justice for all
+N: The Preamble ends its list of aims with 'the Blessings of Liberty to ourselves and our Posterity'.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What did the 23rd Amendment give the people of Washington, DC, in 1961?
+A: A say in electing the president
+- Two seats in the US Senate
+- A governor of their own
+- Freedom from paying federal income tax
+N: The capital never gets more electors than the least populous state has.
+S: https://www.archives.gov/founding-docs/amendments-11-27
+
+Q: In which Washington, DC, building can visitors see the original US Constitution?
+A: The National Archives
+- The Library of Congress
+- The US Capitol
+- The White House
+N: Jacob Shallus wrote it out on parchment. The display is in a hall called the Rotunda.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Which of these documents comes from a US state, not from the federal government?
+A: A driver's license
+- A passport
+- A Social Security card
+- A permanent resident's green card
+N: Massachusetts and Missouri were the first states to require one, in 1903, but they did not test the drivers.
+S: https://en.wikipedia.org/wiki/Driver's_license_in_the_United_States
+
+Q: Which of these does the Constitution forbid US states to do?
+A: Make their own coins
+- Tax their residents
+- Run their own criminal courts
+- Borrow money
+N: The same sentence bars them from making treaties and from granting titles of nobility.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: What is the usual deadline for Americans to file their federal income tax returns?
+A: April 15
+- January 31
+- March 31
+- July 1
+N: It moves when it falls on a weekend or a holiday, such as Emancipation Day in Washington, DC. In 1913, the deadline was March 1.
+S: https://en.wikipedia.org/wiki/Tax_Day
+
+Q: Where does most of the money for US Social Security come from?
+A: A tax on wages
+- Sales taxes
+- State lotteries
+- Taxes on imports
+N: The money goes into two trust funds: one for old age and survivors, and one for disability.
+S: https://en.wikipedia.org/wiki/Social_Security_(United_States)
+
+Q: Which group is the US Medicare program mainly meant for?
+A: People aged 65 and older
+- Children in poor families
+- Military veterans
+- Federal employees
+N: Younger people can get it as well if they have certain disabilities, kidney failure at its end stage, or ALS.
+S: https://en.wikipedia.org/wiki/Medicare_(United_States)
+
+Q: What can happen when Congress does not pass the federal spending bills in time?
+A: A government shutdown
+- An early election
+- An automatic tax increase
+- A vote by the states
+N: Workers who protect life or property stay on the job, while many others are sent home.
+S: https://en.wikipedia.org/wiki/Government_shutdowns_in_the_United_States
+
+Q: Why did the US adopt a national speed limit of 55 miles per hour in 1974?
+A: To save fuel in an oil crisis
+- To protect worn-out highways
+- To cut noise near the cities
+- To help railroads win passengers
+N: Washington enforced it by holding back highway money from states that refused. Congress did not repeal it until 1995.
+S: https://en.wikipedia.org/wiki/National_Maximum_Speed_Law
+
+Q: Which of these islands does not belong to the United States?
+A: Bermuda
+- Guam
+- Puerto Rico
+- Saint Croix
+N: Five US territories have a permanent population. Two of them, Puerto Rico and the US Virgin Islands, are in the Caribbean.
+S: https://en.wikipedia.org/wiki/Territories_of_the_United_States
+
+Q: What can US citizens who live in a US territory not do?
+A: Vote for president in November
+- Move freely to one of the states
+- Elect their own governor
+- Carry a US passport
+N: They can take part in the primaries that choose the candidates. In Congress, they have only non-voting representation.
+S: https://en.wikipedia.org/wiki/Territories_of_the_United_States
+
+Q: What did the Homestead Act of 1862 offer to settlers?
+A: Free public land, if they farmed it
+- Cheap loans to build houses in towns
+- Paid jobs on the new railroads
+- Free passage on ships from Europe
+N: A claim was 160 acres. At first a settler had to live there for five years to become the owner.
+S: https://en.wikipedia.org/wiki/Homestead_Acts
+
+Q: Which president signed the law that created Social Security?
+A: Franklin D. Roosevelt
+- Herbert Hoover
+- Dwight D. Eisenhower
+- Lyndon B. Johnson
+N: It happened in 1935. The first monthly check, for $22.54, went to Ida May Fuller in 1940.
+S: https://en.wikipedia.org/wiki/Social_Security_(United_States)
+
+Q: Which of these may only the US Postal Service do?
+A: Put mail in people's mailboxes
+- Deliver parcels on Sundays
+- Fly packages overnight
+- Hand over goods for a signature
+N: It also has a monopoly on ordinary letters. In 1844 Lysander Spooner founded a cheaper rival, which the government forced to close.
+S: https://en.wikipedia.org/wiki/United_States_Postal_Service
+
+Q: Who runs the voting in US presidential elections?
+A: The states and their local offices
+- The Federal Election Commission
+- The US Supreme Court
+- The Department of Justice
+N: The Federal Election Commission, created in 1975, looks after the rules on campaign money.
+S: https://en.wikipedia.org/wiki/Elections_in_the_United_States
+
+Q: The US 'Motor Voter Act' of 1993 lets people register to vote while they do what?
+A: Apply for a driver's license
+- Buy or sell a used car
+- Drive up to a polling place
+- Pay a parking fine
+N: Offices that hand out public assistance, such as food stamps, must help people register too. Bill Clinton signed the law.
+S: https://en.wikipedia.org/wiki/National_Voter_Registration_Act_of_1993
+
+Q: On which day of the week are US presidential elections held?
+A: Tuesday
+- Sunday
+- Monday
+- Saturday
+N: Federal law puts it after the first Monday of November, so it can never fall on November 1.
+S: https://en.wikipedia.org/wiki/Elections_in_the_United_States
+
+Q: What are 'checks and balances' in the US government meant to prevent?
+A: One branch gaining too much power
+- The government spending more than it earns
+- States passing laws that clash
+- Banks failing in a crisis
+N: A presidential veto is one example, and the power of Congress to override it by two thirds is another.
+S: https://en.wikipedia.org/wiki/Separation_of_powers_under_the_United_States_Constitution
+
+Q: Who can admit a new state to the United States?
+A: Congress
+- The Supreme Court
+- The president alone
+- A majority of the governors
+N: The same section of Article IV lets it make the rules for US territories and other federal property.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Why does the US Constitution require a head count of the population every ten years?
+A: To share out seats in the House
+- To set the number of senators
+- To pick people for jury duty
+- To draw up the lists of voters
+N: The first count had to be made within three years after Congress first met.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Which of these may a US governor not do?
+A: Sign a treaty with a foreign country
+- Appoint state officials
+- Veto a law that the legislature passed
+- Call up the state's National Guard
+N: States may still make an agreement or compact with a foreign power, but only if Congress consents.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: How long must most permanent residents live in the US before they can become citizens?
+A: Five years
+- One year
+- Ten years
+- Fifteen years
+N: Most applicants must also show that they can read and write basic English, and take an Oath of Allegiance.
+S: https://en.wikipedia.org/wiki/United_States_nationality_law
+
+Q: What must happen before the US Treasury may spend public money?
+A: Congress must approve it by law
+- The Supreme Court must review it
+- The states must give their consent
+- The Federal Reserve must print it
+N: The same clause orders the government to publish regular accounts of what it takes in and what it spends.
+S: https://www.archives.gov/founding-docs/constitution-transcript
+
+Q: Who keeps the powers that the Constitution does not give to the federal government?
+A: The states or the people
+- The justices of the Supreme Court
+- The president
+- The state governors
+N: That is the Tenth Amendment. Many members of the first Congress wanted it to satisfy those who feared a strong central government.
+S: https://en.wikipedia.org/wiki/Tenth_Amendment_to_the_United_States_Constitution
+
+Q: Whom does the US Medicaid program help to get health care?
+A: People with low incomes
+- Retired soldiers
+- Everyone over 65
+- Americans who live abroad
+N: It dates from 1965 and was part of Lyndon Johnson's Great Society.
+S: https://en.wikipedia.org/wiki/Medicaid
+
+Q: Which group of people became US citizens through a law of 1924?
+A: Native Americans
+- Freed slaves
+- Women
+- Chinese immigrants
+N: Until then, they were generally seen as subjects of their tribal governments.
+S: https://en.wikipedia.org/wiki/United_States_nationality_law
+
+Q: How many justices, counting the chief justice, make up the full bench of the US Supreme Court?
+A: Nine
+- Seven
+- Eleven
+- Thirteen
+N: The number has changed over time. There were seven seats from 1807, nine from 1837 and even ten from 1863.
+S: https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States
+
+Q: Police warnings that begin with the right to remain silent carry the name of a man whose conviction the Supreme Court overturned in 1966. Who was he?
+A: Ernesto Miranda
+- Clarence Earl Gideon
+- Homer Plessy
+- Oliver Brown
+N: Without the confession he was tried again in 1967, convicted once more and sentenced to 20 to 30 years.
+S: https://en.wikipedia.org/wiki/Miranda_v._Arizona
+
+Q: Which phrase sums up the doctrine by which the Supreme Court allowed racial segregation in Plessy v. Ferguson in 1896?
+A: Separate but equal
+- One person, one vote
+- With all deliberate speed
+- Clear and present danger
+N: Homer Plessy had deliberately boarded a whites-only train car in New Orleans to challenge a Louisiana law.
+S: https://en.wikipedia.org/wiki/Plessy_v._Ferguson
+
+Q: Who became the first African American justice of the US Supreme Court in 1967?
+A: Thurgood Marshall
+- Clarence Thomas
+- Ralph Bunche
+- William Hastie
+N: He was succeeded in 1991 by Clarence Thomas, the second African American on the court.
+S: https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States
+
+Q: What must states provide to criminal defendants who cannot afford one, according to the Supreme Court's 1963 ruling in Gideon v. Wainwright?
+A: A lawyer
+- A bail bond
+- A translator
+- A private investigator
+N: Clarence Gideon had written his appeal in pencil in a Florida prison. At his retrial, now with a lawyer, the jury acquitted him.
+S: https://en.wikipedia.org/wiki/Gideon_v._Wainwright
+
+Q: What did the Supreme Court's 2015 decision in Obergefell v. Hodges require all states to do?
+A: License same-sex marriages
+- Allow early voting by mail
+- Permit the sale of marijuana
+- Abolish the death penalty
+N: Justice Anthony Kennedy wrote the majority opinion in the 5-4 decision.
+S: https://en.wikipedia.org/wiki/Obergefell_v._Hodges
+
+Q: What does a federal grand jury decide?
+A: Whether to charge someone with a crime
+- Whether an accused person is guilty
+- How long a prison sentence should be
+- Whether a conviction can be appealed
+N: A federal grand jury has 16 to 23 members and may sit for 18 months or longer, hearing many cases.
+S: https://www.uscourts.gov/services-forms/jury-service/types-juries
+
+Q: What is the person called who starts a civil lawsuit?
+A: The plaintiff
+- The defendant
+- The prosecutor
+- The bailiff
+N: In civil cases this person generally has the burden of proving the case; in criminal cases the government has it.
+S: https://www.uscourts.gov/glossary
+
+Q: How sure must the jury be before it finds a defendant guilty in a US criminal trial?
+A: Sure beyond a reasonable doubt
+- Convinced by a slight majority of evidence
+- Certain beyond any possible doubt
+- Satisfied that there is probable cause
+N: Most cases never get that far: more than 90 percent of federal defendants plead guilty rather than go to trial.
+S: https://www.uscourts.gov/about-federal-courts/types-cases/criminal-cases
+
+Q: What is the difference between a felony and a misdemeanor in federal law?
+A: A felony can bring more than a year in prison
+- A felony always involves some kind of violence
+- A misdemeanor is tried without a judge
+- A misdemeanor can only be committed by minors
+N: The least serious federal misdemeanors are called petty offenses and carry six months or less.
+S: https://www.uscourts.gov/glossary
+
+Q: How many jurors make up a jury in a federal criminal trial?
+A: 12
+- 6
+- 9
+- 15
+N: Juries in federal civil cases can be smaller, with as few as six people.
+S: https://www.uscourts.gov/glossary
+
+Q: What did the Supreme Court call protected speech in Texas v. Johnson in 1989?
+A: Burning the American flag
+- Wearing a mask at a protest
+- Insulting a judge in court
+- Printing military secrets
+N: Congress answered with a law against damaging the flag, but the court struck that down too the next year.
+S: https://en.wikipedia.org/wiki/Texas_v._Johnson
+
+Q: What did the students in the 1969 Supreme Court case Tinker v. Des Moines wear to school to protest the Vietnam War?
+A: Black armbands
+- Army uniforms
+- Peace sign badges
+- Red headscarves
+N: The court sided with them 7-2, saying that students do not shed their rights 'at the schoolhouse gate'.
+S: https://en.wikipedia.org/wiki/Tinker_v._Des_Moines_Independent_Community_School_District
+
+Q: What did the Supreme Court order President Nixon to hand over in July 1974?
+A: White House tape recordings
+- His income tax returns
+- Maps of the bombing of Cambodia
+- The passports of his aides
+N: The decision was unanimous. One justice, William Rehnquist, took no part because he had worked in the Nixon administration.
+S: https://en.wikipedia.org/wiki/United_States_v._Nixon
+
+Q: Which hurdle for voters did the Voting Rights Act of 1965 and its later amendments outlaw?
+A: Literacy tests
+- Voter registration
+- Residency rules
+- Closed primaries
+N: Southern states had also used poll taxes, property requirements and moral character tests to keep Black citizens from voting.
+S: https://en.wikipedia.org/wiki/Voting_Rights_Act_of_1965
+
+Q: What does the Latin term 'amicus curiae', used for outsiders who file a brief in a court case, mean?
+A: Friend of the court
+- Voice of the people
+- Enemy of injustice
+- Servant of the law
+N: Such a brief comes from somebody who has an interest in the case but is not one of its parties.
+S: https://www.uscourts.gov/glossary
+
+Q: What are the trial courts of the US federal court system called?
+A: District courts
+- Circuit courts
+- Superior courts
+- Municipal courts
+N: There are 94 of them. Above them sit 13 courts of appeals, and then the Supreme Court.
+S: https://www.uscourts.gov/about-federal-courts/court-role-and-structure
+
+Q: What is a 'bench trial'?
+A: A trial decided by a judge without a jury
+- A trial held in the open air
+- A trial of a judge for misconduct
+- A trial in which nobody may speak
+N: The bench stands for the judge, who then also decides on the facts, a task that a jury has in other trials.
+S: https://www.uscourts.gov/glossary
+
+Q: What does a subpoena order a person to do?
+A: Appear and give testimony
+- Leave the country
+- Pay a fine at once
+- Stay away from another person
+N: A special kind, the 'subpoena duces tecum', also tells the witness to bring documents.
+S: https://www.uscourts.gov/glossary
+
+Q: Which president signed the Civil Rights Act of 1964 into law?
+A: Lyndon B. Johnson
+- John F. Kennedy
+- Dwight D. Eisenhower
+- Richard Nixon
+N: John F. Kennedy had proposed such a law the year before. Southern opponents in the Senate tried to talk the bill to death.
+S: https://www.archives.gov/milestone-documents/civil-rights-act
+
+Q: Which of these must a person be to serve on a jury in a US federal court?
+A: A US citizen
+- A homeowner
+- A taxpayer
+- A high school graduate
+N: Jurors must also be at least 18 years old and able to read, write, speak and understand English.
+S: https://www.uscourts.gov/services-forms/jury-service/juror-qualifications
+
+Q: What is the word for the decision that a jury announces at the end of a trial?
+A: Verdict
+- Sentence
+- Indictment
+- Statute
+N: The sentence is something else: it is the punishment that a court orders for somebody who was convicted.
+S: https://www.uscourts.gov/glossary
+
+Q: What crime does a witness commit by knowingly lying about something important under oath?
+A: Perjury
+- Forgery
+- Slander
+- Racketeering
+N: An honest mistake or a poor memory is not enough. The false statement must be made on purpose and matter to the case.
+S: https://www.law.cornell.edu/wex/perjury
+
+Q: What did the Supreme Court find unconstitutional in New York's public schools in Engel v. Vitale in 1962?
+A: An official daily prayer
+- Separate classes for girls
+- Compulsory military drill
+- Teaching about evolution
+N: The prayer had just 22 words and named no religion. Families of several beliefs had gone to court.
+S: https://en.wikipedia.org/wiki/Engel_v._Vitale
+
+Q: What does the Freedom of Information Act let people ask for?
+A: Records held by federal agencies
+- The tax returns of their neighbors
+- Free access to the internet
+- Airtime on public television
+N: Agencies can refuse on nine grounds, among them personal privacy and national security.
+S: https://www.foia.gov/about.html
+
+Q: Whom does the federal law known as the ADA protect from discrimination?
+A: People with disabilities
+- People over the age of 65
+- People born abroad
+- People who follow a religion
+N: Shops, employers with 15 or more workers and local governments all have duties under it.
+S: https://www.ada.gov/topics/intro-to-ada/
+
+Q: In which area does the federal law known as Title IX forbid discrimination on the basis of sex?
+A: Education
+- Housing
+- Banking
+- Military service
+N: It is best known for its effect on school and college sports, though the original text did not mention sports at all.
+S: https://en.wikipedia.org/wiki/Title_IX
+
+Q: Who led the FBI and its forerunner for almost half a century, until his death in 1972?
+A: J. Edgar Hoover
+- Eliot Ness
+- William J. Donovan
+- Melvin Purvis
+N: He was only 29 when he was put in charge in 1924. Under him the bureau opened its crime laboratory.
+S: https://www.fbi.gov/history/directors/j-edgar-hoover
+
+Q: What did the federal Fair Housing Act of 1968 make illegal?
+A: Refusing to sell or rent a home because of race
+- Raising the rent more than once a year
+- Building homes without running water
+- Evicting tenants during the winter
+N: The law also covers banks that lend money for homes and insurance companies.
+S: https://www.justice.gov/crt/fair-housing-act-1
+
+Q: Which kind of law did the Supreme Court strike down in Loving v. Virginia in 1967?
+A: Bans on interracial marriage
+- Bans on divorce without a reason
+- Limits on the number of children
+- Rules on what married women may own
+N: The Lovings had married in Washington, DC. Police then raided their Virginia home at night and found them asleep in bed.
+S: https://en.wikipedia.org/wiki/Loving_v._Virginia
+
+Q: Which agency, dating back to George Washington's time, hunts fugitives and guards federal judges and witnesses?
+A: The US Marshals Service
+- The Secret Service
+- The Bureau of Prisons
+- The Border Patrol
+N: In the days of the Fugitive Slave Act its men also had to help capture people who had escaped from slavery.
+S: https://en.wikipedia.org/wiki/United_States_Marshals_Service
+
+Q: British troops burned the first books of the Library of Congress in 1814. How did Congress restore the library?
+A: It bought the books of Thomas Jefferson
+- It asked every state to send a thousand books
+- It moved the library of Harvard to Washington
+- It took over the books of Benjamin Franklin
+N: The collection had 6,487 books. A fire in 1851 destroyed two-thirds of them.
+S: https://en.wikipedia.org/wiki/Library_of_Congress
+
+Q: The US vice president has one vote in the Senate. When may it be used?
+A: Only when the senators are evenly split
+- Only when the bill is about the military
+- Only when the president asks for it
+- Only when a senator is absent
+N: The vice president is the Senate's presiding officer under the Constitution, but since the 1950s vice presidents have presided over few debates.
+S: https://en.wikipedia.org/wiki/United_States_Senate
+
+Q: How long is one term in the US House of Representatives?
+A: Two years
+- Four years
+- Six years
+- Eight years
+N: There is no term limit, so a representative can be elected again and again.
+S: https://en.wikipedia.org/wiki/United_States_House_of_Representatives
+
+Q: What is the main job of a party's 'whip' in Congress?
+A: Getting party members to vote with the leaders
+- Keeping visitors in the gallery quiet
+- Raising money for the next presidential campaign
+- Checking bills for mistakes in spelling
+N: In the House, the whip ranks just after the floor leader, and ahead of the chair of the party's caucus or conference.
+S: https://en.wikipedia.org/wiki/United_States_House_of_Representatives
+
+Q: What can Congress do if the president vetoes a bill?
+A: Pass it anyway with two thirds of each house
+- Ask the Supreme Court to approve the bill
+- Pass it anyway with a simple majority of the Senate
+- Send it to the state governors for a decision
+N: If Congress has adjourned, the president can also stop a bill just by ignoring it. That is a pocket veto, and it cannot be overridden.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: Under the US Constitution, which body must approve a treaty before the president can ratify it?
+A: The Senate
+- The House of Representatives
+- The Supreme Court
+- The Electoral College
+N: Two thirds of the senators present must agree. Many deals with other countries are made as executive agreements instead.
+S: https://en.wikipedia.org/wiki/United_States_Senate
+
+Q: The ceremonial mace of the US House is a bundle of 13 black rods. What do the rods stand for?
+A: The original states
+- The signers of the Constitution
+- The first members of the House
+- The years of the Revolution
+N: The first mace was lost when the British burned the Capitol in 1814. The one in use since 1841 is topped by a silver globe and an eagle.
+S: https://en.wikipedia.org/wiki/Mace_of_the_United_States_House_of_Representatives
+
+Q: What stands at the very top of the dome of the US Capitol?
+A: A bronze statue of a woman
+- A golden eagle with open wings
+- A marble statue of George Washington
+- A copper torch with a gilded flame
+N: She is called Freedom and has been there since 1863. Copper wire connects her to the ground, so that lightning does no harm.
+S: https://en.wikipedia.org/wiki/Statue_of_Freedom
+
+Q: In which part of the US Capitol have presidents lain in state, so that the public could pay respects?
+A: The Rotunda
+- The Senate chamber
+- The House chamber
+- The Crypt
+N: The painting high above it, seen through an opening in the inner dome, is 'The Apotheosis of Washington'.
+S: https://en.wikipedia.org/wiki/United_States_Capitol
+
+Q: In 1968, who became the first Black woman elected to the US Congress?
+A: Shirley Chisholm
+- Barbara Jordan
+- Rosa Parks
+- Coretta Scott King
+N: She represented part of Brooklyn, New York, under the slogan 'Unbought and unbossed', and in 1972 she ran for president.
+S: https://en.wikipedia.org/wiki/Shirley_Chisholm
+
+Q: What can the delegate who represents Washington, DC, in the US House NOT do?
+A: Vote when the full House passes a bill
+- Introduce a bill
+- Speak in a debate
+- Vote in a committee
+N: Guam, American Samoa, the US Virgin Islands and the Northern Mariana Islands have delegates of the same kind. The Senate has none.
+S: https://en.wikipedia.org/wiki/Non-voting_members_of_the_United_States_House_of_Representatives
+
+Q: What does it mean when the US House impeaches a federal official?
+A: The official is charged with wrongdoing
+- The official is removed from office
+- The official is sent to prison
+- The official loses the right to vote
+N: The Senate then holds a trial. To convict somebody there takes two thirds of the senators present.
+S: https://www.senate.gov/about/powers-procedures/impeachment.htm
+
+Q: If both the US president and the vice president could no longer serve, who would be next in line?
+A: The speaker of the House
+- The secretary of state
+- The chief justice
+- The senior senator
+N: After the speaker comes the president pro tempore of the Senate, and only then the members of the cabinet.
+S: https://en.wikipedia.org/wiki/Speaker_of_the_United_States_House_of_Representatives
+
+Q: What is the smallest number of seats that a state can have in the US House of Representatives?
+A: One
+- Two
+- Three
+- Five
+N: Seats are shared out by population. A law of 1929 capped the number of voting members at 435.
+S: https://en.wikipedia.org/wiki/United_States_House_of_Representatives
+
+Q: How often are the seats of the US House divided anew among the states?
+A: Every ten years
+- Every two years
+- Every four years
+- Every twenty years
+N: It follows the census. States usually redraw the borders of their districts afterwards.
+S: https://en.wikipedia.org/wiki/United_States_House_of_Representatives
+
+Q: What is a filibuster in the US Senate?
+A: Dragging out debate to block a vote
+- Offering a senator money to change a vote
+- Voting on a bill in secret
+- Adding up the votes a second time
+N: Offering endless amendments is another way to do it. The Senate can end a filibuster with a vote called cloture.
+S: https://en.wikipedia.org/wiki/Filibuster_in_the_United_States_Senate
+
+Q: What do the US House and Senate meet to do together in early January after a presidential election?
+A: Count the electoral votes
+- Swear in the president
+- Vote on the new cabinet
+- Hear the State of the Union address
+N: If no candidate has a majority, Congress has procedures to follow: the House chooses the president and the Senate the vice president.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: For which kind of school can members of the US Congress put forward young people from home?
+A: Military academies such as West Point
+- Public universities such as Ohio State
+- Medical schools such as Johns Hopkins
+- Law schools such as Harvard
+N: Even delegates without a vote on the House floor, such as the one from Guam, have this right.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: Which of these people must be approved by the US Senate before starting the job?
+A: A justice of the Supreme Court
+- The White House chief of staff
+- The mayor of Washington, DC
+- The speaker of the House
+N: Cabinet members and ambassadors need the Senate's consent too, but the president does not need it to dismiss officials of the executive branch.
+S: https://en.wikipedia.org/wiki/United_States_Senate
+
+Q: Which leader of the civil rights movement later represented Atlanta in the US House for more than 30 years?
+A: John Lewis
+- Ralph Abernathy
+- Jesse Jackson
+- Medgar Evers
+N: In 1965 he led marchers across the Edmund Pettus Bridge in Selma, Alabama, where state troopers attacked them.
+S: https://en.wikipedia.org/wiki/John_Lewis
+
+Q: Which famous frontiersman served in the US House before he died at the Alamo?
+A: Davy Crockett
+- Daniel Boone
+- Kit Carson
+- Buffalo Bill Cody
+N: He represented Tennessee and opposed President Andrew Jackson, above all over the Indian Removal Act. After losing his seat in 1835, he left for Texas.
+S: https://en.wikipedia.org/wiki/Davy_Crockett
+
+Q: In the 1939 film 'Mr. Smith Goes to Washington', which office does James Stewart's character hold?
+A: US senator
+- US president
+- Mayor of Washington
+- Supreme Court justice
+N: He talks for hours to stop a crooked dam scheme. Many politicians attacked the film when it came out, because it showed the Capitol in a bad light.
+S: https://en.wikipedia.org/wiki/Mr._Smith_Goes_to_Washington
+
+Q: In US politics, what is 'pork barrel' spending?
+A: Money for projects in a lawmaker's home area
+- Money for school lunches and food aid
+- Money kept back for an emergency
+- Money paid to farmers who raise pigs
+N: A planned bridge to an Alaskan island with 50 residents, the 'Bridge to Nowhere', was often given as an example.
+S: https://en.wikipedia.org/wiki/Pork_barrel
+
+Q: Which TV network was founded in 1979 to show the sessions of the US House of Representatives?
+A: C-SPAN
+- PBS
+- CNN
+- MSNBC
+N: The cable television industry pays for it, not the government. Its second channel, for the Senate, followed in 1986.
+S: https://en.wikipedia.org/wiki/C-SPAN
+
+Q: What is a 'gerrymander'?
+A: A voting district shaped to help one side
+- A long speech meant to delay a vote
+- A law that is named after a person
+- A candidate who runs in two states
+N: The word joins 'salamander' with Elbridge Gerry, a governor of Massachusetts, whose home district was said to look like one in 1812.
+S: https://en.wikipedia.org/wiki/Gerrymander
+
+Q: In the US Congress, what is a 'rider'?
+A: An extra item attached to a bill
+- A messenger between House and Senate
+- A new member without a committee
+- A guard who escorts the speaker
+N: It may have little to do with the rest of the text. The aim is to pass something that might not survive a vote alone.
+S: https://en.wikipedia.org/wiki/Rider_(legislation)
+
+Q: What is a subpoena from a committee of the US Congress?
+A: An order to testify or to hand over papers
+- An invitation to a dinner at the Capitol
+- A prize for service to the country
+- A request for a loan from the Treasury
+N: Most committee hearings are open to the public. Those of the intelligence committees are the main exception.
+S: https://en.wikipedia.org/wiki/United_States_Congress
+
+Q: When reporters say that 'Capitol Hill' is against a plan, whom do they mean?
+A: Congress
+- The president
+- The Supreme Court
+- The Army
+N: It is also a residential neighborhood full of old rowhouses. When the capital was planned, the hill was called Jenkins Hill.
+S: https://en.wikipedia.org/wiki/Capitol_Hill
+
+Q: The Government Accountability Office is called the 'congressional watchdog'. What does it mainly do?
+A: Check how federal money is spent
+- Guard the doors of the US Capitol
+- Count the votes in federal elections
+- Judge members accused of a crime
+N: Congress set it up in 1921 as the General Accounting Office. Its head has the title of comptroller general of the United States.
+S: https://en.wikipedia.org/wiki/Government_Accountability_Office
+
+Q: In which month is a newly elected US president sworn in, about eleven weeks after the election?
+A: January
+- November
+- December
+- March
+N: Until 1933 the ceremony was normally held on March 4, which left an even longer wait after the election. The 20th Amendment brought the date forward.
+S: https://en.wikipedia.org/wiki/United_States_presidential_inauguration
+
+Q: Who usually reads out the oath for a new US president to repeat on Inauguration Day?
+A: The chief justice
+- The speaker of the House
+- The outgoing president
+- The attorney general
+N: This is only a custom. The Constitution demands the oath but does not say who has to administer it.
+S: https://en.wikipedia.org/wiki/United_States_presidential_inauguration
+
+Q: On which avenue in Washington, D.C. does the White House have its famous address?
+A: Pennsylvania Avenue
+- Constitution Avenue
+- Massachusetts Avenue
+- Independence Avenue
+N: The house number is 1600. The Irish-born architect James Hoban modeled the building on Leinster House in Dublin.
+S: https://en.wikipedia.org/wiki/White_House
+
+Q: Where in the White House complex is the Oval Office?
+A: In the West Wing
+- In the East Wing
+- On the top floor of the main house
+- Under the North Portico
+N: The Cabinet Room and the Situation Room are in the same part of the complex.
+S: https://en.wikipedia.org/wiki/West_Wing
+
+Q: Who was the first US president to live in the White House?
+A: John Adams
+- George Washington
+- Thomas Jefferson
+- James Madison
+N: He moved in on November 1, 1800, when the capital had just come from Philadelphia. George Washington had lived in presidential houses in New York and Philadelphia.
+S: https://en.wikipedia.org/wiki/White_House
+
+Q: Which US president explained his policies to the public in radio talks known as 'fireside chats'?
+A: Franklin D. Roosevelt
+- Herbert Hoover
+- Woodrow Wilson
+- Harry S. Truman
+N: The first one from the White House was about the banking crisis. The name came from his press secretary, who said he liked to imagine a few people seated around his fireside.
+S: https://en.wikipedia.org/wiki/Fireside_chats
+
+Q: There are 538 electoral votes. How many does a candidate need to win the US presidency outright?
+A: 270
+- 218
+- 269
+- 300
+N: With 269 each, two candidates would be tied, and the House of Representatives would have to choose the president.
+S: https://en.wikipedia.org/wiki/United_States_Electoral_College
+
+Q: In nearly every US state, how are the state's electoral votes divided among the candidates for president?
+A: All of them go to the winner of the state
+- They are shared in proportion to the votes
+- One goes to the winner of each county
+- The governor divides them as he sees fit
+N: The two exceptions, Maine and Nebraska, give one elector to the winner of each congressional district and two to the winner of the whole state.
+S: https://en.wikipedia.org/wiki/United_States_Electoral_College
+
+Q: Why could a US president not pardon somebody who was convicted of burglary by a state court?
+A: Presidents can only pardon federal crimes
+- Presidents can only pardon people before trial
+- Presidents need the Senate's consent to pardon
+- Presidents can only pardon members of the military
+N: Pardons for state crimes are a matter for the governor or for a state pardon board.
+S: https://en.wikipedia.org/wiki/Federal_pardons_in_the_United_States
+
+Q: Which former president was pardoned by Gerald Ford in 1974?
+A: Richard Nixon
+- Lyndon B. Johnson
+- Dwight D. Eisenhower
+- Herbert Hoover
+N: Ford agreed with historians that the uproar over it was one of the major reasons why he lost the election of 1976.
+S: https://en.wikipedia.org/wiki/Pardon_of_Richard_Nixon
+
+Q: What is Camp David, which US presidents use?
+A: A country retreat in Maryland
+- A bomb shelter under the White House
+- A guest house for foreign leaders
+- A training camp for the Secret Service
+N: Franklin D. Roosevelt called it Shangri-La. Dwight D. Eisenhower renamed it after his father and his grandson, who were both named David.
+S: https://en.wikipedia.org/wiki/Camp_David
+
+Q: When does a US Air Force plane use the call sign 'Air Force One'?
+A: When the president is on board
+- When it is flown by a general
+- When it leaves the United States
+- When it leads a group of fighter jets
+N: The call sign was created after Dwight D. Eisenhower's plane had entered the same airspace as an airliner with the same flight number.
+S: https://en.wikipedia.org/wiki/Air_Force_One
+
+Q: Which piece of music is played to announce the arrival of the US president?
+A: Hail to the Chief
+- The Stars and Stripes Forever
+- America the Beautiful
+- Yankee Doodle
+N: It was written for the stage: its words come from Walter Scott's poem 'The Lady of the Lake', set in Scotland.
+S: https://en.wikipedia.org/wiki/Hail_to_the_Chief
+
+Q: What is the main purpose of a presidential library in the US?
+A: To keep the records of a former president
+- To lend law books to the members of Congress
+- To train people who want to run for office
+- To store the old books of the White House
+N: Franklin D. Roosevelt started the system when he offered to leave his papers to the public in a building on his estate at Hyde Park, New York.
+S: https://en.wikipedia.org/wiki/Presidential_library_system
+
+Q: After the assassination of which president was his successor sworn in on board Air Force One?
+A: John F. Kennedy
+- William McKinley
+- James A. Garfield
+- Abraham Lincoln
+N: The oath was administered by a federal judge, Sarah T. Hughes.
+S: https://en.wikipedia.org/wiki/United_States_presidential_inauguration
+
+Q: Which example did George Washington set for later presidents when he announced his retirement?
+A: Leaving office after two terms
+- Naming the next president himself
+- Handing power to the vice president early
+- Moving into a house near the White House
+N: The custom held until 1940, when Franklin D. Roosevelt was elected to a third term.
+S: https://en.wikipedia.org/wiki/President_of_the_United_States
+
+Q: Why does one member of the cabinet stay away when the president gives the State of the Union address?
+A: So that somebody is left to lead after an attack
+- So that somebody can answer calls from abroad
+- So that somebody can check the speech for mistakes
+- So that both parties have the same number of guests
+N: The custom began in the 1950s, when people feared a nuclear attack on Washington. The person waits at a secret, secure place.
+S: https://en.wikipedia.org/wiki/Designated_survivor
+
+Q: Which first lady had the White House restored and showed it to the public in a TV tour in 1962?
+A: Jacqueline Kennedy
+- Eleanor Roosevelt
+- Lady Bird Johnson
+- Pat Nixon
+N: In 1961 Congress declared the White House a museum, which prevented its historic pieces from being sold.
+S: https://en.wikipedia.org/wiki/White_House
+
+Q: What is the 'nuclear football' that is always near the US president?
+A: A briefcase for ordering a nuclear attack
+- A bunker below the White House lawn
+- A plane that can stay in the air for days on end
+- A telephone line to the Kremlin
+N: A military aide carries it when the president travels. Its official name is the Presidential Emergency Satchel.
+S: https://en.wikipedia.org/wiki/Nuclear_football
+
+Q: Which president called for a national day of Thanksgiving on the last Thursday of November 1863, in the middle of a war?
+A: Abraham Lincoln
+- Ulysses S. Grant
+- Andrew Johnson
+- James Buchanan
+N: In the same term the first Homestead Act was passed, which opened millions of acres of government land in the West to settlers.
+S: https://en.wikipedia.org/wiki/Presidency_of_Abraham_Lincoln
+
+Q: Leaders of which two countries reached an agreement in 1978 with Jimmy Carter's help, at Camp David?
+A: Egypt and Israel
+- India and Pakistan
+- Iran and Iraq
+- North and South Korea
+N: The two leaders were Anwar al-Sadat and Menachem Begin.
+S: https://en.wikipedia.org/wiki/Camp_David
+
+Q: What is a president who is about to leave office, with a successor already elected, often called?
+A: A lame duck
+- A dark horse
+- A paper tiger
+- A stalking horse
+N: Outgoing presidents still have all their powers and little to fear from voters. Rules that agencies rush out at the last minute are called 'midnight regulations'.
+S: https://en.wikipedia.org/wiki/Lame_duck_%28politics%29
+
+Q: Which president stood in West Berlin in 1987 and said 'Mr. Gorbachev, tear down this wall!'?
+A: Ronald Reagan
+- Jimmy Carter
+- George H. W. Bush
+- Gerald Ford
+N: He had already asked in 1982, on an earlier visit to West Berlin, why the wall was there.
+S: https://en.wikipedia.org/wiki/Tear_down_this_wall%21
+
+Q: What did President John F. Kennedy ask the US to achieve before the end of the 1960s?
+A: Landing a man on the Moon
+- Building a space station
+- Ending the war in Vietnam
+- Putting the first satellite in orbit
+N: The idea was not popular at first: in a poll of 1961, 58 percent of Americans were against it.
+S: https://en.wikipedia.org/wiki/We_choose_to_go_to_the_Moon
+
+Q: Which US cabinet department issues passports to Americans?
+A: The State Department
+- The Department of Homeland Security
+- The Department of Commerce
+- The Department of the Interior
+N: It also posts travel advisories, runs embassies and represents the country at the United Nations.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_State
+
+Q: Which US cabinet department does the Internal Revenue Service belong to?
+A: The Treasury
+- Commerce
+- Justice
+- Labor
+N: The same department oversees the US Mint and the Bureau of Engraving and Printing.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Treasury
+
+Q: Which US cabinet department is in charge of the national parks?
+A: Interior
+- Agriculture
+- Commerce
+- Homeland Security
+N: It also looks after hundreds of national wildlife refuges, and about one-fifth of all the land in the country.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Interior
+
+Q: What is the title of the person who heads the US Department of Justice?
+A: Attorney general
+- Secretary of justice
+- Chief justice
+- Solicitor general
+N: The office dates from 1789, but Congress did not create a whole department for it until 1870.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Justice
+
+Q: What led to the creation of the US Department of Homeland Security?
+A: The September 11 attacks
+- The Oklahoma City bombing
+- The damage of Hurricane Katrina
+- The Iran hostage crisis
+N: It began work in March 2003 and brought 22 existing agencies under one roof.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Homeland_Security
+
+Q: Which US cabinet department runs the food stamp program, which was renamed SNAP?
+A: Agriculture
+- Labor
+- Health and Human Services
+- Housing and Urban Development
+N: Its Food and Nutrition Service is in charge. Nutrition aid takes a far larger share of the department's budget than farming does.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Agriculture
+
+Q: Who was the first US secretary of the treasury?
+A: Alexander Hamilton
+- Benjamin Franklin
+- Thomas Jefferson
+- James Madison
+N: Washington had first offered the job to Robert Morris, who turned it down.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Treasury
+
+Q: Frances Perkins was the first woman in a US president's cabinet. Which office did she hold?
+A: Secretary of labor
+- Secretary of state
+- Secretary of commerce
+- Secretary of agriculture
+N: Franklin D. Roosevelt appointed her in 1933 and she stayed for 12 years. The department's headquarters is named after her.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Labor
+
+Q: Which US secretary of state negotiated the purchase of Alaska in 1867?
+A: William H. Seward
+- Daniel Webster
+- John Quincy Adams
+- Henry Clay
+N: Alaska still honors him with a legal holiday on the last Monday in March. The treaty was signed on March 30, 1867.
+S: https://en.wikipedia.org/wiki/Seward%27s_Day
+
+Q: Which US cabinet department is often called 'Foggy Bottom'?
+A: State
+- Treasury
+- Labor
+- Energy
+N: Foggy Bottom is the Washington neighborhood around its headquarters, the Harry S Truman Building.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_State
+
+Q: Which US cabinet department carries out the census every ten years?
+A: Commerce
+- Labor
+- Treasury
+- Interior
+N: It also includes the Patent and Trademark Office and the keepers of the country's weights and measures.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Commerce
+
+Q: The mission of which US department comes from Lincoln's words about caring 'for him who shall have borne the battle'?
+A: Veterans Affairs
+- Homeland Security
+- Labor
+- Health and Human Services
+N: The words are from his second inaugural address. The mission was reworded in 2023 so that it also speaks of families, caregivers and survivors.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Veterans_Affairs
+
+Q: Which US cabinet department runs the Medicare and Medicaid programs?
+A: Health and Human Services
+- Veterans Affairs
+- The Treasury
+- Labor
+N: It was called Health, Education, and Welfare until 1979, when education got a department of its own.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Health_and_Human_Services
+
+Q: Which event of the 1970s led the US to create a Department of Energy?
+A: The oil crisis
+- The Three Mile Island accident
+- The end of the Vietnam War
+- The first Earth Day
+N: Jimmy Carter signed the law in 1977. The accident at Three Mile Island happened when the department already existed.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Energy
+
+Q: What does the US Mint, a part of the Treasury, produce?
+A: Coins but not paper money
+- Paper money but not coins
+- Both coins and paper money
+- Neither, it only stores gold
+N: The bills come from another Treasury bureau, the Bureau of Engraving and Printing.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Treasury
+
+Q: What is the main job of the US Department of the Interior?
+A: Looking after federal land and natural resources
+- Directing the police and internal security
+- Maintaining the government's office buildings
+- Supervising the governments of the states
+N: In many other countries an interior ministry runs the police. The US department does so much else that it was nicknamed 'the Department of Everything Else'.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_the_Interior
+
+Q: Which member of the US cabinet comes first in the line of succession, after the vice president and two leaders of Congress?
+A: The secretary of state
+- The attorney general
+- The secretary of the treasury
+- The secretary of homeland security
+N: The two leaders of Congress are the speaker of the House and the president pro tempore of the Senate.
+S: https://en.wikipedia.org/wiki/Cabinet_of_the_United_States
+
+Q: Which US cabinet department includes the Federal Aviation Administration?
+A: Transportation
+- Commerce
+- Homeland Security
+- Energy
+N: The head of the aviation agency himself urged President Johnson to create the department. It opened in 1967.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Transportation
+
+Q: Which future US president was secretary of commerce in the 1920s?
+A: Herbert Hoover
+- Harry S. Truman
+- Franklin D. Roosevelt
+- Dwight D. Eisenhower
+N: He took over a loose group of old bureaus, and was by far the most active secretary the department has had.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_Commerce
+
+Q: Which of these US cabinet departments is the oldest?
+A: State
+- Labor
+- Agriculture
+- Veterans Affairs
+N: In 1789 it began as the Department of Foreign Affairs. A few weeks later Congress renamed it and gave it domestic tasks as well.
+S: https://en.wikipedia.org/wiki/United_States_Department_of_State
+
+Q: What is the FBI allowed to do that the CIA has no authority for?
+A: Enforce federal law
+- Recruit secret informants
+- Work in foreign countries
+- Gather secret intelligence
+N: The FBI belongs to the Department of Justice and works mostly at home, with field offices in major cities. The CIA concentrates on intelligence from abroad.
+S: https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation
+
+Q: Which organization did President Kennedy start in 1961 to send American volunteers to poorer countries?
+A: The Peace Corps
+- The Job Corps
+- AmeriCorps
+- The Red Cross
+N: He made his brother-in-law, Sargent Shriver, its first director. Richard Nixon had predicted that it would become 'a haven for draft dodgers'.
+S: https://en.wikipedia.org/wiki/Peace_Corps
+
+Q: Under which US president did the EPA begin its work against pollution?
+A: Richard Nixon
+- Jimmy Carter
+- Bill Clinton
+- Lyndon B. Johnson
+N: It opened in December 1970 and took over tasks from several departments, such as pesticide control.
+S: https://en.wikipedia.org/wiki/United_States_Environmental_Protection_Agency
+
+Q: Which of these is a job of the US Food and Drug Administration?
+A: Checking that new medicines are safe
+- Arresting dealers in illegal drugs
+- Paying hospital bills for retired people
+- Handing out food aid to poor families
+N: It also watches over vaccines, medical devices, cosmetics, pet food and tobacco.
+S: https://en.wikipedia.org/wiki/Food_and_Drug_Administration
+
+Q: In which city does the US agency known as the CDC have its headquarters?
+A: Atlanta
+- Boston
+- Washington
+- Philadelphia
+N: It has belonged to the city itself only since 2018, when Atlanta annexed the land that it stands on.
+S: https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention
+
+Q: What did the US Centers for Disease Control teach people to prepare for in a tongue-in-cheek campaign of 2011?
+A: A zombie invasion
+- A landing of aliens
+- A plague of vampires
+- A return of the dinosaurs
+N: The team felt that nobody listened to its yearly hurricane advice. Whoever is ready for zombies, it said, is ready for pretty much anything.
+S: https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention
+
+Q: What was the US Secret Service first created to fight, in 1865?
+A: Counterfeit money
+- Attacks on the president
+- Foreign spies
+- Train robberies
+N: It was only asked to protect the president after the assassination of William McKinley in 1901.
+S: https://en.wikipedia.org/wiki/United_States_Secret_Service
+
+Q: The US National Weather Service is part of which larger agency?
+A: NOAA
+- NASA
+- The EPA
+- FEMA
+N: The letters stand for National Oceanic and Atmospheric Administration. It also manages fisheries and charts the seas.
+S: https://en.wikipedia.org/wiki/National_Oceanic_and_Atmospheric_Administration
+
+Q: Which US agency can take action against a TV or radio station for an indecent broadcast?
+A: The FCC
+- The SEC
+- The FTC
+- The FAA
+N: The letters stand for Federal Communications Commission. It stepped up its enforcement after Janet Jackson's 'wardrobe malfunction' at the Super Bowl.
+S: https://en.wikipedia.org/wiki/Federal_Communications_Commission
+
+Q: What event led the US to create the Securities and Exchange Commission, which polices the stock market?
+A: The Wall Street crash of 1929
+- The collapse of Enron in 2001
+- The Black Monday crash of 1987
+- The bank panic of 1907
+N: It was one of the reforms of Franklin D. Roosevelt's New Deal.
+S: https://en.wikipedia.org/wiki/U.S._Securities_and_Exchange_Commission
+
+Q: What is the Federal Reserve?
+A: The central bank of the US
+- The gold store of the US
+- The emergency oil supply of the US
+- The part-time army of the US
+N: It is made up of a board in Washington and twelve regional banks. One of its best-known tools is to raise or lower interest rates.
+S: https://en.wikipedia.org/wiki/Federal_Reserve
+
+Q: Which Founding Father was the first postmaster general of the US?
+A: Benjamin Franklin
+- Thomas Jefferson
+- John Adams
+- Samuel Adams
+N: The Second Continental Congress founded the post office in July 1775, a year before it declared independence.
+S: https://en.wikipedia.org/wiki/United_States_Postal_Service
+
+Q: How has the US Postal Service been meant to pay for itself since 1971?
+A: From stamps and package deliveries
+- From a small share of the income tax
+- From yearly payments by the states
+- From rent paid by private couriers
+N: It used to be a cabinet department. In return for its monopoly on letters, it has to serve every part of the country.
+S: https://en.wikipedia.org/wiki/United_States_Postal_Service
+
+Q: After whom is the Smithsonian Institution named?
+A: A British scientist
+- An American president
+- A French architect
+- A Canadian explorer
+N: James Smithson first left his money to his nephew. When the nephew died without children, it went to the US 'for the increase and diffusion of knowledge'.
+S: https://en.wikipedia.org/wiki/Smithsonian_Institution
+
+Q: The office that became the IRS was created to collect the first US income tax. What was that tax meant to pay for?
+A: The Civil War
+- The Louisiana Purchase
+- The Panama Canal
+- World War I
+N: Lincoln signed the law in 1862. The tax was meant to be temporary, and it did expire ten years later.
+S: https://en.wikipedia.org/wiki/Internal_Revenue_Service
+
+Q: What does the FDIC protect if a US bank fails?
+A: The money in people's accounts
+- The jobs of the bank's workers
+- The savings that people hold in stocks
+- The people who bought shares in the bank
+N: It was created in 1933, after thousands of banks had failed. It says that no depositor has ever lost a penny of insured money.
+S: https://en.wikipedia.org/wiki/Federal_Deposit_Insurance_Corporation
+
+Q: What does the National Security Agency, or NSA, specialize in?
+A: Intercepting communications
+- Guarding nuclear weapons
+- Protecting the president
+- Screening airline passengers
+N: It was so secret that people in the intelligence world called it 'No Such Agency'.
+S: https://en.wikipedia.org/wiki/National_Security_Agency
+
+Q: What happened on the day that Franklin D. Roosevelt called 'a date which will live in infamy'?
+A: The attack on Pearl Harbor
+- The German invasion of Poland
+- The fall of the Philippines
+- The sinking of the Lusitania
+N: The first draft said 'a date which will live in world history'. Roosevelt changed it by hand.
+S: https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan
+
+Q: How did President Kennedy stop more Soviet weapons from reaching Cuba in October 1962?
+A: With a naval blockade
+- With air raids on Cuban ports
+- With an invasion of the island
+- With a ban on trade with Moscow
+N: Several Soviet ships turned back. On October 28 the Soviets agreed to take away the missiles that were already there.
+S: https://www.archives.gov/milestone-documents/aerial-photograph-of-missiles-in-cuba
+
+Q: How did the fighting in the Korean War come to an end in 1953?
+A: With a truce but no peace treaty
+- With the surrender of North Korea
+- With the surrender of South Korea
+- With a vote on reunification
+N: No country signed the agreement: it is a purely military document between commanders. It created the Demilitarized Zone, a buffer between the two sides.
+S: https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state
+
+Q: Who has the power to declare war under the US Constitution?
+A: Congress
+- The president
+- The secretary of defense
+- The Joint Chiefs of Staff
+N: The president leads the armed forces as commander in chief, and it is generally agreed that he may repel an attack without waiting.
+S: https://en.wikipedia.org/wiki/War_Powers_Resolution
+
+Q: Which European country signed a military alliance with the Americans during the Revolutionary War?
+A: France
+- Prussia
+- Russia
+- Portugal
+N: The treaty of 1778 was the first military treaty of the new nation.
+S: https://www.archives.gov/milestone-documents/treaty-of-alliance-with-france
+
+Q: Which future president became famous with the 'Rough Riders' in the Spanish-American War?
+A: Theodore Roosevelt
+- William McKinley
+- Ulysses S. Grant
+- Dwight D. Eisenhower
+N: They were cavalrymen, but their horses were not sent to Cuba with them, so they fought on foot. One nickname was 'Wood's Weary Walkers'.
+S: https://en.wikipedia.org/wiki/Rough_Riders
+
+Q: Who is given the Purple Heart, a medal of the US armed forces?
+A: Those wounded or killed in service
+- Those who shot down enemy planes
+- Those who served for thirty years or more
+- Those who were the first to enlist
+N: It goes back to the Badge of Military Merit, a heart of purple cloth, which George Washington created in 1782. His profile is on the medal.
+S: https://en.wikipedia.org/wiki/Purple_Heart
+
+Q: What do the members of NATO promise each other in their treaty?
+A: To treat an attack on one as an attack on all
+- To share all of their military secrets
+- To put all of their troops under one flag in war
+- To hold free elections every four years
+N: The promise is in Article 5. The treaty was signed in 1949, when the main worry was the Soviet Union.
+S: https://en.wikipedia.org/wiki/NATO
+
+Q: Which river did George Washington's army cross on the night of Christmas 1776 to make a surprise attack?
+A: The Delaware
+- The Potomac
+- The Hudson
+- The Ohio
+N: The target was a garrison of Hessians, German troops who fought for the British, at Trenton. Almost two-thirds of them were captured.
+S: https://en.wikipedia.org/wiki/Battle_of_Trenton
+
+Q: What is Valley Forge in Pennsylvania remembered for?
+A: A hard winter of Washington's army
+- The last battle of the Revolutionary War
+- The largest gun factory of the Civil War
+- The meeting of Grant and Lee in 1865
+N: Disease killed nearly 2,000 soldiers there, but a Prussian drill master, Baron von Steuben, made better troops of the rest.
+S: https://en.wikipedia.org/wiki/Valley_Forge
+
+Q: Where did a British army surrender to George Washington and his French allies in 1781?
+A: Yorktown
+- Saratoga
+- Bunker Hill
+- Lexington
+N: A French fleet under the Comte de Grasse had closed the way out by sea.
+S: https://en.wikipedia.org/wiki/Siege_of_Yorktown
+
+Q: Which battle in Pennsylvania in July 1863 is widely seen as the turning point of the Civil War?
+A: Gettysburg
+- Antietam
+- Bull Run
+- Shiloh
+N: Abraham Lincoln had changed the commander of the Union army just three days before it began. The new man was George Meade.
+S: https://en.wikipedia.org/wiki/Battle_of_Gettysburg
+
+Q: How did the US and Britain keep West Berlin supplied when Soviet forces cut it off in 1948?
+A: By airplane
+- By submarine
+- Through tunnels
+- By armed convoys on the roads
+N: It went on for almost a year, until the Soviets lifted the blockade in May 1949.
+S: https://history.state.gov/milestones/1945-1952/berlin-airlift
+
+Q: During which war did the US stop drafting men and go over to an army of volunteers?
+A: The Vietnam War
+- World War II
+- The Korean War
+- The Gulf War
+N: The draft ended in January 1973. It had been in use since 1940, in years of peace as well as war.
+S: https://en.wikipedia.org/wiki/Conscription_in_the_United_States
+
+Q: Which country did the US and its allies liberate from Iraqi troops in the Gulf War of 1991?
+A: Kuwait
+- Saudi Arabia
+- Iran
+- Jordan
+N: Several Arab countries were part of the coalition. The campaign on land lasted only four days.
+S: https://history.state.gov/milestones/1989-1992/gulf-war
+
+Q: On which of these countries has the US formally declared war twice?
+A: Germany
+- Japan
+- Spain
+- Mexico
+N: The US has issued formal declarations in only five wars. Korea and Vietnam are not among them.
+S: https://en.wikipedia.org/wiki/Declaration_of_war_by_the_United_States
+
+Q: What inspired Francis Scott Key to write 'The Star-Spangled Banner' in the War of 1812?
+A: The defense of a fort at Baltimore
+- The burning of the White House
+- The victory at New Orleans
+- A battle between ships on Lake Erie
+N: His poem was first called 'Defence of Fort M'Henry' and was only later set to music.
+S: https://en.wikipedia.org/wiki/War_of_1812
+
+Q: The coast of which country did the Allied troops storm on D-Day in June 1944?
+A: France
+- Belgium
+- Italy
+- The Netherlands
+N: It was the largest landing from the sea in history. Bad weather had forced the Allies to put it off by 24 hours.
+S: https://en.wikipedia.org/wiki/Normandy_landings
+
+Q: What did the US and the Soviet Union set up after the crisis over Cuba so that their leaders could talk directly?
+A: A hotline
+- A joint space station
+- A yearly summit in Berlin
+- A shared embassy
+N: It linked Washington and Moscow. The crisis had shown how much the two sides needed a quick and direct line.
+S: https://en.wikipedia.org/wiki/Cuban_Missile_Crisis
+
+Q: Which famous general was dismissed by President Truman during the Korean War?
+A: Douglas MacArthur
+- Matthew Ridgway
+- Omar Bradley
+- George C. Marshall
+N: He had criticized the government's policies in public. He had also told the Pentagon that 34 atomic bombs would be needed for his list of targets in Korea and China.
+S: https://en.wikipedia.org/wiki/President_Truman%27s_relief_of_General_Douglas_MacArthur
+
+Q: For which branch of the US armed forces does the academy at West Point train officers?
+A: The Army
+- The Navy
+- The Marine Corps
+- The Air Force
+N: Thomas Jefferson signed the law that founded it in 1802. Its graduates call themselves the 'Long Gray Line'.
+S: https://en.wikipedia.org/wiki/United_States_Military_Academy
+
+Q: What does 'Semper Fidelis', the motto of the US Marines, mean?
+A: Always faithful
+- Always ready
+- Always first
+- Always brave
+N: The Marines have used it since about 1883. John Philip Sousa wrote their official march under the same name.
+S: https://en.wikipedia.org/wiki/United_States_Marine_Corps
+
+Q: The Army has soldiers and the Navy has sailors. What are the members of the US Space Force called?
+A: Guardians
+- Sentinels
+- Astronauts
+- Rocketeers
+N: The word comes from a motto that the Air Force's space command had used since 1983: 'Guardians of the High Frontier'.
+S: https://en.wikipedia.org/wiki/United_States_Space_Force
+
+Q: Which branch of the US armed forces belongs to the Department of Homeland Security in peacetime?
+A: The Coast Guard
+- The Marine Corps
+- The Space Force
+- The Navy
+N: In a war it can be placed under the Navy. This happened just before the US entered World War II.
+S: https://en.wikipedia.org/wiki/United_States_Armed_Forces
+
+Q: In which state is the US Naval Academy?
+A: Maryland
+- Virginia
+- Rhode Island
+- California
+N: It has been in Annapolis since 1845. During the Civil War its buildings served as an Army hospital.
+S: https://en.wikipedia.org/wiki/United_States_Naval_Academy
+
+Q: Who commands a US state's National Guard when it has not been called into federal service?
+A: The state's governor
+- The state's attorney general
+- The secretary of the Army
+- The state's chief of police
+N: Governors often call on it after hurricanes, floods and earthquakes.
+S: https://en.wikipedia.org/wiki/National_Guard_(United_States)
+
+Q: What was the US Air Force a part of before it became a separate branch in 1947?
+A: The Army
+- The Navy
+- The Marine Corps
+- The Coast Guard
+N: Its history goes back to 1907 and a small section of the Signal Corps, the branch in charge of communications.
+S: https://en.wikipedia.org/wiki/United_States_Air_Force
+
+Q: What do the letters in the name of the Navy SEALs stand for?
+A: Sea, air and land
+- Special elite assault league
+- Secret enemy attack line
+- Search, evade and leave
+N: The first two teams were formed in January 1962, one on each coast. Many of the men came from the Navy's underwater demolition teams.
+S: https://en.wikipedia.org/wiki/United_States_Navy_SEALs
+
+Q: The Green Berets are special forces of which US military branch?
+A: The Army
+- The Marine Corps
+- The Navy
+- The Air Force
+N: A commander at Fort Bragg once banned the cap, but President Kennedy later approved it and called it 'a badge of courage'.
+S: https://en.wikipedia.org/wiki/United_States_Army_Special_Forces
+
+Q: Which branch of the US armed forces is the oldest?
+A: The Army
+- The Navy
+- The Marine Corps
+- The Coast Guard
+N: It celebrates its birthday on June 14, the day in 1775 when the Continental Congress created a force to fight Great Britain.
+S: https://en.wikipedia.org/wiki/United_States_Armed_Forces
+
+Q: In which state is the US Air Force Academy?
+A: Colorado
+- Texas
+- Nevada
+- Florida
+N: Its first class chose the falcon as mascot. The runners-up for the site were in Illinois and Wisconsin.
+S: https://en.wikipedia.org/wiki/United_States_Air_Force_Academy
+
+Q: To which military department of the US does the Marine Corps belong?
+A: The Navy
+- The Army
+- The Air Force
+- It has its own
+N: Congress settled this in 1834. The corps is a sister service of the ships' crews, not a part of them.
+S: https://en.wikipedia.org/wiki/United_States_Marine_Corps
+
+Q: Which animal is the mascot of the US Naval Academy?
+A: A goat
+- A dolphin
+- A bulldog
+- A pelican
+N: Its name is Bill. The midshipmen adopted a goat in 1890, when they won their first football game against the Army.
+S: https://en.wikipedia.org/wiki/United_States_Naval_Academy
+
+Q: What angered the colonists who threw tea into the harbor at the Boston Tea Party in 1773?
+A: Being taxed without a vote in Parliament
+- A sharp rise in the price of tea
+- A ban on drinking tea in public
+- The poor quality of the tea they were sold
+N: The Tea Act had in fact made legally imported tea cheaper, which hurt smugglers and colonial merchants.
+S: https://en.wikipedia.org/wiki/Boston_Tea_Party
+
+Q: Who wrote 'Common Sense', the 1776 pamphlet that urged the American colonies to break with Britain?
+A: Thomas Paine
+- Patrick Henry
+- Benjamin Franklin
+- Samuel Adams
+N: It first appeared without the author's name. He had lived in America for only fourteen months.
+S: https://en.wikipedia.org/wiki/Common_Sense
+
+Q: What did Britain recognize in the Treaty of Paris of 1783?
+A: The independence of the United States
+- The right of France to Canada
+- The end of slavery in America
+- The purchase of Louisiana
+N: Benjamin Franklin, John Jay, Henry Laurens and John Adams represented the United States.
+S: https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)
+
+Q: Which king is accused of a long list of wrongs in the Declaration of Independence?
+A: George III
+- Charles I
+- William III
+- Henry VIII
+N: The list has 27 grievances. Congress cut out Jefferson's charge that the king had forced slavery on the colonies.
+S: https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence
+
+Q: What did the Monroe Doctrine of 1823 warn the powers of Europe not to do?
+A: Start new colonies in the Americas
+- Trade with the southern states of the US
+- Fight one another at sea
+- Send more immigrants to America
+N: It was tucked into a routine annual message to Congress by President James Monroe.
+S: https://www.archives.gov/milestone-documents/monroe-doctrine
+
+Q: From which country did the United States buy the Louisiana Territory in 1803?
+A: France
+- Spain
+- Britain
+- Mexico
+N: Jefferson's envoys were only meant to buy New Orleans and West Florida, and were surprised to be offered the whole territory.
+S: https://history.state.gov/milestones/1801-1829/louisiana-purchase
+
+Q: Which state was an independent republic, after a war against Mexico, before it joined the United States in 1845?
+A: Texas
+- Florida
+- New Mexico
+- Louisiana
+N: The annexation was one of the causes of the war between the US and Mexico that began the next year.
+S: https://history.state.gov/milestones/1830-1860/texas-annexation
+
+Q: Which of these states lies on land that Mexico gave up in 1848 after losing a war against the US?
+A: California
+- Oregon
+- Florida
+- Mississippi
+N: Mexico lost more than half of its territory. Nevada, Utah and most of Arizona were part of the same deal.
+S: https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo
+
+Q: Which party was founded in the 1850s by people who opposed the spread of slavery into new territories?
+A: The Republican Party
+- The Democratic Party
+- The Federalist Party
+- The Whig Party
+N: What brought them together was the Kansas-Nebraska Act of Senator Stephen Douglas.
+S: https://www.archives.gov/milestone-documents/kansas-nebraska-act
+
+Q: Against which country did the United States fight the War of 1812?
+A: Britain
+- Spain
+- France
+- Mexico
+N: One reason was that the British navy seized sailors from American ships. President Madison even considered fighting France as well.
+S: https://history.state.gov/milestones/1801-1829/napoleonic-wars
+
+Q: Who was the president of the Confederate States during the Civil War?
+A: Jefferson Davis
+- Robert E. Lee
+- Alexander Stephens
+- Stonewall Jackson
+N: He sent envoys to Europe to win recognition, but no foreign country ever recognized the Confederacy.
+S: https://history.state.gov/milestones/1861-1865/trent-affair
+
+Q: Where were the first shots of the Civil War fired in April 1861?
+A: Fort Sumter
+- Gettysburg
+- Bull Run
+- Harpers Ferry
+N: The fort stands on an island in the harbor of Charleston, South Carolina, and can only be reached by boat.
+S: https://www.nps.gov/fosu/index.htm
+
+Q: To whom did Robert E. Lee surrender his army at Appomattox Court House in 1865?
+A: Ulysses S. Grant
+- William T. Sherman
+- Abraham Lincoln
+- George McClellan
+N: They met in the home of Wilmer McLean, who had moved there to get away from the war after a battle near his old farm.
+S: https://en.wikipedia.org/wiki/Battle_of_Appomattox_Court_House
+
+Q: What was the Mayflower Compact of 1620?
+A: A pact by settlers to form their own government
+- A peace treaty with the Wampanoag people
+- A contract to buy the ship from its owners
+- A law that banned all other churches in the colony
+N: The ship had missed its goal in Virginia, and some passengers said that nobody there had power to command them.
+S: https://en.wikipedia.org/wiki/Mayflower_Compact
+
+Q: Who led the 1859 raid on the federal armory at Harpers Ferry, hoping to start a slave revolt?
+A: John Brown
+- Nat Turner
+- Frederick Douglass
+- William Lloyd Garrison
+N: Frederick Douglass had refused to join, calling the plan suicidal. The troops who ended the raid were led by Robert E. Lee.
+S: https://en.wikipedia.org/wiki/John_Brown%27s_raid_on_Harpers_Ferry
+
+Q: Which city served as the temporary US capital for ten years while Washington, DC, was being built?
+A: Philadelphia
+- Boston
+- New York City
+- Baltimore
+N: The law that chose the site on the Potomac gave the builders until December 1800.
+S: https://en.wikipedia.org/wiki/Residence_Act
+
+Q: Which city was the capital of the Confederacy for most of the Civil War?
+A: Richmond, Virginia
+- Atlanta, Georgia
+- Charleston, South Carolina
+- New Orleans, Louisiana
+N: The first capital was Montgomery, Alabama, but the government moved after a few months, in May 1861.
+S: https://en.wikipedia.org/wiki/Confederate_States_of_America
+
+Q: What was the occasion for Abraham Lincoln's Gettysburg Address in November 1863?
+A: The dedication of a soldiers' cemetery
+- The surrender of the Confederate army
+- The start of his second term as president
+- The signing of a law against slavery
+N: The main speaker that day was Edward Everett, who talked for two hours. Lincoln took less than two minutes.
+S: https://en.wikipedia.org/wiki/Gettysburg_Address
+
+Q: Which people were forced to leave their homes in the Southeast on the Trail of Tears in 1838 and 1839?
+A: The Cherokee
+- The Navajo
+- The Apache
+- The Sioux
+N: They were sent to Indian Territory, today's Oklahoma. Thousands had to camp in winter until ice on the Ohio River let them cross.
+S: https://www.nps.gov/trte/index.htm
+
+Q: What did Britain tax in its American colonies with the hated Stamp Act of 1765?
+A: Newspapers, legal documents and other paper
+- Letters and parcels sent from Europe
+- Houses with more than six windows
+- Horses, cattle and other farm animals
+N: Even playing cards and dice were taxed. Parliament dropped the act after a year of protests.
+S: https://en.wikipedia.org/wiki/Stamp_Act_1765
+
+Q: Which state broke away from its parent state during the Civil War and joined the Union in 1863?
+A: West Virginia
+- Kentucky
+- South Carolina
+- Kansas
+N: Its western counties had refused to follow when the rest of the state seceded. It entered the Union as a slave state.
+S: https://en.wikipedia.org/wiki/West_Virginia
+
+Q: What did the Fugitive Slave Act of 1850 demand of people in the free states?
+A: To help return people who escaped slavery
+- To pay for the freedom of enslaved people
+- To let new settlers bring slaves with them
+- To close their schools to Black children
+N: Anybody who gave food or shelter to a fugitive risked six months in prison and a fine of up to 1,000 dollars.
+S: https://en.wikipedia.org/wiki/Fugitive_Slave_Act_of_1850
+
+Q: What is the period after the Civil War called, when the South was brought back into the Union?
+A: Reconstruction
+- The Gilded Age
+- The Progressive Era
+- The New Deal
+N: Congress set up the Freedmen's Bureau to help people who had been freed from slavery, and it impeached President Andrew Johnson, who had vetoed many of its laws.
+S: https://en.wikipedia.org/wiki/Reconstruction_era
+
+Q: What did Southern opponents of Reconstruction call Northerners who had moved to the South after the Civil War?
+A: Carpetbaggers
+- Scalawags
+- Copperheads
+- Bushwhackers
+N: White Southerners who supported the Union had a mocking name too: 'scalawags'.
+S: https://en.wikipedia.org/wiki/Reconstruction_era
+
+Q: In US politics of the 1800s, what was the 'spoils system'?
+A: Giving government jobs to political supporters
+- Selling off weapons captured in a war
+- Throwing away food to keep prices high
+- Taking land from people who paid no taxes
+N: A law of 1883 brought in competitive exams for some federal jobs. At first it covered only about ten percent of them.
+S: https://en.wikipedia.org/wiki/Pendleton_Civil_Service_Reform_Act
+
+Q: What did the 'suffragists' of the early 1900s fight for in the United States?
+A: Women's right to vote
+- An end to child labor
+- A ban on alcohol
+- The eight-hour workday
+N: The amendment they wanted was first introduced in Congress in 1878. Suffragists picketed, held silent vigils and went on hunger strikes.
+S: https://www.archives.gov/milestone-documents/19th-amendment
+
+Q: What did the Tennessee Valley Authority, a federal corporation founded in 1933, build to bring electricity to the region?
+A: Dams
+- Windmills
+- Oil wells
+- Coal mines
+N: They were also meant to stop floods and to make the river easier to travel. Whole towns had to move out of the way.
+S: https://www.archives.gov/milestone-documents/tennessee-valley-authority-act
+
+Q: After the attack on Pearl Harbor, which group was forced to leave its homes on the US West Coast for guarded camps?
+A: Japanese Americans
+- Chinese Americans
+- Filipino Americans
+- Korean Americans
+N: President Franklin Roosevelt's order of February 1942 did not name any ethnic group. The general in charge on the West Coast applied it to this one.
+S: https://www.archives.gov/milestone-documents/executive-order-9066
+
+Q: What did the GI Bill of 1944 help millions of US veterans to get?
+A: A college education or job training
+- A seat in their state legislature
+- A farm in one of the new states
+- A lifelong job in the Army
+N: It also helped with buying homes and businesses, though many Black veterans were refused loans.
+S: https://www.archives.gov/milestone-documents/servicemens-readjustment-act
+
+Q: The New Deal of the 1930s was the US government's answer to which crisis?
+A: The Great Depression
+- The First World War
+- The Cold War
+- The San Francisco earthquake
+N: Franklin D. Roosevelt first used the phrase in 1932, when he accepted the nomination for president.
+S: https://en.wikipedia.org/wiki/New_Deal
+
+Q: What was a 'speakeasy' in the United States of the 1920s?
+A: A bar that sold alcohol illegally
+- A school for public speaking
+- A radio station without a license
+- A telephone line shared by neighbors
+N: By 1925 New York City alone had at least 30,000 of them. Religious use of wine was still allowed.
+S: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+
+Q: How could an American get whiskey legally during Prohibition in the 1920s?
+A: With a doctor's prescription
+- With a permit from the mayor
+- By joining a private club
+- By buying it on a Sunday
+N: Doctors earned about 40 million dollars that way between 1921 and 1930.
+S: https://en.wikipedia.org/wiki/Prohibition_in_the_United_States
+
+Q: What was the Marshall Plan of 1948?
+A: US money to rebuild Europe after the war
+- A plan to defend Alaska against an invasion
+- A program to build highways across the US
+- A treaty that divided Germany into zones
+N: It was named for Secretary of State George Marshall, who proposed it in a speech at Harvard University.
+S: https://www.archives.gov/milestone-documents/marshall-plan
+
+Q: What did the US Civil Rights Act of 1964 end in public places such as hotels, restaurants and libraries?
+A: Racial segregation
+- Smoking
+- The sale of alcohol
+- The carrying of guns
+N: President Kennedy had proposed it. After his assassination, Lyndon Johnson signed it into law.
+S: https://www.archives.gov/milestone-documents/civil-rights-act
+
+Q: Which US president signed the 1956 law that launched the Interstate Highway System?
+A: Dwight D. Eisenhower
+- Herbert Hoover
+- Franklin D. Roosevelt
+- Richard Nixon
+N: He had admired the German autobahn network in the Second World War. The law planned for 41,000 miles of highway.
+S: https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act
+
+Q: Which US president called his plan to fight poverty and racial injustice the 'Great Society'?
+A: Lyndon B. Johnson
+- Jimmy Carter
+- Harry S. Truman
+- Theodore Roosevelt
+N: He had seen extreme poverty in Texas as a teacher. The plan brought Medicaid, the Job Corps and the National Endowment for the Arts.
+S: https://en.wikipedia.org/wiki/Great_Society
+
+Q: What does Head Start, begun in the 1960s as part of the US 'War on Poverty', offer to poor families?
+A: Preschool for young children
+- Loans for starting a business
+- Free tickets to museums
+- Cheap apartments near work
+N: It started as an eight-week summer program and was later made permanent.
+S: https://en.wikipedia.org/wiki/Great_Society
+
+Q: Whose offices did burglars break into at the Watergate complex in Washington in 1972?
+A: The Democratic Party's
+- The Washington Post's
+- The Pentagon's
+- The Soviet embassy's
+N: They were linked to President Nixon's campaign for re-election, which he went on to win in a landslide.
+S: https://en.wikipedia.org/wiki/Watergate_scandal
+
+Q: From which country did the United States buy Alaska in 1867?
+A: Russia
+- Canada
+- Britain
+- Japan
+N: The price was 7.2 million dollars. Critics called it 'Seward's Folly', after the secretary of state, until gold was found in the Klondike in 1896.
+S: https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska
+
+Q: What kind of work did young men do in the Civilian Conservation Corps of the 1930s?
+A: Outdoor work on forests and public land
+- Assembly work in car and aircraft factories
+- Office work in Washington's new agencies
+- Guard duty at banks and post offices
+N: They were paid 30 dollars a month, and had to send 25 of it home to their families. About three million men took part.
+S: https://en.wikipedia.org/wiki/Civilian_Conservation_Corps
+
+Q: Upton Sinclair's novel 'The Jungle' helped bring about US food safety laws in 1906. Which industry did it describe?
+A: Meatpacking
+- Fishing
+- Baking
+- Sugar refining
+N: President Theodore Roosevelt had called Sinclair a 'crackpot', but he sent people to check, and their report supported much of the book.
+S: https://en.wikipedia.org/wiki/The_Jungle
+
+Q: In 1957 President Eisenhower sent soldiers to Little Rock, Arkansas. What was their task?
+A: To protect Black students at a White school
+- To help the victims of a tornado
+- To end a strike of railroad workers
+- To guard the country's first nuclear power station
+N: The state's governor had used the National Guard to keep the nine students out. The president sent paratroopers of the 101st Airborne Division.
+S: https://www.archives.gov/milestone-documents/executive-order-10730

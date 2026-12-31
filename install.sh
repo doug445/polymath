@@ -50,6 +50,19 @@ main() {
 	version=$("$tmp/$file" -version) || fail "the program does not run on this computer"
 	mv -f "$tmp/$file" "$bin/polymath"
 
+	# man looks here because of ~/.local/bin in the PATH.
+	for page in polymath.6 polymath-questions.5; do
+		grep " [ *]\{0,1\}$page\$" "$tmp/SHA256SUMS" >"$tmp/sum" || continue # 2.2.0 and older had none
+		dir=$HOME/.local/share/man/man${page##*.}
+		if fetch "$repo/releases/latest/download/$page" "$tmp/$page" && (cd "$tmp" && sha256sum -c sum >/dev/null 2>&1); then
+			mkdir -p "$dir"
+			chmod 644 "$tmp/$page"
+			mv -f "$tmp/$page" "$dir/$page"
+		else
+			echo "Could not get the manual page $page. Everything else works."
+		fi
+	done
+
 	fetch https://raw.githubusercontent.com/doug445/polymath/main/web/icon.svg "$tmp/icon.svg" &&
 		mv -f "$tmp/icon.svg" "$data/icons/hicolor/scalable/apps/polymath.svg" ||
 		echo "Could not get the icon. Everything else works."
@@ -67,6 +80,7 @@ EOT
 
 	echo "Installed $version in $bin"
 	echo "Start it from the applications menu, or type: polymath"
+	[ ! -e "$HOME/.local/share/man/man6/polymath.6" ] || echo "The manual: man polymath"
 	case ":$PATH:" in
 	*":$bin:"*) return ;;
 	esac

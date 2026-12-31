@@ -206,12 +206,18 @@ func openLibrary(packs, memory string) (*library, error) {
 	}
 	if packs != "" {
 		own, _ := filepath.Glob(filepath.Join(packs, "*.txt"))
+		sheets, _ := filepath.Glob(filepath.Join(packs, "*.ods"))
+		own = append(own, sheets...)
 		for _, f := range own {
 			b, err := os.ReadFile(f)
 			var name string
 			var qs []question
+			var text string
 			if err == nil {
-				name, qs, err = parsePack(string(b))
+				text, err = packText(f, b)
+			}
+			if err == nil {
+				name, qs, err = parsePack(text)
 			}
 			if err != nil {
 				log.Printf("skipped %s: %v", f, err) // one bad pack must not stop the game

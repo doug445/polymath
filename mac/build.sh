@@ -17,6 +17,10 @@ done
 lipo -create "$t/go-arm64" "$t/go-x86_64" -output "$c/Helpers/polymath"
 lipo -create "$t/app-arm64" "$t/app-x86_64" -output "$c/MacOS/Polymath"
 cp mac/polymath.icns "$c/Resources/"
+for page in man/*; do
+	mkdir -p "$c/Resources/man/man${page##*.}"
+	cp "$page" "$c/Resources/man/man${page##*.}/"
+done
 cat >"$c/Info.plist" <<EOT
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

@@ -89,6 +89,29 @@ function drawCalls(calls) {
   }));
 }
 
+// drawUpdate offers a new version, and follows the update.
+let running = "", updating = 0;
+function drawUpdate(version, u) {
+  if (running && version !== running) { // the new version has taken over
+    sessionStorage.setItem("name", $("name").value);
+    return location.reload();
+  }
+  running = version;
+  const newest = u && !u.newer, busy = u && u.step;
+  $("version").textContent = /^\d/.test(version || "") ? `Version ${version}${newest ? ", the newest" : ""}` : "";
+  $("update").hidden = !u || newest;
+  if (!u || newest) return;
+  updating = busy ? Date.now() : 0;
+  const text = u.error || { load: `Downloading Polymath ${u.latest}…`, install: `Installing Polymath ${u.latest}…`, restart: "Starting the new version…" }[u.step] ||
+    `Polymath ${u.latest} is out. You have ${version}.`;
+  if ($("updatetext").textContent !== text) $("updatetext").textContent = text;
+  $("updatetext").className = u.error ? "error" : "";
+  $("updatebar").hidden = u.step !== "load";
+  if (u.size > 0) { $("updatebar").max = u.size; $("updatebar").value = u.got; }
+  $("updatego").hidden = busy;
+  $("updatego").textContent = u.error ? "Try again" : "Update now";
+}
+
 // look shows which friends are there, and keeps looking.
 async function look() {
   try {
@@ -102,8 +125,10 @@ async function look() {
       row.firstElementChild.textContent = `Play with ${name}` + (f ? `, who ${doing[f.where] || "is here"}` : "");
     }
     if ($("error").textContent === gone) problem("");
+    drawUpdate(m.version, m.update);
   } catch {
-    problem(gone);
+    if (Date.now() - updating < 60000) $("updatetext").textContent = "Starting the new version…";
+    else problem(gone);
   }
   setTimeout(look, 1500);
 }
@@ -111,7 +136,8 @@ async function look() {
 async function start() {
   try {
     const me = await (await fetch(`/${token}/me`)).json();
-    $("name").value ||= me.name;
+    $("name").value ||= sessionStorage.getItem("name") || me.name;
+    sessionStorage.removeItem("name");
     $("friends").replaceChildren(...me.friends.map(friendRow));
     $("sharing").checked = me.sharing;
     known = me.friends.length;
@@ -122,6 +148,16 @@ async function start() {
   if (!$("name").value) $("name").focus();
 }
 
+$("updatego").addEventListener("click", async () => {
+  problem("");
+  try {
+    const m = await post("update");
+    if (m.error) problem(m.error);
+    else $("updatego").hidden = true;
+  } catch {
+    problem(gone);
+  }
+});
 $("sharing").addEventListener("change", (e) => post("sharing", { on: e.target.checked ? "1" : "0" }));
 $("host").addEventListener("click", () => go("host"));
 $("solo").addEventListener("click", () => go("solo"));

@@ -21,6 +21,19 @@ for f in "$helper" /Applications/Polymath.app/Contents/MacOS/Polymath; do
 done
 "$helper" -version
 
+# The command and the manual, set up with the lines from the README.
+# shellcheck disable=SC2016
+sed -n '/^sudo mkdir -p \/usr\/local\/bin/,/^```$/{/^```$/d;p;}' README.md >/tmp/polymath-terminal.sh
+[ "$(wc -l </tmp/polymath-terminal.sh)" -ge 4 ] || fail "the README does not say how to use the terminal"
+sh -e /tmp/polymath-terminal.sh
+[ "$(/usr/local/bin/polymath -version)" = "$("$helper" -version)" ] || fail "polymath does not work as a command"
+# shellcheck disable=SC2086 # section and name
+for page in "6 polymath" "5 polymath-questions"; do
+	MANPAGER="cat" man $page | col -b >/tmp/polymath-page.txt || fail "no manual page $page"
+	grep -q "SEE ALSO" /tmp/polymath-page.txt || fail "the manual page $page is not complete"
+done
+mandoc -T lint -W warning man/* || fail "mandoc complains about the manual pages"
+
 # With a saved name, "solo" goes straight to the table, and the page connects.
 data="$HOME/Library/Application Support/polymath"
 mkdir -p "$data"
@@ -37,3 +50,42 @@ pkill -9 -x Polymath # the worst case: a crash
 gone() { ! pgrep -f "$helper"; }
 within 10 gone || fail "the game still runs after the app is gone"
 echo "Installed from the .dmg, window opened, game connected, nothing left behind."
+
+# An old version updates itself. The new one comes from a stand-in for GitHub.
+shop=$(mktemp -d)
+app=/Applications/Polymath.app
+for v in 9.9.9 1.2.3; do # the installed app is the old one in the end
+	CGO_ENABLED=0 go build -ldflags "-X main.version=$v" -o "$helper" .
+	codesign --force --sign - "$helper"
+	codesign --force --sign - "$app"
+	[ $v = 1.2.3 ] || hdiutil create -quiet -ov -volname Polymath -srcfolder "$app" -format UDZO "$shop/app.dmg"
+done
+cat >"$shop/shop.py" <<'EOT'
+import hashlib, http.server, sys
+dmg = open(sys.argv[1], "rb").read()
+class Shop(http.server.BaseHTTPRequestHandler):
+    def do_HEAD(self): self.do_GET()
+    def do_GET(self):
+        body = dmg if self.path.endswith(".dmg") else (hashlib.sha256(dmg).hexdigest() + "  polymath-macos.dmg\n").encode()
+        self.send_response(302 if self.path == "/latest" else 200)
+        if self.path == "/latest": self.send_header("Location", "/tag/v9.9.9")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        if self.command == "GET": self.wfile.write(body)
+http.server.HTTPServer(("127.0.0.1", 8123), Shop).serve_forever()
+EOT
+python3 "$shop/shop.py" "$shop/app.dmg" 2>"$shop/log" &
+trap 'kill $! 2>/dev/null; pkill -9 -x Polymath || true' EXIT
+within 20 curl -fs http://127.0.0.1:8123/SHA256SUMS || fail "no stand-in for GitHub"
+open --env POLYMATH_RELEASES=http://127.0.0.1:8123 --env "POLYMATH_RESUME=8124 test 0" "$app"
+offered() { curl -fs http://127.0.0.1:8124/test/online | grep -q '"newer":true'; }
+within 30 offered || fail "the start screen offers no update"
+old=$(pgrep -f "$helper")
+curl -fs -X POST http://127.0.0.1:8124/test/update
+replaced() { [ "$("$helper" -version)" = "polymath 9.9.9" ]; }
+within 60 replaced || fail "not updated: $(curl -s http://127.0.0.1:8124/test/online)"
+back() { pid=$(pgrep -f "$helper") && [ "$pid" != "$old" ] && connected; }
+within 40 back || fail "the new version did not open"
+codesign --verify --deep --strict "$app"
+[ -z "$(find /Applications -maxdepth 1 -name '.polymath-update-*')" ] || fail "the update left its folder behind"
+echo "Updated itself, and opened again."

@@ -34,6 +34,10 @@ jobs:
           test "$(grep -c '\.local/bin' "$HOME/.bashrc" "$HOME/.profile" 2>/dev/null | cut -d: -f2 | paste -sd+ | bc)" -le 1
           grep -q "^Exec=\"$HOME/.local/bin/polymath\"$" "$HOME/.local/share/applications/polymath.desktop"
           test -s "$HOME/.local/share/icons/hicolor/scalable/apps/polymath.svg"
+      - name: The manual pages are well-formed
+        if: runner.os == 'Linux'
+        run: |
+          for f in man/*; do out=$(groff -man -ww -Tutf8 -z "$f" 2>&1); echo "$f: $out"; test -z "$out"; done
       - name: The Windows program opens its window and quits with it
         if: runner.os == 'Windows'
         shell: pwsh
@@ -93,6 +97,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5 # builds the versions for the test of the update
+        with:
+          go-version-file: go.mod
       - uses: actions/download-artifact@v4
         with:
           name: polymath-macos

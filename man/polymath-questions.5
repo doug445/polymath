@@ -1,0 +1,125 @@
+.\" Polymath - https://github.com/doug445/polymath
+.\" Copyright (c) 2026 William MacKinnon <spilled-bowline0j@icloud.com>
+.\" SPDX-License-Identifier: MIT
+.TH POLYMATH\-QUESTIONS 5 2026-12-31 "Polymath" "File Formats Manual"
+.SH NAME
+polymath\-questions \- files with your own questions for Polymath
+.SH DESCRIPTION
+.BR polymath (6)
+reads every
+.I .ods
+and
+.I .txt
+file in its
+.I questions
+folder when it starts.
+Each file holds the questions of one category.
+A new name makes a new category, and the name of one that exists, built in or
+not, adds to that one.
+A category needs at least three questions to be playable.
+.PP
+.B "polymath check"
+.I file
+says what is wrong with a file.
+.SH SPREADSHEETS
+The easiest way is the template, which is linked at
+.IR \%https://github.com/doug445/polymath#contributing .
+LibreOffice, Excel and Google Sheets can open it.
+It explains itself.
+Save it as an OpenDocument spreadsheet
+.RI ( .ods ).
+.PP
+Polymath reads only the sheet called Questions.
+At its top are the name of the category and yours.
+Below the headings, each row is one question, in these columns: the question, the
+right answer, three wrong answers, the note, the source and the level.
+The source and the level can be empty.
+.SH TEXT FILES
+A text file is in UTF\-8.
+It names the category first, and then come the questions, with an empty line
+between them.
+Each line of a question begins with a letter or a dash that says what it is.
+.PP
+These are the lines:
+.TP
+.BI "# category: " name
+The name of the category.
+Every file needs this line once, before the questions.
+.TP
+.BI "# level: " level
+How hard the questions from here on are:
+.B hard
+or
+.B easy
+for only one kind of game, or
+.B both
+for either, which is also what holds without this line.
+It stands between two questions and can be used again.
+.TP
+.BI "# " text
+Any other line with a
+.B #
+is a remark.
+.TP
+.BI "Q: " question
+The question.
+.TP
+.BI "A: " answer
+The right answer.
+The game shuffles the answers, so it always goes first in the file.
+.TP
+.BI "\- " answer
+A wrong answer.
+There are exactly three, and all four answers are different.
+.TP
+.BI "N: " note
+What is shown with the right answer.
+Every question needs one.
+.TP
+.BI "S: " source
+Where the facts come from.
+This line can be left out, and the game does not show it.
+.SH FILES
+.TP
+.I ~/.config/polymath/questions/
+Your files on Linux.
+.TP
+.I ~/Library/Application Support/polymath/questions/
+Your files on macOS.
+.PP
+Questions that Claude writes, and those that friends share, are saved there too.
+.SH EXAMPLES
+.nf
+# category: Jazz
+
+Q: Which instrument did Charles Mingus play?
+A: Double bass
+\- Trombone
+\- Drums
+\- Tenor saxophone
+N: He also played piano, on the album \(aqMingus Plays Piano\(aq.
+S: https://en.wikipedia.org/wiki/Charles_Mingus
+
+# level: hard
+
+Q: Who wrote \(aqGoodbye Pork Pie Hat\(aq?
+A: Charles Mingus
+\- Lester Young
+\- Duke Ellington
+\- Thelonious Monk
+N: It is an elegy for the saxophonist Lester Young, who wore such a hat.
+S: https://en.wikipedia.org/wiki/Goodbye_Pork_Pie_Hat
+.fi
+.SH DIAGNOSTICS
+A file with a mistake is skipped, and the rest of the game works.
+The terminal that Polymath runs in shows the name of the file, the line and what
+is wrong with it:
+.PP
+.RS 4
+skipped .../jazz.txt: line 9: unexpected "B: Drums"
+.RE
+.SH CONTRIBUTING
+Would others like your questions too?
+The same page says how to send them in.
+.SH SEE ALSO
+.BR polymath (6)

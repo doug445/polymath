@@ -3,6 +3,7 @@
 package main
 
 import (
+	"cmp"
 	"context"
 	"crypto/rand"
 	"encoding/hex"
@@ -17,6 +18,7 @@ import (
 	"os"
 	"os/signal"
 	"path/filepath"
+	"strconv"
 	"strings"
 	"sync"
 	"syscall"
@@ -31,6 +33,7 @@ const usage = `Polymath, a trivia game for up to eight over the internet
   polymath host          host right away and print the invite link
   polymath solo          play alone
   polymath join LINK     join right away
+  polymath check FILE    check a file with your own questions
 
 Options (before the command):
   -lan          invite over the local network instead of the internet
@@ -59,13 +62,18 @@ func main() {
 		fmt.Println("polymath", version)
 		return
 	}
-	if err := run(*lan, *noWindow || *inApp, *inApp, flag.Args()); err != nil {
+	if err := run(*lan, *noWindow || *inApp, *inApp, flag.Args()); err == errUpdated {
+		os.Exit(exitUpdated)
+	} else if err != nil {
 		fmt.Fprintln(os.Stderr, "polymath:", err)
 		os.Exit(1)
 	}
 }
 
 func run(lan, noWindow, inApp bool, args []string) error {
+	if len(args) > 1 && len(args) < 4 && args[0] == "check" {
+		return checkFile(os.Stdout, args[1], strings.Join(args[2:], ""))
+	}
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
 	if inApp {
@@ -79,7 +87,8 @@ func run(lan, noWindow, inApp bool, args []string) error {
 	if err != nil {
 		return err
 	}
-	a := &app{ctx: ctx, lan: lan, headless: noWindow && !inApp, token: rand.Text(), relays: relays, more: moreRelays,
+	before := resumed()
+	a := &app{ctx: ctx, lan: lan, headless: noWindow && !inApp, token: cmp.Or(before.token, rand.Text()), port0: before.port, relays: relays, more: moreRelays,
 		me:      loadMe(filepath.Join(configDir(), "me.json")),
 		lib:     lib,
 		records: loadRecords(filepath.Join(configDir(), "records.json"))}
@@ -87,6 +96,9 @@ func run(lan, noWindow, inApp bool, args []string) error {
 	var open string
 	switch {
 	case len(args) == 0:
+		if !lan {
+			a.up = newUpdater()
+		}
 		open, err = a.launcher()
 	case len(args) == 1 && args[0] == "host":
 		open, err = a.host()
@@ -120,16 +132,32 @@ func run(lan, noWindow, inApp bool, args []string) error {
 
 	fmt.Println("Polymath", version)
 	fmt.Println("Your window:", open)
-	var gone <-chan struct{}
-	if !noWindow {
-		if gone, err = openWindow(open); err != nil {
+	win := &window{}
+	if before.token != "" && a.kept { // the page moves on by itself
+		win = watchWindow(before.pid)
+	} else if !noWindow {
+		if win, err = openWindow(open); err != nil {
 			fmt.Println("Could not open a window. Open the address above in a browser.")
 		}
 	}
 	fmt.Println("Leave this running while you play. Press Ctrl+C to quit.")
+	var updated <-chan struct{}
+	if a.up != nil {
+		updated = a.up.ready
+	}
 	select {
 	case <-ctx.Done():
-	case <-gone:
+	case <-updated:
+		stop()
+		_ = a.server.Close()
+		if inApp {
+			return errUpdated
+		}
+		fmt.Println("Updated. Starting the new version.")
+		_, port, _ := net.SplitHostPort(strings.Trim(strings.TrimPrefix(a.site, "http://"), "/"))
+		n, _ := strconv.Atoi(port)
+		return restart(a.up.program(), resume{n, a.token, int(win.pid.Load())}.String())
+	case <-win.gone:
 		if a.hosting() {
 			fmt.Println("Window closed, but the game is still on. Reopen it at the address above,")
 			fmt.Println("or press Ctrl+C to end the game.")
@@ -152,6 +180,10 @@ type app struct {
 	relays []relay
 	more   string // where to look for newer ones; tests have none, or they would meet each other
 	site   string // the address of our own pages
+	server *http.Server
+	port0  int      // the one to use for them, if not 0
+	kept   bool     // and we got it
+	up     *updater // nil if this program cannot update itself
 
 	records *records
 
@@ -183,9 +215,14 @@ func listen(addr string, h http.Handler) (int, error) {
 	if err != nil {
 		return 0, err
 	}
+	port, _ := serve(l, h)
+	return port, nil
+}
+
+func serve(l net.Listener, h http.Handler) (int, *http.Server) {
 	srv := &http.Server{Handler: h, ReadHeaderTimeout: 10 * time.Second}
 	go func() { _ = srv.Serve(l) }()
-	return l.Addr().(*net.TCPAddr).Port, nil
+	return l.Addr().(*net.TCPAddr).Port, srv
 }
 
 // launcher serves the start screen, on this computer only. Its actions sit
@@ -277,6 +314,17 @@ func (a *app) launcher() (string, error) {
 		a.table, a.desk = nil, nil // they had the other code
 		return "", a.front()
 	})
+	action("update", func(*http.Request) (string, error) {
+		a.mu.Lock()
+		t := a.table
+		a.mu.Unlock()
+		if t != nil {
+			if _, guests, _ := t.game.company(); guests > 0 {
+				return "", errors.New("friends are at your table. Update after the game")
+			}
+		}
+		return "", a.up.start(a.ctx)
+	})
 	action("sharing", func(r *http.Request) (string, error) { a.me.setSharing(r.FormValue("on") == "1"); return "", nil })
 	if err := a.serve(mux); err != nil {
 		return "", err
@@ -284,6 +332,9 @@ func (a *app) launcher() (string, error) {
 	a.mu.Lock()
 	defer a.mu.Unlock()
 	a.start, a.atStart = true, time.Now()
+	if a.up != nil {
+		go a.up.watch(a.ctx)
+	}
 	if err := a.front(); err != nil {
 		return "", err
 	}
@@ -291,9 +342,23 @@ func (a *app) launcher() (string, error) {
 }
 
 func (a *app) serve(h http.Handler) error {
-	port, err := listen("127.0.0.1:0", secure(h))
+	var l net.Listener
+	err := errors.New("no port asked for")
+	for i := 0; a.port0 != 0 && err != nil && i < 20; i++ { // the old version may still hold it
+		if l, err = net.Listen("tcp", fmt.Sprintf("127.0.0.1:%d", a.port0)); err != nil {
+			time.Sleep(100 * time.Millisecond)
+		}
+	}
+	a.kept = err == nil
+	if err != nil {
+		if l, err = net.Listen("tcp", "127.0.0.1:0"); err != nil {
+			return err
+		}
+	}
+	var port int
+	port, a.server = serve(l, secure(h))
 	a.site = fmt.Sprintf("http://127.0.0.1:%d/", port)
-	return err
+	return nil
 }
 
 func friendID(code string) string { return hex.EncodeToString(derive(code, "friend")[:16]) }
@@ -306,11 +371,11 @@ func (a *app) look(ctx context.Context) map[string]any {
 	d := a.desk
 	a.mu.Unlock()
 	if d == nil {
-		return map[string]any{"online": true}
+		return map[string]any{"online": true, "version": version, "update": a.up.view()}
 	}
 	calls := d.waiting()
 	online, offline := d.t.game.reach()
-	return map[string]any{"friends": a.whoIsThere(ctx), "calls": calls, "online": online, "offline": offline}
+	return map[string]any{"friends": a.whoIsThere(ctx), "calls": calls, "online": online, "offline": offline, "version": version, "update": a.up.view()}
 }
 
 func (a *app) setName(s string) {

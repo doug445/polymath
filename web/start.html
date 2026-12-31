@@ -15,6 +15,11 @@
   <label for="name">Your own name</label>
   <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
   <div id="calls" role="alert"></div>
+  <div id="update" hidden>
+    <p id="updatetext" role="status"></p>
+    <progress id="updatebar" aria-label="Download" hidden></progress>
+    <button id="updatego" type="button" class="primary">Update now</button>
+  </div>
   <p id="net" class="error" role="status" hidden>No connection to the internet. You can play alone until it is back.</p>
   <div id="friends"></div>
   <form id="ask">
@@ -39,6 +44,7 @@
     </form>
     <label class="check"><input id="sharing" type="checkbox"> Swap added questions with friends</label>
   </details>
+  <p id="version" class="muted"></p>
   <div id="problem" role="alert" hidden><p id="error" class="error"></p><button id="sure" type="button" hidden></button></div>
 </main>
 <script src="start.js"></script>

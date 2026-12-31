@@ -48,6 +48,15 @@ final class App: NSObject, NSApplicationDelegate, NSWindowDelegate, WKNavigation
 
     func programEnded() {
         if quitting { return }
+        if program.terminationStatus == 75 { // it has replaced this app with a new version
+            quitting = true
+            let open = Process()
+            open.executableURL = URL(fileURLWithPath: "/usr/bin/open")
+            open.arguments = ["-n", Bundle.main.bundlePath]
+            do { try open.run() } catch { quitting = false; return fail("Polymath was updated. Please open it again.") }
+            open.waitUntilExit()
+            return NSApp.terminate(nil)
+        }
         let why = String(decoding: errors.fileHandleForReading.availableData, as: UTF8.self)
         fail(why.isEmpty ? "The game stopped unexpectedly." : why)
     }
