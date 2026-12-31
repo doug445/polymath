@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"net/url"
 	"os"
+	"slices"
 	"strings"
 	"testing"
 	"time"
@@ -87,8 +88,12 @@ func TestSend(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	lines = strings.Split(string(form), "\n")
+	for i := range lines {
+		lines[i] = strings.TrimSpace(lines[i]) // Windows has other line ends
+	}
 	for field := range u.Query() {
-		if field != "template" && field != "title" && !strings.Contains(string(form), "\n    id: "+field+"\n") {
+		if field != "template" && field != "title" && !slices.Contains(lines, "id: "+field) {
 			t.Error("the form has no field", field)
 		}
 	}
