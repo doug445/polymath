@@ -231,8 +231,8 @@ We check every question against its source. Those that pass come with the next v
 
 | Your pack | Hard questions | or easier questions |
 |---|---|---|
-| **Expansion pack** | 250 or more | 500 or more |
-| **Academic pack,** of very high quality, with citations and vetting | 150 or more | 300 or more |
+| **Expansion pack** | 200 or more | 400 or more |
+| **Academic pack,** of very high quality, with citations and vetting | 100 or more | 200 or more |
 
 - **At least 95% of the answers have to be right.** If fewer are, we tell you which ones are wrong. You can correct them, and then you are added.
 - **You choose the category, or several.** Touchy subjects are fine in clinical or academic terms. The only things we do not take are racist, sexist or inflammatory.

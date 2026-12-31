@@ -34,8 +34,8 @@ Whoever writes a big pack is named as a contributor at the top of [the README](R
 
 | Your pack | Hard questions | or easier questions |
 |---|---|---|
-| **Expansion pack** | 250 or more | 500 or more |
-| **Academic pack** | 150 or more | 300 or more |
+| **Expansion pack** | 200 or more | 400 or more |
+| **Academic pack** | 100 or more | 200 or more |
 
 **An academic pack** can be smaller because it is of very high quality:
 
