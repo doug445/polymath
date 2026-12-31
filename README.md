@@ -11,6 +11,7 @@
   <a href="#linux"><img src="https://img.shields.io/badge/shell-bash%20%7C%20zsh%20%7C%20fish-4EAA25.svg" alt="Shell: bash, zsh, fish"></a>
   <a href="go.mod"><img src="https://img.shields.io/badge/Go-1.27-00ADD8.svg" alt="Go 1.27"></a>
   <a href="#license"><img src="https://img.shields.io/badge/OTDB%20and%20OTQA%20questions-CC%20BY--SA%204.0-blue.svg" alt="Questions: CC BY-SA 4.0 in part"></a>
+  <a href="#music"><img src="https://img.shields.io/badge/music-CC0%20(public%20domain)-ff4f9a.svg" alt="Music: CC0, public domain"></a>
 </p>
 
 Trivia for up to eight, over the internet, or for you alone, hard or easier. You click on your friend's name, they click on yours, and you play. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
