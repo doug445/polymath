@@ -1,6 +1,7 @@
 package main
 
 import (
+	"cmp"
 	"fmt"
 	"log"
 	"math/rand/v2"
@@ -566,6 +567,11 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		} else {
 			return false
 		}
+	case "random":
+		if seat != 0 || g.phase != phaseLobby {
+			return false
+		}
+		g.board = g.deal()
 	case "write": // only the host may spend the host's Claude account
 		topic := shorten(a.Topic, 80)
 		if seat != 0 || g.phase != phaseLobby || g.writing || g.write == nil || topic == "" || !validCount(a.Count) {
@@ -675,8 +681,48 @@ func (g *game) apply(seat int, p *player, a action) bool {
 	return true
 }
 
+// deal fills a board at random from all categories with enough questions of the
+// chosen kind. Science, Science (OTDB) and Science (OTQA) are one subject, of
+// which it takes a second only if there are too few others.
+//
+// The less the players at the table have seen of a category, the likelier it is:
+// one that is new to all of them has three times the weight of one with two
+// questions for each, which is what a game of 16 rounds asks.
+func (g *game) deal() []int {
+	var all, board, more []int
+	place := map[int]float64{}
+	for i, t := range g.lib.topics {
+		if t.count(g.easy) < minQuestions {
+			continue
+		}
+		asked, players := 0, 0
+		for _, p := range g.seats {
+			if p != nil && p.send != nil {
+				asked += g.records.of(p.name).Cats[t.Name].Asked
+				players++
+			}
+		}
+		// Sorting by exponential random numbers draws by weight, here 1/(1+asked).
+		place[i] = rand.ExpFloat64() * (1 + float64(asked)/float64(max(1, players)))
+		all = append(all, i)
+	}
+	slices.SortFunc(all, func(a, b int) int { return cmp.Compare(place[a], place[b]) })
+	taken := map[string]bool{}
+	for _, i := range all {
+		subject, _, _ := strings.Cut(g.lib.topics[i].Name, " (")
+		if taken[subject] {
+			more = append(more, i)
+		} else {
+			board = append(board, i)
+		}
+		taken[subject] = true
+	}
+	board = append(board, more...)
+	return board[:min(boardSize, len(board))]
+}
+
 func validRounds(n int) bool { return n == 8 || n == 16 || n == 24 }
-func validSecs(n int) bool   { return n == 0 || n == 20 || n == 30 || n == 45 }
+func validSecs(n int) bool   { return n == 0 || n == 20 || n == 30 || n == 45 || n == 60 }
 
 func validCount(n int) bool { return n == 10 || n == 20 || n == 30 }
 

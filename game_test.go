@@ -287,6 +287,96 @@ func TestBoardAndWriting(t *testing.T) {
 	}
 }
 
+// Eight different subjects, all with questions of the chosen kind, and only when
+// the host asks in the lobby.
+func TestRandomBoard(t *testing.T) {
+	g, ps, states := seated(t)
+	for _, easy := range []bool{false, true} {
+		g.act(0, ps[0], action{T: "level", On: easy})
+		seen := map[int]bool{}
+		for range 300 {
+			g.act(0, ps[0], action{T: "random"})
+			subjects := map[string]bool{}
+			for _, i := range g.board {
+				seen[i] = true
+				if g.lib.topics[i].count(easy) < minQuestions {
+					t.Fatal(g.lib.topics[i].Name, "has too few questions, easy:", easy)
+				}
+				name, _, _ := strings.Cut(g.lib.topics[i].Name, " (")
+				subjects[name] = true
+			}
+			if len(g.board) != boardSize || len(subjects) != boardSize {
+				t.Fatal("not eight subjects:", states[0].Categories)
+			}
+		}
+		for i, topic := range g.lib.topics {
+			if seen[i] != (topic.count(easy) >= minQuestions) {
+				t.Error(topic.Name, "came up:", seen[i], "easy:", easy)
+			}
+		}
+	}
+	same := func(what string, seat int) {
+		t.Helper()
+		before := slices.Clone(g.board)
+		for range 5 {
+			g.act(seat, ps[seat], action{T: "random"})
+		}
+		if !slices.Equal(before, g.board) {
+			t.Error("new categories", what)
+		}
+	}
+	same("for a guest", 1)
+	g.act(0, ps[0], action{T: "config", Rounds: 24, Secs: 60})
+	g.act(0, ps[0], action{T: "start"})
+	same("in the middle of a game", 0)
+	g.act(g.picker, ps[g.picker], action{T: "pick", Cat: 0})
+	if v := states[1]; v.Phase != phaseQuestion || v.Secs != 60 || v.RemainMs < 59000 || v.RemainMs > 60000 {
+		t.Error("not a minute:", v.Phase, v.Secs, v.RemainMs)
+	}
+}
+
+// What the players have not had yet comes up more often, and the rest still does.
+func TestRandomPrefersUnplayed(t *testing.T) {
+	g, ps, _ := seated(t)
+	share := func(easy bool) (played, fresh float64) {
+		g.act(0, ps[0], action{T: "level", On: easy})
+		count := map[int]int{}
+		for range 3000 {
+			for _, i := range g.deal() {
+				count[i]++
+			}
+		}
+		var sum, n [2]float64
+		for i, topic := range g.lib.topics {
+			if topic.count(easy) >= minQuestions && !strings.Contains(topic.Name, "Science") { // one of three
+				k := 0
+				if i%2 == 0 {
+					k = 1
+				}
+				sum[k] += float64(count[i])
+				n[k]++
+			}
+		}
+		return sum[1] / n[1] / 3000, sum[0] / n[0] / 3000
+	}
+	for _, asked := range []int{0, 2, 40} {
+		for i, topic := range g.lib.topics {
+			if i%2 == 0 {
+				for _, p := range ps[:2] {
+					g.records.of(p.name).Cats[topic.Name] = tally{Asked: asked}
+				}
+			}
+		}
+		for _, easy := range []bool{true, false} {
+			played, fresh := share(easy)
+			t.Logf("%d questions each, easy %v: played %.3f, new %.3f", asked, easy, played, fresh)
+			if ratio := played / fresh; asked == 2 && (ratio < 0.25 || ratio > 0.65) || asked == 40 && (ratio == 0 || ratio > 0.2) {
+				t.Errorf("after %d questions each, easy %v, the played ones come up %.2f times as often", asked, easy, ratio)
+			}
+		}
+	}
+}
+
 func TestFailureKeepsFinishedSets(t *testing.T) {
 	g, ps, states := seated(t)
 	calls, jazz := 0, len(g.lib.topics)

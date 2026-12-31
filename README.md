@@ -143,7 +143,7 @@ Your stats and friends are kept, and nothing needs setting up again. Your key, s
 ## Rules
 
 - You take turns choosing a category, and everybody answers the same question. Each category comes up equally often.
-- There is no clock for picking. The host sets the time for each question: 20, 30 or 45 seconds, or no limit.
+- There is no clock for picking. The host sets the time for each question: 20, 30 or 45 seconds, 1 minute, or no limit.
 - A right answer is worth 100 points, plus up to 50 for speed, plus 50 if it was your pick and somebody else is playing. Without a time limit, speed earns nothing.
 - Your first right answer in a category fills its wedge. All eight wedges add 200.
 - Alone, you pick every category, so there are no points for your own pick. Your best score alone is kept apart from your best against a friend, and does not touch your wins and losses. Your other all-time stats count both.
@@ -165,7 +165,7 @@ With more than two players, the others are shown in short: score, right answers,
 
 ## More questions
 
-The host can search the categories in the lobby and choose which eight are in play.
+The host can search the categories in the lobby and choose which eight are in play. **Random categories** chooses eight at random, for the hard or the easier game, whichever you have selected. Categories that the players at the table have not had yet come up more often. Click it again for another eight.
 
 ### Written by Claude
 

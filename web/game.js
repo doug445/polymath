@@ -327,7 +327,8 @@ function library() {
     redrawLibrary();
   };
   return el("section", { id: "library" },
-    el("h3", {}, "Questions"),
+    el("div", { class: "row" }, el("h3", {}, "Questions"),
+      el("button", { id: "random", class: "small", title: "Prefers categories that you have not had yet. Click again for another eight.", onclick: () => act("random") }, "Random categories")),
     el("p", { class: "muted" }, `${state.categories.length} of 8 categories chosen. Click one to add it or take it off. The questions you added yourself are in both the hard and the easier game.`),
     el("div", { class: "chips" },
       hits.map((t) => el("button", { id: "topic" + t.id, class: `topic c${t.slot}`, "aria-pressed": t.slot >= 0, disabled: t.slot < 0 && (full || t.count < 3),
@@ -418,7 +419,7 @@ const stages = {
         level("easy", true, "Easier trivia", "The easy ones from Open Trivia DB, OpenTriviaQA, and Polymath's own on sports and US government")),
       el("div", { class: "settings" },
         pick("rounds", "Length", [[8, "8 rounds"], [16, "16 rounds"], [24, "24 rounds"]]),
-        pick("secs", "Time per question", [[20, "20 seconds"], [30, "30 seconds"], [45, "45 seconds"], [0, "No time limit"]])),
+        pick("secs", "Time per question", [[20, "20 seconds"], [30, "30 seconds"], [45, "45 seconds"], [60, "1 minute"], [0, "No time limit"]])),
       host ? el("div", { class: "row" },
           !state.alone && !meet && el("button", { id: "go", class: "primary", disabled: !ready, onclick: () => act("start") }, others.length ? "Start the game" : "Start without waiting"),
           !others.length && el("button", { id: "solo", class: state.alone ? "primary" : "", disabled: !ready, onclick: () => act("solo") }, state.alone ? "Start the game" : "Play alone"),
