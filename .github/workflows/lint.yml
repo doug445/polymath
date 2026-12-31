@@ -1,0 +1,28 @@
+name: lint
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Go code is formatted
+        run: |
+          out=$(gofmt -l .); echo "$out"; test -z "$out"
+      - name: go vet, for every system
+        run: for s in linux windows darwin; do echo $s; GOOS=$s go vet ./... || exit 1; done
+      - name: ShellCheck
+        run: shellcheck install.sh build.sh mac/*.sh
+      - name: The web pages' scripts parse
+        run: for f in web/*.js docs/*.js; do echo "$f"; node --check "$f" || exit 1; done
+      - name: The manual pages are well-formed
+        run: |
+          for f in man/*; do out=$(groff -man -ww -Tutf8 -z "$f" 2>&1); echo "$f: $out"; test -z "$out"; done

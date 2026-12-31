@@ -1,5 +1,18 @@
 <h1 align="center"><a href="https://doug445.github.io/polymath/"><img src="docs/logo.png" width="640" alt="Polymath"></a></h1>
 
+<p align="center">
+  <a href="https://github.com/doug445/polymath/actions/workflows/test.yml"><img src="https://github.com/doug445/polymath/actions/workflows/test.yml/badge.svg?branch=main" alt="Tests"></a>
+  <a href="https://github.com/doug445/polymath/actions/workflows/lint.yml"><img src="https://github.com/doug445/polymath/actions/workflows/lint.yml/badge.svg?branch=main" alt="Lint"></a>
+  <a href="https://github.com/doug445/polymath/releases/latest"><img src="https://img.shields.io/github/v/release/doug445/polymath" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Free%20and%20open%20source-brightgreen.svg" alt="Free and open source"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg" alt="Platform: Windows, macOS, Linux"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/CPU-x86--64%20%7C%20ARM64-lightgrey.svg" alt="CPU: x86-64, ARM64"></a>
+  <a href="#linux"><img src="https://img.shields.io/badge/shell-bash%20%7C%20zsh%20%7C%20fish-4EAA25.svg" alt="Shell: bash, zsh, fish"></a>
+  <a href="go.mod"><img src="https://img.shields.io/badge/Go-1.27-00ADD8.svg" alt="Go 1.27"></a>
+  <a href="#license"><img src="https://img.shields.io/badge/OTDB%20and%20OTQA%20questions-CC%20BY--SA%204.0-blue.svg" alt="Questions: CC BY-SA 4.0 in part"></a>
+</p>
+
 Trivia for up to eight, over the internet, or for you alone, hard or easier. You click on your friend's name, they click on yours, and you play. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
 
 ![A question in Polymath](docs/question.png)
