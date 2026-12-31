@@ -55,11 +55,13 @@ echo "Installed from the .dmg, window opened, game connected, nothing left behin
 shop=$(mktemp -d)
 app=/Applications/Polymath.app
 for v in 9.9.9 1.2.3; do # the installed app is the old one in the end
+	rm "$helper" # go build does not replace a program for two kinds of Mac
 	CGO_ENABLED=0 go build -ldflags "-X main.version=$v" -o "$helper" .
 	codesign --force --sign - "$helper"
 	codesign --force --sign - "$app"
-	[ $v = 1.2.3 ] || hdiutil create -quiet -ov -volname Polymath -srcfolder "$app" -format UDZO "$shop/app.dmg"
+	[ $v = 1.2.3 ] || ditto "$app" "$shop/dmg/Polymath.app"
 done
+hdiutil create -quiet -ov -volname Polymath -srcfolder "$shop/dmg" -format UDZO "$shop/app.dmg"
 cat >"$shop/shop.py" <<'EOT'
 import hashlib, http.server, sys
 dmg = open(sys.argv[1], "rb").read()
