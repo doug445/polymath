@@ -45,11 +45,8 @@ codesign --force --sign - "$c/Helpers/polymath"
 codesign --force --sign - "$t/dmg/Polymath.app"
 codesign --verify --deep --strict "$t/dmg/Polymath.app"
 ln -s /Applications "$t/dmg/Applications"
-# Something on the Mac may still be looking at the new files: "Resource busy".
-tries=1
-until hdiutil create -ov -volname Polymath -srcfolder "$t/dmg" -format UDZO dist/polymath-macos.dmg; do
-	[ $tries -lt 4 ] || exit 1
-	echo "Trying again: $((tries += 1))"
-	sleep 10
-done
+# On its own, hdiutil makes the disk too small for the app: "No space left on
+# device". Compressed, the spare room takes next to nothing.
+size=$(($(du -sm "$t/dmg" | cut -f1) * 5 / 4 + 20))
+hdiutil create -ov -volname Polymath -srcfolder "$t/dmg" -size "${size}m" -format UDZO dist/polymath-macos.dmg
 ls -l dist/polymath-macos.dmg
