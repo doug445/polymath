@@ -151,9 +151,9 @@ type game struct {
 // What the two kinds of game start with. Our own questions are hard, except for
 // those about sports and half of those about the US government.
 var (
-	hardBoard = []string{"History", "Science", "Politics", "Art & Music", "Literature", "Geography", "Ideas", "Sports (OTDB)"}
+	hardBoard = []string{"History", "Science", "US Government", "Art & Music", "Literature", "Geography", "Ideas", "Sports (OTDB)"}
 	easyBoard = []string{"General (OTDB)", "Film (OTDB)", "Geography (OTDB)", "Science (OTDB)",
-		"Animals (OTQA)", "Music (OTQA)", "Sports", "For Kids (OTQA)"}
+		"Animals (OTQA)", "Music (OTQA)", "Sports", "US Government"}
 )
 
 func newGame(l *library, r *records) *game {

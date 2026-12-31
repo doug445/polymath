@@ -231,7 +231,7 @@ func TestFullGame(t *testing.T) {
 	if a.Record.Wins != 1 || a.Record.Losses != 0 || a.Record.Best != a.Score || b.Record.Losses != 1 || b.Score != 0 {
 		t.Fatalf("records: %+v, %+v", a.Record, b.Record)
 	}
-	if a.Record.Cats["Politics"] != (tally{1, 1}) || b.Record.Cats["Politics"] != (tally{1, 0}) {
+	if a.Record.Cats["US Government"] != (tally{1, 1}) || b.Record.Cats["US Government"] != (tally{1, 0}) {
 		t.Fatal("categories were not recorded")
 	}
 	do(0, action{T: "rematch"})

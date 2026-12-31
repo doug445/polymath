@@ -11,11 +11,11 @@ There are 41,282 questions in 53 categories. The host chooses between two kinds 
 
 **Sports are in both.** The hard game has 1,812 sports questions for those who follow sports, and the easier game has 321 that most people have a chance at. We sorted them one by one. Both kinds of game start with a sports category on the board, and you can add the others: Sports (easier only), Sports (OTDB) and Sports (OTQA).
 
-**US Government has 500 questions,** 250 for each kind of game: the Constitution, law, Congress, the president, departments and agencies, what the federal government does, the military, and history. It is not on the board at the start, so choose it in the lobby.
+**US Government has 500 questions,** 250 for each kind of game: the Constitution, law, Congress, the president, departments and agencies, what the federal government does, the military, and history. Both kinds of game start with it on the board. It took the place of Politics in the hard game and of For Kids in the easier one, which you can still choose in the lobby.
 
 They come from three places:
 
-- **1,000 written for Polymath,** in nine categories: history, science, politics, art and music, literature, geography, ideas, sports, and US government. They are challenging, except for sports, which is easy on purpose and belongs to the easier game, and US government, which is in both. Every answer comes with a note on the why, and every question lists the source it was checked against. A new hard game starts with the first seven, and Sports (OTDB).
+- **1,000 written for Polymath,** in nine categories: history, science, politics, art and music, literature, geography, ideas, sports, and US government. They are challenging, except for sports, which is easy on purpose and belongs to the easier game, and US government, which is in both. Every answer comes with a note on the why, and every question lists the source it was checked against. A new hard game starts with history, science, US government, art and music, literature, geography and ideas, and with Sports (OTDB).
 - **4,481 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them, and rated how hard they are. They have no explanations, and we have not checked the answers.
 - **35,801 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so except for sports, which we sorted, some are harder than you would expect. We have not checked the answers, and many of the texts lack their apostrophes.
 
