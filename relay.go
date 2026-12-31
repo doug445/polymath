@@ -138,6 +138,9 @@ func (a *air) add(list []relay) {
 
 // learn adds the services that we were not born with.
 func (a *air) learn(from string) {
+	if from == "" {
+		return
+	}
 	b, status, err := fetch(a.ctx, "GET", from, nil)
 	var more []relay
 	if err == nil && status == http.StatusOK && json.Unmarshal(b, &more) == nil {
@@ -292,10 +295,12 @@ func (a *air) connect(l *link) error {
 	for _, t := range topics {
 		sub = append(append(sub, text(t)...), 0)
 	}
-	if _, err := c.Write(packet(0x82, sub)); err != nil {
-		return err
+	if len(topics) > 0 { // asking for nothing is an error, and they hang up
+		if _, err := c.Write(packet(0x82, sub)); err != nil {
+			return err
+		}
 	}
-	for ready := false; !ready; {
+	for ready := len(topics) == 0; !ready; {
 		kind, b, err := readPacket(r)
 		if err != nil {
 			return err

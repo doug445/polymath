@@ -80,8 +80,8 @@ func (a *app) front() error {
 	t.arrive = a.arrive
 	t.game.setApp(a.welcome, a.hop, func() { _, _ = a.host() })
 	a.out = newCaller(ctx, a.relays)
-	go a.desk.air.learn(moreRelays)
-	go a.out.air.learn(moreRelays)
+	go a.desk.air.learn(a.more)
+	go a.out.air.learn(a.more)
 	return nil
 }
 
@@ -424,7 +424,7 @@ func (a *app) wish(ctx context.Context, name string) (string, chan admission) {
 	}, nil)
 	quit := air.limit()
 	air.add(a.relays)
-	go air.learn(moreRelays)
+	go air.learn(a.more)
 	go func() {
 		defer quit()
 		for ctx.Err() == nil {

@@ -84,6 +84,10 @@ func newService(t *testing.T) *service {
 			case 0x82:
 				var codes []byte
 				s.mu.Lock()
+				if len(b) == 2 { // like the real ones
+					s.mu.Unlock()
+					return
+				}
 				for p := b[2:]; len(p) > 0; {
 					n := int(binary.BigEndian.Uint16(p))
 					s.subs[out][string(p[2:2+n])] = true
@@ -355,7 +359,18 @@ func TestOnline(t *testing.T) {
 		stop()
 	}
 	tb := newTable(open(t, ""), loadRecords(""), host)
+	fresh := newCaller(t.Context(), relays) // nobody is saved yet
+	time.Sleep(3 * time.Second)
+	fresh.air.mu.Lock()
+	if fresh.air.up == 0 {
+		t.Error("cannot connect before there is anybody to ask")
+	}
+	fresh.air.mu.Unlock()
 	tb.receive(t.Context(), relays, nil, nil)
+	within(t, 30*time.Second, "an answer to the new app", func() bool {
+		got, err := fresh.ask(t.Context(), host.Code, query{})
+		return err == nil && got.Name == host.name()
+	})
 	_, p := tb.game.join(true, "h", host.name(), false, func(any) {}, func() {})
 	b := newBrowser(t)
 	b.say("ask", host.name(), "Bob")

@@ -79,7 +79,7 @@ func run(lan, noWindow, inApp bool, args []string) error {
 	if err != nil {
 		return err
 	}
-	a := &app{ctx: ctx, lan: lan, headless: noWindow && !inApp, token: rand.Text(), relays: relays,
+	a := &app{ctx: ctx, lan: lan, headless: noWindow && !inApp, token: rand.Text(), relays: relays, more: moreRelays,
 		me:      loadMe(filepath.Join(configDir(), "me.json")),
 		lib:     lib,
 		records: loadRecords(filepath.Join(configDir(), "records.json"))}
@@ -150,6 +150,7 @@ type app struct {
 	lib      *library
 
 	relays []relay
+	more   string // where to look for newer ones; tests have none, or they would meet each other
 	site   string // the address of our own pages
 
 	records *records

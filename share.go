@@ -252,7 +252,7 @@ func (a *app) swapWith(code, link string) {
 	meet := func() {}
 	if code != "" {
 		c := newCaller(ctx, a.relays, code)
-		go c.air.learn(moreRelays)
+		go c.air.learn(a.more)
 		known := ""
 		call := func(s *swap) (response, error) {
 			got, err := c.ask(ctx, code, query{swap: s})
