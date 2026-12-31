@@ -33,7 +33,7 @@ They come from three places:
 
 - **1,000 written for Polymath,** in nine categories: history, science, politics, art and music, literature, geography, ideas, sports, and US government. They are challenging, except for sports, which is easy on purpose and belongs to the easier game, and US government, which is in both. Every answer comes with a note on the why, and every question lists the source it was checked against. A new hard game starts with history, science, US government, art and music, literature, geography and ideas, and with Sports (OTDB).
 - **4,481 from [Open Trivia DB](https://opentdb.com),** in 24 categories marked (OTDB), such as film, music, video games, mythology and computers. Its users wrote them, and rated how hard they are. They have no explanations, and we have not checked the answers.
-- **35,801 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so except for sports, which we sorted, some are harder than you would expect. We have not checked the answers, and many of the texts lack their apostrophes.
+- **35,801 from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA),** in 20 categories marked (OTQA), such as animals, movies, television, religion and questions for kids. They have no explanations or ratings either, so except for sports, which we sorted, some are harder than you would expect. We have not checked the answers.
 
 Questions that you add yourself, or have Claude write, are in both kinds of game.
 
@@ -187,7 +187,17 @@ Only the host can do this. The guest cannot spend your credit. Read through new 
 
 When you play with the app, it swaps added questions with the host's app: each gets what the other has and saves it for good. This starts a few seconds after a guest joins and goes on while you play, so a category that Claude writes in the lobby reaches your friends too. If you delete a pack, it does not come back from them.
 
+That goes for the packs you wrote yourself, too: your friends get them, and can share them with other friends in later games. They never go to Polymath by themselves. To get one into Polymath for everybody, [submit it](#contributing), and we check it first.
+
 To turn this off, clear **Swap added questions with friends** on the start screen, or the same box under the categories in the lobby. A guest who plays in a browser gets no questions, because there is nowhere to save them.
+
+### Claude's questions, for everybody
+
+Did Claude write a good category for you? Tick **Send the categories that Claude writes for me to Polymath** in the lobby, below the box for sharing with friends. If you want to be thanked, enter your name, and your GitHub address or e-mail. Both are optional, and public.
+
+When Claude is done, a button appears: **Send … to Polymath.** It copies the questions and opens a form on GitHub in your browser. Paste them into the empty box, and send the form. You need a free GitHub account. Nothing leaves your computer before that. The button is there until you quit Polymath, so send the questions on the same day.
+
+We check every pack before it gets into the game. Those that pass come with a later version, in a category marked (Claude), and you receive credit in this README: the name that you entered goes into the [credits](#credits), for example "Ann, with Claude: Jazz". A pack needs at least 20 questions. This is only for questions that Claude wrote in the game. For your own, see [Contributing](#contributing).
 
 ### Written by you
 
@@ -286,5 +296,5 @@ The program is under the MIT license. See [LICENSE](LICENSE).
 
 The questions in `questions/otdb-*.txt` and `questions/otqa-*.txt` are not. They are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), and those files stay under that license:
 
-- **`otdb-*.txt`** come from [Open Trivia DB](https://opentdb.com), by its contributors. They were converted to Polymath's format, and dated and duplicate questions were left out.
-- **`otqa-*.txt`** come from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA), by its contributors. They were converted to Polymath's format, and some apostrophes were restored. Questions that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from were left out.
+- **`otdb-*.txt`** come from [Open Trivia DB](https://opentdb.com), by its contributors. They were converted to Polymath's format, small errors in the punctuation were corrected, and dated and duplicate questions were left out.
+- **`otqa-*.txt`** come from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA), by its contributors. They were converted to Polymath's format. The apostrophes, quote marks and other signs that the texts had lost were put back in automatically, so a few may be wrong or missing. Questions that are long, dated, damaged or duplicate, have fewer than four answers, or offer only numbers to guess from were left out.

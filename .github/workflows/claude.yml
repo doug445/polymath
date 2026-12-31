@@ -1,0 +1,63 @@
+# Packs that Claude wrote for players. When one arrives, this answers whether it
+# can be used. It is added, with the credit, when the owner of the repository
+# has checked it and puts the label "add" on the issue: nothing else can tell Claude's questions
+# from ones that somebody made up.
+name: claude
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions: {}
+concurrency:
+  group: claude-packs
+jobs:
+  pack:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'claude') && github.event.issue.state == 'open' &&
+      (github.event.action != 'labeled' || (github.event.label.name == 'add' && github.actor == github.repository_owner))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BODY: ${{ github.event.issue.body }}
+      ISSUE: ${{ github.event.issue.number }}
+      ADD: ${{ github.event.action == 'labeled' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Read the pack
+        run: |
+          if ! said=$(printf '%s\n' "$BODY" | contribute/accept.sh "$ISSUE" 2>problem); then
+            { echo "This pack cannot be added yet:"; echo; tail -n 3 problem | sed 's/^/    /'; } | gh issue comment "$ISSUE" --body-file -
+            exit 1
+          fi
+          printf '%s\n' "$said" >said
+      - name: Say that it is ready
+        if: env.ADD == 'false'
+        run: |
+          { echo "Thank you! The pack arrived whole and can be used:"; echo; sed 's/^/    /' said; echo; echo "We check it now. It is added when the owner puts the label \`add\` here."; } |
+            gh issue comment "$ISSUE" --body-file -
+      - name: It is still the pack that was looked at
+        if: env.ADD == 'true'
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments" --paginate -q '.[] | select(.user.login == "github-actions[bot]") | .body' >comments
+          grep -o 'Checksum [0-9a-f]*' comments | tail -n 1 >seen
+          grep -o 'Checksum [0-9a-f]*$' said | cmp - seen
+      - name: Test and add it
+        if: env.ADD == 'true'
+        run: |
+          rm -f problem said seen comments
+          go test .
+          git config user.name "William MacKinnon"
+          git config user.email "64837657+doug445@users.noreply.github.com"
+          git add questions README.md
+          git commit -m "Add a pack that Claude wrote for a player (#$ISSUE)"
+          git push "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:main
+          gh issue close "$ISSUE" --comment "Added, with your credit in the README. It comes with the next version. Thank you!"

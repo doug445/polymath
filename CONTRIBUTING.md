@@ -62,6 +62,10 @@ Any that you like, as long as the questions are not racist, sexist or inflammato
 
 If an AI helped you, that is fine, but say so in the form, and check every answer yourself. They make mistakes that sound right.
 
+**Did Claude write the whole category in the game?** Then do not use the spreadsheet or the form above, but the button in the lobby: [Claude's questions, for everybody](README.md#claudes-questions-for-everybody). The button is only for those. Your own questions always come through the steps on this page. Packs that Claude wrote are thanked for in the credits, but do not count as [expansion packs](#expansion-packs).
+
+All packs arrive in one place, [the inbox](https://github.com/doug445/polymath/issues?q=is%3Aissue+is%3Aopen+label%3Apack), where you can also see how yours is doing.
+
 ## What happens then
 
 1. We read every question and check it against its source. We may correct the wording or the level, or leave some out, and we tell you in the issue.
@@ -72,8 +76,4 @@ By sending questions in, you confirm that you wrote them, and you agree that the
 
 ## Anything else
 
-Found a wrong answer, or something that does not work? Please [open an issue](https://github.com/doug445/polymath/issues). Pull requests are welcome too; `go test ./...` has to pass. For questions, a pull request adds a file to [`questions/`](questions), which this command makes from the spreadsheet:
-
-```sh
-polymath check polymath-questions.ods trains.txt
-```
+Found a wrong answer, or something that does not work? Please [open an issue](https://github.com/doug445/polymath/issues). Pull requests are welcome too; `go test ./...` has to pass. Only packs of questions always come through [the form](https://github.com/doug445/polymath/issues/new?template=questions.yml) and not as a pull request, so that they are all in one place.

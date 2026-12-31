@@ -98,9 +98,13 @@ type game struct {
 	writing  bool
 	news     string // how the last request to Claude went
 	newsBad  bool
-	sharing  bool              // swap added questions with the guests' apps
-	share    func(bool)        // remembers that setting
-	gave     map[string]string // what each guest's app got, by lower-case name
+	sharing  bool               // swap added questions with the guests' apps
+	share    func(bool)         // remembers that setting
+	sending  credit             // whether and how Claude's questions go to Polymath
+	send     func(credit)       // remembers that
+	browse   func(string) error // opens a page in the player's own browser
+	wrote    []pack             // by Claude since we began, and not sent yet
+	gave     map[string]string  // what each guest's app got, by lower-case name
 	records  *records
 	seats    [maxPlayers]*player
 	solo     bool     // this game is for seat 0 alone
@@ -512,16 +516,18 @@ func (g *game) timeout() {
 }
 
 type action struct {
-	T      string `json:"t"`
-	Rounds int    `json:"rounds"`
-	Secs   int    `json:"secs"`
-	Cat    int    `json:"cat"`
-	Choice int    `json:"choice"`
-	Round  int    `json:"round"`
-	Topic  string `json:"topic"`
-	Count  int    `json:"count"`
-	Seat   int    `json:"seat"`
-	ID     string `json:"id"`
+	T       string `json:"t"`
+	Rounds  int    `json:"rounds"`
+	Secs    int    `json:"secs"`
+	Cat     int    `json:"cat"`
+	Choice  int    `json:"choice"`
+	Round   int    `json:"round"`
+	Topic   string `json:"topic"`
+	Count   int    `json:"count"`
+	Seat    int    `json:"seat"`
+	ID      string `json:"id"`
+	Name    string `json:"name"`
+	Contact string `json:"contact"`
 
 	Quiet   bool `json:"quiet"`
 	NoMusic bool `json:"noMusic"`
@@ -660,6 +666,23 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		}
 		g.sharing = a.On
 		g.share(a.On)
+	case "sending":
+		if seat != 0 || g.send == nil {
+			return false
+		}
+		g.sending = newCredit(a.On, a.Name, a.Contact)
+		g.send(g.sending)
+	case "send":
+		i := slices.IndexFunc(g.wrote, func(p pack) bool { return p.Topic == a.Topic })
+		if seat != 0 || !g.sending.On || g.browse == nil || i < 0 || len(g.wrote[i].Questions) < minToSend {
+			return false
+		}
+		page := g.sending.form(a.Topic)
+		if err := g.browse(page); err != nil {
+			g.news, g.newsBad = "The form could not be opened. Open this address yourself: "+page, true
+			break
+		}
+		g.news, g.newsBad = fmt.Sprintf("The questions on %s are copied, and a form is open in your browser. Paste them into the empty box there, and send it. You need a free GitHub account.", a.Topic), false
 	case "audio":
 		r := g.records.of(p.name)
 		r.Quiet, r.NoMusic = a.Quiet, a.NoMusic
@@ -769,6 +792,7 @@ func (g *game) expand(topic string, count int) {
 			} else {
 				t, n, err := g.lib.add(name, qs)
 				added += n
+				g.keep(t, n)
 				g.news = fmt.Sprintf("Added %d questions to %s, which now has %d.", added, t.Name, len(t.Qs))
 				if err != nil {
 					g.news, g.newsBad = g.news+" They could not be saved, so they last only until you quit: "+err.Error(), true
@@ -1206,7 +1230,9 @@ type view struct {
 	News       string         `json:"news"`
 	NewsBad    bool           `json:"newsBad"`
 	Sharing    bool           `json:"sharing"`
-	Gave       string         `json:"gave"` // to this guest
+	Sending    *credit        `json:"sending"` // for the host
+	Ready      []readyView    `json:"ready"`   // to be sent to Polymath
+	Gave       string         `json:"gave"`    // to this guest
 	Easy       bool           `json:"easy"`
 	Left       [boardSize]int `json:"left"`
 	Rounds     int            `json:"rounds"`
@@ -1262,6 +1288,13 @@ func (g *game) view(seat int) view {
 		v.Meet, v.Near, v.Go = g.meet, g.near, g.away
 		if g.phase == phaseLobby {
 			v.Writing, v.News, v.NewsBad, v.Sharing = g.writing, g.news, g.newsBad, g.sharing
+			sending := g.sending
+			v.Sending = &sending
+			if g.sending.On && !g.writing {
+				for _, p := range g.wrote {
+					v.Ready = append(v.Ready, readyView{p.Topic, len(p.Questions), g.sending.pack(p)})
+				}
+			}
 			for i, t := range g.lib.topics {
 				if n := t.count(g.easy); n > 0 {
 					v.Library = append(v.Library, topicView{i, t.Name, n, slices.Index(g.board, i)})

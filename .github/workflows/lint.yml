@@ -20,7 +20,7 @@ jobs:
       - name: go vet, for every system
         run: for s in linux windows darwin; do echo $s; GOOS=$s go vet ./... || exit 1; done
       - name: ShellCheck
-        run: shellcheck install.sh build.sh mac/*.sh
+        run: shellcheck install.sh build.sh mac/*.sh contribute/*.sh
       - name: The web pages' scripts parse
         run: for f in web/*.js docs/*.js; do echo "$f"; node --check "$f" || exit 1; done
       - name: The manual pages are well-formed

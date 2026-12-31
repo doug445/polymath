@@ -346,7 +346,31 @@ function library() {
     el("label", { class: "check" },
       el("input", { id: "sharing", type: "checkbox", checked: state.sharing, onchange: (e) => act("share", { on: e.target.checked }) }),
       "Swap added questions with your friends' Polymath apps"),
+    sendingPart(),
     state.news && el("p", { id: "news", role: "status", class: state.newsBad ? "error" : state.writing ? "busy" : "good" }, state.news));
+}
+
+// sendingPart lets the host send Claude's questions to Polymath, for everybody.
+function sendingPart() {
+  const s = state.sending;
+  if (!s) return null;
+  const save = () => act("sending", { on: $("sending").checked, name: $("creditname").value, contact: $("contact").value });
+  const field = (id, label, value, placeholder, most) => el("div", {},
+    el("label", { for: id }, label),
+    el("input", { id, value, placeholder, maxLength: most, autocomplete: "off", spellcheck: false, onchange: save }));
+  return el("div", { class: "sending" },
+    el("label", { class: "check" },
+      el("input", { id: "sending", type: "checkbox", checked: s.on, onchange: save }),
+      el("span", {}, "Send the categories that Claude writes for me to Polymath, for everybody",
+        el("small", { class: "muted" }, "You will receive credit in the README on GitHub once they are checked and in the game."))),
+    el("div", { hidden: !s.on },
+      el("div", { class: "credit" },
+        field("creditname", "Your name for the credits (optional)", s.name, "Or leave it empty to stay anonymous", 60),
+        field("contact", "GitHub address or e-mail (optional)", s.contact, "github.com/yourname", 100)),
+      el("p", { class: "muted" }, "The credit looks like this: “Ann, with Claude: Jazz”. Everybody can read what you enter here. When Claude is done, a button appears that opens a form on GitHub. Nothing is sent before you send that form.")),
+    (state.ready || []).map((p, i) => el("p", {},
+      el("button", { id: "send" + i, class: "primary", disabled: p.count < 20, onclick: () => { copy("send" + i, p.text); act("send", { topic: p.topic }); } }, `Send ${p.topic} to Polymath`),
+      " ", el("span", { class: "muted" }, p.count < 20 ? `${p.count} questions. It takes 20, so let Claude add more to ${p.topic}.` : `${p.count} questions`))));
 }
 
 function redrawLibrary() {
@@ -579,12 +603,13 @@ async function copy(button, text) {
   try {
     await navigator.clipboard.writeText(text);
   } catch {
-    const box = el("input", { value: text });
+    const box = el("textarea", { value: text });
     document.body.append(box);
     box.select();
     document.execCommand("copy");
     box.remove();
   }
+  if (button.startsWith("send")) return; // the news says it
   const say = () => { const b = $(button); if (b) b.textContent = copied === button ? "Copied" : button === "mylink" ? "Copy my link" : "Copy"; };
   copied = button;
   say();

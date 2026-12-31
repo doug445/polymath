@@ -39,6 +39,8 @@ type table struct {
 func newTable(l *library, r *records, m *me) *table {
 	g := newGame(l, r)
 	g.sharing, g.share = m.sharing(), m.setSharing
+	g.sending, g.send = m.sending(), m.setSending
+	g.browse = browse
 	return &table{game: g, me: m, code: m.Code, old: m.Old, hostKey: rand.Text(), pingEvery: 8 * time.Second}
 }
 

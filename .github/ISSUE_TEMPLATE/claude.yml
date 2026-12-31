@@ -1,0 +1,40 @@
+name: Questions that Claude wrote in Polymath
+description: For the button "Send to Polymath" in the lobby. Not for questions of your own.
+title: "Claude's questions: "
+labels: [pack, claude]
+assignees: [doug445]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Paste the questions that Polymath copied for you into the box, and send the form.
+
+        **Only for questions that Claude wrote in the game.** Did you write them yourself? Then please use [the other form](https://github.com/doug445/polymath/issues/new?template=questions.yml), and read [how that works](https://github.com/doug445/polymath/blob/main/CONTRIBUTING.md) first.
+  - type: input
+    id: category
+    attributes:
+      label: Category
+    validations:
+      required: true
+  - type: textarea
+    id: questions
+    attributes:
+      label: The questions
+      description: Click into this box and paste (Ctrl+V, on a Mac Cmd+V).
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Your name in the credits
+      description: Optional, and public. You will receive credit in the README once the questions are checked and in the game.
+  - type: input
+    id: contact
+    attributes:
+      label: Your GitHub address or e-mail
+      description: Optional. This is public, too.
+  - type: markdown
+    attributes:
+      value: |
+        By sending this, you agree that the questions are published under Polymath's [MIT license](https://github.com/doug445/polymath/blob/main/LICENSE). We check every pack before it gets into the game.

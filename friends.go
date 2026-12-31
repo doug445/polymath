@@ -26,6 +26,8 @@ type me struct {
 	Friends []friend `json:"friends"` // hosts we have joined, latest first
 
 	NoSharing bool `json:"noSharing"` // of added questions
+
+	Send credit `json:"send"` // of Claude's questions to Polymath
 }
 
 type friend struct {
@@ -93,6 +95,21 @@ func (m *me) setSharing(on bool) {
 	defer m.mu.Unlock()
 	if m.NoSharing == on {
 		m.NoSharing = !on
+		m.save()
+	}
+}
+
+func (m *me) sending() credit {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	return m.Send
+}
+
+func (m *me) setSending(c credit) {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	if m.Send != c {
+		m.Send = c
 		m.save()
 	}
 }

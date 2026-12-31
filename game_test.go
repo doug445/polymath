@@ -38,26 +38,32 @@ func TestBuiltinQuestions(t *testing.T) {
 	}
 	seen := map[string]bool{}
 	longest, total, hard, easy := 0, 0, 0, 0
+	claude := 0
 	for _, tp := range l.topics {
 		// Enough for the longest game, or none at all.
 		h, e := tp.count(false), tp.count(true)
 		if h > 0 && h < 20 || e > 0 && e < 8 {
 			t.Errorf("%s has only %d hard and %d easy questions", tp.Name, h, e)
 		}
-		hard, easy = hard+h, easy+e
+		// Packs that players sent come by themselves, so the README does not count them.
+		sent := strings.HasSuffix(tp.Name, " (Claude)")
+		if sent {
+			claude++
+		} else {
+			hard, easy, total = hard+h, easy+e, total+len(tp.Qs)
+		}
 		for _, q := range tp.Qs {
 			if seen[q.Text] {
 				t.Errorf("asked twice: %s", q.Text)
 			}
 			seen[q.Text] = true
-			total++
 			if len(q.Options[0]) == max(len(q.Options[0]), len(q.Options[1]), len(q.Options[2]), len(q.Options[3])) {
 				longest++
 			}
 		}
 	}
 	t.Logf("the right answer is the longest one in %d of %d questions", longest, total)
-	if total != 41282 || len(l.topics) != 53 || hard != 5478 || easy != 35804 {
+	if total != 41282 || len(l.topics)-claude != 53 || hard != 5478 || easy != 35804 {
 		t.Errorf("%d questions in %d categories, %d hard and %d easy, but the README says 41,282 in 53, 5,478 and 35,804", total, len(l.topics), hard, easy)
 	}
 	for easy, board := range map[bool][]string{false: hardBoard, true: easyBoard} {
@@ -79,6 +85,8 @@ func TestBuiltinQuestions(t *testing.T) {
 			want = "From Open Trivia DB (opentdb.com), CC BY-SA 4.0."
 		} else if strings.HasPrefix(f, "questions/otqa-") {
 			want = "From OpenTriviaQA (github.com/uberspot/OpenTriviaQA), CC BY-SA 4.0."
+		} else if strings.HasPrefix(f, "questions/claude-") {
+			want = "\nN: "
 		}
 		for _, block := range strings.Split(string(b), "\n\n")[1:] {
 			if !strings.HasPrefix(block, "# level: ") && !strings.Contains(block, want) {

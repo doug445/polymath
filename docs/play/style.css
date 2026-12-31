@@ -206,6 +206,11 @@ h3 { margin: 0; font: 600 1.25rem var(--serif); }
 .ask { display: grid; grid-template-columns: 1fr 6rem auto; gap: .7rem; align-items: end; }
 .ask button:enabled { border-color: var(--accent); color: var(--accent); }
 .ask button:disabled { opacity: .5; }
+.sending { display: flex; flex-direction: column; gap: .6rem; }
+.sending p { margin: .5rem 0 0; }
+.sending small { display: block; }
+.credit { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+@media (max-width: 40rem) { .credit { grid-template-columns: 1fr; } }
 .good { color: var(--good); }
 .busy { color: var(--accent); animation: pulse 2s ease-in-out infinite; }
 @keyframes pulse { 50% { opacity: .55; } }

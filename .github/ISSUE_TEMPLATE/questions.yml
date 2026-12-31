@@ -1,7 +1,8 @@
 name: Send in questions
 description: You wrote a category of your own, or more questions for one that exists.
 title: "Questions: "
-labels: [questions]
+labels: [pack, questions]
+assignees: [doug445]
 body:
   - type: markdown
     attributes:
