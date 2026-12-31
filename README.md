@@ -25,6 +25,8 @@ There are 41,282 questions in 53 categories. The host chooses between two kinds 
 - **Hard trivia:** 5,478 questions, namely Polymath's own, the harder ones from Open Trivia DB, and the hard sports questions from OpenTriviaQA.
 - **Easier trivia:** 35,804 questions, namely the easy ones from Open Trivia DB, OpenTriviaQA without its hard sports questions, and Polymath's own easier ones.
 
+On top of that come five categories that Claude wrote, marked (Claude): Art & Music, Maltese Dogs, Movies, Sex and The 1980s. They have 144 questions for the hard game, and the 49 easiest are in the easier game too.
+
 **Sports are in both.** The hard game has 1,812 sports questions for those who follow sports, and the easier game has 321 that most people have a chance at. We sorted them one by one. Both kinds of game start with a sports category on the board, and you can add the others: Sports (easier only), Sports (OTDB) and Sports (OTQA).
 
 **US Government has 500 questions,** 250 for each kind of game: the Constitution, law, Congress, the president, departments and agencies, what the federal government does, the military, and history. Both kinds of game start with it on the board. It took the place of Politics in the hard game and of For Kids in the easier one, which you can still choose in the lobby.

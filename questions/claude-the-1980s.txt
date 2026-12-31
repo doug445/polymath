@@ -1,0 +1,202 @@
+# category: The 1980s (Claude)
+# Written by Claude in Polymath, and checked before it was added.
+
+# level: hard
+
+Q: In August 1982 one country told its foreign creditors that it could no longer service its debts, setting off a crisis across Latin America. Which country was it?
+A: Mexico
+- Brazil
+- Argentina
+- Venezuela
+N: Mexico had borrowed heavily against its oil, only to be hit by falling prices and soaring American interest rates. The years that followed became known in Latin America as the lost decade.
+
+Q: In 1985 five rich nations met at the Plaza Hotel in New York and agreed to intervene together in the currency markets. What was their aim?
+A: To push down the dollar
+- To push up the dollar
+- To revive the gold standard
+- To peg the yen to the dollar
+N: The yen rose so sharply that Japan cut interest rates to protect its exporters, a policy often blamed for the bubble that burst around 1990.
+
+Q: In November 1983 the NATO exercise Able Archer alarmed some in the Soviet leadership, who feared it might be cover for a real attack. What did it rehearse?
+A: The release of nuclear weapons
+- A naval blockade of Leningrad
+- An airlift into West Berlin
+- The shooting down of satellites
+N: Nerves were already raw: two months earlier Soviet fighters had shot down a Korean airliner, and an early-warning system had falsely reported American missiles.
+
+Q: General Jaruzelski imposed martial law on Poland in December 1981. How did he later justify this?
+A: It had averted a Soviet invasion
+- It had averted a national famine
+- It had averted a coup by the army
+- It had averted a default on debts
+N: He called it the lesser evil, but historians dispute this: Soviet records suggest that Moscow was reluctant to send in troops.
+
+Q: In 1981 Israeli jets destroyed the Osirak nuclear reactor near Baghdad before it could start up. Which country had supplied it?
+A: France
+- China
+- Soviet Union
+- West Germany
+N: Iran, then at war with Iraq, had already bombed the site in 1980 but did only limited damage. The Israeli raid was condemned by the UN Security Council, with American support.
+
+Q: In Umberto Eco's novel The Name of the Rose, published in 1980, monks die because of a lost book by Aristotle. What is its subject?
+A: Comedy
+- Alchemy
+- Dreams
+- Friendship
+N: Aristotle's surviving Poetics deals mainly with tragedy and promises a discussion of comedy that is missing. In the novel, a monk fears that laughter would destroy the fear of God.
+
+Q: Margaret Atwood began writing The Handmaid's Tale in 1984 while living in which city?
+A: West Berlin
+- Johannesburg
+- Belfast
+- Jerusalem
+N: She was there on a German cultural fellowship, and visits behind the Iron Curtain fed the book's mood of wariness and silence. The story itself is set in and around Cambridge, Massachusetts.
+
+Q: Why did Paul Simon's 1986 album Graceland draw protests from anti-apartheid campaigners?
+A: He had broken a cultural boycott by recording in South Africa
+- He had played to segregated audiences at the Sun City resort
+- He had accepted sponsorship from the South African state
+- He had agreed to leave Black musicians out of his tour
+N: Simon had in fact turned down offers to play Sun City. The exiled South African stars Miriam Makeba and Hugh Masekela backed him by joining the Graceland tour.
+
+Q: For his 1982 film Fitzcarraldo, Werner Herzog refused to use models or special effects for the central scene. What did his crew actually do in the Peruvian jungle?
+A: Haul a steamship over a hill
+- Build a full-size opera house
+- Sail a raft over a waterfall
+- Blow up a railway bridge
+N: Herzog outdid history: the rubber baron who inspired the story had his much smaller boat taken apart and carried across in pieces.
+
+Q: Which of these films of the 1980s won every Oscar for which it was nominated, nine in all?
+A: The Last Emperor
+- Out of Africa
+- Amadeus
+- Gandhi
+N: Bertolucci was allowed to film inside the Forbidden City. The other three also won Best Picture, but each lost in several categories.
+
+Q: In 1980 Luis and Walter Alvarez proposed that an asteroid had wiped out the dinosaurs. What had they found in a thin layer of clay in Italy?
+A: A high level of iridium
+- A high level of uranium
+- A high level of mercury
+- A high level of methane
+N: Iridium is rare in the Earth's crust but common in meteorites. The likely crater, buried under Mexico's Yucatan coast, was only widely recognised about a decade later.
+
+Q: DNA profiling was first used in a murder inquiry in England in 1986. What did it do for the police's main suspect?
+A: It cleared him, although he had confessed
+- It convicted him, although he had an alibi
+- It led nowhere, as he had an identical twin
+- It convicted him, although he had died
+N: The police then took samples from thousands of local men. The real killer, Colin Pitchfork, was caught after persuading a colleague to give blood in his place.
+
+Q: The European probe that flew past Halley's comet in 1986 was named after an artist believed to have painted the comet as the star of Bethlehem. Which artist?
+A: Giotto
+- Botticelli
+- Raphael
+- Caravaggio
+N: The comet appeared in 1301, shortly before he painted the Adoration of the Magi in Padua. The other three were all born more than a century too late to have seen that visit.
+
+Q: In 1984 Thomas Sankara gave his West African country a new name meaning roughly 'land of upright people'. What had it been called until then?
+A: Upper Volta
+- Dahomey
+- Gold Coast
+- French Sudan
+N: Burkina Faso combines words from two local languages. The others also changed their names: Dahomey became Benin, the Gold Coast became Ghana and French Sudan became Mali.
+
+Q: Which South American country secretly helped Britain during the Falklands War of 1982?
+A: Chile
+- Peru
+- Brazil
+- Uruguay
+N: It had nearly gone to war with Argentina in 1978 over islands in the Beagle Channel. Peru, by contrast, supported Argentina.
+
+Q: In August 1989 about two million people formed a human chain across Estonia, Latvia and Lithuania. Which event of fifty years earlier were they marking?
+A: The pact between Hitler and Stalin
+- The German attack on the Soviet Union
+- The founding of the League of Nations
+- The Allied conference at Yalta
+N: Secret clauses had divided eastern Europe between the two dictators. Moscow denied that they existed until December 1989, when the Soviet parliament condemned them.
+
+Q: The Tiananmen Square protests of 1989 began as public mourning for which reform-minded Chinese leader?
+A: Hu Yaobang
+- Zhou Enlai
+- Zhao Ziyang
+- Liu Shaoqi
+N: Mourning for Zhou Enlai had set off similar protests in the same square in 1976. Zhao Ziyang was alive in 1989, and spent the rest of his life under house arrest for opposing the crackdown.
+
+Q: Mikhail Gorbachev's campaign against alcohol, launched in 1985, led to a shortage of which household item?
+A: Sugar
+- Salt
+- Tea
+- Matches
+N: People bought it up to distil moonshine at home. The state also lost a large share of its tax income from vodka, just as oil prices were falling.
+
+# level: both
+
+Q: The Soviet Union admitted the Chernobyl disaster only after radiation set off alarms at a nuclear plant in another country. Which country?
+A: Sweden
+- Poland
+- Austria
+- West Germany
+N: The contamination was found on a worker's shoes at the Forsmark plant. Staff first suspected a leak of their own, until the wind and the mix of isotopes pointed east.
+
+Q: The Greenpeace ship Rainbow Warrior was sunk in Auckland harbour in 1985, shortly before it was due to lead a protest voyage. What was the protest against?
+A: Nuclear tests in Polynesia
+- Whaling in the Southern Ocean
+- Oil drilling in Antarctica
+- Seal hunting in Tasmania
+N: French secret agents had planted the bombs, which killed a photographer. Two of them were caught and pleaded guilty to manslaughter.
+
+Q: In 1983 the United States invaded a country whose head of state was Queen Elizabeth II. Which country?
+A: Grenada
+- Barbados
+- Belize
+- Jamaica
+N: Margaret Thatcher was furious at receiving so little warning from her ally Ronald Reagan. Barbados and Jamaica actually sent forces in support of the operation.
+
+Q: More than 1,400 designs were entered anonymously for the Vietnam Veterans Memorial in Washington. Who turned out to have won in 1981?
+A: A 21-year-old student
+- A wounded veteran
+- A dead soldier's father
+- A Vietnamese refugee
+N: Maya Lin had made the design for a class at Yale, where it reportedly earned her a B. Critics called the black wall a scar, and a more traditional statue of three soldiers was added nearby.
+
+Q: At the 1984 Olympics in Los Angeles, Carl Lewis won gold in the same four events as which earlier American athlete?
+A: Jesse Owens
+- Jim Thorpe
+- Bob Beamon
+- Tommie Smith
+N: The events were the 100 metres, 200 metres, long jump and sprint relay. Owens had won them in Berlin in 1936, in front of Hitler.
+
+Q: A video game rushed out in about five weeks for Christmas 1982 became a symbol of Atari's collapse, and copies were later dug up from a New Mexico landfill. On which film was it based?
+A: E.T.
+- Jaws
+- Star Wars
+- Superman
+N: The burial was long treated as an urban legend, until a documentary crew excavated the site in 2014 and found the cartridges.
+
+Q: Hollywood studios sued Sony over its Betamax video recorder. What did the US Supreme Court decide in 1984?
+A: Taping a show to watch later was legal
+- Recorders had to block copyrighted films
+- Sony owed the studios a fee per machine
+- Blank tapes could be sold only by licence
+N: The vote was five to four. Losing did the studios a favour, as home video soon became one of their largest sources of income.
+
+Q: In the early 1980s American homebuilders posted lengths of timber to the Federal Reserve in Washington. What were they protesting against?
+A: High interest rates
+- Cheap Canadian imports
+- New limits on logging
+- Federal rent controls
+N: Paul Volcker was squeezing out inflation, and mortgage rates rose to around 18 per cent. Angry farmers drove their tractors to the Fed's headquarters.
+
+Q: Which musician performed at the ceremony in April 1980 at which Rhodesia became independent as Zimbabwe?
+A: Bob Marley
+- Fela Kuti
+- Stevie Wonder
+- Harry Belafonte
+N: He had already recorded a song named after the country. Police tear gas, fired at crowds trying to get in, drifted over the stage and interrupted the show.
+
+Q: In 1984 a gas leak at a Union Carbide plant in Bhopal, India, killed thousands of people. What did the plant make?
+A: Pesticides
+- Explosives
+- Fertilisers
+- Synthetic rubber
+N: The gas, methyl isocyanate, was an ingredient of the insecticide Sevin. The plant had been built to serve India's Green Revolution, whose new crops needed far more chemicals.

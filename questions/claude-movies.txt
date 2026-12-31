@@ -1,0 +1,209 @@
+# category: Movies (Claude)
+# Written by Claude in Polymath, and checked before it was added.
+
+# level: hard
+
+Q: The famous robbery sequence in Jules Dassin's Rififi (1955) lasts about half an hour. What does it do without?
+A: Dialogue and music
+- Cuts and camera moves
+- Close-ups of the thieves
+- Any sound whatsoever
+N: The composer Georges Auric wrote music for the scene anyway, then agreed that it played better without. Small noises, such as an accidental piano note, become alarming.
+
+Q: Which film did the Pentagon screen in 2003 as an example of winning tactically against insurgents while losing the war of ideas?
+A: The Battle of Algiers
+- Lawrence of Arabia
+- Apocalypse Now
+- Paths of Glory
+N: Gillo Pontecorvo's film looks so much like a newsreel that its American release carried a notice saying it contained no documentary footage.
+
+Q: Stanley Kubrick shot the candlelit scenes of Barry Lyndon with extremely fast lenses. For what purpose had they been developed?
+A: Photography for NASA's Moon programme
+- Night reconnaissance from spy planes
+- Filming operations in teaching hospitals
+- Observing wildlife in the deep sea
+N: At f/0.7 the depth of field was so shallow that the actors had to keep almost still, which suits the film's resemblance to 18th-century painting.
+
+Q: In the novel Rebecca, Maxim de Winter murders his first wife and gets away with it. How did Hitchcock's film satisfy Hollywood's censors?
+A: Her death became an accident
+- Maxim was arrested at the end
+- Maxim died in the final fire
+- Mrs Danvers became the killer
+N: The Production Code did not allow a murderer to go unpunished. It is Mrs Danvers who dies in the burning house in the film.
+
+Q: The West Bengal government rescued Satyajit Ray's Pather Panchali with money recorded under which heading, apparently taking the title literally?
+A: Road improvement
+- Railway expansion
+- Famine relief
+- River navigation
+N: The title means roughly 'Song of the Little Road'. The film was a triumph and grew into the Apu Trilogy.
+
+Q: This Is Not a Film (2011) reportedly reached Cannes on a USB stick hidden in a cake. Which Iranian director, banned from filmmaking, made it?
+A: Jafar Panahi
+- Abbas Kiarostami
+- Asghar Farhadi
+- Mohsen Makhmalbaf
+N: The title is a legal joke as well as an echo of Magritte. The director spends part of it describing a film he is not allowed to shoot.
+
+Q: The jump cuts in Godard's Breathless became a symbol of artistic revolt. What practical problem are they said to have solved?
+A: The first cut was far too long
+- The camera had often jammed
+- The lead actors had fallen out
+- The negative had been scratched
+N: Rather than remove whole scenes, Godard trimmed inside the shots, breaking the convention that an edit should go unnoticed.
+
+Q: In The Third Man, Harry Lime sneers that Switzerland's centuries of peace produced only the cuckoo clock. With which region is the clock really associated?
+A: The Black Forest
+- The Tyrol
+- Bohemia
+- Lombardy
+N: Orson Welles added the speech himself. Its history is shaky too, since Swiss mercenaries were among the most feared soldiers of Renaissance Europe.
+
+Q: Marilyn Monroe preferred colour, so why did Billy Wilder shoot Some Like It Hot in black and white?
+A: The men's make-up looked green in colour
+- The studio had run out of colour film
+- The Florida sun was too bright for colour
+- The censors allowed more in black and white
+N: Colour tests of Tony Curtis and Jack Lemmon in drag persuaded her. Black and white also suited a story set in the gangster era of 1929.
+
+Q: In 1988 Japanese cinemas showed the gentle My Neighbor Totoro in a double bill with an animated film about what?
+A: Two orphans starving in wartime
+- A young witch delivering parcels
+- A pilot cursed to live as a pig
+- A princess protecting a toxic forest
+N: The companion was Isao Takahata's Grave of the Fireflies. The wrong answers describe other films directed by Totoro's creator, Hayao Miyazaki.
+
+Q: Audiences finally hear the Tramp's voice in Chaplin's Modern Times (1936). What comes out of his mouth?
+A: A song in nonsense language
+- A speech against dictators
+- A declaration of love
+- A plea to a factory boss
+N: The Tramp loses the lyrics written on his cuffs and has to improvise. The speech against dictatorship came four years later, in The Great Dictator.
+
+Q: In Tarkovsky's Stalker, a guide leads two men through the forbidden Zone to a Room. What is the Room said to do?
+A: Grant a person's innermost wish
+- Return visitors to their childhood
+- Reveal the date of one's death
+- Bring back lost loved ones
+N: The danger is that it answers what you truly want, not what you ask for. The men hesitate at the threshold.
+
+Q: How did Sidney Lumet make the jury room in 12 Angry Men feel more and more cramped as the film goes on?
+A: By using ever longer lenses
+- By using ever wider lenses
+- By moving to smaller sets
+- By bringing in larger tables
+N: Longer lenses seem to pull the walls towards the actors, whereas wide ones exaggerate space. Lumet also lowered the camera until the ceiling came into view.
+
+Q: Lawrence of Arabia runs for well over three hours. Which of these does it not contain?
+A: A woman with a speaking part
+- A scene that is set in England
+- A musical overture and interval
+- A character who really existed
+N: Women appear only in the background. The film opens in England, with Lawrence's fatal motorcycle crash and his memorial service.
+
+Q: Which of these would break the rules of the Danish Dogme 95 movement?
+A: Adding a score in the editing room
+- Filming with a handheld camera
+- Shooting the whole film in colour
+- Using sound recorded on location
+N: The three wrong answers were actually required by the manifesto, known as the 'Vow of Chastity'. It also forbade crediting the director.
+
+Q: In Wong Kar-wai's In the Mood for Love, whose faces does the director deliberately keep from the audience?
+A: The two unfaithful spouses
+- The two gossiping landladies
+- The hero's newspaper colleagues
+- The heroine's boss and his mistress
+N: They are heard or glimpsed from behind. The betrayed neighbours act out how the affair might have begun, and fall in love themselves.
+
+Q: Besides sunshine and varied scenery, what advantage did California offer independent film-makers around 1910?
+A: Distance from Edison's patent enforcers
+- Exemption from federal income tax
+- Freedom from actors' trade unions
+- Generous subsidies from the state
+N: Edison's Motion Picture Patents Company, based in the East, demanded licence fees and sued its rivals. Courts broke its power a few years later.
+
+Q: The US Supreme Court's Paramount decision of 1948 weakened the old Hollywood studio system. What did it lead the major studios to do?
+A: Give up their cinema chains
+- Free actors from contracts
+- Drop their censorship code
+- Share films with television
+N: Owning cinemas had guaranteed an outlet for even mediocre films. Without them, studios made fewer pictures and independent producers gained ground.
+
+Q: Why did Night of the Living Dead (1968) fall into the public domain in the United States almost as soon as it was released?
+A: Its copyright notice was left off
+- Its makers gave the rights away
+- Its distributor went bankrupt
+- Its script copied an older film
+N: The notice disappeared when the distributor changed the title from Night of the Flesh Eaters. Free copying cost George Romero money but helped to spread the modern zombie.
+
+# level: both
+
+Q: Which Western led to a legal claim from Akira Kurosawa's side because it had reworked his film Yojimbo without permission?
+A: A Fistful of Dollars
+- The Magnificent Seven
+- Once Upon a Time in the West
+- The Outrage
+N: The Magnificent Seven and The Outrage are also Kurosawa remakes, but of Seven Samurai and Rashomon, and both acknowledged their source.
+
+Q: Why did a German court order the destruction of all copies of the 1922 vampire film Nosferatu?
+A: It infringed the copyright in Dracula
+- It was judged to be blasphemous
+- It was blamed for a public panic
+- It insulted the Romanian royal family
+N: Bram Stoker's widow, Florence, brought the case. Changing Count Dracula's name to Count Orlok had not been enough, but some prints survived.
+
+Q: Fritz Lang's silent film Woman in the Moon (1929) helped to popularise which practice of real space flight?
+A: The countdown before launch
+- The naming of rockets after gods
+- The splashdown at sea
+- The mission patch on uniforms
+N: Lang wanted suspense, and counting down to zero told the audience exactly when to expect the launch. The rocket pioneer Hermann Oberth advised on the film.
+
+Q: For decades, what did the credit 'Directed by Alan Smithee' tell those in the know about a Hollywood film?
+A: The director had disowned it
+- The director had died on set
+- The director was also its star
+- The director was a student
+N: The Directors Guild controlled the use of the name. It was first used for Death of a Gunfighter, whose invented director was praised by some critics.
+
+Q: Film scholars call music 'diegetic' when it exists inside the story's world. Which of these is diegetic?
+A: 'As Time Goes By' on Sam's piano in Casablanca
+- The shrieking strings in the shower scene of Psycho
+- The two-note motif for the shark in Jaws
+- The Blue Danube as spacecraft glide in 2001
+N: The boundary can be played with: in Blazing Saddles, what seems to be the soundtrack turns out to be Count Basie's band playing in the desert.
+
+Q: The word 'paparazzi' comes from the name of a character in which film?
+A: La Dolce Vita
+- Roman Holiday
+- Bicycle Thieves
+- Cinema Paradiso
+N: Fellini's Paparazzo is a news photographer who prowls the Via Veneto. Roman Holiday also features a sneaky photographer, but his name is Irving.
+
+Q: In Fritz Lang's M (1931), how does a blind balloon seller recognise the child murderer?
+A: By the tune he whistles
+- By his uneven footsteps
+- By the smell of his tobacco
+- By his foreign accent
+N: The tune is Grieg's 'In the Hall of the Mountain King'. It was an early use of a musical motif to identify a character in a sound film.
+
+Q: In the 1990s, which country built a huge film industry by selling low-budget dramas directly on videocassette, largely bypassing cinemas?
+A: Nigeria
+- Senegal
+- Egypt
+- Morocco
+N: The 1992 hit Living in Bondage is usually credited with starting the boom. Senegal and Egypt had older and more traditional cinema industries.
+
+Q: Why were toys an especially practical subject for Pixar's first feature film, Toy Story?
+A: Early computer graphics made things look like plastic
+- Toy makers agreed to pay for the whole production
+- Real toys could be scanned and moved by puppeteers
+- Small characters needed far less computer memory
+N: Skin, hair and cloth were much harder to render convincingly, which is why the human characters in the film look less persuasive than the toys.
+
+Q: In Christopher Nolan's Memento, the colour scenes are shown in reverse order. What is true of the black-and-white scenes?
+A: They run forwards in time
+- They run backwards as well
+- They show only false memories
+- They follow the wife's story
+N: The two strands meet near the end, when the picture shifts to colour as a Polaroid develops. The reversed order leaves viewers as lost as the hero.

@@ -761,7 +761,7 @@ const maxHave = 500
 func (g *game) nextOrder(topic, category string) order {
 	o := order{Topic: topic, Count: setSize}
 	for _, t := range g.lib.topics {
-		if !strings.HasSuffix(t.Name, "(OTDB)") && !strings.HasSuffix(t.Name, "(OTQA)") { // those stay as they came, unless the player names one
+		if !strings.HasSuffix(t.Name, "(OTDB)") && !strings.HasSuffix(t.Name, "(OTQA)") && !strings.HasSuffix(t.Name, "(Claude)") { // those stay as they came, unless the player names one
 			o.Categories = append(o.Categories, t.Name)
 		}
 	}

@@ -1,0 +1,195 @@
+# category: Art & Music (Claude)
+# Written by Claude in Polymath, and checked before it was added.
+
+# level: hard
+
+Q: Messiaen's 'Quartet for the End of Time' is scored for the unusual group of clarinet, violin, cello and piano. What dictated this choice?
+A: The players in his prison camp
+- A numerical code from Revelation
+- The terms of a wealthy patron
+- The ranges of local birdsong
+N: It was first performed in January 1941 in a German camp for prisoners of war. Birdsong and Revelation do both shape the music, but not the choice of instruments.
+
+Q: Ravel wrote his Piano Concerto for the Left Hand for a pianist who had lost his right arm in the First World War. Which thinker was this pianist's brother?
+A: Ludwig Wittgenstein
+- Karl Popper
+- Sigmund Freud
+- Martin Buber
+N: Paul Wittgenstein used the family fortune to commission several left-hand works. He never performed the one Prokofiev wrote for him, saying he did not understand it.
+
+Q: Rebetiko, sometimes called the Greek blues, flourished in the port of Piraeus after a huge influx of refugees in the 1920s. Where had they come from?
+A: Asia Minor
+- Cyprus
+- Egypt
+- Crete
+N: They were uprooted by the Greco-Turkish War and the population exchange that followed. The Metaxas dictatorship later censored the music for its oriental sound and its songs about hashish.
+
+Q: Blown harder, most woodwind instruments leap up an octave. Which one instead leaps an octave plus a fifth, because it behaves like a pipe closed at one end?
+A: The clarinet
+- The oboe
+- The flute
+- The saxophone
+N: The saxophone has a similar single-reed mouthpiece, but its conical bore makes it jump an octave. The clarinet's bore is mostly cylindrical.
+
+Q: Leon Theremin, inventor of the electronic instrument played without touch, also built a bug that spied on US ambassadors in Moscow for years. Where was it hidden?
+A: In a carved Great Seal
+- In a concert grand piano
+- In an antique mantel clock
+- In a portrait of Lincoln
+N: Soviet children presented the carving as a gift in 1945, and it was not exposed until 1952. The bug needed no battery, because it was powered by a radio beam from outside.
+
+Q: Around 1859, Italian patriots scrawled 'Viva VERDI' on walls. Besides the composer, whom did the slogan secretly hail?
+A: Victor Emmanuel
+- Giuseppe Garibaldi
+- Giuseppe Mazzini
+- Count Cavour
+N: The letters stood for Vittorio Emanuele Re d'Italia, that is, King of Italy. Verdi himself later sat in the first parliament of the united country.
+
+Q: The teacher who wrote 'Strange Fruit', the anti-lynching song made famous by Billie Holiday, later adopted the orphaned sons of which couple?
+A: Julius and Ethel Rosenberg
+- Nicola and Rosina Sacco
+- Harry and Harriette Moore
+- Walter and May Reuther
+N: Abel Meeropol published the song under the name Lewis Allan. The boys, Michael and Robert, took his surname after their parents were executed in 1953.
+
+Q: What set the 'modal' jazz of Miles Davis's 'So What' apart from the bebop that came before it?
+A: Solos built on scales, not busy chords
+- Solos written out in full beforehand
+- Rhythms taken from Cuban dance bands
+- Themes made from twelve-note rows
+N: 'So What' stays on one scale for sixteen bars, shifts up a semitone for eight, then returns. Fewer chord changes gave the soloists more room for melody.
+
+Q: The bandoneon gives Argentine tango its melancholy voice. In which country was this squeezebox invented?
+A: Germany
+- Italy
+- Spain
+- France
+N: It is named after Heinrich Band, a dealer in Krefeld, and was used for religious and folk music before it reached Buenos Aires. Italy is a tempting guess, given its accordions and its many emigrants to Argentina.
+
+Q: If the length and thickness of a guitar string stay the same, how must its tension change to raise the note by one octave?
+A: It must be four times as great
+- It must be twice as great
+- It must be three times as great
+- It must be eight times as great
+N: Frequency rises only with the square root of tension, so doubling it falls well short. This is why instruments use strings of different thickness rather than extreme tension.
+
+Q: What did Wagner do with the orchestra in the theatre he built for his operas at Bayreuth?
+A: Hid it in a pit beneath the stage
+- Placed it on stage behind the cast
+- Split it between two side balconies
+- Seated it at the back of the hall
+N: With the players out of sight, nothing distracts from the drama, and the covered pit blends the sound. Audiences cannot see the conductor, who often works in shirtsleeves.
+
+Q: Tchaikovsky's '1812 Overture' uses 'La Marseillaise' to represent Napoleon's invading army. Why is this an anachronism?
+A: Napoleon's regime had discarded it
+- It had not yet been composed
+- It was then a royalist song
+- It was then known only in Marseille
+N: The Russian side is no more accurate: the anthem 'God Save the Tsar!', also quoted in the overture, dates from 1833.
+
+Q: For the premiere of his 'War Requiem' in 1962, Britten wanted soloists from three nations as a gesture of reconciliation. Two were Britain and Germany; which was the third?
+A: The Soviet Union
+- The United States
+- France
+- Poland
+N: Soviet authorities stopped Galina Vishnevskaya from singing at the premiere in Coventry, so Heather Harper stepped in at short notice. Vishnevskaya was allowed to make the recording.
+
+Q: Fela Kuti's 1970s Afrobeat hit 'Zombie' enraged its targets by mocking them for mindless obedience. Who were they?
+A: Nigerian soldiers
+- Christian missionaries
+- Foreign oil workers
+- British officials
+N: In 1977 about a thousand troops stormed and burned his commune in Lagos. His mother, a noted campaigner for women's rights, was thrown from a window and later died of her injuries.
+
+Q: The note names do, re, mi and so on go back to the medieval teacher Guido of Arezzo. Where did he get most of the syllables?
+A: From the lines of a Latin hymn
+- From the Greek names of modes
+- From the initials of apostles
+- From the Latin names of planets
+N: Each line of 'Ut queant laxis', a hymn to John the Baptist, begins one step higher than the last. The awkward 'ut' was later replaced by 'do' in most countries.
+
+Q: The word 'lute' comes from the Arabic name of its ancestor, 'al-ud'. What is this name usually understood to mean?
+A: The wood
+- The song
+- The string
+- The shell
+N: One common explanation is that the name set it apart from instruments with a skin-covered face. The initial 'l' of 'lute' is a remnant of the Arabic article 'al'.
+
+Q: Cymbals, triangle and bass drum entered the orchestras of Mozart's Vienna largely in imitation of which musicians?
+A: Ottoman Janissary bands
+- Russian Cossack choirs
+- Swiss mercenary pipers
+- Spanish Moorish dancers
+N: Mozart used the sound in 'The Abduction from the Seraglio', and Beethoven used it in the finale of his Ninth. Some pianos of the time even had a pedal that added drum and bell effects.
+
+Q: In Tuvan throat singing, one performer seems to sing two notes at once: a low drone and a high, flute-like melody. What is the high melody?
+A: Amplified overtones of the drone
+- A whistle made with the teeth
+- A second note hummed in the nose
+- An echo from the singer's chest
+N: Every sung note already contains these higher frequencies. By reshaping the mouth and throat, the singer makes one at a time ring out above the rest.
+
+# level: both
+
+Q: Why can a harpsichordist not play a note louder simply by striking the key harder, as a pianist can?
+A: The strings are plucked
+- The strings are made of gut
+- The keys are too short
+- The strings are always damped
+N: The piano's original name, gravicembalo col piano e forte, advertised exactly what the harpsichord lacked: soft and loud at the player's touch.
+
+Q: Charlie Parker's 'Anthropology', Sonny Rollins's 'Oleo' and the theme from 'The Flintstones' are all built on the chords of which Gershwin song?
+A: I Got Rhythm
+- Summertime
+- The Man I Love
+- Embraceable You
+N: Writing a new tune over borrowed chords was also good business, since chord progressions were not generally protected by copyright as melodies were.
+
+Q: Which instrument, now strongly associated with white rural music in Appalachia, was developed by enslaved Africans in the Americas from West African models?
+A: The banjo
+- The mandolin
+- The dulcimer
+- The autoharp
+N: Early versions had gourd bodies covered with skin. Blackface minstrel shows spread the instrument among white audiences in the nineteenth century.
+
+Q: The words of Bob Marley's song 'War' are taken almost entirely from a speech to the United Nations in 1963. Who gave the speech?
+A: Haile Selassie
+- Kwame Nkrumah
+- Julius Nyerere
+- Jomo Kenyatta
+N: Rastafarians revere the Ethiopian emperor as divine, which gave the text religious as well as political force. He remained a member of the Ethiopian Orthodox Church all his life.
+
+Q: The 1982 hip-hop landmark 'Planet Rock', by Afrika Bambaataa and the Soulsonic Force, borrowed its main synthesizer melody from which European act?
+A: Kraftwerk
+- Tangerine Dream
+- Giorgio Moroder
+- Jean-Michel Jarre
+N: The tune comes from 'Trans-Europe Express', while the beat draws on the same group's 'Numbers'. The producers replayed the parts rather than sampling them.
+
+Q: As a boy in Barcelona, Pablo Casals came across an old edition of some music then regarded as little more than exercises. He went on to make it famous. What was it?
+A: Bach's cello suites
+- Vivaldi's cello concertos
+- Beethoven's cello sonatas
+- Boccherini's cello quintets
+N: Casals said he practised the pieces for about twelve years before daring to play one in public. No manuscript in the composer's own hand is known to survive.
+
+Q: 'Goin' Home' is often taken for a traditional spiritual. In fact, a composer's former pupil added words to the slow movement of which symphony?
+A: Dvořák's 'New World'
+- Copland's Third
+- Ives's Second
+- Tchaikovsky's Fifth
+N: William Arms Fisher published the song in 1922, nearly thirty years after the symphony's premiere. Many listeners then assumed that the composer had quoted an existing spiritual.
+
+Q: In 1842 Queen Victoria sang her favourite Felix Mendelssohn song to the composer himself. He then had to confess that someone else had written it. Who?
+A: His sister Fanny
+- His friend Clara Schumann
+- His teacher Carl Zelter
+- His rival Louis Spohr
+N: The song, 'Italien', had appeared among his own published works. The family thought it improper for a woman of her class to publish, though she did so shortly before her death.
+
+Q: Before composing his silent piece 4'33", John Cage visited a soundproofed, echo-free chamber at Harvard. What did he report hearing there?
+A: Sounds from his own body
+- The hum of hidden wiring
+- Faint traffic from outside
+- A tune he had just played
+N: He said an engineer told him the high sound was his nervous system and the low one his blood circulating. He concluded that true silence does not exist.
