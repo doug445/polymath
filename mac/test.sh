@@ -61,7 +61,8 @@ for v in 9.9.9 1.2.3; do # the installed app is the old one in the end
 	codesign --force --sign - "$app"
 	[ $v = 1.2.3 ] || ditto "$app" "$shop/dmg/Polymath.app"
 done
-hdiutil create -quiet -ov -volname Polymath -srcfolder "$shop/dmg" -format UDZO "$shop/app.dmg"
+pack() { hdiutil create -ov -volname Polymath -srcfolder "$shop/dmg" -format UDZO "$shop/app.dmg"; }
+pack || { sleep 10; pack; } || { sleep 20; pack; } || fail "could not make the new version's .dmg"
 cat >"$shop/shop.py" <<'EOT'
 import hashlib, http.server, sys
 dmg = open(sys.argv[1], "rb").read()
