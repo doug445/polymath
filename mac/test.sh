@@ -61,8 +61,7 @@ for v in 9.9.9 1.2.3; do # the installed app is the old one in the end
 	codesign --force --sign - "$app"
 	[ $v = 1.2.3 ] || ditto "$app" "$shop/dmg/Polymath.app"
 done
-size=$(($(du -sm "$shop/dmg" | cut -f1) * 5 / 4 + 20)) # as in build.sh
-hdiutil create -ov -volname Polymath -srcfolder "$shop/dmg" -size "${size}m" -format UDZO "$shop/app.dmg"
+mac/dmg.sh "$shop/dmg" "$shop/app.dmg"
 cat >"$shop/shop.py" <<'EOT'
 import hashlib, http.server, sys
 dmg = open(sys.argv[1], "rb").read()

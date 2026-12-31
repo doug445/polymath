@@ -45,8 +45,5 @@ codesign --force --sign - "$c/Helpers/polymath"
 codesign --force --sign - "$t/dmg/Polymath.app"
 codesign --verify --deep --strict "$t/dmg/Polymath.app"
 ln -s /Applications "$t/dmg/Applications"
-# On its own, hdiutil makes the disk too small for the app: "No space left on
-# device". Compressed, the spare room takes next to nothing.
-size=$(($(du -sm "$t/dmg" | cut -f1) * 5 / 4 + 20))
-hdiutil create -ov -volname Polymath -srcfolder "$t/dmg" -size "${size}m" -format UDZO dist/polymath-macos.dmg
+mac/dmg.sh "$t/dmg" dist/polymath-macos.dmg
 ls -l dist/polymath-macos.dmg
