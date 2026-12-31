@@ -255,7 +255,7 @@ We check every question against its source. Those that pass come with the next v
 
 These people wrote questions for Polymath:
 
-- *The first name here could be yours.*
+- boblarkson, with Claude: Art & Music, Maltese Dogs, Movies, Sex, The 1980s
 
 ## How it works
 
