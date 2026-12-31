@@ -2,112 +2,110 @@
 const token = location.hash.slice(1);
 const $ = (id) => document.getElementById(id);
 const gone = "Polymath is no longer running. Start it again.";
-let asking = null; // the request under way
-let known = 0; // how many friends are saved
+const post = async (what, more) => (await fetch(`/${token}/${what}`, { method: "POST", body: new URLSearchParams(more) })).json();
+let busy = false, known = 0;
 
-// show opens the part of the page that belongs to the chosen button.
-function show(what) {
-  document.querySelector(`[name=what][value=${what}]`).checked = true;
-  $("friends").hidden = what !== "saved" || !known;
-  $("nobody").hidden = what !== "saved" || known > 0;
-  $("join").hidden = $("ask").hidden = what !== "new" && $("nobody").hidden;
-  $("host").hidden = $("moved").hidden = what !== "host";
-  $("solo").hidden = what !== "solo";
+function problem(text, again = null, name = "") {
+  $("problem").hidden = !text;
+  $("error").textContent = text.charAt(0).toUpperCase() + text.slice(1);
+  $("sure").hidden = !again;
+  $("sure").textContent = `${name} is my name too`;
+  $("sure").onclick = again;
+  if (text) $("problem").scrollIntoView({ block: "nearest" });
 }
 
 // go sends one action to the program and opens the game it answers with.
-async function go(what, more = {}, who = "") {
+async function go(what, more = {}) {
   const name = $("name").value.trim();
+  problem("");
   if (!name) {
-    $("error").textContent = "Enter your name first.";
-    $("name").focus();
-    return;
+    problem("Type your own name first.");
+    return $("name").focus();
   }
-  if (asking) asking.abort();
-  const mine = asking = new AbortController();
-  $("error").textContent = "";
-  $("waiting").hidden = true;
+  if (busy) return;
+  busy = true;
   try {
-    const r = await fetch(`/${token}/${what}`, { method: "POST", body: new URLSearchParams({ name, ...more }), signal: mine.signal });
-    const m = await r.json();
-    if (m.error) throw new Error(m.error);
+    const m = await post(what, { name, ...more });
+    if (m.error) {
+      problem(m.error, m.same && (() => go(what, { ...more, sure: 1 })), m.same);
+      if (m.same) $("name").select();
+      return;
+    }
     // A player's own link says who they are, even if they still sit at the table from another computer.
-    if (gate) gate.abort();
-    location.href = m.url + (m.url.includes("#") ? "&" : "#") + new URLSearchParams({ name, ...(who ? { host: who } : {}), ...(more.link && linkName(more.link) ? { own: 1 } : {}) });
-  } catch (e) {
-    if (mine.signal.aborted) return;
-    $("waiting").hidden = true;
-    $("error").textContent = e instanceof TypeError || e instanceof SyntaxError ? gone : e.message;
+    location.href = m.url + (m.url.includes("#") ? "&" : "#") + new URLSearchParams({ name });
+  } catch {
+    problem(gone);
+  } finally {
+    busy = false;
   }
 }
 
-// linkName is the player's name at the end of their own link, or "".
-function linkName(link) {
-  const m = /\/polymath\/#[A-Z2-7]{26}\/([^/#]+)$/.exec(link.trim());
-  try { return m ? decodeURIComponent(m[1]) : ""; } catch { return ""; }
+function button(text, primary, click) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = primary ? "primary" : "";
+  b.textContent = text;
+  b.addEventListener("click", click);
+  return b;
 }
 
 function friendRow(f) {
-  const who = f.name || "your friend";
-  const row = document.createElement("div"), join = document.createElement("button"), forget = document.createElement("button");
-  row.className = "friend";
-  join.className = "primary";
-  join.textContent = `Join ${who}`;
-  join.addEventListener("click", () => go("find", { friend: f.id }, f.name));
-  forget.textContent = "Forget";
-  forget.title = `Remove ${who} from this list`;
-  forget.addEventListener("click", async () => {
-    await fetch(`/${token}/forget`, { method: "POST", body: new URLSearchParams({ friend: f.id }) });
+  const who = f.name || "your friend", row = document.createElement("div");
+  const forget = button("Forget", false, async () => {
+    await post("forget", { friend: f.id });
     row.remove();
     known--;
-    show("saved");
+    label();
   });
+  forget.title = `Remove ${who} from this list`;
+  row.className = "friend";
   row.dataset.id = f.id;
   row.dataset.name = who;
-  row.append(join, forget);
+  row.append(button(`Play with ${who}`, true, () => go("find", { friend: f.id })), forget);
   return row;
 }
 
-// look shows which friends are hosting right now, and keeps looking.
-async function look() {
-  try {
-    if (known && !document.hidden) {
-      const here = await (await fetch(`/${token}/online`)).json();
-      for (const row of document.querySelectorAll(".friend")) {
-        const on = row.dataset.id in here, name = here[row.dataset.id] || row.dataset.name;
-        row.classList.toggle("live", on);
-        row.firstElementChild.textContent = on ? `Join ${name}, hosting now` : `Join ${row.dataset.name}`;
-      }
-    }
-  } catch { /* the next try may work */ }
-  setTimeout(look, 3000);
+function label() {
+  $("asklabel").textContent = known ? "Or play with somebody new. What is their player name?" : "Play with a friend. What is their player name?";
 }
 
-// request asks a host by name to let us in, which gives us their link.
-let gate = null;
-async function request() {
-  const name = $("name").value.trim(), friend = $("friend").value.trim();
-  $("error").textContent = "";
-  if (!name || !friend) {
-    $("error").textContent = name ? "Enter your friend's name first." : "Enter your name first.";
-    return $(name ? "friend" : "name").focus();
-  }
-  if (gate) gate.abort();
-  const mine = gate = new AbortController();
-  $("waiting").hidden = false;
+const doing = { idle: "is here", open: "is waiting for players", meet: "is waiting", busy: "is playing alone", away: "is in a game" };
+
+// drawCalls shows who wants to play with us right now.
+let drawn = "";
+function drawCalls(calls) {
+  const now = JSON.stringify(calls);
+  document.title = calls.length ? `${calls[0].name} wants to play!` : "Polymath";
+  if (now === drawn) return;
+  drawn = now;
+  $("calls").replaceChildren(...calls.map((c) => {
+    const row = document.createElement("div"), p = document.createElement("p"), b = document.createElement("b");
+    row.className = "call";
+    b.textContent = c.name;
+    p.append(b, " wants to play with you now.", ...(c.number ? [` If you know them: their screen shows the number ${c.number}.`] : []));
+    row.append(p, button(`Play with ${c.name}`, true, () => go("welcome", { id: c.id })));
+    if (c.number) row.append(button("No", false, () => post("refuse", { id: c.id })));
+    return row;
+  }));
+}
+
+// look shows which friends are there, and keeps looking.
+async function look() {
   try {
-    const a = await wire.ask(friend, name, (number) => {
-      $("waiting").firstElementChild.textContent = `Asking ${friend}. They have to be hosting, and see your request with the number ${number}.`;
-      $("waiting").scrollIntoView({ block: "nearest" });
-    }, mine.signal);
-    if (mine.signal.aborted) return;
-    if (a.code) return go("join", { link: `https://doug445.github.io/polymath/#${a.code}` }, a.name);
-    $("error").textContent = `${friend} said no.`;
-  } catch (e) {
-    if (mine.signal.aborted) return;
-    $("error").textContent = "That did not work. Try again.";
+    const m = await (await fetch(`/${token}/online`)).json();
+    drawCalls(m.calls || []);
+    $("net").hidden = !m.offline;
+    for (const row of document.querySelectorAll(".friend")) {
+      const f = (m.friends || {})[row.dataset.id], name = (f && f.name) || row.dataset.name;
+      row.dataset.name = name;
+      row.classList.toggle("live", !!f);
+      row.firstElementChild.textContent = `Play with ${name}` + (f ? `, who ${doing[f.where] || "is here"}` : "");
+    }
+    if ($("error").textContent === gone) problem("");
+  } catch {
+    problem(gone);
   }
-  $("waiting").hidden = true;
+  setTimeout(look, 1500);
 }
 
 async function start() {
@@ -117,40 +115,35 @@ async function start() {
     $("friends").replaceChildren(...me.friends.map(friendRow));
     $("sharing").checked = me.sharing;
     known = me.friends.length;
-    if (known) $("who").textContent = `Join ${me.friends.map((f) => f.name || "your friend").join(", ")} again, without a new link`;
-    show(known ? "saved" : "new"); // whoever joined last time probably wants to again
+    label();
   } catch {
-    $("error").textContent = gone;
+    problem(gone);
   }
   if (!$("name").value) $("name").focus();
 }
 
-for (const e of document.querySelectorAll("[name=what]")) e.addEventListener("change", () => show(e.value));
-$("sharing").addEventListener("change", (e) => fetch(`/${token}/sharing`, { method: "POST", body: new URLSearchParams({ on: e.target.checked ? "1" : "0" }) }));
+$("sharing").addEventListener("change", (e) => post("sharing", { on: e.target.checked ? "1" : "0" }));
 $("host").addEventListener("click", () => go("host"));
 $("solo").addEventListener("click", () => go("solo"));
+$("ask").addEventListener("submit", (e) => { e.preventDefault(); go("ask", { friend: $("friend").value }); });
 $("join").addEventListener("submit", (e) => {
   e.preventDefault();
+  // A player's own link has their name at the end.
+  const m = /\/polymath\/#[A-Z2-7]{26}\/([^/#]+)$/.exec($("link").value.trim());
+  try { if (m && !$("name").value.trim()) $("name").value = decodeURIComponent(m[1]); } catch { /* damaged */ }
   go("join", { link: $("link").value });
-});
-for (const id of ["link", "minelink"]) $(id).addEventListener("input", (e) => {
-  const name = linkName(e.target.value);
-  if (name) $("name").value = name;
 });
 $("mine").addEventListener("submit", async (e) => {
   e.preventDefault();
-  $("error").textContent = $("mined").textContent = "";
+  problem("");
+  $("mined").textContent = "";
   try {
-    const r = await fetch(`/${token}/mine`, { method: "POST", body: new URLSearchParams({ name: $("name").value, link: $("minelink").value }) });
-    const m = await r.json();
-    if (m.error) $("error").textContent = m.error;
-    else $("mined").textContent = "Done. Your friends' links now find you here as well.";
+    const m = await post("mine", { name: $("name").value, link: $("minelink").value });
+    if (m.error) problem(m.error);
+    else $("mined").textContent = "Done. Your friends now find you here as well.";
   } catch {
-    $("error").textContent = gone;
+    problem(gone);
   }
 });
-$("stop").addEventListener("click", () => { if (asking) asking.abort(); if (gate) gate.abort(); $("waiting").hidden = true; });
-$("ask").addEventListener("submit", (e) => { e.preventDefault(); request(); });
 addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
-show("new");
 start().then(look);

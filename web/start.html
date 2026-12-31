@@ -12,43 +12,35 @@
   <img src="icon.svg" alt="" width="72" height="72">
   <h1>Polymath</h1>
   <p class="muted">Trivia for up to eight, or for you alone.</p>
-  <label for="name">Your name</label>
+  <label for="name">Your own name</label>
   <input id="name" maxlength="18" autocomplete="off" spellcheck="false">
-  <div class="kinds stack" role="radiogroup" aria-label="What to do">
-    <label class="kind"><input type="radio" name="what" value="saved"><span><b>Established player</b><small id="who">Join a friend again, without a new link</small></span></label>
-    <label class="kind"><input type="radio" name="what" value="new"><span><b>New player</b><small>Ask a friend to let you in, or join with a link</small></span></label>
-    <label class="kind"><input type="radio" name="what" value="solo"><span><b>Play alone</b><small>Just you, against your own best score</small></span></label>
-    <label class="kind"><input type="radio" name="what" value="host"><span><b>Host a game</b><small>Your friends join you</small></span></label>
-  </div>
+  <div id="calls" role="alert"></div>
+  <p id="net" class="error" role="status" hidden>No connection to the internet. You can play alone until it is back.</p>
   <div id="friends"></div>
-  <p id="nobody" class="muted">Nobody is saved in this app yet. Ask your friend, or paste their link, this one time. From then on, their name is here.</p>
   <form id="ask">
-    <label for="friend">Your friend's player name</label>
-    <input id="friend" maxlength="18" autocomplete="off" spellcheck="false" placeholder="As they typed it in their Polymath">
-    <button class="primary">Ask to join</button>
-    <div id="waiting" class="waits" hidden><p class="busy" role="status"></p><button id="stop" type="button">Stop</button></div>
+    <label for="friend" id="asklabel">Play with a friend. What is their player name?</label>
+    <input id="friend" maxlength="18" autocomplete="off" spellcheck="false" placeholder="Your friend's name, not yours">
+    <button class="primary">Find my friend</button>
   </form>
-  <form id="join">
-    <label for="link">Or paste a link from your friend</label>
-    <input id="link" autocomplete="off" spellcheck="false" placeholder="https://doug445.github.io/polymath/#…">
-    <button>Join with the link</button>
-  </form>
-  <button id="host" class="primary">Host a game</button>
-  <details id="moved">
-    <summary>I have hosted on another computer</summary>
+  <button id="solo">Play alone</button>
+  <details id="more">
+    <summary>More ways to play</summary>
+    <button id="host">Host a game for several friends</button>
+    <form id="join">
+      <label for="link">Did a friend send you a link? Paste it here</label>
+      <input id="link" autocomplete="off" spellcheck="false" placeholder="https://doug445.github.io/polymath/#…">
+      <button>Play with them</button>
+    </form>
     <form id="mine">
-      <p class="muted">Paste your own permanent link here. This computer then uses it too, so your friends need no new one.</p>
-      <label for="minelink">Your permanent link</label>
+      <label for="minelink">Have you hosted on another computer? Paste your own link from there, and your friends find you here too</label>
       <input id="minelink" autocomplete="off" spellcheck="false" placeholder="https://doug445.github.io/polymath/#…">
       <button>Use my link here</button>
       <p id="mined" class="good" role="status"></p>
     </form>
+    <label class="check"><input id="sharing" type="checkbox"> Swap added questions with friends</label>
   </details>
-  <button id="solo" class="primary">Play alone</button>
-  <label class="check"><input id="sharing" type="checkbox"> Swap added questions with friends</label>
-  <p id="error" class="error" role="alert"></p>
+  <div id="problem" role="alert" hidden><p id="error" class="error"></p><button id="sure" type="button" hidden></button></div>
 </main>
-<script src="wire.js"></script>
 <script src="start.js"></script>
 </body>
 </html>

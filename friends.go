@@ -52,6 +52,21 @@ func (m *me) save() {
 	}
 }
 
+func (m *me) code() string {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	return m.Code
+}
+
+func (m *me) old() []string {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	return slices.Clone(m.Old)
+}
+
+// owns says whether this code is one of ours.
+func (m *me) owns(code string) bool { return code == m.code() || slices.Contains(m.old(), code) }
+
 func (m *me) name() string {
 	m.mu.Lock()
 	defer m.mu.Unlock()
@@ -101,6 +116,39 @@ func (m *me) remember(f friend) {
 	})
 	m.Friends = slices.Insert(m.Friends, 0, f)
 	m.save()
+}
+
+// replace remembers a friend who has a new code, in place of the old one.
+func (m *me) replace(name string, f friend) {
+	m.mu.Lock()
+	m.Friends = slices.DeleteFunc(m.Friends, func(o friend) bool { return o.Name != "" && strings.EqualFold(o.Name, name) })
+	m.mu.Unlock()
+	m.remember(f)
+}
+
+// rename notes a friend's present name, without moving them up in the list.
+func (m *me) rename(code, name string) {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	for i, f := range m.Friends {
+		if f.Code == code && cleanName(name, "") != "" {
+			m.Friends[i].Name = cleanName(name, "")
+			m.save()
+		}
+	}
+}
+
+// unname forgets that a friend has this name, because it is ours. They may
+// have typed it by mistake; the next time we meet them, we learn the right one.
+func (m *me) unname(name string) {
+	m.mu.Lock()
+	defer m.mu.Unlock()
+	for i, f := range m.Friends {
+		if strings.EqualFold(f.Name, name) {
+			m.Friends[i].Name = ""
+			m.save()
+		}
+	}
 }
 
 // adopt makes this computer answer to the player's own permanent link from

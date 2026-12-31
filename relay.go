@@ -114,6 +114,13 @@ func newAir(ctx context.Context, topics []string, in func(string, []byte), chang
 	return &air{ctx: ctx, topics: topics, in: in, change: change, seen: map[[12]byte]bool{}}
 }
 
+// limit gives a way to hang up before our context ends. It goes before add.
+func (a *air) limit() func() {
+	ctx, end := context.WithCancel(a.ctx)
+	a.ctx = ctx
+	return end
+}
+
 func (a *air) add(list []relay) {
 	a.mu.Lock()
 	defer a.mu.Unlock()

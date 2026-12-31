@@ -66,6 +66,13 @@ body.start { display: grid; place-items: center; padding: 1rem; }
 #friends { display: flex; flex-direction: column; gap: .6rem; }
 #friends:empty { display: none; }
 .friend { display: flex; gap: .6rem; }
+.call { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; padding: .9rem 1rem; margin-bottom: .6rem; border: 2px solid var(--good); border-radius: 10px; background: #12402a; }
+.call p { flex: 1 1 100%; margin: 0; font-size: 1.1rem; }
+.call .primary { flex: 1; background: var(--good); border-color: var(--good); color: #04240f; }
+#calls:empty { display: none; }
+#more > * { margin-top: .9rem; }
+#more button { width: 100%; }
+#problem { display: flex; flex-direction: column; gap: .6rem; }
 .friend.live .primary { background: var(--good); border-color: var(--good); color: #04240f; }
 .friend .primary { flex: 1; min-width: 0; overflow-wrap: anywhere; }
 #waiting p { flex: 1; }

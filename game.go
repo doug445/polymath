@@ -133,7 +133,15 @@ type game struct {
 	offline   bool   // that is taking too long
 	named     string // the name under which friends can ask to join
 	requests  []requestView
-	admit     func(id string, yes bool)
+	meet      *meetView  // the friend we look for
+	near      []nearView // friends with a game of their own
+	away      string     // where the host's window has to go: to a friend's game
+	opened    time.Time  // when we last began to host
+	hostLeft  time.Time  // when the host's window went away
+
+	admit func(id string, yes bool)
+	hop   func(id string) // to a friend's game
+	open  func()          // lets others in after a game alone
 
 	revealTime time.Duration
 	holdFor    time.Duration // how long the game waits for a lost connection
@@ -295,6 +303,9 @@ func (g *game) leave(seat int, p *player) {
 		return
 	}
 	p.send, p.kick, p.ready, p.gone = nil, nil, false, time.Now()
+	if seat == 0 {
+		g.hostLeft = p.gone
+	}
 	if g.phase == phaseLobby {
 		g.seats[seat] = nil
 	}
@@ -581,6 +592,11 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		}
 		go g.admit(a.ID, a.On) // it needs our lock
 		return false
+	case "hop":
+		if seat == 0 && g.hop != nil {
+			go g.hop(a.ID)
+		}
+		return false
 	case "awake": // act has noted it
 		return false
 	case "solo":
@@ -640,8 +656,11 @@ func (g *game) apply(seat int, p *player, a action) bool {
 		r.Quiet, r.NoMusic = a.Quiet, a.NoMusic
 		g.saveRecords()
 	case "lobby":
-		if seat != 0 || g.phase != phaseOver && !g.solo {
+		if seat != 0 || g.phase != phaseOver && !g.solo && g.knock == nil {
 			return false
+		}
+		if g.knock != nil && g.open != nil {
+			go g.open()
 		}
 		g.disarm()
 		g.phase = phaseLobby
@@ -948,10 +967,111 @@ func (g *game) setRequests(list []requestView) {
 	}
 }
 
-func (g *game) setAdmit(admit func(id string, yes bool)) {
+func (g *game) setApp(admit func(id string, yes bool), hop func(id string), open func()) {
 	g.mu.Lock()
 	defer g.mu.Unlock()
-	g.admit = admit
+	g.admit, g.hop, g.open = admit, hop, open
+}
+
+// company says whether the host's window is there, how many guests are, and
+// whether the table is for the host alone. A short gap does not count.
+func (g *game) company() (here bool, guests int, alone bool) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	h := g.seats[0]
+	here = h != nil && h.send != nil || time.Since(g.hostLeft) < 8*time.Second || time.Since(g.opened) < 15*time.Second
+	return here, g.guests(), g.solo || g.alone
+}
+
+func (g *game) guests() (n int) {
+	for _, p := range g.seats[1:] {
+		if p != nil && p.send != nil {
+			n++
+		}
+	}
+	return n
+}
+
+// free says whether the host can leave without letting anybody down.
+func (g *game) free() bool {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	return !g.solo && !g.alone && g.guests() == 0 && (g.phase == phaseLobby || g.phase == phaseOver)
+}
+
+// deserted names the guests who sit here while the host is elsewhere. left
+// says that we know this; a browser may keep the connection of a page that the
+// host has left for a while.
+func (g *game) deserted(left bool) (names []string) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if h := g.seats[0]; !left && h != nil && h.send != nil {
+		return nil
+	}
+	for _, p := range g.seats[1:] {
+		if p != nil && p.send != nil {
+			names = append(names, p.name)
+		}
+	}
+	return names
+}
+
+// host makes this a table for others too.
+func (g *game) host(sharing bool) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	g.alone, g.sharing, g.away, g.opened = false, sharing, "", time.Now()
+	if !g.solo {
+		g.knock = nil
+	}
+	g.broadcast()
+}
+
+func (g *game) isAlone() bool { g.mu.Lock(); defer g.mu.Unlock(); return g.alone }
+func (g *game) going() bool   { g.mu.Lock(); defer g.mu.Unlock(); return g.away != "" }
+
+func (g *game) setGo(url string) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if g.away != url {
+		g.away = url
+		g.broadcast()
+	}
+}
+
+func (g *game) setMeet(m *meetView) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if (m == nil) != (g.meet == nil) || m != nil && *m != *g.meet {
+		g.meet = m
+		g.broadcast()
+	}
+}
+
+func (g *game) setNear(list []nearView) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if !slices.Equal(list, g.near) {
+		g.near = list
+		g.broadcast()
+	}
+}
+
+// reach says whether friends can get through to us, or that it takes too long.
+func (g *game) reach() (online, offline bool) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	return g.online, g.offline
+}
+
+// knocks notes somebody who wants to join while the host plays alone.
+func (g *game) knocks(name string) {
+	g.mu.Lock()
+	defer g.mu.Unlock()
+	if (g.solo || g.alone) && !slices.Contains(g.knock, name) && len(g.knock) < maxPlayers {
+		g.knock = append(g.knock, name)
+		g.broadcast()
+	}
 }
 
 func (g *game) setNamed(name string) {
@@ -1060,6 +1180,9 @@ type view struct {
 	Offline    bool           `json:"offline"`
 	Named      string         `json:"named"`
 	Requests   []requestView  `json:"requests"`
+	Meet       *meetView      `json:"meet"`
+	Near       []nearView     `json:"near"`
+	Go         string         `json:"go,omitempty"`
 
 	Players [maxPlayers]*playerView `json:"players"` // nil for a free seat
 }
@@ -1087,6 +1210,7 @@ func (g *game) view(seat int) view {
 	if seat == 0 {
 		v.Invite, v.InviteErr = g.invite, g.inviteErr
 		v.Online, v.Offline, v.Named, v.Requests = g.online, g.offline, g.named, g.requests
+		v.Meet, v.Near, v.Go = g.meet, g.near, g.away
 		if g.phase == phaseLobby {
 			v.Writing, v.News, v.NewsBad, v.Sharing = g.writing, g.news, g.newsBad, g.sharing
 			for i, t := range g.lib.topics {

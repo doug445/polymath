@@ -39,15 +39,16 @@ func TestPermanentLink(t *testing.T) {
 	}
 }
 
-// A permanent link is kept from the moment it is pasted, game or no game.
+// A permanent link is kept from the moment it is pasted, whether or not the
+// friend is there. Meanwhile, we have a game of our own.
 func TestPermanentLinkIsKept(t *testing.T) {
 	ctx, cancel := context.WithCancel(context.Background())
 	cancel()
 	path := filepath.Join(t.TempDir(), "me.json")
-	a := &app{ctx: ctx, me: loadMe(path)}
+	a := &app{ctx: ctx, me: loadMe(path), lib: open(t, ""), records: loadRecords("")}
 	code := loadMe("").Code
 	page, err := a.join(" " + permanentSite + "#" + code + "\n")
-	if err != nil || !strings.HasPrefix(page, "http://127.0.0.1:") || !strings.HasSuffix(page, "/#code="+code) {
+	if err != nil || !strings.HasPrefix(page, "http://127.0.0.1:") || !strings.Contains(page, "code="+a.me.code()+"&host=") {
 		t.Fatal(page, err)
 	}
 	if f := loadMe(path).friends(); len(f) != 1 || f[0].Code != code {

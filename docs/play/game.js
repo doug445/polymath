@@ -48,6 +48,14 @@ function connect() {
     notice("");
     const before = state;
     state = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
+    if (state.go) { over = true; return location.replace(state.go); } // to a friend's game
+    // Somebody typed the host's name instead of their own.
+    if (!before && state.you !== 0 && state.players[0] && state.players[0].name.toLowerCase() === myName.toLowerCase()) {
+      const host = state.players[0].name;
+      sock = state = null;
+      s.close();
+      return askName(`${host} is the name of the host. What is your own name?`);
+    }
     idleEnd = performance.now() + state.idleMs;
     clockEnd = state.remainMs < 0 ? 0 : performance.now() + state.remainMs;
     clockLen = (state.phase === "question" ? state.secs * 1000 : 60000);
@@ -93,9 +101,9 @@ function waitForHost(online, ms) {
     el("p", { id: "waitnews", class: "busy", role: "status" }),
     el("p", { id: "waithint", class: "muted" }),
     back && el("div", { class: "row" }, el("button", { onclick: () => history.back() }, "Back"))));
-  const news = online ? "The game opens here by itself as soon as they host." : ms < 6000 ? "Connecting…" : "This device cannot get through to the internet right now. Still trying.";
+  const news = online ? "The game opens here by itself." : ms < 6000 ? "Connecting…" : "This device cannot get through to the internet right now. Still trying.";
   if ($("waitnews").textContent !== news) $("waitnews").textContent = news;
-  $("waithint").textContent = online && ms > 25000 ? "Are they hosting already? Then they need the newest Polymath, 2.0 or later." : "";
+  $("waithint").textContent = online ? `${hash.get("host") || "Your friend"} only has to open Polymath, and then sees that you are waiting.` : "";
 }
 
 const act = (t, more = {}) => {
@@ -355,6 +363,24 @@ function keepFocus(draw) {
   if (at !== null && now.setSelectionRange) now.setSelectionRange(at, at);
 }
 
+// meeting tells the host how the search for their friend goes, and what the
+// friend has to do, if anything.
+let linksOpen = false;
+function meeting(m) {
+  const who = m.name || "your friend", Who = m.name || "Your friend";
+  const [good, text] = {
+    "": [false, `${Who} only has to open Polymath and click “Play with ${me().name}”. Then you are together, whoever comes first.`],
+    idle: [true, `${Who} is there, and sees that you want to play. They only have to click “Play with ${me().name}”.`],
+    busy: [true, `${Who} is playing alone right now, and sees that you are waiting.`],
+    away: [false, `${Who} is in another game right now.`],
+    no: [false, "You can try again from the start screen."],
+  }[m.where] || [true, `Found ${who}. Connecting…`];
+  return el("div", { class: "ways" },
+    el("p", { id: "meet", class: m.where === "no" ? "" : good ? "good" : "busy", role: "status" }, text),
+    m.number && el("p", { class: "muted" }, `${m.where ? "" : `Is “${who}” exactly the name at the top of their Polymath? If not, go back and type that one. `}If ${who} sees a number next to your name, it is ${m.number}.`),
+    history.length > 1 && el("button", { id: "back", class: "small", onclick: () => history.back() }, "Back"));
+}
+
 const stages = {
   lobby() {
     const host = state.you === 0;
@@ -378,10 +404,15 @@ const stages = {
       state.permanent && el("label", { for: "whose" }, "For one player only? With a name, it opens your game with their name and stats on any computer."),
       state.permanent && el("input", { id: "whose", value: whose, maxLength: 18, autocomplete: "off", spellcheck: false, placeholder: "Their name, or leave this empty for everybody",
         oninput: (e) => { whose = e.target.value; $("invite").value = link(); } })));
+    const meet = host && !rest().length && state.meet, near = host && !rest().length && state.near || [];
     const others = rest().map(nameOf), ready = state.categories.length === 8;
     return [
-      el("h2", {}, others.length ? `${list(others)} ${others.length > 1 ? "are" : "is"} here` : state.alone ? "Play alone" : host ? "Invite your friends" : "Joining the game"),
-      invite,
+      el("h2", {}, others.length ? `${list(others)} ${others.length > 1 ? "are" : "is"} here` : state.alone ? "Play alone" : meet ? (meet.where === "no" ? `${meet.name} said no` : `Waiting for ${meet.name || "your friend"}`) : host ? "Invite your friends" : "Joining the game"),
+      state.alone && state.knock && el("p", {}, el("button", { id: "letin", class: "primary", onclick: () => act("lobby") }, `Play with ${state.knock}`)),
+      meet && meeting(meet),
+      near.map((f) => el("p", { class: "ways" }, el("b", { class: "name" }, f.name), " is waiting in a game of their own. ",
+        el("button", { id: "hop" + f.id, class: "primary", onclick: () => act("hop", { id: f.id }) }, `Go to ${f.name}`))),
+      meet ? el("details", { id: "links", open: linksOpen, ontoggle: (e) => { linksOpen = e.target.open; } }, el("summary", {}, "Invite somebody with a link instead"), invite) : invite,
       el("div", { class: "kinds", role: "radiogroup", ariaLabel: "Difficulty" },
         level("hard", false, "Hard trivia", "Polymath's own questions, and the harder ones from Open Trivia DB"),
         level("easy", true, "Easier trivia", "The easy ones from Open Trivia DB, and OpenTriviaQA")),
@@ -389,9 +420,9 @@ const stages = {
         pick("rounds", "Length", [[8, "8 rounds"], [16, "16 rounds"], [24, "24 rounds"]]),
         pick("secs", "Time per question", [[20, "20 seconds"], [30, "30 seconds"], [45, "45 seconds"], [0, "No time limit"]])),
       host ? el("div", { class: "row" },
-          !state.alone && el("button", { id: "go", class: "primary", disabled: !ready, onclick: () => act("start") }, others.length ? "Start the game" : "Start without waiting"),
+          !state.alone && !meet && el("button", { id: "go", class: "primary", disabled: !ready, onclick: () => act("start") }, others.length ? "Start the game" : "Start without waiting"),
           !others.length && el("button", { id: "solo", class: state.alone ? "primary" : "", disabled: !ready, onclick: () => act("solo") }, state.alone ? "Start the game" : "Play alone"),
-          el("span", { class: "muted" }, !ready ? "Choose eight categories below." : state.alone ? "" : others.length === 7 ? "The table is full." : "Up to 8 can play. Whoever is late can still join after the start."))
+          el("span", { class: "muted" }, !ready ? "Choose eight categories below." : state.alone || meet ? "" : others.length === 7 ? "The table is full." : "Up to 8 can play. Whoever is late can still join after the start."))
            : el("p", { class: "muted" }, `${hostName()} starts the game.`),
       !host && state.permanent && el("div", {},
         el("label", { for: "own" }, "Your own link, for life. Keep it, and open it on any computer to play here with your name and stats."),
@@ -612,7 +643,8 @@ function say() {
   if (!state || cut || lostAt) return;
   const lost = holding().filter((i) => !state.players[i].here);
   const left = state.idleMs < 0 ? Infinity : idleEnd - performance.now();
-  if (state.solo) notice(state.knock && `${state.knock} ${state.knock.includes(",") ? "are" : "is"} waiting to join you. They come in when you leave this game.`);
+  if (state.alone && !state.solo) notice(state.knock && `${state.knock} ${state.knock.includes(",") ? "want" : "wants"} to play with you.`);
+  else if (state.solo) notice(state.knock && `${state.knock} ${state.knock.includes(",") ? "are" : "is"} waiting to join you. They come in when you leave this game.`);
   else if (left < 45000) notice(`Are you still there? In ${Math.max(0, Math.ceil(left / 1000))} seconds the game goes on without you. Press a key or move the mouse to stay.`);
   else if (deserted()) notice(`Everybody else has left. Play on, or click “End the game” for the final stats.`);
   else if (lost.length) notice(`${list(lost.map(nameOf))} lost the connection. The game goes on without them in a moment, and they can come back at any time.`);
@@ -669,17 +701,17 @@ document.addEventListener("keydown", (e) => {
 
 // ---- start ----
 
-function askName() {
+function askName(why = "") {
   $("table").className = "solo";
-  const input = el("input", { id: "name", maxLength: 18, autocomplete: "off", spellcheck: false, value: localStorage.getItem("name") || "" });
+  const input = el("input", { id: "name", maxLength: 18, autocomplete: "off", spellcheck: false, value: why ? "" : localStorage.getItem("name") || "" });
   $("stage").replaceChildren(el("form", { class: "card", onsubmit: (e) => {
     e.preventDefault();
     if (!input.value.trim()) return input.focus();
     enter(input.value.trim());
   } },
     el("h1", {}, "Polymath"),
-    el("p", { class: "muted" }, "Trivia for up to eight. You have been invited to a game."),
-    el("label", { for: "name" }, "Your name"), input,
+    why ? el("p", { class: "error", role: "alert" }, why) : el("p", { class: "muted" }, "Trivia for up to eight. You have been invited to a game."),
+    el("label", { for: "name" }, "Your own name"), input,
     el("button", { class: "primary" }, "Join the game")));
   input.focus();
 }
@@ -703,3 +735,6 @@ if (!params.get("code") && !invited) {
   askName();
 }
 addEventListener("hashchange", () => location.reload());
+// A browser may keep this page, and its connection, for when somebody comes back.
+addEventListener("pagehide", () => { over = true; if (sock) sock.close(); });
+addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });

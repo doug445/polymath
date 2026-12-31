@@ -1,6 +1,6 @@
 <h1 align="center"><a href="https://doug445.github.io/polymath/"><img src="docs/logo.png" width="640" alt="Polymath"></a></h1>
 
-Trivia for up to eight, over the internet, or for you alone, hard or easier. One of you hosts, the others join with a link. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
+Trivia for up to eight, over the internet, or for you alone, hard or easier. You click on your friend's name, they click on yours, and you play. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
 
 ![A question in Polymath](docs/question.png)
 
@@ -63,25 +63,25 @@ To uninstall, delete `~/.local/bin/polymath`, `~/.local/share/applications/polym
 Start Polymath from the menu, or on Linux type `polymath`. Then choose one of these:
 
 - **Play alone:** no internet needed. `polymath solo` goes straight there.
-- **Host a game:** your friends ask to join, and you let them in.
-- **New player:** ask a friend to let you in, or paste their link.
-- **Established player:** join a friend again. You see who is hosting right now.
+- **Play with** a friend you have played with before. The button turns green when they have Polymath open.
+- **Find my friend:** type the player name of somebody new.
+- **Play alone.**
 
-**To host,** choose **Host a game**. That is all: a second later, friends can join. Keep Polymath running while you play.
+**Both of you just click on each other.** Nobody has to host, and it does not matter who is first. If your friend has not clicked yet, but has Polymath open, they are told that you want to play and have to click only once. The two programs decide between them where the game runs. Whoever sees the button **Start the game** then clicks it.
 
-**To join, you need no link.** Choose **New player**, type your friend's player name, and click **Ask to join**. They see your request in their game and click **Let them in**. The number next to it is the same on both screens, so you can check with each other that it is you. It helps if the host's player name is not too common. Without the app, do the same at [doug445.github.io/polymath](https://doug445.github.io/polymath/).
+**With somebody new,** one of you types the other's player name. They see your request, with a number that is the same on both screens, so you can check with each other that it is you. You do this only once: after that, you have a button for each other.
 
-**You ask only once.** After that, the app has your friend under **Established player**, and the button turns green when they are hosting. If they are not, you can wait there, and the game opens by itself.
-
-**There is a link too,** if you prefer. It is in the host's lobby, it is the same for every game, forever, and it works in the app and in any browser.
+**There is a link too,** for friends who play in a browser. It is in the lobby, it is the same for every game, forever, and it works in the app and in any browser. If they open it before you are there, the start screen tells you that they are waiting.
 
 You need no account, no open port and no firewall change.
 
 **Every player can have a link of their own, for life.** It is your permanent link with their name at the end, such as `…/polymath/#YOURCODE/Ann`. It opens your game as Ann, with Ann's stats, on any computer and in any browser, and it can be pasted into the app too. If the game is still open on another computer, Ann's seat moves over, even in the middle of a round. To make one, type the name below the link in the lobby. Guests can also copy it themselves: they see their own link in the lobby, and the button **Copy my link** during a game.
 
-**If you host from another computer,** choose **Host a game** there, open **I have hosted on another computer**, and paste your own permanent link. From then on, your friends' links find you on both. Stats and added questions stay on the computer that you host from, unless you [copy the folder](#updating).
+**For three or more,** open **More ways to play** and choose **Host a game for several friends**. The others click on your name. Keep Polymath running while you play.
 
-**To play alone,** choose **Play alone** on the start screen. While you host and wait for your friends, there is also a **Play alone** button in the lobby. If somebody arrives in the middle of your game, you are told, and they come in when you leave it.
+**If you host from another computer,** open **More ways to play** there and paste your own permanent link. From then on, your friends find you on both. Stats and added questions stay on the computer that the game runs on, unless you [copy the folder](#updating).
+
+**To play alone,** choose **Play alone** on the start screen. While you wait for your friends, there is also a **Play alone** button in the lobby. If somebody arrives in the middle of your game, you are told, and they come in when you leave it.
 
 **To quit** on Windows and Linux, close the console window that stays open next to the game, or press Ctrl+C in it. That is the program itself. While you host, closing only the game window leaves it running. On a Mac, there is just the game window: close it, or press Cmd+Q.
 

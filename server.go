@@ -29,7 +29,8 @@ type table struct {
 	code    string
 	old     []string // codes that this player had on other computers
 	hostKey string
-	desk    atomic.Pointer[desk] // for guests from the internet, once we host
+	desk    atomic.Pointer[desk] // for guests from the internet
+	arrive  func()               // called when the host's window connects; may be nil
 
 	// pingEvery is how often a connection is checked, and how long it has to answer.
 	pingEvery time.Duration
@@ -101,6 +102,9 @@ func (t *table) socket(w http.ResponseWriter, r *http.Request) {
 		t.me.setName(q.Get("name"))
 		if d := t.desk.Load(); d != nil {
 			d.rename(t.me.name())
+		}
+		if t.arrive != nil {
+			t.arrive()
 		}
 	}
 	// Accept also refuses pages from other origins.

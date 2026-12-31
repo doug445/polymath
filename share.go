@@ -234,12 +234,16 @@ func (a *app) swapWith(code, link string) {
 	}
 	a.stopSwap = stop
 	a.mu.Unlock()
-	// Once we host, the library belongs to our own game.
 	use := func(do func(*library)) bool {
-		a.mu.Lock()
-		defer a.mu.Unlock()
-		if a.hostURL != "" || !a.me.sharing() {
+		if !a.me.sharing() {
 			return false
+		}
+		a.mu.Lock()
+		t := a.table
+		a.mu.Unlock()
+		if t != nil { // then the library belongs to our own game
+			t.game.mu.Lock()
+			defer t.game.mu.Unlock()
 		}
 		do(a.lib)
 		return true
@@ -251,7 +255,7 @@ func (a *app) swapWith(code, link string) {
 		go c.air.learn(moreRelays)
 		known := ""
 		call := func(s *swap) (response, error) {
-			got, err := c.ask(ctx, code, s)
+			got, err := c.ask(ctx, code, query{swap: s})
 			if err == nil && got.Name != "" && got.Name != known {
 				known = got.Name
 				a.me.remember(friend{known, code})

@@ -29,7 +29,7 @@ $("ask").addEventListener("submit", async (e) => {
   $("status").hidden = false;
   try {
     const a = await wire.ask(friend, name, (number) => {
-      $("status").textContent = `Asking ${friend}. They have to be hosting, and see your request with the number ${number}.`;
+      $("status").textContent = `Asking ${friend}. They need to have Polymath open, and see your request with the number ${number}. Is “${friend}” exactly the name at the top of their Polymath?`;
     }, mine.signal);
     if (mine.signal.aborted) return;
     if (a.code) location.href = play({ code: a.code, name, host: a.name });

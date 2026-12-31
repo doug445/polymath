@@ -238,7 +238,7 @@ func TestPlayOverRelays(t *testing.T) {
 	b := newBrowser(t, one, two)
 	b.say("connect", tb.code, "Bob")
 	within(t, 5*time.Second, "waiting for the host", func() bool { return b.last("waiting") == "true" })
-	tb.receive(ctx, listed(one, two), nil)
+	tb.receive(ctx, listed(one, two), nil, nil)
 	within(t, 8*time.Second, "at the table", func() bool { return b.state().You == 1 && b.state().Players[1].Name == "Bob" })
 
 	_, p := tb.game.join(true, "h", "Ada", false, func(any) {}, func() {})
@@ -284,7 +284,7 @@ func TestPlayOverRelays(t *testing.T) {
 	again, stop := context.WithCancel(context.Background())
 	defer stop()
 	tb = newTable(open(t, ""), loadRecords(""), host)
-	tb.receive(again, listed(two), nil)
+	tb.receive(again, listed(two), nil, nil)
 	within(t, 20*time.Second, "the connection ends", func() bool { return b.last("closed") == "1006" })
 	b.say("connect", tb.code, "Bob")
 	within(t, 8*time.Second, "back", func() bool { return b.state().Phase == phaseLobby && b.state().You == 1 })
@@ -301,7 +301,7 @@ func TestAskToJoin(t *testing.T) {
 	host := loadMe("")
 	host.setName("Ada  B")
 	tb := newTable(open(t, ""), loadRecords(""), host)
-	d := tb.receive(t.Context(), listed(s), nil)
+	d := tb.receive(t.Context(), listed(s), nil, nil)
 	var mu sync.Mutex
 	var v view
 	_, p := tb.game.join(true, "h", "Ada B", false, func(m any) { mu.Lock(); defer mu.Unlock(); v = m.(view) }, func() {})
@@ -355,7 +355,7 @@ func TestOnline(t *testing.T) {
 		stop()
 	}
 	tb := newTable(open(t, ""), loadRecords(""), host)
-	tb.receive(t.Context(), relays, nil)
+	tb.receive(t.Context(), relays, nil, nil)
 	_, p := tb.game.join(true, "h", host.name(), false, func(any) {}, func() {})
 	b := newBrowser(t)
 	b.say("ask", host.name(), "Bob")
@@ -385,19 +385,23 @@ func TestAppsOverRelays(t *testing.T) {
 	if _, _, err := tb.game.lib.add("Jazz", made("Jazz", 0, 250)); err != nil {
 		t.Fatal(err)
 	}
-	tb.receive(t.Context(), listed(s), nil)
+	tb.receive(t.Context(), listed(s), nil, nil)
 	away := loadMe("").Code
-	a := &app{ctx: t.Context(), me: loadMe(""), relays: listed(s), lib: home(t, t.TempDir())}
+	p := newPersonWith(t, "Bob", home(t, t.TempDir()), s)
+	a := p.app
 	a.me.remember(friend{"", away})
 	a.me.remember(friend{"", tb.code})
 	within(t, 9*time.Second, "one friend hosting", func() bool {
-		on := a.whoHosts(t.Context())
-		return len(on) == 1 && on[friendID(tb.code)] == "Ada"
+		on := a.whoIsThere(t.Context())
+		return len(on) == 1 && on[friendID(tb.code)] == presence{"Ada", whereOpen}
 	})
-	if _, err := a.join(permanentSite + "#" + tb.code); err != nil {
-		t.Fatal(err)
-	}
-	within(t, 30*time.Second, "the questions", func() bool { a.mu.Lock(); defer a.mu.Unlock(); return count(a.lib, "Jazz") == 250 })
+	p.window(a.join(permanentSite + "#" + tb.code))
+	within(t, 40*time.Second, "the questions", func() bool {
+		g := a.game()
+		g.mu.Lock()
+		defer g.mu.Unlock()
+		return count(a.lib, "Jazz") == 250
+	})
 	if f := a.me.friends(); f[0].Name != "Ada" {
 		t.Fatal("the host's name was not kept:", f)
 	}
