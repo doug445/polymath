@@ -16,6 +16,8 @@
 
 Trivia for up to eight, over the internet, or for you alone, hard or easier. You click on your friend's name, they click on yours, and you play. It runs on Windows 11, macOS and Linux, and guests can also just use a browser.
 
+**Contributors,** who wrote expansion packs for Polymath: *the first name here could be yours.* [How to get on this list](#expansion-packs)
+
 ![A question in Polymath](docs/question.png)
 
 There are 41,282 questions in 53 categories. The host chooses between two kinds of game:
@@ -222,6 +224,20 @@ Found a wrong answer in the built-in questions, (OTDB) and (OTQA) ones included?
 3. **[Send it in](https://github.com/doug445/polymath/issues/new?template=questions.yml)** with the form on GitHub.
 
 We check every question against its source. Those that pass come with the next version, and you are thanked by name below, in the notes of that version, and in the file with your questions. [CONTRIBUTING.md](CONTRIBUTING.md) has the details, and what makes a good question.
+
+### Expansion packs
+
+**Write a big pack, and your name goes on the list of contributors at the top of this page:**
+
+| Your pack | Hard questions | or easier questions |
+|---|---|---|
+| **Expansion pack** | 250 or more | 500 or more |
+| **Academic pack,** of very high quality, with citations and vetting | 150 or more | 300 or more |
+
+- **At least 95% of the answers have to be right.** If fewer are, we tell you which ones are wrong. You can correct them, and then you are added.
+- **You choose the category, or several.** Touchy subjects are fine in clinical or academic terms. The only things we do not take are racist, sexist or inflammatory.
+
+[The details](CONTRIBUTING.md#expansion-packs) are in CONTRIBUTING.md. Smaller categories are just as welcome, and their authors are in the credits:
 
 ### Credits
 
